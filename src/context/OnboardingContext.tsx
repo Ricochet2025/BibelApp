@@ -1,20 +1,61 @@
 import React, { createContext, useContext, useState } from "react";
 
+export type ThemePreference = "light" | "dark" | "system";
+export type TextSizePreference = "small" | "medium" | "large";
+
 type OnboardingData = {
   name: string;
   source: string;
+  religiousDataConsent: boolean;
+  denomination: string;
+  translation: string;
+  faithStage: string;
+  goals: string[];
+  interests: string[];
+  theme: ThemePreference;
+  textSize: TextSizePreference;
+  notificationCount: number;
+  notificationTimes: string[]; // "HH:mm"
 };
 
 type OnboardingContextValue = {
   data: OnboardingData;
   setName: (name: string) => void;
   setSource: (source: string) => void;
+  setReligiousDataConsent: (consent: boolean) => void;
+  setDenomination: (denomination: string) => void;
+  setTranslation: (translation: string) => void;
+  setFaithStage: (faithStage: string) => void;
+  toggleGoal: (goal: string) => void;
+  toggleInterest: (interest: string) => void;
+  setTheme: (theme: ThemePreference) => void;
+  setTextSize: (size: TextSizePreference) => void;
+  setNotifications: (count: number, times: string[]) => void;
+};
+
+const initialData: OnboardingData = {
+  name: "",
+  source: "",
+  religiousDataConsent: false,
+  denomination: "",
+  translation: "",
+  faithStage: "",
+  goals: [],
+  interests: [],
+  theme: "system",
+  textSize: "medium",
+  notificationCount: 2,
+  notificationTimes: ["08:00", "13:00"],
 };
 
 const OnboardingContext = createContext<OnboardingContextValue | undefined>(undefined);
 
+function toggleInArray(list: string[], value: string) {
+  return list.includes(value) ? list.filter((v) => v !== value) : [...list, value];
+}
+
 export function OnboardingProvider({ children }: { children: React.ReactNode }) {
-  const [data, setData] = useState<OnboardingData>({ name: "", source: "" });
+  const [data, setData] = useState<OnboardingData>(initialData);
 
   return (
     <OnboardingContext.Provider
@@ -22,6 +63,18 @@ export function OnboardingProvider({ children }: { children: React.ReactNode }) 
         data,
         setName: (name) => setData((d) => ({ ...d, name })),
         setSource: (source) => setData((d) => ({ ...d, source })),
+        setReligiousDataConsent: (consent) =>
+          setData((d) => ({ ...d, religiousDataConsent: consent })),
+        setDenomination: (denomination) => setData((d) => ({ ...d, denomination })),
+        setTranslation: (translation) => setData((d) => ({ ...d, translation })),
+        setFaithStage: (faithStage) => setData((d) => ({ ...d, faithStage })),
+        toggleGoal: (goal) => setData((d) => ({ ...d, goals: toggleInArray(d.goals, goal) })),
+        toggleInterest: (interest) =>
+          setData((d) => ({ ...d, interests: toggleInArray(d.interests, interest) })),
+        setTheme: (theme) => setData((d) => ({ ...d, theme })),
+        setTextSize: (textSize) => setData((d) => ({ ...d, textSize })),
+        setNotifications: (notificationCount, notificationTimes) =>
+          setData((d) => ({ ...d, notificationCount, notificationTimes })),
       }}
     >
       {children}

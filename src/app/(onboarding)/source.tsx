@@ -45,7 +45,7 @@ export default function SourceScreen() {
         disabled={!selected}
         onPress={() => {
           setSource(selected);
-          router.push("/(onboarding)/notification-setup");
+          router.push("/(onboarding)/faith-consent");
         }}
       >
         <Text style={styles.buttonText}>Weiter</Text>

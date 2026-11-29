@@ -58,6 +58,16 @@ export async function toggleFavorite(
 export type OnboardingProfile = {
   name: string;
   source: string;
+  // Glaubensbezogene Angaben: besondere Kategorie personenbezogener Daten (DSGVO Art. 9).
+  // Nur gespeichert, wenn religiousDataConsent === true; bleibt rein lokal auf dem Gerät.
+  religiousDataConsent: boolean;
+  denomination: string;
+  translation: string;
+  faithStage: string;
+  goals: string[];
+  interests: string[];
+  theme: "light" | "dark" | "system";
+  textSize: "small" | "medium" | "large";
   notificationCount: number;
   notificationTimes: string[]; // "HH:mm"
   completedAt: string;

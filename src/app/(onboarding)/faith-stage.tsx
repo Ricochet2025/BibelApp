@@ -1,0 +1,35 @@
+import React, { useState } from "react";
+import { useRouter } from "expo-router";
+import OnboardingScaffold from "../../components/onboarding/OnboardingScaffold";
+import SelectableOption from "../../components/onboarding/SelectableOption";
+import { useOnboarding } from "../../context/OnboardingContext";
+import { faithStageOptions } from "../../data/onboardingOptions";
+
+export default function FaithStageScreen() {
+  const router = useRouter();
+  const { data, setFaithStage } = useOnboarding();
+  const [selected, setSelected] = useState(data.faithStage);
+
+  return (
+    <OnboardingScaffold
+      title="Wo stehst du gerade in deinem Glauben?"
+      primaryLabel="Weiter"
+      primaryDisabled={!selected}
+      onPrimaryPress={() => {
+        setFaithStage(selected);
+        router.push("/(onboarding)/goals");
+      }}
+      onSkip={() => router.push("/(onboarding)/goals")}
+    >
+      {faithStageOptions.map((option) => (
+        <SelectableOption
+          key={option.label}
+          label={option.label}
+          description={option.description}
+          selected={selected === option.label}
+          onPress={() => setSelected(option.label)}
+        />
+      ))}
+    </OnboardingScaffold>
+  );
+}

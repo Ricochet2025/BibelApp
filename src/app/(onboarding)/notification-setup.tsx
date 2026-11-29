@@ -5,7 +5,6 @@ import { useRouter } from "expo-router";
 import DateTimePicker from "@react-native-community/datetimepicker";
 import { colors, spacing } from "../../theme";
 import { useOnboarding } from "../../context/OnboardingContext";
-import { saveOnboardingProfile } from "../../lib/storage";
 
 function defaultTimes(count: number): Date[] {
   const base = [8, 13, 18, 21, 22];
@@ -18,7 +17,7 @@ function defaultTimes(count: number): Date[] {
 
 export default function NotificationSetupScreen() {
   const router = useRouter();
-  const { data } = useOnboarding();
+  const { setNotifications } = useOnboarding();
   const [count, setCount] = useState(2);
   const [times, setTimes] = useState<Date[]>(defaultTimes(2));
   const [editingIndex, setEditingIndex] = useState<number | null>(null);
@@ -34,17 +33,14 @@ export default function NotificationSetupScreen() {
     });
   }
 
-  async function finish() {
-    await saveOnboardingProfile({
-      name: data.name,
-      source: data.source,
-      notificationCount: count,
-      notificationTimes: times.map(
+  function next() {
+    setNotifications(
+      count,
+      times.map(
         (t) => `${String(t.getHours()).padStart(2, "0")}:${String(t.getMinutes()).padStart(2, "0")}`
-      ),
-      completedAt: new Date().toISOString(),
-    });
-    router.replace("/(tabs)");
+      )
+    );
+    router.push("/(onboarding)/appearance");
   }
 
   return (
@@ -94,8 +90,8 @@ export default function NotificationSetupScreen() {
         )}
       </View>
 
-      <Pressable style={styles.button} onPress={finish}>
-        <Text style={styles.buttonText}>Fertig</Text>
+      <Pressable style={styles.button} onPress={next}>
+        <Text style={styles.buttonText}>Weiter</Text>
       </Pressable>
     </SafeAreaView>
   );
