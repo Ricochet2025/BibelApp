@@ -15,7 +15,7 @@ export default function TranslationScreen() {
       title="Welche Bibelübersetzung bevorzugst du?"
       subtitle="Du kannst das später jederzeit in den Einstellungen ändern."
       step={7}
-      totalSteps={13}
+      totalSteps={15}
       primaryLabel="Weiter"
       primaryDisabled={!selected}
       onPrimaryPress={() => {

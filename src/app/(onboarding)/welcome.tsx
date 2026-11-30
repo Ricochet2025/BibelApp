@@ -23,7 +23,7 @@ export default function WelcomeScreen() {
             <Text style={styles.buttonText}>Weiter</Text>
           </Pressable>
           <Text style={styles.legal}>
-            Mit „Weiter" akzeptierst du unsere{" "}
+            Mit „Weiter&rdquo; akzeptierst du unsere{" "}
             <Text style={styles.legalLink}>AGB</Text> und{" "}
             <Text style={styles.legalLink}>Datenschutzerklärung</Text>.
           </Text>

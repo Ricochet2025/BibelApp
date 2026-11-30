@@ -17,7 +17,7 @@ export default function IntroScreen() {
     <OnboardingScaffold
       title="So funktioniert's"
       step={1}
-      totalSteps={13}
+      totalSteps={15}
       primaryLabel="Weiter"
       onPrimaryPress={() => router.push("/(onboarding)/name")}
     >

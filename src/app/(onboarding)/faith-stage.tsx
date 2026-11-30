@@ -14,7 +14,7 @@ export default function FaithStageScreen() {
     <OnboardingScaffold
       title="Wo stehst du gerade in deinem Glauben?"
       step={8}
-      totalSteps={13}
+      totalSteps={15}
       primaryLabel="Weiter"
       primaryDisabled={!selected}
       onPrimaryPress={() => {

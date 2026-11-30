@@ -14,7 +14,7 @@ export default function FaithConsentScreen() {
       title="Ein paar Fragen zu deinem Glauben"
       subtitle="Damit wir dir passende Inhalte, Übersetzungen und Empfehlungen zeigen können, würden wir dir gerne ein paar optionale Fragen zu deiner Konfession und deinem Glauben stellen."
       step={5}
-      totalSteps={13}
+      totalSteps={15}
       primaryLabel="Ja, Fragen zeigen"
       onPrimaryPress={() => {
         setReligiousDataConsent(true);
@@ -29,7 +29,7 @@ export default function FaithConsentScreen() {
       <Text style={styles.note}>
         Diese Angaben sind komplett freiwillig und werden nur lokal auf deinem Gerät
         gespeichert – nicht an uns oder Dritte übertragen. Du kannst bei jeder Frage
-        auch „Lieber nicht sagen" wählen und das Ganze jederzeit in den Einstellungen
+        auch „Lieber nicht sagen&rdquo; wählen und das Ganze jederzeit in den Einstellungen
         ändern oder löschen.
       </Text>
     </OnboardingScaffold>

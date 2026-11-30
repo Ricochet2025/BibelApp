@@ -66,7 +66,8 @@ export type OnboardingProfile = {
   faithStage: string;
   goals: string[];
   interests: string[];
-  theme: "light" | "dark" | "system";
+  theme: string;
+  iconStyle: string;
   textSize: "small" | "medium" | "large";
   notificationCount: number;
   notificationTimes: string[]; // "HH:mm"

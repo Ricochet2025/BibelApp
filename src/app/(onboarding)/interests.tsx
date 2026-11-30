@@ -14,10 +14,10 @@ export default function InterestsScreen() {
       title="Welche Themen interessieren dich?"
       subtitle="Optional – hilft uns, passende Verse & Lektionen vorzuschlagen."
       step={11}
-      totalSteps={13}
+      totalSteps={15}
       primaryLabel="Weiter"
-      onPrimaryPress={() => router.push("/(onboarding)/notification-setup")}
-      onSkip={() => router.push("/(onboarding)/notification-setup")}
+      onPrimaryPress={() => router.push("/(onboarding)/appearance")}
+      onSkip={() => router.push("/(onboarding)/appearance")}
     >
       {interestOptions.map((option) => (
         <SelectableOption

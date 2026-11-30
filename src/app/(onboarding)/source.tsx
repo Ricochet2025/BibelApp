@@ -22,7 +22,7 @@ export default function SourceScreen() {
     <OnboardingScaffold
       title="Wie bist du auf uns aufmerksam geworden?"
       step={3}
-      totalSteps={13}
+      totalSteps={15}
       primaryLabel="Weiter"
       primaryDisabled={!selected}
       onPrimaryPress={() => {

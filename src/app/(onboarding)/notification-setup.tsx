@@ -6,11 +6,13 @@ import OnboardingScaffold from "../../components/onboarding/OnboardingScaffold";
 import { colors, spacing } from "../../theme";
 import { useOnboarding } from "../../context/OnboardingContext";
 
+const MAX_NOTIFICATIONS = 15;
+
 function defaultTimes(count: number): Date[] {
-  const base = [8, 13, 18, 21, 22];
+  const base = [8, 10, 12, 13, 15, 17, 18, 19, 20, 21, 21, 22, 22, 22, 22];
   return Array.from({ length: count }, (_, i) => {
     const d = new Date();
-    d.setHours(base[i] ?? 9 + i * 3, 0, 0, 0);
+    d.setHours(base[i] ?? 9, (i % 2) * 30, 0, 0);
     return d;
   });
 }
@@ -23,7 +25,7 @@ export default function NotificationSetupScreen() {
   const [editingIndex, setEditingIndex] = useState<number | null>(null);
 
   function changeCount(delta: number) {
-    const next = Math.min(5, Math.max(1, count + delta));
+    const next = Math.min(MAX_NOTIFICATIONS, Math.max(1, count + delta));
     setCount(next);
     setTimes((prev) => {
       if (next > prev.length) {
@@ -40,14 +42,15 @@ export default function NotificationSetupScreen() {
         (t) => `${String(t.getHours()).padStart(2, "0")}:${String(t.getMinutes()).padStart(2, "0")}`
       )
     );
-    router.push("/(onboarding)/appearance");
+    router.push("/(onboarding)/summary");
   }
 
   return (
     <OnboardingScaffold
       title="Wie viele Benachrichtigungen möchtest du am Tag?"
-      step={12}
-      totalSteps={13}
+      subtitle="Bis zu 15 Erinnerungen – wähle, was für dich passt."
+      step={15}
+      totalSteps={15}
       primaryLabel="Weiter"
       onPrimaryPress={next}
     >

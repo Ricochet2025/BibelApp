@@ -1,6 +1,7 @@
 import React, { createContext, useContext, useState } from "react";
 
-export type ThemePreference = "light" | "dark" | "system";
+// Freie Strings statt enger Union, da hier Platzhalter-Looks (noch ohne echtes Theming) zur Auswahl stehen.
+export type ThemePreference = string;
 export type TextSizePreference = "small" | "medium" | "large";
 
 type OnboardingData = {
@@ -13,6 +14,7 @@ type OnboardingData = {
   goals: string[];
   interests: string[];
   theme: ThemePreference;
+  iconStyle: string;
   textSize: TextSizePreference;
   notificationCount: number;
   notificationTimes: string[]; // "HH:mm"
@@ -29,6 +31,7 @@ type OnboardingContextValue = {
   toggleGoal: (goal: string) => void;
   toggleInterest: (interest: string) => void;
   setTheme: (theme: ThemePreference) => void;
+  setIconStyle: (iconStyle: string) => void;
   setTextSize: (size: TextSizePreference) => void;
   setNotifications: (count: number, times: string[]) => void;
 };
@@ -43,6 +46,7 @@ const initialData: OnboardingData = {
   goals: [],
   interests: [],
   theme: "system",
+  iconStyle: "klassisch",
   textSize: "medium",
   notificationCount: 2,
   notificationTimes: ["08:00", "13:00"],
@@ -72,6 +76,7 @@ export function OnboardingProvider({ children }: { children: React.ReactNode }) 
         toggleInterest: (interest) =>
           setData((d) => ({ ...d, interests: toggleInArray(d.interests, interest) })),
         setTheme: (theme) => setData((d) => ({ ...d, theme })),
+        setIconStyle: (iconStyle) => setData((d) => ({ ...d, iconStyle })),
         setTextSize: (textSize) => setData((d) => ({ ...d, textSize })),
         setNotifications: (notificationCount, notificationTimes) =>
           setData((d) => ({ ...d, notificationCount, notificationTimes })),

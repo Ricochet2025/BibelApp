@@ -14,7 +14,7 @@ export default function NameScreen() {
     <OnboardingScaffold
       title="Wie möchtest du genannt werden?"
       step={2}
-      totalSteps={13}
+      totalSteps={15}
       primaryLabel="Weiter"
       primaryDisabled={!value.trim()}
       onPrimaryPress={() => {

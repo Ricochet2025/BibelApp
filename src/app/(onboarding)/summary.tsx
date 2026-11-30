@@ -21,6 +21,7 @@ export default function SummaryScreen() {
       goals: data.religiousDataConsent ? data.goals : [],
       interests: data.religiousDataConsent ? data.interests : [],
       theme: data.theme,
+      iconStyle: data.iconStyle,
       textSize: data.textSize,
       notificationCount: data.notificationCount,
       notificationTimes: data.notificationTimes,
