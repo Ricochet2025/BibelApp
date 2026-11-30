@@ -1,8 +1,8 @@
 import React, { useState } from "react";
 import { View, Text, StyleSheet, Pressable, Platform } from "react-native";
-import { SafeAreaView } from "react-native-safe-area-context";
 import { useRouter } from "expo-router";
 import DateTimePicker from "@react-native-community/datetimepicker";
+import OnboardingScaffold from "../../components/onboarding/OnboardingScaffold";
 import { colors, spacing } from "../../theme";
 import { useOnboarding } from "../../context/OnboardingContext";
 
@@ -44,68 +44,56 @@ export default function NotificationSetupScreen() {
   }
 
   return (
-    <SafeAreaView style={styles.container}>
-      <View style={styles.content}>
-        <Text style={styles.title}>Wie viele Benachrichtigungen möchtest du am Tag?</Text>
-
-        <View style={styles.counterRow}>
-          <Pressable style={styles.counterButton} onPress={() => changeCount(-1)}>
-            <Text style={styles.counterButtonText}>−</Text>
-          </Pressable>
-          <Text style={styles.counterValue}>{count}</Text>
-          <Pressable style={styles.counterButton} onPress={() => changeCount(1)}>
-            <Text style={styles.counterButtonText}>+</Text>
-          </Pressable>
-        </View>
-
-        <Text style={styles.subtitle}>Uhrzeiten</Text>
-        {times.map((time, index) => (
-          <Pressable
-            key={index}
-            style={styles.timeRow}
-            onPress={() => setEditingIndex(editingIndex === index ? null : index)}
-          >
-            <Text style={styles.timeLabel}>Erinnerung {index + 1}</Text>
-            <Text style={styles.timeValue}>
-              {String(time.getHours()).padStart(2, "0")}:
-              {String(time.getMinutes()).padStart(2, "0")}
-            </Text>
-          </Pressable>
-        ))}
-
-        {editingIndex !== null && (
-          <DateTimePicker
-            value={times[editingIndex]}
-            mode="time"
-            display={Platform.OS === "ios" ? "spinner" : "default"}
-            onChange={(_, selected) => {
-              if (selected) {
-                setTimes((prev) =>
-                  prev.map((t, i) => (i === editingIndex ? selected : t))
-                );
-              }
-              if (Platform.OS === "android") setEditingIndex(null);
-            }}
-          />
-        )}
+    <OnboardingScaffold
+      title="Wie viele Benachrichtigungen möchtest du am Tag?"
+      step={12}
+      totalSteps={13}
+      primaryLabel="Weiter"
+      onPrimaryPress={next}
+    >
+      <View style={styles.counterRow}>
+        <Pressable style={styles.counterButton} onPress={() => changeCount(-1)}>
+          <Text style={styles.counterButtonText}>−</Text>
+        </Pressable>
+        <Text style={styles.counterValue}>{count}</Text>
+        <Pressable style={styles.counterButton} onPress={() => changeCount(1)}>
+          <Text style={styles.counterButtonText}>+</Text>
+        </Pressable>
       </View>
 
-      <Pressable style={styles.button} onPress={next}>
-        <Text style={styles.buttonText}>Weiter</Text>
-      </Pressable>
-    </SafeAreaView>
+      <Text style={styles.subtitle}>Uhrzeiten</Text>
+      {times.map((time, index) => (
+        <Pressable
+          key={index}
+          style={styles.timeRow}
+          onPress={() => setEditingIndex(editingIndex === index ? null : index)}
+        >
+          <Text style={styles.timeLabel}>Erinnerung {index + 1}</Text>
+          <Text style={styles.timeValue}>
+            {String(time.getHours()).padStart(2, "0")}:
+            {String(time.getMinutes()).padStart(2, "0")}
+          </Text>
+        </Pressable>
+      ))}
+
+      {editingIndex !== null && (
+        <DateTimePicker
+          value={times[editingIndex]}
+          mode="time"
+          display={Platform.OS === "ios" ? "spinner" : "default"}
+          onChange={(_, selected) => {
+            if (selected) {
+              setTimes((prev) => prev.map((t, i) => (i === editingIndex ? selected : t)));
+            }
+            if (Platform.OS === "android") setEditingIndex(null);
+          }}
+        />
+      )}
+    </OnboardingScaffold>
   );
 }
 
 const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    backgroundColor: colors.background,
-    justifyContent: "space-between",
-    padding: spacing.lg,
-  },
-  content: { flex: 1, justifyContent: "center" },
-  title: { fontSize: 22, fontWeight: "700", color: colors.text, marginBottom: spacing.lg },
   counterRow: {
     flexDirection: "row",
     alignItems: "center",
@@ -144,11 +132,4 @@ const styles = StyleSheet.create({
   },
   timeLabel: { fontSize: 15, color: colors.text },
   timeValue: { fontSize: 15, fontWeight: "600", color: colors.primary },
-  button: {
-    backgroundColor: colors.primary,
-    borderRadius: 14,
-    paddingVertical: spacing.md,
-    alignItems: "center",
-  },
-  buttonText: { color: "#fff", fontSize: 16, fontWeight: "600" },
 });

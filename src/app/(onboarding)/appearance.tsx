@@ -25,6 +25,8 @@ export default function AppearanceScreen() {
   return (
     <OnboardingScaffold
       title="Wie soll die App aussehen?"
+      step={13}
+      totalSteps={13}
       primaryLabel="Weiter"
       onPrimaryPress={() => router.push("/(onboarding)/summary")}
     >

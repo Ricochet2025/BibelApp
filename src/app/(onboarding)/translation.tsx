@@ -14,6 +14,8 @@ export default function TranslationScreen() {
     <OnboardingScaffold
       title="Welche Bibelübersetzung bevorzugst du?"
       subtitle="Du kannst das später jederzeit in den Einstellungen ändern."
+      step={7}
+      totalSteps={13}
       primaryLabel="Weiter"
       primaryDisabled={!selected}
       onPrimaryPress={() => {

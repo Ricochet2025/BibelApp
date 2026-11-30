@@ -13,13 +13,15 @@ export default function FaithStageScreen() {
   return (
     <OnboardingScaffold
       title="Wo stehst du gerade in deinem Glauben?"
+      step={8}
+      totalSteps={13}
       primaryLabel="Weiter"
       primaryDisabled={!selected}
       onPrimaryPress={() => {
         setFaithStage(selected);
-        router.push("/(onboarding)/goals");
+        router.push("/(onboarding)/goals-intro");
       }}
-      onSkip={() => router.push("/(onboarding)/goals")}
+      onSkip={() => router.push("/(onboarding)/goals-intro")}
     >
       {faithStageOptions.map((option) => (
         <SelectableOption

@@ -13,6 +13,8 @@ export default function FaithConsentScreen() {
     <OnboardingScaffold
       title="Ein paar Fragen zu deinem Glauben"
       subtitle="Damit wir dir passende Inhalte, Übersetzungen und Empfehlungen zeigen können, würden wir dir gerne ein paar optionale Fragen zu deiner Konfession und deinem Glauben stellen."
+      step={5}
+      totalSteps={13}
       primaryLabel="Ja, Fragen zeigen"
       onPrimaryPress={() => {
         setReligiousDataConsent(true);
@@ -20,7 +22,7 @@ export default function FaithConsentScreen() {
       }}
       onSkip={() => {
         setReligiousDataConsent(false);
-        router.push("/(onboarding)/notification-setup");
+        router.push("/(onboarding)/goals-intro");
       }}
       skipLabel="Lieber überspringen"
     >

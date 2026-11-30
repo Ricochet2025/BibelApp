@@ -1,6 +1,7 @@
 import React from "react";
 import { View, Text, StyleSheet, Pressable, ScrollView } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
+import { useRouter } from "expo-router";
 import { colors, spacing } from "../../theme";
 
 type Props = {
@@ -12,6 +13,8 @@ type Props = {
   primaryDisabled?: boolean;
   onSkip?: () => void;
   skipLabel?: string;
+  step?: number;
+  totalSteps?: number;
 };
 
 export default function OnboardingScaffold({
@@ -23,9 +26,27 @@ export default function OnboardingScaffold({
   primaryDisabled,
   onSkip,
   skipLabel = "Überspringen",
+  step,
+  totalSteps,
 }: Props) {
+  const router = useRouter();
+
   return (
     <SafeAreaView style={styles.container}>
+      <View style={styles.header}>
+        {router.canGoBack() ? (
+          <Pressable onPress={() => router.back()} hitSlop={12} style={styles.backButton}>
+            <Text style={styles.backIcon}>‹</Text>
+          </Pressable>
+        ) : (
+          <View style={styles.backButton} />
+        )}
+        {step && totalSteps ? (
+          <View style={styles.progressTrack}>
+            <View style={[styles.progressFill, { width: `${(step / totalSteps) * 100}%` }]} />
+          </View>
+        ) : null}
+      </View>
       <ScrollView contentContainerStyle={styles.scroll}>
         <Text style={styles.title}>{title}</Text>
         {subtitle ? <Text style={styles.subtitle}>{subtitle}</Text> : null}
@@ -51,7 +72,28 @@ export default function OnboardingScaffold({
 
 const styles = StyleSheet.create({
   container: { flex: 1, backgroundColor: colors.background },
-  scroll: { flexGrow: 1, padding: spacing.lg, paddingTop: spacing.xl },
+  header: {
+    flexDirection: "row",
+    alignItems: "center",
+    paddingHorizontal: spacing.lg,
+    paddingTop: spacing.sm,
+    gap: spacing.md,
+  },
+  backButton: { width: 28, height: 28, alignItems: "center", justifyContent: "center" },
+  backIcon: { fontSize: 26, color: colors.text, fontWeight: "600" },
+  progressTrack: {
+    flex: 1,
+    height: 4,
+    borderRadius: 2,
+    backgroundColor: colors.border,
+    overflow: "hidden",
+  },
+  progressFill: {
+    height: "100%",
+    backgroundColor: colors.primary,
+    borderRadius: 2,
+  },
+  scroll: { flexGrow: 1, padding: spacing.lg, paddingTop: spacing.lg },
   title: { fontSize: 24, fontWeight: "700", color: colors.text, marginBottom: spacing.sm },
   subtitle: {
     fontSize: 14,
