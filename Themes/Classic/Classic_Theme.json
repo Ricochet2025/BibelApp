@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "theme_id": "classic",
+  "display_name": "Classic Theme",
+  "project": "Bibel",
+  "version": "2.0.0",
+  "updated_on": "2026-11-29",
+  "description": "Textfreie, vollflächige Aquarellillustrationen für mobile Bibelansichten. Wortlaut und Bibelstelle werden ausschließlich durch die App eingeblendet.",
+  "catalog": "../../bildkatalog.json",
+  "preferred_reference_image": "bilder/img_000001_v002.png",
+  "master_prompt_file": "Classic_Masterprompt.txt",
+  "style_guide_file": "Classic_Theme.txt",
+  "asset_policy": {
+    "text_baked_in": false,
+    "full_bleed": true,
+    "preferred_aspect_ratio": "1:2",
+    "orientation": "portrait",
+    "file_format": "PNG",
+    "actual_dimensions_source": "image entries in bildkatalog.json",
+    "locale_neutral": true,
+    "display_adaptation": "App chooses crop using the per-image focal point and viewport aspect ratio."
+  },
+  "style": {
+    "medium": "Feine Aquarellillustration mit dezenten Gouacheakzenten",
+    "surface": "Warme elfenbeinfarbene Papierstruktur innerhalb der bemalten Bildfläche",
+    "palette_descriptions": [
+      "Salbeigrün",
+      "Olivgrün",
+      "gedämpftes Graublau",
+      "Goldocker",
+      "Creme",
+      "Terrakotta",
+      "Apricot"
+    ],
+    "light": "Sanftes warmes Licht; thematisch passende blaue Dämmerung ist möglich",
+    "mood": [
+      "ruhig",
+      "zuversichtlich",
+      "poetisch",
+      "würdevoll"
+    ],
+    "treatment": "Lasierende Farbschichten, weiche Übergänge, sorgfältige Details; kein Fotorealismus."
+  },
+  "composition": {
+    "continuous_painted_scene": true,
+    "important_subject_central": true,
+    "lower_quarter": "Gemalte, möglichst ruhige Szenerie; keine leere Papierfläche und kein bereits gezeichnetes Overlay.",
+    "focal_point": "Pro Bild im Katalog als normierter redaktioneller Hinweis gespeichert.",
+    "overlay_guidance": "Position und empfohlene Höhe pro Bild sind unverbindliche Hinweise für das spätere App-Layout."
+  },
+  "text_policy": {
+    "render_owner": "app",
+    "image_must_contain_no": [
+      "Bibelverse",
+      "Bibelstellen",
+      "Buchstaben",
+      "Ziffern",
+      "Titel",
+      "Logos",
+      "Wasserzeichen",
+      "Pseudo-Schrift"
+    ],
+    "overlay_text_source": "passages[].texts in bildkatalog.json; später gegebenenfalls aus dem Textbestand der App",
+    "typography_owner": "app",
+    "no_embedded_text_panel": true
+  },
+  "archive": {
+    "poster_v1": "Archiv/Poster_v1",
+    "active_catalog_includes_archived_posters": false,
+    "reason": "Historische Fassungen mit eingebranntem Vers und Bibelstelle."
+  },
+  "generation": {
+    "mode": "built-in image generation/editing",
+    "model_version": null,
+    "seed": null,
+    "instructions": "Bestehende Szene und Classic-Malweise anhand des Quellbildes bewahren; Text vollständig entfernen und die gesamte Hochformatfläche mit stimmiger Szenerie ausfüllen. Vollständigen tatsächlich verwendeten Prompt je Revision speichern."
+  }
+}
+

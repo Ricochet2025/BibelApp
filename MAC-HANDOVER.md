@@ -1,0 +1,70 @@
+# Auf dem Mac weiterarbeiten
+
+Stand 1. Dezember 2026. Ziel ist eine erste durchgängige Fassung auf Saschas iPhone. Philipp ist Co-Developer und hat die bestehende Expo-App auf GitHub entwickelt. Dieser Übergabebranch baut auf seinem [Stand von main](https://github.com/Ricochet2025/BibelApp/tree/7025fbe0db7558542790eecaa254cdc274daf491) auf. Er ergänzt die auf Windows erarbeitete Planung, Bildwelt, Textquellen und Entwürfe. Der erste Gerätebuild und das visuelle Feintuning stehen auf dem Mac an.
+
+## 1. Projekt öffnen
+
+Für einen frischen Checkout im gewünschten Elternordner auf dem Mac:
+
+```sh
+git clone --branch handover/ios-mac-classic https://github.com/Ricochet2025/BibelApp.git
+cd BibelApp
+```
+
+In einer vorhandenen Arbeitskopie mit gesicherten Änderungen genügen `git fetch origin` und `git switch handover/ios-mac-classic`. In beiden Fällen öffnet man den Ordner mit `package.json` in Codex oder im Editor. Die aktuelle App liegt im Repository-Stamm. [App-Konfiguration](app.json) · [Entwicklungsregeln von Philipp](AGENTS.md)
+
+## 2. Die bestehende App auf dem iPhone starten
+
+1. Node 24 LTS in einer aktuellen 24.x-Version, npm und Xcode einrichten. Für den geprüften Lockfile-Stand gelten Expo 58.1.0, React Native 0.88.1 und React 19.3. Expo nennt für SDK 58 mindestens Xcode 26.4 und iOS 16.4. Beim ersten Start von Xcode die iOS-Plattformkomponenten installieren und sicherstellen, dass CocoaPods für den nativen Build verfügbar ist. [Expo SDK 58](https://docs.expo.dev/versions/v58.0.0/) · [Lokale Entwicklungsumgebung](https://docs.expo.dev/get-started/set-up-your-environment/)
+2. iPhone per Kabel verbinden, dem Mac vertrauen, bei Bedarf den Entwicklermodus auf dem iPhone aktivieren. In Xcode unter **Settings → Accounts** den Apple-Account wählen. Für die Signierung das Team und die vorhandene Bundle-ID `com.philippbro.Bibel-App` mit Philipp abgleichen. Modell, iOS-Version und verfügbare Teamrechte auf dem Mac erfassen. Das Testgerät und die Signierung sind bisher unbestätigt.
+3. Im Projektstamm starten:
+
+```sh
+npm ci
+npx expo run:ios --device
+```
+
+Der zweite Befehl erzeugt bei Bedarf das native iOS-Projekt, kompiliert, installiert die App und startet Metro. Am Gerätetest zunächst Philipps bisherigen Stand als Ausgangspunkt ansehen. Bei reinen Änderungen an TypeScript reicht in einer späteren Sitzung `npm start` und das Öffnen des installierten Debug-Builds. Nach Änderungen an nativen Modulen oder Widget-Konfiguration erneut bauen. [Expo zum lokalen Build](https://docs.expo.dev/guides/local-app-development/)
+
+Zur Qualitätsprüfung im App-Stamm:
+
+```sh
+npm run lint
+npx tsc --noEmit
+```
+
+Beim Abgleich auf Windows waren Paketinstallation und TypeScript-Prüfung erfolgreich. ESLint meldete bereits auf Philipps Basis zwei unmaskierte Anführungszeichen in [search.tsx, Zeile 55](src/app/(tabs)/search.tsx). Ein iOS-Build erfordert den Mac und wurde bei der Übergabe nicht ausgeführt.
+
+## 3. Was vorhanden ist
+
+| Bereich | Einstieg für die Weiterarbeit |
+| --- | --- |
+| Frontend | Expo Router unter [src/app](src/app). Vorhanden sind Onboarding, Leser mit einem kleinen Textbestand, Suche, Favoriten und Lesezeichen. [Beispieldaten](src/data/sampleBible.ts) · [Lokale Speicherung](src/lib/storage.ts) |
+| Daten und Server | Onboarding, Favoriten und Lesezeichen werden derzeit mit AsyncStorage gespeichert. Der Supabase-Client ist ein vorbereiteter Baustein. Für den Start der bestehenden App ist kein neuer Supabase-Dienst vorgesehen. FastAPI-Service, Compose-Datei, OpenAI-Anbindung und Kaufprüfung sind die nächsten Implementierungsarbeiten. |
+| Textbestand | Die [Lutherbibel 1912](Sources/deu1912_vpl.txt) liegt vollständig vor. Die [SQLite-Referenz](alt/app/assets/bibel.sqlite) enthält 66 Bücher, 31.102 Verse und einen Volltextindex. Die [Quellenübersicht](Sources/README.md) dokumentiert Herkunft, weitere Ausgaben und die noch offenen Nutzungsfragen. |
+| Classic | Der [Bildkatalog](bildkatalog.json) verbindet freigegebene Bilder mit Fundstellen und getrennten Textfassungen. [Classic](Themes/Classic/Classic_Theme.txt) enthält die Stilregeln, die fünf aktuellen Illustrationen und die Prompts. Die älteren Poster befinden sich im Archiv. |
+| Ansichten | Die [Screenshot-Galerie](App-Ansichten/index.html) lokal im Browser öffnen. Die [Heute-Tafel](App-Ansichten/Heute.png) und [Begleitung](App-Ansichten/Begleitung.png) zeigen das Zielbild. Modern und Kinder in der [Theme-Studie](App-Ansichten/Themes.png) sind spätere Designideen. |
+| Fachliche Details | [MVP](MVP.md), [Produktplanung](Produktplanung.md) und [Beichtvorbereitung](alt/BEICHTE.md). Unter `alt/` liegen die früheren Entwürfe, der ursprüngliche Flutter-Code als Referenz und das [Importskript](alt/bibeltexte/build_db.py). |
+
+Die Referenzdatenbank lässt sich mit `python3 alt/bibeltexte/build_db.py` aus der Textquelle neu aufbauen. Das Skript schreibt `alt/bibeltexte/bibel.sqlite`. Bei der Anbindung an Expo eine eindeutige Zuordnung der Buchkennungen pflegen. Die Referenzdatenbank nutzt z. B. `JOH` und `PHI`, der Bildkatalog `JHN` und `PHP`. Ein vorhandenes Lesezeichen soll nach der Ablösung der Beispieldaten wieder die passende Stelle öffnen.
+
+Die aktuelle Bildserie umfasst fünf freigegebene, textfreie PNGs im Format 887 × 1774. Psalm 23,1 ist im Bildkatalog ein Auszug ohne „Ein Psalm Davids.“. Bei Psalm 119,105 unterscheiden sich Katalog und VPL-Text in „meines Fußes“ bzw. „meine Fußes“. Diese Stelle redaktionell abgleichen, bevor sie auf dem iPhone geteilt oder als wörtliches Zitat ausgegeben wird.
+
+Die historischen Texte sind in der Quellenübersicht mit ihren eigenen Nutzungshinweisen erfasst. Für die spätere Arbeit an Luther 1545 stellt `python3 Sources/luther1545_beziehen.py` die exakte Transkription auf dem Mac wieder her. Die Bildserien, Prompts und Bildschirmansichten stehen als Einzeldateien bereit. Die beiden früheren Transport-ZIPs, private Chatverweise und rechnergebundene Build-Dateien sind für den Checkout entbehrlich.
+
+## 4. In dieser Reihenfolge weiterbauen
+
+1. **Deutsch, Classic und Luther 1912.** Im Onboarding nur tatsächlich verfügbare Inhalte anbieten. Für den ersten Release ist Classic das einzige sichtbare Theme. Farben, Typografie, Abstände und Illustrationen werden über eine zentrale Theme-Definition bezogen. Zusätzliche Themes sollen sich später einhängen lassen. Auf bereits gespeicherte Entwurfswerte mit Classic zurückfallen. Das Teilsystem soll vorhandene Textgrößen-Einstellungen weiterhin berücksichtigen.
+2. **Offline vom Einstieg zum Kapitel.** Die lokale Ausgabe an Leser und Suche anbinden. „Heute“ öffnet eine zufällige Bibelstelle. Zurückkehren erhält die gerade gelesene Stelle, Wischen wechselt den Inhalt. Bei einer passenden, freigegebenen Zuordnung im aktiven Theme erscheint das Aquarell. Sonst trägt die Lesefläche den Text. Der Fokusmodus blendet die Bedienung nach rund sechs Sekunden aus. Der Widget-Tagesvers richtet sich separat nach dem Kalendertag. Für „Heute“ ebenso Wochenbeitrag und belegte spirituelle Zitate vorsehen. Der mögliche Tagesrückblick bleibt offen.
+3. **API und Datenbank.** Im gemeinsamen Repository den Python-/FastAPI-Dienst und PostgreSQL mit Docker Compose aufbauen. Für das erste iPhone im selben WLAN die API über die LAN-Adresse des Macs erreichbar machen. In der App auf dem Telefon bezeichnet `localhost` das Telefon. Nur die API muss für den iPhone-Test erreichbar sein. Testguthaben, serverseitige Verbrauchsgrenzen und die Konfiguration des KI-Anbieters gehören ins Backend.
+4. **Eine echte Bibelfrage durchspielen.** Der Server sucht in der freigegebenen Ausgabe, wendet die Regeln für bibelbezogene Gespräche an und liefert die Fundstelle strukturiert zurück. Die App startet mit Textchat, springt vom Zitat zum richtigen Vers und zurück zur Antwort. Die bisherige Repository-`AGENTS.md` richtet sich an die Entwicklung. Für den Bibel-Chat eigene fachliche Regeln versionieren und beim Modellaufruf tatsächlich übergeben.
+5. **Vertraulichkeit und frühe Gerätetests.** Gespräche im eigenen System zunächst auf die laufende Sitzung beschränken. Keine Gesprächsinhalte in Diagnoseprotokolle schreiben. Vor der Weitergabe persönlicher Eingaben den Datenfluss erklären und die Zustimmung einholen. Die Aufbewahrung beim KI-Anbieter separat prüfen. Beichtvorbereitung und persönliche Lesernotizen zunächst lokal führen. Früh auf dem iPhone außerdem den Wechsel des Widgets bei geschlossener App und einen echten Sprachdialog mit ruhiger Männerstimme, Unterbrechen und Fortsetzen testen.
+6. **Classic auf dem Gerät abstimmen.** Das Hirtenmotiv, die Rosen mit einem längeren Vers und die reine Textfläche nebeneinander testen. Schriftvergrößerung, Bildbeschnitt, Gesichter, Zeilenumbrüche, Kontrast, Safe Areas und Erreichbarkeit mit einer Hand prüfen. Erst nach dieser Ansicht auf Saschas iPhone die endgültigen Classic-Werte festlegen.
+
+**Der erste Meilenstein ist erreicht**, wenn Sascha auf seinem iPhone ohne separates App-Konto offline lesen und suchen kann, eine Stelle nach einem App-Wechsel wiederfindet und mit Netzwerk eine eigene Frage mit überprüfbarem, antippbarem Bibelzitat beantwortet bekommt.
+
+## 5. Vor TestFlight und Verkauf
+
+Für eine Runde außerhalb des eigenen WLANs eine per HTTPS erreichbare Test-API, ein KI-Testbudget, Apple-Team und App-Store-Connect-Zugriff einrichten. EAS bleibt eine Option für Cloud-Builds. Vor der ersten externen TestFlight-Runde die Beta-Prüfung einplanen. [TestFlight](https://developer.apple.com/help/app-store-connect/test-a-beta-version/invite-external-testers/)
+
+Der vollständige MVP umfasst auch Sprachchat, Beichtvorbereitung, Widgets und Mitteilungen, Wochenrückblick, Teilen, Abzeichen, Abo, Lichtpunkte und Einladungen. Vor dem Verkauf bleiben insbesondere Preise, Kontingente und Sprachkosten festzulegen. Ein gültiges Abo und restliche, separat gekaufte Lichtpunkte müssen sich auch nach Neuinstallation oder auf einem anderen iPhone im ursprünglichen Store wiederherstellen lassen. Einen freiwilligen Wiederherstellungscode zuerst erproben, ohne doppelte Gutschrift und auch ohne laufendes Abo. [Abnahmebedingungen für Käufe](Produktplanung.md#käufe-wiederherstellen)

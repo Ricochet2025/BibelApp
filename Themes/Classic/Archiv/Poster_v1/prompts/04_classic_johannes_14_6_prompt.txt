@@ -1,0 +1,16 @@
+Use case: illustration-story.
+Create one finished, elegant, standalone devotional art print, portrait 2:3 aspect ratio, high resolution. This belongs to a cohesive five-print series.
+STYLE: poetic hand-painted watercolor and a little opaque gouache on warm ivory cotton paper, visible fine paper grain, translucent pigment, soft organic washes and carefully drawn focal details. Refined contemporary book illustration, quietly luminous and contemplative. Restrained colors: sage green, muted blue-grey, golden ochre, cream, delicate terracotta. Warm early sunlight. Atmospheric depth, generous breathing space. No photorealism, no 3D, no cartoon, no heavy outlines, no ornate frame.
+LAYOUT: a single atmospheric illustration fills roughly the upper two-thirds; its edges gently dissolve into the warm ivory paper. The lower third is a calm clean ivory typographic area. Use beautifully legible centered dark umber serif type, moderate weight, elegant and plain, with generous line spacing. Below the verse put the Bible reference in smaller matching serif. Keep the whole quote and reference inside generous margins. Spell every German word exactly as supplied, including umlauts and punctuation. No other lettering, no watermarks, no logos. Render the actual flat print, not a framed wall mockup.
+INPUT IMAGE ROLE: style and layout reference ONLY. Create a new companion print in exactly the same watercolor illustration style, warm ivory paper, restrained palette, pigment detail, soft fading illustration edge, dark umber serif lettering and portrait proportions as the provided Psalm 23 print. Replace both the scene and all text. This is one separate finished image, never a collage or contact sheet.
+PRINT 4: JOHANNES 14,6.
+SCENE: a winding pale stone path leads from the foreground through a Mediterranean olive grove toward Jesus, who stands on the path facing the viewer with a gentle welcoming expression and one naturally extended open hand. Jesus has warm Middle Eastern features, dark shoulder-length hair and a short beard, wears a simple cream linen robe with a subdued dusty terracotta mantle. His whole figure is visible at a dignified medium distance, not a closeup. Behind him the path continues into a softly radiant golden horizon between low blue hills. The focus is Jesus as the way, truth and life, and the gesture of invitation. Luminous but restrained natural light, no theatrical beam, no ornate halo, no other people. Match the reference's brushwork, paper texture, detail and soft colors.
+
+EXACT VERSE TEXT, centered with these line breaks:
+Jesus spricht zu ihm:
+Ich bin der Weg und die Wahrheit
+und das Leben; niemand kommt
+zum Vater denn durch mich.
+
+EXACT REFERENCE:
+Johannes 14,6

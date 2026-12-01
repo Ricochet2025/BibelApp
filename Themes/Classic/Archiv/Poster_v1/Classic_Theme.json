@@ -1,0 +1,159 @@
+{
+  "schema_version": 1,
+  "theme_id": "classic",
+  "display_name": "Classic Theme",
+  "project": "Bibel",
+  "version": "1.0.0",
+  "archived_on": "2026-11-29",
+  "approval": "Der Nutzer hat die bestehende Bildserie als gewünschten Classic-Stil bestätigt.",
+  "preferred_reference_image": "bilder/01_classic_psalm_23_1.png",
+  "aspect_ratio": "2:3",
+  "original_size_px": [
+    1024,
+    1536
+  ],
+  "medium": "Aquarellillustration mit Gouacheakzenten auf warmem elfenbeinfarbenem Papier",
+  "palette_descriptions": [
+    "Salbeigrün",
+    "Olivgrün",
+    "gedämpftes Graublau",
+    "Goldocker",
+    "Creme",
+    "Terrakotta",
+    "Apricot"
+  ],
+  "typography": {
+    "classification": "Serifenschrift",
+    "color": "dunkles warmes Braun",
+    "alignment": "center",
+    "font_family": null
+  },
+  "original_shared_style_prompt": "Use case: illustration-story.\nCreate one finished, elegant, standalone devotional art print, portrait 2:3 aspect ratio, high resolution. This belongs to a cohesive five-print series.\nSTYLE: poetic hand-painted watercolor and a little opaque gouache on warm ivory cotton paper, visible fine paper grain, translucent pigment, soft organic washes and carefully drawn focal details. Refined contemporary book illustration, quietly luminous and contemplative. Restrained colors: sage green, muted blue-grey, golden ochre, cream, delicate terracotta. Warm early sunlight. Atmospheric depth, generous breathing space. No photorealism, no 3D, no cartoon, no heavy outlines, no ornate frame.\nLAYOUT: a single atmospheric illustration fills roughly the upper two-thirds; its edges gently dissolve into the warm ivory paper. The lower third is a calm clean ivory typographic area. Use beautifully legible centered dark umber serif type, moderate weight, elegant and plain, with generous line spacing. Below the verse put the Bible reference in smaller matching serif. Keep the whole quote and reference inside generous margins. Spell every German word exactly as supplied, including umlauts and punctuation. No other lettering, no watermarks, no logos. Render the actual flat print, not a framed wall mockup.",
+  "original_reference_instruction": "INPUT IMAGE ROLE: style and layout reference ONLY. Create a new companion print in exactly the same watercolor illustration style, warm ivory paper, restrained palette, pigment detail, soft fading illustration edge, dark umber serif lettering and portrait proportions as the provided Psalm 23 print. Replace both the scene and all text. This is one separate finished image, never a collage or contact sheet.",
+  "master_prompt_file": "Classic_Masterprompt.txt",
+  "style_guide_file": "Classic_Theme.txt",
+  "prompt_provenance": "Vollständige ursprüngliche Prompttexte aus den Bildgenerierungsaufrufen dieses Chats; der Masterprompt ist separat als Ableitung gekennzeichnet.",
+  "generation_tool": "built-in image_gen.imagegen",
+  "model_version": null,
+  "seed": null,
+  "future_themes": "Separate Ordner und Kennungen unter Bibel/Themes; Classic als vorhandene Referenz erhalten.",
+  "images": [
+    {
+      "id": "01_classic_psalm_23_1",
+      "bible_reference": "Psalm 23,1",
+      "translation": "Lutherbibel 1912",
+      "subject": "Vertrauen und Geborgenheit",
+      "verse_text": "Der HERR ist mein Hirte; mir wird nichts mangeln.",
+      "verse_text_with_linebreaks": "Der HERR ist mein Hirte;\nmir wird nichts mangeln.",
+      "image": "bilder/01_classic_psalm_23_1.png",
+      "original_prompt_file": "prompts/01_classic_psalm_23_1_prompt.txt",
+      "original_prompt": "Use case: illustration-story.\nCreate one finished, elegant, standalone devotional art print, portrait 2:3 aspect ratio, high resolution. This belongs to a cohesive five-print series.\nSTYLE: poetic hand-painted watercolor and a little opaque gouache on warm ivory cotton paper, visible fine paper grain, translucent pigment, soft organic washes and carefully drawn focal details. Refined contemporary book illustration, quietly luminous and contemplative. Restrained colors: sage green, muted blue-grey, golden ochre, cream, delicate terracotta. Warm early sunlight. Atmospheric depth, generous breathing space. No photorealism, no 3D, no cartoon, no heavy outlines, no ornate frame.\nLAYOUT: a single atmospheric illustration fills roughly the upper two-thirds; its edges gently dissolve into the warm ivory paper. The lower third is a calm clean ivory typographic area. Use beautifully legible centered dark umber serif type, moderate weight, elegant and plain, with generous line spacing. Below the verse put the Bible reference in smaller matching serif. Keep the whole quote and reference inside generous margins. Spell every German word exactly as supplied, including umlauts and punctuation. No other lettering, no watermarks, no logos. Render the actual flat print, not a framed wall mockup.\n\nPRINT 1: PSALM 23,1.\nSCENE: a gently rolling green pasture in a peaceful biblical Mediterranean landscape. A humble shepherd in a natural linen robe stands close to a small flock, with a simple wooden staff. One sheep rests peacefully in the near foreground; the others graze. A narrow clear stream curves through the meadow and catches the warm morning light. Olive trees, distant soft blue hills, a luminous pale sky. The shepherd and flock feel protected, provided for, and at rest. Natural believable scale and anatomy. No supernatural figure in the sky. Keep the main motif in the illustrated upper area.\n\nEXACT VERSE TEXT, centered with these line breaks:\nDer HERR ist mein Hirte;\nmir wird nichts mangeln.\n\nEXACT REFERENCE:\nPsalm 23,1",
+      "image_size_px": [
+        1024,
+        1536
+      ],
+      "sha256": "a871b60cda30f347896bfd7cabfac56e70f3ce10616c96dee1e2c69bd57163fe",
+      "original_generated_filename": "exec-1e93d565-f798-4b68-9453-98a158cbdb6f.png",
+      "generation_arguments": {
+        "transparent_background": false
+      },
+      "reference_image_used": null
+    },
+    {
+      "id": "02_classic_1_korinther_13_13",
+      "bible_reference": "1. Korinther 13,13",
+      "translation": "Lutherbibel 1912",
+      "subject": "Glaube, Hoffnung und Liebe",
+      "verse_text": "Nun aber bleibt Glaube, Hoffnung, Liebe, diese drei; aber die Liebe ist die größte unter ihnen.",
+      "verse_text_with_linebreaks": "Nun aber bleibt Glaube,\nHoffnung, Liebe, diese drei;\naber die Liebe ist die größte\nunter ihnen.",
+      "image": "bilder/02_classic_1_korinther_13_13.png",
+      "original_prompt_file": "prompts/02_classic_1_korinther_13_13_prompt.txt",
+      "original_prompt": "Use case: illustration-story.\nCreate one finished, elegant, standalone devotional art print, portrait 2:3 aspect ratio, high resolution. This belongs to a cohesive five-print series.\nSTYLE: poetic hand-painted watercolor and a little opaque gouache on warm ivory cotton paper, visible fine paper grain, translucent pigment, soft organic washes and carefully drawn focal details. Refined contemporary book illustration, quietly luminous and contemplative. Restrained colors: sage green, muted blue-grey, golden ochre, cream, delicate terracotta. Warm early sunlight. Atmospheric depth, generous breathing space. No photorealism, no 3D, no cartoon, no heavy outlines, no ornate frame.\nLAYOUT: a single atmospheric illustration fills roughly the upper two-thirds; its edges gently dissolve into the warm ivory paper. The lower third is a calm clean ivory typographic area. Use beautifully legible centered dark umber serif type, moderate weight, elegant and plain, with generous line spacing. Below the verse put the Bible reference in smaller matching serif. Keep the whole quote and reference inside generous margins. Spell every German word exactly as supplied, including umlauts and punctuation. No other lettering, no watermarks, no logos. Render the actual flat print, not a framed wall mockup.\nINPUT IMAGE ROLE: style and layout reference ONLY. Create a new companion print in exactly the same watercolor illustration style, warm ivory paper, restrained palette, pigment detail, soft fading illustration edge, dark umber serif lettering and portrait proportions as the provided Psalm 23 print. Replace both the scene and all text. This is one separate finished image, never a collage or contact sheet.\nPRINT 2: 1. KORINTHER 13,13.\nSCENE: a poetic close view of a living rose shrub beside a low, weathered garden wall in a peaceful Mediterranean garden. Exactly three prominent beautiful open blossoms grow from visibly connected branches: a small soft cream rose, a large fully open warm apricot-pink rose at the heart of the composition, and a smaller delicate pale pink rose. The three blossoms suggest faith, hope and love; the larger central bloom represents love as the greatest. All three are healthy and alive. Realistic natural leaves, subtle thorns, fine watercolor petals. Warm sunlight touches the central flower. Behind them, a quiet luminous meadow and distant blue hills, softly unfocused in painted washes. Match the painterly richness and tranquility of the reference. The scene should feel tender, generous and enduring; no written labels on flowers, no hearts or religious clip art.\n\nEXACT VERSE TEXT, centered with these line breaks:\nNun aber bleibt Glaube,\nHoffnung, Liebe, diese drei;\naber die Liebe ist die größte\nunter ihnen.\n\nEXACT REFERENCE:\n1. Korinther 13,13",
+      "image_size_px": [
+        1024,
+        1536
+      ],
+      "sha256": "953a6b9cd5d92aba05dc2d1dc07ab2653e63ff20545b24489ea0a3c68ac47f23",
+      "original_generated_filename": "exec-b58c70dc-1cd7-4fe0-ac02-f8a67855336f.png",
+      "generation_arguments": {
+        "transparent_background": false,
+        "referenced_image_paths": [
+          "/workspace/scratch/18712cf2edd7/generated_images/exec-1e93d565-f798-4b68-9453-98a158cbdb6f.png"
+        ]
+      },
+      "reference_image_used": "bilder/01_classic_psalm_23_1.png"
+    },
+    {
+      "id": "03_classic_philipper_4_13",
+      "bible_reference": "Philipper 4,13",
+      "translation": "Lutherbibel 1912",
+      "subject": "Kraft zum Durchhalten",
+      "verse_text": "Ich vermag alles durch den, der mich mächtig macht, Christus.",
+      "verse_text_with_linebreaks": "Ich vermag alles durch den,\nder mich mächtig macht,\nChristus.",
+      "image": "bilder/03_classic_philipper_4_13.png",
+      "original_prompt_file": "prompts/03_classic_philipper_4_13_prompt.txt",
+      "original_prompt": "Use case: illustration-story.\nCreate one finished, elegant, standalone devotional art print, portrait 2:3 aspect ratio, high resolution. This belongs to a cohesive five-print series.\nSTYLE: poetic hand-painted watercolor and a little opaque gouache on warm ivory cotton paper, visible fine paper grain, translucent pigment, soft organic washes and carefully drawn focal details. Refined contemporary book illustration, quietly luminous and contemplative. Restrained colors: sage green, muted blue-grey, golden ochre, cream, delicate terracotta. Warm early sunlight. Atmospheric depth, generous breathing space. No photorealism, no 3D, no cartoon, no heavy outlines, no ornate frame.\nLAYOUT: a single atmospheric illustration fills roughly the upper two-thirds; its edges gently dissolve into the warm ivory paper. The lower third is a calm clean ivory typographic area. Use beautifully legible centered dark umber serif type, moderate weight, elegant and plain, with generous line spacing. Below the verse put the Bible reference in smaller matching serif. Keep the whole quote and reference inside generous margins. Spell every German word exactly as supplied, including umlauts and punctuation. No other lettering, no watermarks, no logos. Render the actual flat print, not a framed wall mockup.\nINPUT IMAGE ROLE: style and layout reference ONLY. Create a new companion print in exactly the same watercolor illustration style, warm ivory paper, restrained palette, pigment detail, soft fading illustration edge, dark umber serif lettering and portrait proportions as the provided Psalm 23 print. Replace both the scene and all text. This is one separate finished image, never a collage or contact sheet.\nPRINT 3: PHILIPPER 4,13.\nSCENE: a lone humble traveler in a simple cream linen robe and muted earth-colored mantle walks steadily up a rugged Mediterranean hillside path. Show the traveler three-quarter side view, with a modest walking staff, believable anatomy and a calm, determined expression. A gentle shaft of warm sunlight through pale clouds falls onto the traveler and the next section of path, conveying strength given in hardship. The person is still in the midst of the journey, not at a summit. Sparse wildflowers among stones, sage-green olive trees, layered soft blue distant hills. Endurance, inner strength, quiet trust. No victory pose, no athletic imagery, no giant glowing being. Preserve the luminous gentle watercolor treatment of the reference.\n\nEXACT VERSE TEXT, centered with these line breaks:\nIch vermag alles durch den,\nder mich mächtig macht,\nChristus.\n\nEXACT REFERENCE:\nPhilipper 4,13",
+      "image_size_px": [
+        1024,
+        1536
+      ],
+      "sha256": "e2e2a248309496b477c2e984d93e85ba3105c85edc63d1e7dae3f552d8335d80",
+      "original_generated_filename": "exec-9b49fd33-7cc6-4911-800b-5c3ded378458.png",
+      "generation_arguments": {
+        "transparent_background": false,
+        "referenced_image_paths": [
+          "/workspace/scratch/18712cf2edd7/generated_images/exec-1e93d565-f798-4b68-9453-98a158cbdb6f.png"
+        ]
+      },
+      "reference_image_used": "bilder/01_classic_psalm_23_1.png"
+    },
+    {
+      "id": "04_classic_johannes_14_6",
+      "bible_reference": "Johannes 14,6",
+      "translation": "Lutherbibel 1912",
+      "subject": "Weg, Wahrheit und Leben",
+      "verse_text": "Jesus spricht zu ihm: Ich bin der Weg und die Wahrheit und das Leben; niemand kommt zum Vater denn durch mich.",
+      "verse_text_with_linebreaks": "Jesus spricht zu ihm:\nIch bin der Weg und die Wahrheit\nund das Leben; niemand kommt\nzum Vater denn durch mich.",
+      "image": "bilder/04_classic_johannes_14_6.png",
+      "original_prompt_file": "prompts/04_classic_johannes_14_6_prompt.txt",
+      "original_prompt": "Use case: illustration-story.\nCreate one finished, elegant, standalone devotional art print, portrait 2:3 aspect ratio, high resolution. This belongs to a cohesive five-print series.\nSTYLE: poetic hand-painted watercolor and a little opaque gouache on warm ivory cotton paper, visible fine paper grain, translucent pigment, soft organic washes and carefully drawn focal details. Refined contemporary book illustration, quietly luminous and contemplative. Restrained colors: sage green, muted blue-grey, golden ochre, cream, delicate terracotta. Warm early sunlight. Atmospheric depth, generous breathing space. No photorealism, no 3D, no cartoon, no heavy outlines, no ornate frame.\nLAYOUT: a single atmospheric illustration fills roughly the upper two-thirds; its edges gently dissolve into the warm ivory paper. The lower third is a calm clean ivory typographic area. Use beautifully legible centered dark umber serif type, moderate weight, elegant and plain, with generous line spacing. Below the verse put the Bible reference in smaller matching serif. Keep the whole quote and reference inside generous margins. Spell every German word exactly as supplied, including umlauts and punctuation. No other lettering, no watermarks, no logos. Render the actual flat print, not a framed wall mockup.\nINPUT IMAGE ROLE: style and layout reference ONLY. Create a new companion print in exactly the same watercolor illustration style, warm ivory paper, restrained palette, pigment detail, soft fading illustration edge, dark umber serif lettering and portrait proportions as the provided Psalm 23 print. Replace both the scene and all text. This is one separate finished image, never a collage or contact sheet.\nPRINT 4: JOHANNES 14,6.\nSCENE: a winding pale stone path leads from the foreground through a Mediterranean olive grove toward Jesus, who stands on the path facing the viewer with a gentle welcoming expression and one naturally extended open hand. Jesus has warm Middle Eastern features, dark shoulder-length hair and a short beard, wears a simple cream linen robe with a subdued dusty terracotta mantle. His whole figure is visible at a dignified medium distance, not a closeup. Behind him the path continues into a softly radiant golden horizon between low blue hills. The focus is Jesus as the way, truth and life, and the gesture of invitation. Luminous but restrained natural light, no theatrical beam, no ornate halo, no other people. Match the reference's brushwork, paper texture, detail and soft colors.\n\nEXACT VERSE TEXT, centered with these line breaks:\nJesus spricht zu ihm:\nIch bin der Weg und die Wahrheit\nund das Leben; niemand kommt\nzum Vater denn durch mich.\n\nEXACT REFERENCE:\nJohannes 14,6",
+      "image_size_px": [
+        1024,
+        1536
+      ],
+      "sha256": "9d618ead4542fe299939c6497056c8c31f41b06cf5e6d4a6938a7d767a351159",
+      "original_generated_filename": "exec-befe964b-4399-4230-9dd5-44ce0ff7828c.png",
+      "generation_arguments": {
+        "transparent_background": false,
+        "referenced_image_paths": [
+          "/workspace/scratch/18712cf2edd7/generated_images/exec-1e93d565-f798-4b68-9453-98a158cbdb6f.png"
+        ]
+      },
+      "reference_image_used": "bilder/01_classic_psalm_23_1.png"
+    },
+    {
+      "id": "05_classic_psalm_119_105",
+      "bible_reference": "Psalm 119,105",
+      "translation": "Lutherbibel 1912",
+      "subject": "Orientierung durch Gottes Wort",
+      "verse_text": "Dein Wort ist meines Fußes Leuchte und ein Licht auf meinem Wege.",
+      "verse_text_with_linebreaks": "Dein Wort ist meines Fußes Leuchte\nund ein Licht auf meinem Wege.",
+      "image": "bilder/05_classic_psalm_119_105.png",
+      "original_prompt_file": "prompts/05_classic_psalm_119_105_prompt.txt",
+      "original_prompt": "Use case: illustration-story.\nCreate one finished, elegant, standalone devotional art print, portrait 2:3 aspect ratio, high resolution. This belongs to a cohesive five-print series.\nSTYLE: poetic hand-painted watercolor and a little opaque gouache on warm ivory cotton paper, visible fine paper grain, translucent pigment, soft organic washes and carefully drawn focal details. Refined contemporary book illustration, quietly luminous and contemplative. Restrained colors: sage green, muted blue-grey, golden ochre, cream, delicate terracotta. Warm early sunlight. Atmospheric depth, generous breathing space. No photorealism, no 3D, no cartoon, no heavy outlines, no ornate frame.\nLAYOUT: a single atmospheric illustration fills roughly the upper two-thirds; its edges gently dissolve into the warm ivory paper. The lower third is a calm clean ivory typographic area. Use beautifully legible centered dark umber serif type, moderate weight, elegant and plain, with generous line spacing. Below the verse put the Bible reference in smaller matching serif. Keep the whole quote and reference inside generous margins. Spell every German word exactly as supplied, including umlauts and punctuation. No other lettering, no watermarks, no logos. Render the actual flat print, not a framed wall mockup.\nINPUT IMAGE ROLE: style and layout reference ONLY. Create a new companion print in exactly the same watercolor illustration style, warm ivory paper, restrained palette, pigment detail, soft fading illustration edge, dark umber serif lettering and portrait proportions as the provided Psalm 23 print. Replace both the scene and all text. This is one separate finished image, never a collage or contact sheet.\nPRINT 5: PSALM 119,105.\nSCENE: a beautiful old open Bible lies securely on a broad natural stone in the foreground, beside a narrow path at the edge of an olive grove in soft blue evening light. A gentle warm golden glow rises from the open pages and spills naturally over just the next few stepping stones on the path, making those near steps clearly visible. The path farther away fades into the quiet blue-green dusk. This symbolizes guidance for the next steps. Cream paper pages, a simple worn brown binding, subtle small texture on pages but no legible page lettering. A few grasses and tiny white wildflowers beside the illuminated stones, distant blue hills and pale golden light at the horizon. Intimate, reassuring, restrained, never flashy magical effects. Same warm watercolor paper, painterly detail and palette as the reference, with a little more blue twilight contrast. No additional objects or people.\n\nEXACT VERSE TEXT, centered with these line breaks:\nDein Wort ist meines Fußes Leuchte\nund ein Licht auf meinem Wege.\n\nEXACT REFERENCE:\nPsalm 119,105",
+      "image_size_px": [
+        1024,
+        1536
+      ],
+      "sha256": "bca1d8a6976e0ebb2f35afe2f80bc0db66275ec2777a6aa482233a33886b04b0",
+      "original_generated_filename": "exec-a3bc751e-3ac7-49fe-bf09-ad6303f01648.png",
+      "generation_arguments": {
+        "transparent_background": false,
+        "referenced_image_paths": [
+          "/workspace/scratch/18712cf2edd7/generated_images/exec-1e93d565-f798-4b68-9453-98a158cbdb6f.png"
+        ]
+      },
+      "reference_image_used": "bilder/01_classic_psalm_23_1.png"
+    }
+  ]
+}

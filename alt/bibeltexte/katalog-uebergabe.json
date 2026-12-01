@@ -1,0 +1,83 @@
+{
+  "beschreibung": "Nachweis der für diese Übergabe aus öffentlichen Quellen neu bezogenen Texte. Angaben zum früheren Bestand stammen aus dem früheren Projektstand.",
+  "fruehererBestand": {
+    "quellen": 18,
+    "einzeldateien": 637
+  },
+  "ausgaben": [
+    {
+      "datei": "../../Sources/lutherbibel-1545-letzte-hand-zefania.xml",
+      "titel": "Lutherbibel 1545, Ausgabe letzter Hand",
+      "sprache": "de",
+      "format": "Zefania XML",
+      "herkunft": "Zefania, Fassung vom 2012-08-14",
+      "quelle": "https://sourceforge.net/projects/zefania-sharp/files/Bibles/GER/Lutherbibel/Luther%201545%20%28Letzte%20Hand%29/",
+      "download": "https://downloads.sourceforge.net/project/zefania-sharp/Bibles/GER/Lutherbibel/Luther%201545%20%28Letzte%20Hand%29/SF_2012-08-14_DEUTSCH_LUT_1545_LH_%28LUTHER%201545%20%28LETZTE%20HAND%29%29.zip",
+      "rechte": "Die Zefania-XML-Datei enthält einen eigenen Rechtehinweis. Eine standardisierte Lizenz für diese Transkription ist dort nicht benannt.",
+      "pruefung": {
+        "buchDatensaetze": 76,
+        "davonZusatztexte": 10,
+        "versElemente": 35764,
+        "historischeSchreibweiseStichprobe": true
+      },
+      "bytes": 6388323,
+      "sha256": "66fe26a722e9fb908e1baf631ea7bc9cd8e9366f4afe65994e4042421728ea3a"
+    },
+    {
+      "datei": "../../Sources/vulgata-clementina-latein-usfx.xml",
+      "titel": "Vulgata Clementina, lateinischer Text",
+      "sprache": "la",
+      "format": "USFX",
+      "herkunft": "Clementine Vulgate Project, Quelle im Repository seven1m/open-bibles, festgeschriebene Version e310b178189e30443c44f2338022aab73546b274",
+      "quelle": "https://vulgate.contabulate.org/sources.html",
+      "download": "https://raw.githubusercontent.com/seven1m/open-bibles/e310b178189e30443c44f2338022aab73546b274/lat-clementine.usfx.xml",
+      "rechte": "Die Quellenbeschreibung weist den Text als Public Domain aus.",
+      "pruefung": {
+        "buecher": 73
+      },
+      "bytes": 4652377,
+      "sha256": "5da5f3c07fa6896d4a2b45f5f309c3ece43e554fd059b31b8ae3688bbd182baf"
+    },
+    {
+      "datei": "../../Sources/augustinus-bekenntnisse-hofmann-1914-de.epub",
+      "titel": "Augustinus, Bekenntnisse, deutsche Übersetzung von Alfred Hofmann (1914)",
+      "sprache": "de",
+      "format": "EPUB",
+      "herkunft": "Bibliothek der Kirchenväter, Universität Freiburg",
+      "quelle": "https://bkv.unifr.ch/de/works/cpl-251/versions/aug-conf-bkv",
+      "download": "https://bkv.unifr.ch/files/aug-conf-bkv/related_files/Bekenntnisse_deutsch_11.epub",
+      "rechte": "Die Bibliothek geht von freier Verwendbarkeit ihrer Texte aus und bittet um Quellenangabe.",
+      "rechteQuelle": "https://bkv.unifr.ch/de/about/copyrights",
+      "pruefung": {
+        "buecher": 13,
+        "epubIntegritaetGeprueft": true
+      },
+      "bytes": 334125,
+      "sha256": "e34833401c8243c670d0624359a3e6a6d9a6da4b5359a13c2b176eea64a564b6"
+    },
+    {
+      "datei": "../../Sources/deu1912_vpl.txt",
+      "titel": "Lutherbibel 1912",
+      "sprache": "de",
+      "format": "VPL",
+      "herkunft": "eBible.org, Edition deu1912",
+      "quelle": "https://ebible.org/bible/details.php?id=deu1912",
+      "download": "https://ebible.org/Scriptures/deu1912_vpl.zip",
+      "rechte": "eBible.org weist die Ausgabe als Public Domain aus.",
+      "pruefung": {
+        "buecher": 66,
+        "verszeilen": 31102,
+        "uebereinstimmendeDemoVerse": 12
+      },
+      "bytes": 4384884,
+      "sha256": "f6723776717b2e18e53dc81b0b7758aeb6ce969aee9cfb432d9b61006fa13dff"
+    }
+  ],
+  "faksimiles": [
+    {
+      "titel": "Lutherbibel 1534, erste Gesamtausgabe, Bände 1 und 2",
+      "quelle": "https://haab.klassik-stiftung.de/highlights/details/cranach-luther-gott",
+      "weitererNachweis": "https://www.zvdd.de/dms/load/met/?L=0&PPN=PPN872247872"
+    }
+  ]
+}

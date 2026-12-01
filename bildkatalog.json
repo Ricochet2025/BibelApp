@@ -1,0 +1,470 @@
+{
+  "schema_version": 1,
+  "project": "Bibel",
+  "default_source_aspect_ratio": "1:2",
+  "book_codes": {
+    "PSA": "Psalmen",
+    "1CO": "1. Korinther",
+    "PHP": "Philipper",
+    "JHN": "Johannes"
+  },
+  "reference_systems": {
+    "luther1912": {
+      "label": "Stellen- und Verszählung der Lutherbibel 1912",
+      "note": "Projektkennung für die verwendete Stellenzählung. Andere Zählungen, insbesondere bei Psalmen, erfordern eine ausdrücklich geprüfte Zuordnung."
+    }
+  },
+  "themes": [
+    {
+      "id": "classic",
+      "name": "Classic Theme",
+      "definition": "Themes/Classic/Classic_Theme.json"
+    }
+  ],
+  "passages": [
+    {
+      "id": "passage_000001",
+      "book_id": "PSA",
+      "reference_system_id": "luther1912",
+      "scope": "passage",
+      "start": {
+        "chapter": 23,
+        "verse": 1
+      },
+      "end": {
+        "chapter": 23,
+        "verse": 1
+      },
+      "texts": [
+        {
+          "translation_id": "luther1912",
+          "translation_name": "Lutherbibel 1912",
+          "locale": "de",
+          "reference_label": "Psalm 23,1",
+          "text": "Der HERR ist mein Hirte; mir wird nichts mangeln."
+        }
+      ]
+    },
+    {
+      "id": "passage_000002",
+      "book_id": "1CO",
+      "reference_system_id": "luther1912",
+      "scope": "passage",
+      "start": {
+        "chapter": 13,
+        "verse": 13
+      },
+      "end": {
+        "chapter": 13,
+        "verse": 13
+      },
+      "texts": [
+        {
+          "translation_id": "luther1912",
+          "translation_name": "Lutherbibel 1912",
+          "locale": "de",
+          "reference_label": "1. Korinther 13,13",
+          "text": "Nun aber bleibt Glaube, Hoffnung, Liebe, diese drei; aber die Liebe ist die größte unter ihnen."
+        }
+      ]
+    },
+    {
+      "id": "passage_000003",
+      "book_id": "PHP",
+      "reference_system_id": "luther1912",
+      "scope": "passage",
+      "start": {
+        "chapter": 4,
+        "verse": 13
+      },
+      "end": {
+        "chapter": 4,
+        "verse": 13
+      },
+      "texts": [
+        {
+          "translation_id": "luther1912",
+          "translation_name": "Lutherbibel 1912",
+          "locale": "de",
+          "reference_label": "Philipper 4,13",
+          "text": "Ich vermag alles durch den, der mich mächtig macht, Christus."
+        }
+      ]
+    },
+    {
+      "id": "passage_000004",
+      "book_id": "JHN",
+      "reference_system_id": "luther1912",
+      "scope": "passage",
+      "start": {
+        "chapter": 14,
+        "verse": 6
+      },
+      "end": {
+        "chapter": 14,
+        "verse": 6
+      },
+      "texts": [
+        {
+          "translation_id": "luther1912",
+          "translation_name": "Lutherbibel 1912",
+          "locale": "de",
+          "reference_label": "Johannes 14,6",
+          "text": "Jesus spricht zu ihm: Ich bin der Weg und die Wahrheit und das Leben; niemand kommt zum Vater denn durch mich."
+        }
+      ]
+    },
+    {
+      "id": "passage_000005",
+      "book_id": "PSA",
+      "reference_system_id": "luther1912",
+      "scope": "passage",
+      "start": {
+        "chapter": 119,
+        "verse": 105
+      },
+      "end": {
+        "chapter": 119,
+        "verse": 105
+      },
+      "texts": [
+        {
+          "translation_id": "luther1912",
+          "translation_name": "Lutherbibel 1912",
+          "locale": "de",
+          "reference_label": "Psalm 119,105",
+          "text": "Dein Wort ist meines Fußes Leuchte und ein Licht auf meinem Wege."
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "id": "img_000001",
+      "revision": 2,
+      "theme_id": "classic",
+      "title": "Hirte und Herde am Wasser",
+      "passage_ids": [
+        "passage_000001"
+      ],
+      "file": "Themes/Classic/bilder/img_000001_v002.png",
+      "width": 887,
+      "height": 1774,
+      "actual_aspect_ratio": "1:2",
+      "text_baked_in": false,
+      "locale_neutral": true,
+      "status": "ready",
+      "tags": [
+        "vertrauen",
+        "geborgenheit",
+        "hirte",
+        "schafe",
+        "wasser"
+      ],
+      "display_hints": {
+        "status": "reviewed",
+        "focus": {
+          "x": 0.4,
+          "y": 0.43
+        },
+        "overlay_region": {
+          "x": 0.08,
+          "y": 0.74,
+          "width": 0.84,
+          "height": 0.2
+        },
+        "coordinate_space": "source_image"
+      },
+      "generation": {
+        "prompt_file": "Themes/Classic/prompts/img_000001_v002.txt",
+        "source_artwork": "Themes/Classic/Archiv/Poster_v1/bilder/01_classic_psalm_23_1.png",
+        "source_prompt_file": "Themes/Classic/Archiv/Poster_v1/prompts/01_classic_psalm_23_1_prompt.txt",
+        "reference_images": [
+          {
+            "order": 1,
+            "role": "edit_target",
+            "file": "Themes/Classic/Archiv/Poster_v1/bilder/01_classic_psalm_23_1.png"
+          }
+        ],
+        "original_generated_filename": "exec-ef96cb74-c524-4a93-b8ad-71355cfb81a2.png",
+        "created_on": "2026-11-29",
+        "mode": "edit",
+        "transparent_background": false,
+        "requested_aspect_ratio": "9:16"
+      },
+      "sha256": "aa66f9f137915a6816ecacc774b6fa7264d4fb0778ed7aba0459d4405e248dcc",
+      "review": {
+        "text_free": true,
+        "full_bleed": true,
+        "classic_style": true,
+        "method": "visual_inspection",
+        "app_overlay_tested": false
+      }
+    },
+    {
+      "id": "img_000002",
+      "revision": 2,
+      "theme_id": "classic",
+      "title": "Drei verbundene Rosen",
+      "passage_ids": [
+        "passage_000002"
+      ],
+      "file": "Themes/Classic/bilder/img_000002_v002.png",
+      "width": 887,
+      "height": 1774,
+      "actual_aspect_ratio": "1:2",
+      "text_baked_in": false,
+      "locale_neutral": true,
+      "status": "ready",
+      "tags": [
+        "glaube",
+        "hoffnung",
+        "liebe",
+        "rosen"
+      ],
+      "display_hints": {
+        "status": "reviewed",
+        "focus": {
+          "x": 0.49,
+          "y": 0.37
+        },
+        "overlay_region": {
+          "x": 0.08,
+          "y": 0.74,
+          "width": 0.84,
+          "height": 0.2
+        },
+        "coordinate_space": "source_image"
+      },
+      "generation": {
+        "prompt_file": "Themes/Classic/prompts/img_000002_v002.txt",
+        "source_artwork": "Themes/Classic/Archiv/Poster_v1/bilder/02_classic_1_korinther_13_13.png",
+        "source_prompt_file": "Themes/Classic/Archiv/Poster_v1/prompts/02_classic_1_korinther_13_13_prompt.txt",
+        "reference_images": [
+          {
+            "order": 1,
+            "role": "edit_target",
+            "file": "Themes/Classic/Archiv/Poster_v1/bilder/02_classic_1_korinther_13_13.png"
+          },
+          {
+            "order": 2,
+            "role": "style_reference",
+            "file": "Themes/Classic/bilder/img_000001_v002.png"
+          }
+        ],
+        "original_generated_filename": "exec-88f3d437-e7d0-4ee0-bb49-013e5dd99630.png",
+        "created_on": "2026-11-29",
+        "mode": "edit",
+        "transparent_background": false,
+        "requested_aspect_ratio": "1:2"
+      },
+      "sha256": "e0371fba1219647974075c49fa0f180acc61cbc44241007513b37f8f3865b48f",
+      "review": {
+        "text_free": true,
+        "full_bleed": true,
+        "classic_style": true,
+        "method": "visual_inspection",
+        "app_overlay_tested": false
+      }
+    },
+    {
+      "id": "img_000003",
+      "revision": 2,
+      "theme_id": "classic",
+      "title": "Wanderer im stärkenden Licht",
+      "passage_ids": [
+        "passage_000003"
+      ],
+      "file": "Themes/Classic/bilder/img_000003_v002.png",
+      "width": 887,
+      "height": 1774,
+      "actual_aspect_ratio": "1:2",
+      "text_baked_in": false,
+      "locale_neutral": true,
+      "status": "ready",
+      "tags": [
+        "kraft",
+        "ausdauer",
+        "weg",
+        "wanderer"
+      ],
+      "display_hints": {
+        "status": "reviewed",
+        "focus": {
+          "x": 0.48,
+          "y": 0.4
+        },
+        "overlay_region": {
+          "x": 0.08,
+          "y": 0.74,
+          "width": 0.84,
+          "height": 0.2
+        },
+        "coordinate_space": "source_image"
+      },
+      "generation": {
+        "prompt_file": "Themes/Classic/prompts/img_000003_v002.txt",
+        "source_artwork": "Themes/Classic/Archiv/Poster_v1/bilder/03_classic_philipper_4_13.png",
+        "source_prompt_file": "Themes/Classic/Archiv/Poster_v1/prompts/03_classic_philipper_4_13_prompt.txt",
+        "reference_images": [
+          {
+            "order": 1,
+            "role": "edit_target",
+            "file": "Themes/Classic/Archiv/Poster_v1/bilder/03_classic_philipper_4_13.png"
+          },
+          {
+            "order": 2,
+            "role": "style_reference",
+            "file": "Themes/Classic/bilder/img_000001_v002.png"
+          }
+        ],
+        "original_generated_filename": "exec-f025b7df-ed08-4292-b99b-d735c01f0b31.png",
+        "created_on": "2026-11-29",
+        "mode": "edit",
+        "transparent_background": false,
+        "requested_aspect_ratio": "1:2"
+      },
+      "sha256": "7cc362134ae1357ad30975a06c8dcbf1332f6b90dadfc324726bc351029626b4",
+      "review": {
+        "text_free": true,
+        "full_bleed": true,
+        "classic_style": true,
+        "method": "visual_inspection",
+        "app_overlay_tested": false
+      }
+    },
+    {
+      "id": "img_000004",
+      "revision": 2,
+      "theme_id": "classic",
+      "title": "Jesus auf dem Weg",
+      "passage_ids": [
+        "passage_000004"
+      ],
+      "file": "Themes/Classic/bilder/img_000004_v002.png",
+      "width": 887,
+      "height": 1774,
+      "actual_aspect_ratio": "1:2",
+      "text_baked_in": false,
+      "locale_neutral": true,
+      "status": "ready",
+      "tags": [
+        "jesus",
+        "weg",
+        "wahrheit",
+        "leben"
+      ],
+      "display_hints": {
+        "status": "reviewed",
+        "focus": {
+          "x": 0.47,
+          "y": 0.43
+        },
+        "overlay_region": {
+          "x": 0.08,
+          "y": 0.74,
+          "width": 0.84,
+          "height": 0.2
+        },
+        "coordinate_space": "source_image"
+      },
+      "generation": {
+        "prompt_file": "Themes/Classic/prompts/img_000004_v002.txt",
+        "source_artwork": "Themes/Classic/Archiv/Poster_v1/bilder/04_classic_johannes_14_6.png",
+        "source_prompt_file": "Themes/Classic/Archiv/Poster_v1/prompts/04_classic_johannes_14_6_prompt.txt",
+        "reference_images": [
+          {
+            "order": 1,
+            "role": "edit_target",
+            "file": "Themes/Classic/Archiv/Poster_v1/bilder/04_classic_johannes_14_6.png"
+          },
+          {
+            "order": 2,
+            "role": "style_reference",
+            "file": "Themes/Classic/bilder/img_000001_v002.png"
+          }
+        ],
+        "original_generated_filename": "exec-ab399e64-bf87-4d2c-8009-f14601b0e778.png",
+        "created_on": "2026-11-29",
+        "mode": "edit",
+        "transparent_background": false,
+        "requested_aspect_ratio": "1:2"
+      },
+      "sha256": "01b824dd3b7a9134ad20ea9e77d5c8faff6289234789ec1efc64c15852925527",
+      "review": {
+        "text_free": true,
+        "full_bleed": true,
+        "classic_style": true,
+        "method": "visual_inspection",
+        "app_overlay_tested": false
+      }
+    },
+    {
+      "id": "img_000005",
+      "revision": 2,
+      "theme_id": "classic",
+      "title": "Das Wort als Licht für den Weg",
+      "passage_ids": [
+        "passage_000005"
+      ],
+      "file": "Themes/Classic/bilder/img_000005_v002.png",
+      "width": 887,
+      "height": 1774,
+      "actual_aspect_ratio": "1:2",
+      "text_baked_in": false,
+      "locale_neutral": true,
+      "status": "ready",
+      "tags": [
+        "orientierung",
+        "gottes-wort",
+        "licht",
+        "bibel"
+      ],
+      "display_hints": {
+        "status": "reviewed",
+        "focus": {
+          "x": 0.4,
+          "y": 0.53
+        },
+        "overlay_region": {
+          "x": 0.08,
+          "y": 0.74,
+          "width": 0.84,
+          "height": 0.2
+        },
+        "coordinate_space": "source_image"
+      },
+      "generation": {
+        "prompt_file": "Themes/Classic/prompts/img_000005_v002.txt",
+        "source_artwork": "Themes/Classic/Archiv/Poster_v1/bilder/05_classic_psalm_119_105.png",
+        "source_prompt_file": "Themes/Classic/Archiv/Poster_v1/prompts/05_classic_psalm_119_105_prompt.txt",
+        "reference_images": [
+          {
+            "order": 1,
+            "role": "edit_target",
+            "file": "Themes/Classic/Archiv/Poster_v1/bilder/05_classic_psalm_119_105.png"
+          },
+          {
+            "order": 2,
+            "role": "style_reference",
+            "file": "Themes/Classic/bilder/img_000001_v002.png"
+          }
+        ],
+        "original_generated_filename": "exec-552b67bd-327e-4365-939b-08ae1e1b2253.png",
+        "created_on": "2026-11-29",
+        "mode": "edit",
+        "transparent_background": false,
+        "requested_aspect_ratio": "1:2"
+      },
+      "sha256": "1844333fb653880dd3ea389bd3c813906ad77e729a1e4572efc9a8e7df2bc12a",
+      "review": {
+        "text_free": true,
+        "full_bleed": true,
+        "classic_style": true,
+        "method": "visual_inspection",
+        "app_overlay_tested": false
+      }
+    }
+  ],
+  "updated_on": "2026-11-29"
+}

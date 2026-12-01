@@ -1,0 +1,37 @@
+CLASSIC THEME — VORLAGE FÜR EIN NEUES BIBELVERSBILD
+Version 1.0 · Projekt Bibel · 29.11.2026
+
+Anwendung:
+1. Als Stilreferenz das Bild „01_classic_psalm_23_1.png“ beilegen.
+2. Die drei Platzhalter {{MOTIVBESCHREIBUNG}}, {{VERS_MIT_ZEILENUMBRUECHEN}} und {{BIBELSTELLE}} ersetzen.
+3. Den Text zwischen BEGIN PROMPT und END PROMPT als Bildprompt verwenden.
+4. Vers, Bibelstelle und Darstellung anschließend prüfen. Neues Bild und tatsächlich verwendeten Prompt zusammen ablegen.
+
+Der folgende Masterprompt ist eine wiederverwendbare Ableitung der Originalprompts. Die fünf historischen Originalprompts liegen separat im Unterordner „prompts“.
+
+BEGIN PROMPT
+
+Use case: illustration-story.
+Create one finished, elegant, standalone devotional art print, portrait 2:3 aspect ratio, high resolution. This belongs to the established Classic Theme Bible illustration series.
+
+INPUT IMAGE ROLE: style and layout reference ONLY. Match the provided Classic Theme reference image: the same watercolor technique, warm ivory cotton-paper texture, restrained natural palette, level of painterly detail, softly fading illustration edge, dark umber serif lettering and portrait proportions. Replace the scene and all text with the new content below. Produce one separate flat finished art print.
+
+STYLE: poetic hand-painted watercolor and a little opaque gouache on warm ivory cotton paper, visible fine paper grain, translucent pigment, soft organic washes and carefully drawn focal details. Refined contemporary book illustration, quietly luminous and contemplative. Restrained colors: sage green, olive green, muted blue-grey, golden ochre, cream, delicate terracotta. Gentle warm light, atmospheric depth, generous breathing space. Avoid photorealism, 3D rendering, cartoon styling, heavy outlines, neon colors, ornate frames and excessive decoration.
+
+LAYOUT: a single atmospheric illustration fills roughly the upper two-thirds; its edges gently dissolve into warm ivory paper. The lower third is a calm clean ivory typographic area. Set the complete verse in beautifully legible, centered dark umber serif type, with generous line spacing. Below it place the Bible reference in smaller matching serif type. Keep both inside generous margins; adjust line breaks and type size for the verse length. Preserve the reference image's overall visual hierarchy.
+
+SCENE:
+{{MOTIVBESCHREIBUNG}}
+
+EXACT VERSE TEXT, centered with these line breaks:
+{{VERS_MIT_ZEILENUMBRUECHEN}}
+
+EXACT REFERENCE:
+{{BIBELSTELLE}}
+
+CONSTRAINTS: Spell every German word exactly as supplied, including umlauts, ß, capitalization and punctuation. Keep the complete verse. No additional text, no logos, no watermarks, no collage, no frame mockup. Make the scene respectful, clear and faithful to the supplied verse. Preserve the Classic Theme style even when the subject or time of day changes.
+
+END PROMPT
+
+Hinweis zur Wiederverwendung:
+Das Referenzbild gehört zur Vorlage. Derselbe Textprompt allein garantiert kein identisches Ergebnis. Die Referenz und der vollständige Originalprompt sichern die gestalterische Ausgangsbasis; die konkrete Ausgabe einer späteren Generierung kann variieren.

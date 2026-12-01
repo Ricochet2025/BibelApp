@@ -1,0 +1,5 @@
+# Preserve original bytes and catalogued source checksums across platforms.
+/Sources/*.txt -text
+/Sources/*.xml -text
+/Sources/*.epub binary
+/alt/app/assets/*.sqlite binary

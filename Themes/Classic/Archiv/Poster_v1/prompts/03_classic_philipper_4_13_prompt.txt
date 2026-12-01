@@ -1,0 +1,15 @@
+Use case: illustration-story.
+Create one finished, elegant, standalone devotional art print, portrait 2:3 aspect ratio, high resolution. This belongs to a cohesive five-print series.
+STYLE: poetic hand-painted watercolor and a little opaque gouache on warm ivory cotton paper, visible fine paper grain, translucent pigment, soft organic washes and carefully drawn focal details. Refined contemporary book illustration, quietly luminous and contemplative. Restrained colors: sage green, muted blue-grey, golden ochre, cream, delicate terracotta. Warm early sunlight. Atmospheric depth, generous breathing space. No photorealism, no 3D, no cartoon, no heavy outlines, no ornate frame.
+LAYOUT: a single atmospheric illustration fills roughly the upper two-thirds; its edges gently dissolve into the warm ivory paper. The lower third is a calm clean ivory typographic area. Use beautifully legible centered dark umber serif type, moderate weight, elegant and plain, with generous line spacing. Below the verse put the Bible reference in smaller matching serif. Keep the whole quote and reference inside generous margins. Spell every German word exactly as supplied, including umlauts and punctuation. No other lettering, no watermarks, no logos. Render the actual flat print, not a framed wall mockup.
+INPUT IMAGE ROLE: style and layout reference ONLY. Create a new companion print in exactly the same watercolor illustration style, warm ivory paper, restrained palette, pigment detail, soft fading illustration edge, dark umber serif lettering and portrait proportions as the provided Psalm 23 print. Replace both the scene and all text. This is one separate finished image, never a collage or contact sheet.
+PRINT 3: PHILIPPER 4,13.
+SCENE: a lone humble traveler in a simple cream linen robe and muted earth-colored mantle walks steadily up a rugged Mediterranean hillside path. Show the traveler three-quarter side view, with a modest walking staff, believable anatomy and a calm, determined expression. A gentle shaft of warm sunlight through pale clouds falls onto the traveler and the next section of path, conveying strength given in hardship. The person is still in the midst of the journey, not at a summit. Sparse wildflowers among stones, sage-green olive trees, layered soft blue distant hills. Endurance, inner strength, quiet trust. No victory pose, no athletic imagery, no giant glowing being. Preserve the luminous gentle watercolor treatment of the reference.
+
+EXACT VERSE TEXT, centered with these line breaks:
+Ich vermag alles durch den,
+der mich mächtig macht,
+Christus.
+
+EXACT REFERENCE:
+Philipper 4,13
