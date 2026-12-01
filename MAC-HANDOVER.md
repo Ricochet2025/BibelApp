@@ -1,8 +1,26 @@
 # Auf dem Mac weiterarbeiten
 
+## Übergabe vom 1. Dezember 2026 · Build 2
+
+**Auf Saschas iPhone 16 Pro ist „Bibel-App Test“ 1.0.0 (2) installiert.** Xcode hat das Update über die bestehende Installation bestätigt. Beim anschließenden Öffnen war das iPhone gesperrt. Die persönliche Abnahme steht aus. Dafür auf dem entsperrten Gerät „Profil → Schriftgröße“ öffnen, die gewünschte Größe speichern und auf „Heute“ sowie im Kapitel prüfen.
+
+| Was geprüft wurde | Ergebnis am 1. Dezember |
+| --- | --- |
+| Nativer iPhone-17-Pro-Simulator, iOS 26.4 | „Heute“ zeigte den Vers mit Herz oben rechts. Statusleiste und vertikale Scrollansicht waren ausgeblendet. „Im Kapitel lesen“ öffnete die richtige Stelle. Die Schriftvorschau reagierte auf „Mittel → Groß“. Speichern und Zurücksetzen gelangen. |
+| Kleine mobile Webansicht | Auf 320 × 568 Punkten war Ester 8,9 in großer Schrift über fünf Seiten vollständig lesbar. In Psalm 119 blieb beim Ändern der Schriftgröße Vers 116 an der bisherigen Leseposition. |
+| App und Backend | TypeScript, Expo-Lint, 15 Backendtests und zwei Tests zur Profilspeicherung waren erfolgreich. Die Profil- und Feedbackabläufe sowie die Chatfreigabe wurden zusätzlich mit simulierten Serverantworten geprüft. |
+
+**Für das nächste Geräteupdate** die lokale Testkonfiguration mit Saschas Apple-Team, der Kennung `de.saschawirth.bibelapp.test` und dem Anzeigenamen „Bibel-App Test“ verwenden. Die eingecheckte Standardkonfiguration verwendet `com.philippbro.Bibel-App`. Das Team für die Veröffentlichung ist noch offen. Der Release-Build liest die vier Bibelausgaben offline. Für Chat, Profilabgleich und Feedback benötigt er den laufenden Mac-Bibelserver im selben WLAN. [Mac-Startanleitung](README.md#auf-dem-mac-starten) · [Backend starten](backend/README.md#schnellstart-auf-dem-eingerichteten-mac)
+
+Die Quellen zu Build 2 gehören zum Branch `handover/ios-mac-classic`. Das getestete Simulatorpaket und die sechs Bildschirmaufnahmen liegen auf Saschas Mac neben dem Repository im Ordner `Simulatorbuild`. Die Leseausgaben, fehlenden Texte und Freigaben werden in den Fachunterlagen gepflegt. [Bücherverzeichnis](Sources/Buecherverzeichnis.md) · [Offene Textarbeit einschließlich Luther 1545](MVP.md#to-do-für-bücher-und-ausgaben) · [Profil, Widerruf und Feedback](backend/README.md#profil-widerruf-und-feedback)
+
+## Archiv · Ursprüngliche Übergabe von Windows auf den Mac
+
+Die folgenden Angaben und Arbeitsschritte beschreiben den Ausgangsstand vor der Umsetzung von Build 2.
+
 Stand 1. Dezember 2026. Ziel ist eine erste durchgängige Fassung auf Saschas iPhone. Philipp ist Co-Developer und hat die bestehende Expo-App auf GitHub entwickelt. Dieser Übergabebranch baut auf seinem [Stand von main](https://github.com/Ricochet2025/BibelApp/tree/7025fbe0db7558542790eecaa254cdc274daf491) auf. Er ergänzt die auf Windows erarbeitete Planung, Bildwelt, Textquellen und Entwürfe. Der erste Gerätebuild und das visuelle Feintuning stehen auf dem Mac an.
 
-## 1. Projekt öffnen
+### 1. Projekt öffnen
 
 Für einen frischen Checkout im gewünschten Elternordner auf dem Mac:
 
@@ -13,7 +31,7 @@ cd BibelApp
 
 In einer vorhandenen Arbeitskopie mit gesicherten Änderungen genügen `git fetch origin` und `git switch handover/ios-mac-classic`. In beiden Fällen öffnet man den Ordner mit `package.json` in Codex oder im Editor. Die aktuelle App liegt im Repository-Stamm. [App-Konfiguration](app.json) · [Entwicklungsregeln von Philipp](AGENTS.md)
 
-## 2. Die bestehende App auf dem iPhone starten
+### 2. Die bestehende App auf dem iPhone starten
 
 1. Node 24 LTS in einer aktuellen 24.x-Version, npm und Xcode einrichten. Für den geprüften Lockfile-Stand gelten Expo 58.1.0, React Native 0.88.1 und React 19.3. Expo nennt für SDK 58 mindestens Xcode 26.4 und iOS 16.4. Beim ersten Start von Xcode die iOS-Plattformkomponenten installieren und sicherstellen, dass CocoaPods für den nativen Build verfügbar ist. [Expo SDK 58](https://docs.expo.dev/versions/v58.0.0/) · [Lokale Entwicklungsumgebung](https://docs.expo.dev/get-started/set-up-your-environment/)
 2. iPhone per Kabel verbinden, dem Mac vertrauen, bei Bedarf den Entwicklermodus auf dem iPhone aktivieren. In Xcode unter **Settings → Accounts** den Apple-Account wählen. Für die Signierung das Team und die vorhandene Bundle-ID `com.philippbro.Bibel-App` mit Philipp abgleichen. Modell, iOS-Version und verfügbare Teamrechte auf dem Mac erfassen. Das Testgerät und die Signierung sind bisher unbestätigt.
@@ -35,7 +53,7 @@ npx tsc --noEmit
 
 Beim Abgleich auf Windows waren Paketinstallation und TypeScript-Prüfung erfolgreich. ESLint meldete bereits auf Philipps Basis zwei unmaskierte Anführungszeichen in [search.tsx, Zeile 55](src/app/(tabs)/search.tsx). Ein iOS-Build erfordert den Mac und wurde bei der Übergabe nicht ausgeführt.
 
-## 3. Was vorhanden ist
+### 3. Was vorhanden ist
 
 | Bereich | Einstieg für die Weiterarbeit |
 | --- | --- |
@@ -52,7 +70,7 @@ Die aktuelle Bildserie umfasst fünf freigegebene, textfreie PNGs im Format 887 
 
 Die historischen Texte sind in der Quellenübersicht mit ihren eigenen Nutzungshinweisen erfasst. Für die spätere Arbeit an Luther 1545 stellt `python3 Sources/luther1545_beziehen.py` die exakte Transkription auf dem Mac wieder her. Die Bildserien, Prompts und Bildschirmansichten stehen als Einzeldateien bereit. Die beiden früheren Transport-ZIPs, private Chatverweise und rechnergebundene Build-Dateien sind für den Checkout entbehrlich.
 
-## 4. In dieser Reihenfolge weiterbauen
+### 4. In dieser Reihenfolge weiterbauen
 
 1. **Deutsch, Classic und Luther 1912.** Im Onboarding nur tatsächlich verfügbare Inhalte anbieten. Für den ersten Release ist Classic das einzige sichtbare Theme. Farben, Typografie, Abstände und Illustrationen werden über eine zentrale Theme-Definition bezogen. Zusätzliche Themes sollen sich später einhängen lassen. Auf bereits gespeicherte Entwurfswerte mit Classic zurückfallen. Das Teilsystem soll vorhandene Textgrößen-Einstellungen weiterhin berücksichtigen.
 2. **Offline vom Einstieg zum Kapitel.** Die lokale Ausgabe an Leser und Suche anbinden. „Heute“ öffnet eine zufällige Bibelstelle. Zurückkehren erhält die gerade gelesene Stelle, Wischen wechselt den Inhalt. Bei einer passenden, freigegebenen Zuordnung im aktiven Theme erscheint das Aquarell. Sonst trägt die Lesefläche den Text. Der Fokusmodus blendet die Bedienung nach rund sechs Sekunden aus. Der Widget-Tagesvers richtet sich separat nach dem Kalendertag. Für „Heute“ ebenso Wochenbeitrag und belegte spirituelle Zitate vorsehen. Der mögliche Tagesrückblick bleibt offen.
@@ -63,7 +81,7 @@ Die historischen Texte sind in der Quellenübersicht mit ihren eigenen Nutzungsh
 
 **Der erste Meilenstein ist erreicht**, wenn Sascha auf seinem iPhone ohne separates App-Konto offline lesen und suchen kann, eine Stelle nach einem App-Wechsel wiederfindet und mit Netzwerk eine eigene Frage mit überprüfbarem, antippbarem Bibelzitat beantwortet bekommt.
 
-## 5. Vor TestFlight und Verkauf
+### 5. Vor TestFlight und Verkauf
 
 Für eine Runde außerhalb des eigenen WLANs eine per HTTPS erreichbare Test-API, ein KI-Testbudget, Apple-Team und App-Store-Connect-Zugriff einrichten. EAS bleibt eine Option für Cloud-Builds. Vor der ersten externen TestFlight-Runde die Beta-Prüfung einplanen. [TestFlight](https://developer.apple.com/help/app-store-connect/test-a-beta-version/invite-external-testers/)
 

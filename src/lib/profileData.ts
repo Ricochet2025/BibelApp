@@ -1,0 +1,64 @@
+import { goalOptions, scriptureBooks, scriptureGroups, traditionOptions } from "../data/profileOptions";
+
+export type OnboardingProfile = {
+  name: string; source: string; religiousDataConsent: boolean; denomination: string;
+  translation: string; faithStage: string; goals: string[]; interests: string[];
+  theme: string; iconStyle: string; textSize: "small" | "medium" | "large";
+  notificationCount: number; notificationTimes: string[]; completedAt: string;
+  traditions: string[]; scriptureInterests: string[]; profileSyncEnabled: boolean; traditionsSyncEnabled: boolean;
+};
+
+type NewFields = "traditions" | "scriptureInterests" | "profileSyncEnabled" | "traditionsSyncEnabled";
+export type ProfileInput = Omit<OnboardingProfile, NewFields> & Partial<Pick<OnboardingProfile, NewFields>>;
+
+const legacyGoals: Record<string, string> = {
+  "Kapitel lesen": "daily", "Eine tägliche Gewohnheit aufbauen": "daily", "Bibelstellen finden": "search",
+  "Bibelfragen stellen": "chat", "Die Bibel besser verstehen": "study", "Durch eine schwierige Zeit gehen": "comfort",
+};
+const legacyDenominations: Record<string, string> = {
+  Katholisch: "catholic", Evangelisch: "protestant", "Evangelisch / Protestantisch": "protestant",
+  Orthodox: "orthodox", Freikirchlich: "free-church", "Freikirchlich / Evangelikal": "free-church",
+};
+const traditions = new Set(traditionOptions.map((option) => option.value));
+const goals = new Set(goalOptions.map((option) => option.value));
+const scriptures = new Set([...scriptureBooks, ...scriptureGroups].map((option) => option.value));
+
+function strings(value: unknown): string[] {
+  return Array.isArray(value) ? [...new Set(value.filter((v): v is string => typeof v === "string"))] : [];
+}
+
+export function normalizeProfile(raw: Partial<OnboardingProfile>): OnboardingProfile {
+  const religiousDataConsent = raw.religiousDataConsent === true;
+  const denomination = religiousDataConsent && typeof raw.denomination === "string" ? raw.denomination : "";
+  const legacyTradition = Object.prototype.hasOwnProperty.call(legacyDenominations, denomination)
+    ? legacyDenominations[denomination] : undefined;
+  const profileSyncEnabled = raw.profileSyncEnabled === true;
+  return {
+    name: typeof raw.name === "string" ? raw.name.trim().slice(0, 120) : "",
+    source: typeof raw.source === "string" ? raw.source.slice(0, 120) : "",
+    denomination, religiousDataConsent, faithStage: religiousDataConsent && typeof raw.faithStage === "string" ? raw.faithStage : "",
+    goals: [...new Set(strings(raw.goals).map((g) => Object.prototype.hasOwnProperty.call(legacyGoals, g) ? legacyGoals[g] : g))],
+    interests: strings(raw.interests), theme: "classic", translation: "luther1912", iconStyle: raw.iconStyle ?? "klassisch",
+    notificationCount: Number.isInteger(raw.notificationCount) ? raw.notificationCount! : 0,
+    notificationTimes: strings(raw.notificationTimes), completedAt: raw.completedAt ?? new Date().toISOString(),
+    textSize: raw.textSize === "large" || raw.textSize === "small" ? raw.textSize : "medium",
+    traditions: raw.traditions === undefined && legacyTradition ? [legacyTradition]
+      : strings(raw.traditions).filter((t) => traditions.has(t)),
+    scriptureInterests: strings(raw.scriptureInterests).filter((s) => scriptures.has(s)),
+    profileSyncEnabled, traditionsSyncEnabled: profileSyncEnabled && raw.traditionsSyncEnabled === true,
+  };
+}
+
+export function remoteProfile(p: OnboardingProfile) {
+  return { name: p.name, source: p.source, goals: p.goals.filter((g) => goals.has(g)),
+    textSize: p.textSize, theme: p.theme, translation: p.translation, scriptureInterests: p.scriptureInterests,
+    traditionsSyncEnabled: p.traditionsSyncEnabled, traditions: p.traditionsSyncEnabled ? p.traditions : [] };
+}
+
+export type RemoteFields = ReturnType<typeof remoteProfile>;
+export function changedFields(before: RemoteFields, next: RemoteFields): Partial<RemoteFields> {
+  const patch = Object.fromEntries(Object.entries(next).filter(([key, value]) =>
+    JSON.stringify(before[key as keyof RemoteFields]) !== JSON.stringify(value)));
+  if ("traditions" in patch) patch.traditionsSyncEnabled = next.traditionsSyncEnabled;
+  return patch;
+}

@@ -1,91 +1,30 @@
-import React from "react";
-import { View, Text, StyleSheet, Pressable, Platform } from "react-native";
-import { SafeAreaView } from "react-native-safe-area-context";
 import { useRouter } from "expo-router";
-import SkyBackground from "../../components/onboarding/SkyBackground";
-import { spacing } from "../../theme";
+import { StyleSheet, Text, View } from "react-native";
+import { ClassicArtwork, classicPassages } from "../../components/ClassicArtwork";
+import { ClassicStep, useFinishOnboarding } from "../../components/onboarding/ClassicStep";
+import { classicTheme, colors } from "../../theme";
 
 export default function WelcomeScreen() {
   const router = useRouter();
-
+  const { finish, saving, error } = useFinishOnboarding();
   return (
-    <SkyBackground>
-      <SafeAreaView style={styles.container}>
-        <View style={styles.content}>
-          <Text style={styles.eyebrow}>BIBEL · APP</Text>
-          <Text style={styles.title}>Näher bei{"\n"}Gottes Wort</Text>
-          <Text style={styles.subtitle}>
-            Dein Begleiter für Bibellese, Gebet{"\n"}und geistliches Wachstum.
-          </Text>
-        </View>
-        <View style={styles.footer}>
-          <Pressable style={styles.button} onPress={() => router.push("/(onboarding)/intro")}>
-            <Text style={styles.buttonText}>Weiter</Text>
-          </Pressable>
-          <Text style={styles.legal}>
-            Mit „Weiter&rdquo; akzeptierst du unsere{" "}
-            <Text style={styles.legalLink}>AGB</Text> und{" "}
-            <Text style={styles.legalLink}>Datenschutzerklärung</Text>.
-          </Text>
-        </View>
-      </SafeAreaView>
-    </SkyBackground>
+    <ClassicStep step={1} title="Willkommen" detail="Lies die Bibel, finde eine Stelle oder stell eine Frage zum Text."
+      nextLabel="Loslegen" onNext={() => router.push("/(onboarding)/name")}
+      skipLabel="Direkt zur Bibel" onSkip={finish} busy={saving} error={error}>
+      <View style={styles.picture}>
+        <ClassicArtwork artwork={classicPassages[0]} />
+        <View style={styles.caption}><Text style={styles.line}>Die Bibel</Text>
+          <Text style={styles.edition}>Lutherbibel 1912</Text></View>
+      </View>
+    </ClassicStep>
   );
 }
 
 const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    justifyContent: "space-between",
-    paddingHorizontal: spacing.lg,
-    paddingBottom: spacing.md,
-  },
-  content: {
-    flex: 1,
-    justifyContent: "center",
-  },
-  eyebrow: {
-    fontSize: 13,
-    fontWeight: "700",
-    letterSpacing: 2,
-    color: "rgba(255,255,255,0.75)",
-    marginBottom: spacing.md,
-  },
-  title: {
-    fontSize: 42,
-    lineHeight: 48,
-    fontWeight: "700",
-    color: "#FFF8EC",
-    fontFamily: Platform.select({ ios: "Georgia", android: "serif", default: "serif" }),
-    marginBottom: spacing.md,
-  },
-  subtitle: {
-    fontSize: 16,
-    lineHeight: 23,
-    color: "rgba(255,248,236,0.85)",
-  },
-  footer: {
-    gap: spacing.sm,
-  },
-  button: {
-    backgroundColor: "#FFF8EC",
-    borderRadius: 16,
-    paddingVertical: spacing.md,
-    alignItems: "center",
-  },
-  buttonText: {
-    color: "#2E2117",
-    fontSize: 16,
-    fontWeight: "700",
-  },
-  legal: {
-    fontSize: 12,
-    lineHeight: 17,
-    textAlign: "center",
-    color: "rgba(255,248,236,0.65)",
-  },
-  legalLink: {
-    textDecorationLine: "underline",
-    color: "rgba(255,248,236,0.9)",
-  },
+  picture: { minHeight: 245, aspectRatio: 0.93, maxHeight: 465, borderRadius: 18,
+    overflow: "hidden", justifyContent: "flex-end", backgroundColor: colors.paper },
+  caption: { paddingHorizontal: 20, paddingTop: 48, paddingBottom: 16,
+    backgroundImage: "linear-gradient(to bottom, transparent, rgba(20,40,28,0.89))" },
+  line: { color: colors.light, fontFamily: classicTheme.serif, fontSize: 32 },
+  edition: { color: colors.light, marginTop: 3, fontSize: 13, fontWeight: "600" },
 });

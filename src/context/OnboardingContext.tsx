@@ -1,6 +1,5 @@
 import React, { createContext, useContext, useState } from "react";
 
-// Freie Strings statt enger Union, da hier Platzhalter-Looks (noch ohne echtes Theming) zur Auswahl stehen.
 export type ThemePreference = string;
 export type TextSizePreference = "small" | "medium" | "large";
 
@@ -13,6 +12,10 @@ type OnboardingData = {
   faithStage: string;
   goals: string[];
   interests: string[];
+  traditions: string[];
+  scriptureInterests: string[];
+  profileSyncEnabled: boolean;
+  traditionsSyncEnabled: boolean;
   theme: ThemePreference;
   iconStyle: string;
   textSize: TextSizePreference;
@@ -22,6 +25,7 @@ type OnboardingData = {
 
 type OnboardingContextValue = {
   data: OnboardingData;
+  updateChoices: (change: Partial<Pick<OnboardingData, "goals" | "traditions" | "scriptureInterests" | "profileSyncEnabled" | "traditionsSyncEnabled">>) => void;
   setName: (name: string) => void;
   setSource: (source: string) => void;
   setReligiousDataConsent: (consent: boolean) => void;
@@ -41,15 +45,19 @@ const initialData: OnboardingData = {
   source: "",
   religiousDataConsent: false,
   denomination: "",
-  translation: "",
+  translation: "luther1912",
   faithStage: "",
   goals: [],
   interests: [],
-  theme: "system",
+  traditions: [],
+  scriptureInterests: [],
+  profileSyncEnabled: false,
+  traditionsSyncEnabled: false,
+  theme: "classic",
   iconStyle: "klassisch",
   textSize: "medium",
-  notificationCount: 2,
-  notificationTimes: ["08:00", "13:00"],
+  notificationCount: 0,
+  notificationTimes: [],
 };
 
 const OnboardingContext = createContext<OnboardingContextValue | undefined>(undefined);
@@ -65,6 +73,7 @@ export function OnboardingProvider({ children }: { children: React.ReactNode }) 
     <OnboardingContext.Provider
       value={{
         data,
+        updateChoices: (change) => setData((d) => ({ ...d, ...change })),
         setName: (name) => setData((d) => ({ ...d, name })),
         setSource: (source) => setData((d) => ({ ...d, source })),
         setReligiousDataConsent: (consent) =>

@@ -9,7 +9,12 @@
     "userInterfaceStyle": "light",
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.philippbro.Bibel-App"
+      "bundleIdentifier": "com.philippbro.Bibel-App",
+      "infoPlist": {
+        "NSLocalNetworkUsageDescription": "Die Bibel-App verbindet sich für Bibelchat, Profilabgleich und Feedback mit dem Bibelserver auf deinem Mac im selben WLAN.",
+        "UIStatusBarHidden": true
+      },
+      "buildNumber": "2"
     },
     "android": {
       "adaptiveIcon": {

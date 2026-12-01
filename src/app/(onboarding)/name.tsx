@@ -1,49 +1,20 @@
-import React, { useState } from "react";
-import { TextInput, StyleSheet } from "react-native";
 import { useRouter } from "expo-router";
-import OnboardingScaffold from "../../components/onboarding/OnboardingScaffold";
-import { colors, spacing } from "../../theme";
+import { TextInput } from "react-native";
+import { ClassicStep } from "../../components/onboarding/ClassicStep";
 import { useOnboarding } from "../../context/OnboardingContext";
+import { profileQuestions } from "../../data/profileOptions";
+import { colors } from "../../theme";
 
 export default function NameScreen() {
   const router = useRouter();
   const { data, setName } = useOnboarding();
-  const [value, setValue] = useState(data.name);
-
-  return (
-    <OnboardingScaffold
-      title="Wie möchtest du genannt werden?"
-      step={2}
-      totalSteps={15}
-      primaryLabel="Weiter"
-      primaryDisabled={!value.trim()}
-      onPrimaryPress={() => {
-        setName(value.trim());
-        router.push("/(onboarding)/source");
-      }}
-    >
-      <TextInput
-        style={styles.input}
-        placeholder="Dein Name"
-        placeholderTextColor={colors.textMuted}
-        value={value}
-        onChangeText={setValue}
-        autoFocus
-        returnKeyType="done"
-      />
-    </OnboardingScaffold>
-  );
+  const next = () => router.push("/(onboarding)/goals");
+  return <ClassicStep step={2} title={profileQuestions.name}
+    detail="So können wir dich persönlich ansprechen."
+    onNext={next} onSkip={() => { setName(""); next(); }}>
+    <TextInput value={data.name} onChangeText={setName} placeholder="Vorname oder Spitzname" accessibilityLabel="Vorname oder Spitzname"
+      maxLength={60} placeholderTextColor={colors.textMuted} returnKeyType="done" onSubmitEditing={next}
+      style={{ borderColor: colors.border, borderWidth: 1, borderRadius: 10,
+        padding: 14, color: colors.text, fontSize: 17, backgroundColor: colors.surface }} />
+  </ClassicStep>;
 }
-
-const styles = StyleSheet.create({
-  input: {
-    borderWidth: 1,
-    borderColor: colors.border,
-    borderRadius: 12,
-    paddingHorizontal: spacing.md,
-    paddingVertical: spacing.sm + 4,
-    fontSize: 16,
-    color: colors.text,
-    backgroundColor: colors.surface,
-  },
-});

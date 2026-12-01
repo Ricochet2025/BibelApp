@@ -8,7 +8,7 @@ import { Bookmark, FavoriteVerse, VerseRef } from "../types/bible";
 
 const BOOKMARKS_KEY = "bookmarks";
 const FAVORITES_KEY = "favorites";
-const ONBOARDING_KEY = "onboarding_profile";
+const READING_KEY = "reading_position";
 
 async function readJson<T>(key: string, fallback: T): Promise<T> {
   const raw = await AsyncStorage.getItem(key);
@@ -24,60 +24,38 @@ function sameRef(a: VerseRef, b: VerseRef) {
   return a.bookId === b.bookId && a.chapter === b.chapter && a.verse === b.verse;
 }
 
-export async function getBookmarks(): Promise<Bookmark[]> {
-  return readJson<Bookmark[]>(BOOKMARKS_KEY, []);
+// Each list update reads its predecessor's committed state, including rapid taps.
+const pending = new Map<string, Promise<unknown>>();
+function changeList<T extends VerseRef>(key: string, entry: T): Promise<T[]> {
+  const operation = (pending.get(key) ?? Promise.resolve()).catch(() => undefined).then(async () => {
+    const current = await readJson<T[]>(key, []);
+    const next = current.some((item) => sameRef(item, entry))
+      ? current.filter((item) => !sameRef(item, entry)) : [...current, entry];
+    await AsyncStorage.setItem(key, JSON.stringify(next));
+    return next;
+  });
+  pending.set(key, operation);
+  return operation;
 }
 
-export async function toggleBookmark(ref: VerseRef): Promise<Bookmark[]> {
-  const current = await getBookmarks();
-  const exists = current.some((b) => sameRef(b, ref));
-  const next = exists
-    ? current.filter((b) => !sameRef(b, ref))
-    : [...current, { ...ref, createdAt: new Date().toISOString() }];
-  await AsyncStorage.setItem(BOOKMARKS_KEY, JSON.stringify(next));
-  return next;
+export function getBookmarks() { return readJson<Bookmark[]>(BOOKMARKS_KEY, []); }
+export function getFavorites() { return readJson<FavoriteVerse[]>(FAVORITES_KEY, []); }
+
+export function toggleBookmark(ref: VerseRef) {
+  return changeList<Bookmark>(BOOKMARKS_KEY, { ...ref, createdAt: new Date().toISOString() });
+}
+export function toggleFavorite(ref: VerseRef, text: string) {
+  return changeList<FavoriteVerse>(FAVORITES_KEY, { ...ref, text, createdAt: new Date().toISOString() });
+}
+export async function getReadingPosition() {
+  const ref = await readJson<VerseRef | null>(READING_KEY, null);
+  return ref && typeof ref.bookId === "string" && Number.isInteger(ref.chapter)
+    && Number.isInteger(ref.verse) && ref.chapter > 0 && ref.verse > 0 ? ref : null;
+}
+export function saveReadingPosition(ref: VerseRef) {
+  return AsyncStorage.setItem(READING_KEY, JSON.stringify(ref));
 }
 
-export async function getFavorites(): Promise<FavoriteVerse[]> {
-  return readJson<FavoriteVerse[]>(FAVORITES_KEY, []);
-}
-
-export async function toggleFavorite(
-  ref: VerseRef,
-  text: string
-): Promise<FavoriteVerse[]> {
-  const current = await getFavorites();
-  const exists = current.some((f) => sameRef(f, ref));
-  const next = exists
-    ? current.filter((f) => !sameRef(f, ref))
-    : [...current, { ...ref, text, createdAt: new Date().toISOString() }];
-  await AsyncStorage.setItem(FAVORITES_KEY, JSON.stringify(next));
-  return next;
-}
-
-export type OnboardingProfile = {
-  name: string;
-  source: string;
-  // Glaubensbezogene Angaben: besondere Kategorie personenbezogener Daten (DSGVO Art. 9).
-  // Nur gespeichert, wenn religiousDataConsent === true; bleibt rein lokal auf dem Gerät.
-  religiousDataConsent: boolean;
-  denomination: string;
-  translation: string;
-  faithStage: string;
-  goals: string[];
-  interests: string[];
-  theme: string;
-  iconStyle: string;
-  textSize: "small" | "medium" | "large";
-  notificationCount: number;
-  notificationTimes: string[]; // "HH:mm"
-  completedAt: string;
-};
-
-export async function saveOnboardingProfile(profile: OnboardingProfile) {
-  await AsyncStorage.setItem(ONBOARDING_KEY, JSON.stringify(profile));
-}
-
-export async function getOnboardingProfile(): Promise<OnboardingProfile | null> {
-  return readJson<OnboardingProfile | null>(ONBOARDING_KEY, null);
-}
+export { getOnboardingProfile, saveOnboardingProfile, updateOnboardingProfile, useProfile,
+  useProfileSyncStatus, retryProfileSync } from "./profile";
+export type { OnboardingProfile } from "./profileData";

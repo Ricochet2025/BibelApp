@@ -1,10 +1,13 @@
 # Quellen der Bibel-App
 
+Die Offline-Bibliothek enthält vier lesbare Ausgaben. Das Verzeichnis führt für jedes Buch Sprache, Ausgabe und die tatsächlich vorhandenen Leseabschnitte auf. [Bücherverzeichnis und deutsche Textlücken](Buecherverzeichnis.md)
+
 ## Vorhandene Texte
 
 | Ausgabe | Datei und Umfang | Herkunft und Nutzungsangabe |
 | --- | --- | --- |
 | Lutherbibel 1912 | [VPL-Text](deu1912_vpl.txt) · 66 Bücher des Alten und Neuen Testaments in einer Datei | eBible.org weist diese Ausgabe als gemeinfrei aus. Sie dient bereits als Grundlage der Bibeldatenbank des früheren App-Entwurfs. [eBible.org](https://ebible.org/deu1912/copyright.htm) |
+| Historische Menge-Bibel | [Gebündelter Lesetext](../src/data/editions/menge.json) · 76 Bucheinträge auf Deutsch, einschließlich zehn zusätzlicher Bucheinträge oder Sammeltexte | Die Quelle nennt die Gemeinfreiheit der Übersetzung in Deutschland seit 2010 und stellt ihre eigenen Beiträge unter CC0 1.0. Vor einem internationalen Vertrieb die einzelnen Schutzgebiete prüfen. Der Import verwendet einen festgelegten Quellstand. [Quelle und Rechte](https://github.com/renehamburger/Menge-Bibel/tree/28648a1bd8779238539509f62ece8b672b6d429f#lizenz) · [Lizenzdatei](Menge-CC0.txt) · [Importschritte](../scripts/build-reading-editions.py) |
 | Lutherbibel 1545, Ausgabe letzter Hand | Historische deutsche Ausgabe mit zusätzlichen Texten. [XML für die lokale Arbeit beziehen](luther1545_beziehen.py) | Digitalisierung von Zefania, Fassung vom 14. August 2012. Für diese Transkription ist im Übergabekatalog keine standardisierte Lizenz ausgewiesen. Die Nutzungsbedingungen vor einer Einbindung klären. [Zefania](https://sourceforge.net/projects/zefania-sharp/files/Bibles/GER/Lutherbibel/Luther%201545%20%28Letzte%20Hand%29/) |
 | Vulgata Clementina | [USFX-XML](vulgata-clementina-latein-usfx.xml) · 73 Bücher des Alten und Neuen Testaments auf Latein | Transkription des Clementine Vulgate Project. Die Quelle weist den Text als gemeinfrei aus. [Textgrundlage und Zählung](https://vulgate.contabulate.org/sources.html) |
 | Septuaginta nach Lancelot C. L. Brenton | [USFX-XML](septuaginta-brenton-griechisch-usfx.xml) · 52 Bucheinträge in Altgriechisch, einschließlich deuterokanonischer Texte | eBible.org, Ausgabe `grcbrent` vom 4. November 2026, als gemeinfrei ausgewiesen. Die XML-Datei wurde unverändert aus dem bereitgestellten USFX-Download übernommen. [Ausgabe](https://ebible.org/find/details.php?id=grcbrent) · [Rechtehinweis](https://ebible.org/grcbrent/copyright.htm) |
@@ -12,7 +15,7 @@
 
 Der [Übergabekatalog](../alt/bibeltexte/katalog-uebergabe.json) enthält die Herkunftsdaten und Prüfsummen der vier aus `alt` übernommenen Dateien.
 
-Für den ersten iPhone-Build ist die Lutherbibel 1912 vollständig eingecheckt. Die historische Luther-1545-Transkription lässt sich für den lokalen Abgleich mit `python3 Sources/luther1545_beziehen.py` aus dem Projektstamm beziehen. Wer den Originaldownload bereits vorliegen hat, kann ihn mit `--archiv /Pfad/zur/Datei.zip` angeben. Das Skript prüft den SHA-256-Wert vor dem Ablegen der XML-Datei. Bei einer Weiterverwendung der Quellentexte gelten die ausgabespezifischen Hinweise in der Tabelle.
+Die Lutherbibel 1912 umfasst 31.102 Quellverse und versorgt Suche, versgenauen Leser und Textchat. Die weiteren drei Ausgaben sind kapitel- oder abschnittsweise offline lesbar. Ihre abweichende Buch- und Verszählung wird in der Bibliothek beibehalten. Die historische Luther-1545-Transkription lässt sich für den lokalen Abgleich mit `python3 Sources/luther1545_beziehen.py` aus dem Projektstamm beziehen. Wer den Originaldownload bereits vorliegen hat, kann ihn mit `--archiv /Pfad/zur/Datei.zip` angeben. Das Skript prüft den SHA-256-Wert vor dem Ablegen der XML-Datei. Bei einer Weiterverwendung der Quellentexte gelten die ausgabespezifischen Hinweise in der Tabelle.
 
 Für historische Ausgaben sieht die frühere Planung vor, den Wortlaut in seiner Originalschreibweise zu zeigen. Das gilt auch beim Zitieren im Chat. Bei Luther 1545 sollen die zusätzlichen Schriften der Ausgabe im Buchverzeichnis erkennbar sein. Als Ergänzung zum Lesen ist die erste Luther-Gesamtausgabe von 1534 mit ihren beiden Bänden als externer Faksimile-Verweis vorgemerkt. [Nachweis im Übergabekatalog](../alt/bibeltexte/katalog-uebergabe.json) · [Klassik Stiftung Weimar](https://haab.klassik-stiftung.de/highlights/details/cranach-luther-gott)
 

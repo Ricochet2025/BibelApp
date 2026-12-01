@@ -1,10 +1,11 @@
-import { Stack } from "expo-router";
+import { Redirect, Stack, useSegments } from "expo-router";
 import { OnboardingProvider } from "../../context/OnboardingContext";
 
+const activeSteps = new Set(["welcome", "name", "goals", "denomination", "interests", "appearance", "source"]);
+
 export default function OnboardingLayout() {
-  return (
-    <OnboardingProvider>
-      <Stack screenOptions={{ headerShown: false }} />
-    </OnboardingProvider>
-  );
+  const segments = useSegments();
+  const screen = segments[segments.length - 1];
+  if (segments[0] === "(onboarding)" && !activeSteps.has(screen)) return <Redirect href="/(onboarding)/welcome" />;
+  return <OnboardingProvider><Stack screenOptions={{ headerShown: false, statusBarHidden: true }} /></OnboardingProvider>;
 }

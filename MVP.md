@@ -8,12 +8,14 @@ Eine Bibel-App zum Lesen, Durchsuchen und persönlichen Organisieren von Bibelst
 ## Plattformen und KI-Anbindung
 
 - Die iOS- und Android-App teilen sich Oberfläche und Anwendungslogik in React Native mit Expo und TypeScript. Für Widgets nutzen wir Expo und ergänzen bei Bedarf Swift mit WidgetKit unter iOS oder Kotlin unter Android.
-- Das Backend bindet die OpenAI API für den Bibel-Chat, die Sprachausgabe und die KI-Erstellung des Wochenbeitrags ein. Beide Apps verwenden dieselbe Backend-Schnittstelle.
-- Wir bauen das Backend mit Python, FastAPI und PostgreSQL. Die API und die Datenbank laufen für die lokale Entwicklung in Docker Compose. [Technische Aufteilung](Produktplanung.md#technik)
+- Das Backend nutzt die OpenAI API für den Textchat. Sprachausgabe und KI-Erstellung des Wochenbeitrags gehören zum weiteren MVP-Ausbau. Beide Apps verwenden dieselbe Backend-Schnittstelle.
+- Das Backend mit Python und FastAPI läuft auf dem Mac mit PostgreSQL über einen privaten Unix-Socket. Docker Compose ist für den gemeinsamen Betrieb vorbereitet. [Technische Aufteilung](Produktplanung.md#technik)
 
 ## Erster Meilenstein auf dem iPhone
 
 Wir entwickeln auf Philipps vorhandener Expo-App am Mac weiter und bauen mit Xcode zuerst für das eigene iPhone. Der Test läuft auf Deutsch mit der lokal gebündelten Lutherbibel 1912. Eine Person kann offline lesen, eine eigene Frage stellen, das Zitat in der Antwort im richtigen Kapitel öffnen und zurück zur Antwort springen. Für den Chat verwendet das Backend ein begrenztes Testbudget. Der volle MVP-Umfang folgt auf diese erste durchgängige Funktion. [Übergabe für den Mac](MAC-HANDOVER.md)
+
+Zur Offline-Bibliothek gehören Luther 1912 und die historische Menge-Bibel auf Deutsch, die Vulgata Clementina auf Latein und die Septuaginta nach Brenton auf Altgriechisch. Die Volltextsuche und die geprüften Chatbelege verwenden Luther 1912. Feedback und Buchwünsche werden auf dem eigenen Server entgegengenommen. [Bücher und Textlücken](Sources/Buecherverzeichnis.md)
 
 Die erste Veröffentlichung enthält ausschließlich Classic. Farben, Typografie, Abstände und Illustrationszuordnungen sind je Theme gebündelt, sodass später weitere Gestaltungen hinzukommen können. Modern und Kinder sind Designstudien. Wir stimmen Kontrast, Bildausschnitte und Schriftgrößen von Classic auf dem iPhone ab.
 
@@ -58,7 +60,7 @@ Die erste Veröffentlichung enthält ausschließlich Classic. Farben, Typografie
 - Der Chat gehört zur ersten MVP-Version. Als Textgrundlage sind das Alte und Neue Testament sowie die lateinische Vulgata vorgesehen. Die vorhandenen Ausgaben und die altgriechische Septuaginta stehen im [Quellenverzeichnis](Sources/README.md). Dort ist auch die spätere Einbindung von WiBiLex beschrieben.
 - Der Chat öffnet standardmäßig als Textchat. Nutzende können im laufenden Gespräch zwischen Text und einem Live-Sprachgespräch mit gesprochener Eingabe und Antwort wechseln. Der bisherige Gesprächskontext bleibt beim Wechsel verfügbar.
 - Wer eine zitierte Stelle antippt, sieht den Vers hervorgehoben im zugehörigen Kapitel und in der zitierten Ausgabe. „Zurück zum Gespräch“ führt direkt zur selben Antwort. [Gespräch und Vorlesen](Produktplanung.md#gespräch-und-vorlesen)
-- Für die Umsetzung vorgeschlagen ist eine Suche im ausgewählten Textbestand. Der Server ruft zu jeder Frage passende Passagen ab. Die Antwort nennt Ausgabe und Fundstelle und kennzeichnet Auslegungen als solche. Bei fehlenden Belegen weist sie darauf hin.
+- Der Textchat sucht im geprüften Lutherbestand nach passenden Passagen. Für weitere Ausgaben ist eine ausgabenspezifische Suche mit überprüfter Referenzzuordnung vorgesehen. Die Antwort nennt Ausgabe und Fundstelle und kennzeichnet Auslegungen als solche. Bei fehlenden Belegen weist sie darauf hin.
 - Die Regeln für Thema, Quellen und Antwortverhalten in einer `AGENTS.md` festhalten. Das Backend bindet diese Regeln ausdrücklich als System- oder Entwickleranweisung für das Chatmodell ein. Als zusätzliche Begrenzung sind eine serverseitige Prüfung des Themenbezugs und ein auf den ausgewählten Textbestand beschränkter Suchzugriff vorgeschlagen. [OpenAI zur Verwendung von Entwickleranweisungen](https://developers.openai.com/api/docs/guides/text)
 
 #### Sprachausgabe im Bibelchat
@@ -81,9 +83,9 @@ Die erste Veröffentlichung enthält ausschließlich Classic. Farben, Typografie
 ### 10. Startansicht „Heute“ und Fokusmodus
 
 - Beim ersten Öffnen von „Heute“ zeigt die App einen zufällig ausgewählten Psalm oder eine andere Bibelstelle mit Fundstelle und Ausgabe. Wer kurz zu einer anderen Ansicht oder App wechselt und zurückkehrt, sieht dieselbe Stelle. Per Wischen lässt sich zum nächsten Inhalt wechseln. Die üblichen Bedienelemente sind zunächst sichtbar.
-- Findet der Bildkatalog für diese Stelle ein passendes Motiv im gewählten Theme, erscheint es als Hintergrund. Der Text steht in einem ruhigen Bildbereich mit ausreichendem Kontrast. Bei längeren Abschnitten kann der Text unter dem Bild beginnen. Ohne passendes Motiv erscheint die Stelle auf der Lesefläche des Themes.
+- Findet der Bildkatalog für diese Stelle ein passendes Motiv im gewählten Theme, erscheint es als Hintergrund. Der Text steht in einem ruhigen Bildbereich mit ausreichendem Kontrast. Lange Verse bleiben durch Blättern in der Karte vollständig lesbar. Die Heute-Seite selbst bleibt auf Bildschirmhöhe. Ohne passendes Motiv erscheint die Stelle auf der Lesefläche des Themes.
 - Nach ungefähr sechs Sekunden ohne Interaktion blendet die Versansicht die Bedienelemente aus. Ein Tipp bringt sie zurück.
-- Auf derselben Startansicht lassen sich der Wochenrückblick „Woche im Licht“ und spirituelle Zitate anzeigen. Bekannte und weniger bekannte Stimmen kommen infrage. Zu einem Zitat gehören Autor und Quelle. Ein Tagesrückblick ist eine weitere Idee. [Inhalte und Gestaltung von „Heute“](Produktplanung.md#inhalte-und-gestaltung-von-heute)
+- „Heute“ kann auch spirituelle Zitate mit Autor und Quelle anzeigen. Der Wochenbeitrag „Woche im Licht“ ist für eine spätere Version vorgesehen. Ein Tagesrückblick ist eine weitere Idee. [Inhalte und Gestaltung von „Heute“](Produktplanung.md#inhalte-und-gestaltung-von-heute)
 
 ### 11. Bibelstellen teilen
 
@@ -115,7 +117,7 @@ Die erste Veröffentlichung enthält ausschließlich Classic. Farben, Typografie
 
 ### 16. Onboarding
 
-- Nach dem Willkommensbildschirm fragt die App nach gewünschter Anrede, Alter und Glaubensrichtung, nach religiösen Zielen sowie nach Vorlieben für Widgets, Sperrbildschirm, Mitteilungen und „Woche im Licht“.
+- Der aktuelle Einstieg erfasst freiwillig Anrede, Ziele, nahe Glaubenstraditionen, Interessen an Büchern und Schriften, Schriftgröße sowie die Herkunftsangabe. Diese Einstellungen sind auch im Profil nachträglich einzeln änderbar. Alter, Widgets, Sperrbildschirm, Mitteilungen und „Woche im Licht“ gehören zum späteren Ausbau.
 - Die App fragt außerdem, wie Nutzende auf sie aufmerksam geworden sind. Nach dem Onboarding öffnet sich „Heute“ mit einer zufällig ausgewählten Bibelstelle. [Bildschirme und Vorgaben](Produktplanung.md#onboarding)
 
 ### 17. Käufe wiederherstellen
@@ -128,14 +130,32 @@ Die erste Veröffentlichung enthält ausschließlich Classic. Farben, Typografie
 - **Lesezeit mit App-Sperre.** Nutzende wählen freiwillig andere Apps und ein persönliches Ziel für ihre Zeit mit Bibellesen oder Bibelstudium. Die ausgewählten Apps bleiben bis zum Erreichen des Ziels gesperrt, sofern die Plattform dies unterstützt. Umsetzung und Zielmessung werden für eine spätere Version geprüft.
 
 ## Speicherung und Abgrenzung
+
+Die App hält die Profileinstellungen zunächst lokal. Auf Wunsch gleicht sie die Einstellungen über eine pseudonyme Geräteberechtigung mit dem eigenen Server ab. Traditionen haben eine separate Freigabe. Ein Widerruf entfernt die entsprechenden Serverdaten beim nächsten erfolgreichen Abgleich. Der Chat übernimmt ausschließlich die für das aktuelle Gespräch ausgewählten Blickwinkel, wenn auch dafür zugestimmt wird. Feedback wird ohne Profilverknüpfung gespeichert. [Schnittstellen und Datenverhalten](backend/README.md)
+
 - Der Einstieg und die Wiederherstellung im ursprünglichen Store sind ohne separates App-Konto vorgesehen. Die App kann Käufe und Guthaben einem internen Profil zuordnen.
 - Lesezeichen, Labels, Markierungen, Notizen und Favoriten zunächst lokal speichern.
 - Für den KI-Bibelchat werden Fragen serverseitig verarbeitet. Im ersten iPhone-Test besteht der Gesprächskontext nur während der Sitzung. Notizen und Markierungen bleiben lokal. Vor dem Senden persönlicher Text- oder Spracheingaben erklärt die App die Weitergabe an OpenAI und holt die ausdrückliche Zustimmung ein. Die Aufbewahrung beim Anbieter wird für die eingesetzte API-Konfiguration gesondert geprüft.
 - Kein Notizexport im bisherigen MVP-Umfang vorgesehen.
 
+## To-do für Bücher und Ausgaben
+
+Für die folgenden deutschen Lesetexte fehlen noch freigegebene, geprüfte Digitalfassungen. Der Quellenvergleich dokumentiert auch, wo die Texte bereits in einer anderen Sprache oder als Teil eines anderen Buches lesbar sind. [Bücherverzeichnis und Textlücken](Sources/Buecherverzeichnis.md)
+
+- [ ] **Brief des Jeremia** auf Deutsch ergänzen. Die Briefdatei der verwendeten Menge-Digitalisierung ist leer.
+- [ ] **1. Esdras** auf Deutsch ergänzen und die Bezeichnung gegenüber Esra und Nehemia erläutern.
+- [ ] **3. Makkabäer** auf Deutsch ergänzen.
+- [ ] **4. Makkabäer** auf Deutsch ergänzen.
+- [ ] **Psalm 151** auf Deutsch ergänzen und in der passenden Psalmenzählung auffindbar machen.
+- [ ] **Zusätze zu Ester** um die fehlenden Stücke 1–5 der verwendeten deutschen Stückzählung vervollständigen. Die vorhandenen Stücke 6 und 7 beim Import abgleichen.
+- [ ] **Lutherbibel 1545, Ausgabe letzter Hand.** Für die Zefania-Transkription vom 14. August 2012 die Rechte zur Mitlieferung, Offline-Suche und Nutzung im Bibelchat klären. Schriftliche Auskunft oder Lizenz und erforderliche Quellenangabe dokumentieren. [Quellenverzeichnis](Sources/README.md#vorhandene-texte)
+- [ ] **Weitere Kanontraditionen** mit Fachkundigen der jeweiligen jüdischen und christlichen Gemeinschaften abgleichen. Je Tradition Buchfolge, Benennungen, zusätzliche Texte, gewünschte Lesesprache und konkrete Digitalquelle erfassen. Wünsche aus dem Profil-Feedback in die Liste aufnehmen.
+- [ ] **Historischen Vulgata-Anhang** mit den zusätzlichen Esdrasschriften und dem Gebet des Manasse als eigene Erweiterung prüfen.
+- [ ] **Weitere Sprachfassungen** mit Quelle und Nutzungsbedingungen prüfen. Vorgemerkt sind die hebräisch-aramäische Bibel, das griechische Neue Testament, die Schlachter 1951 und die Nova Vulgata. Vor einem internationalen Vertrieb auch die Schutzlage der historischen Menge-Übersetzung je Land klären. [Weitere Textquellen](Sources/README.md)
+
 ## Noch offene Entscheidungen
-- Hosting außerhalb des lokalen Netzes, Höhe des Testbudgets und unterstützte Mindestversionen von iOS und später Android. Modell und iOS-Version des ersten Testgeräts sowie Apple-Entwicklerteam und Zuordnung der Bundle-ID sind beim Mac-Start zu prüfen.
-- Ausgaben und Nutzungsrechte für zusätzliche Texte über die Lutherbibel 1912 hinaus.
+
+- Hosting und Guthaben für Tests außerhalb des lokalen Netzes sowie unterstützte Mindestversionen von iOS und später Android. Das lokale Backend begrenzt das Guthaben bereits. Für den lokalen iPhone-Gerätetest ist Saschas Team mit der gesonderten Kennung `de.saschawirth.bibelapp.test` eingerichtet. Die Teamzuordnung für die spätere Veröffentlichung ist getrennt zu klären. [Build und Gerätetest](README.md)
 - Genaue Navigation, Suchlogik, Label-Verwaltung und Markierungsfarben.
 - Ob mehrere Labels gleichzeitig an derselben Stelle vergeben werden können.
 - Ob Likes und Favoriten dauerhaft eine gemeinsame Funktion bleiben.

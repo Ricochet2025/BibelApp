@@ -9,8 +9,8 @@ LogBox.ignoreAllLogs(true);
 export default function RootLayout() {
   return (
     <LibraryProvider>
-      <Stack screenOptions={{ headerShown: false }} />
-      <StatusBar style="auto" />
+      <Stack screenOptions={{ headerShown: false, statusBarHidden: true }} />
+      <StatusBar hidden />
     </LibraryProvider>
   );
 }

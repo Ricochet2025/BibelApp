@@ -76,7 +76,21 @@ Der Bereich „Meine Abzeichen“ zeigt erreichte Meilensteine und die nächste 
 
 ## Onboarding
 
-Die App zeigt einen Fortschritt über die fünf Bildschirme. Der Einstieg ist ohne Anmeldung möglich. Angaben lassen sich überspringen. Profildaten und Vorlieben bleiben später in den Einstellungen änderbar. Wo eine Wahl getroffen wird, erklärt ein kurzer Satz, was sie in der App beeinflusst.
+Der aktuelle Einstieg funktioniert ohne Anmeldung. Die Person kann Anrede, Lese- und Studienziele, mehrere Glaubenstraditionen, Schriftinteressen, Schriftgröße und Herkunftsangabe freiwillig auswählen. Alle Eingaben bleiben anfangs lokal und lassen sich im Profil einzeln ändern. Der Beispielvers in der Größenwahl verwendet die gewählte Schriftgröße. Optionen für Alter, Widgets, Mitteilungen, Sperrbildschirm, „Woche im Licht“ und Einladungen gehören zum späteren Ausbau.
+
+| Angabe | Verwendung im aktuellen Stand |
+| --- | --- |
+| Anrede, Herkunft | Die Anrede personalisiert die App. Nach allgemeiner Freigabe können beide Felder mit dem eigenen Backend abgeglichen werden. |
+| Ziele, Bücher und Schriftengruppen | Die Auswahl steht für passende Leseeinstiege zur Verfügung. Die Bibliothek führt die tatsächlich lesbaren Bücher je Ausgabe. [Bücherverzeichnis](Sources/Buecherverzeichnis.md) |
+| Glaubenstraditionen | Eine eigene Einwilligung steuert den Abgleich dieser Angaben mit dem Server. Unabhängig davon kann die Person für ein einzelnes Chatgespräch bestimmte Blickwinkel auswählen und deren Übermittlung erlauben. |
+| Schriftgröße | Die lokale Einstellung ist im Profil und aus dem Leser erreichbar und wird gespeichert. |
+| Feedback | Verbesserung, Buchwunsch und Fehlerbericht gehen als separate Einreichungen an den eigenen Server. Buch und Sprache sind beim Buchwunsch optional. |
+
+Bei Widerruf des Profilabgleichs werden die Profilfelder auf dem Server gelöscht. Bei einem Offline-Widerruf folgt die Löschung, sobald die Verbindung wieder verfügbar ist. Die frühere Frage nach Beichte oder Glaubensphase wird nicht aus Altdaten mitgesendet. [Backend-Vertrag](backend/README.md)
+
+### Geplanter Ausbau des Einstiegs
+
+Die ursprüngliche Fünf-Bildschirm-Planung beschreibt die weiterführenden Produktentscheidungen für Alter, Widgets, Erinnerungen, Einladungen und den Wochenbeitrag.
 
 | Bildschirm | Inhalt und Auswahl | Wirkung |
 | --- | --- | --- |
@@ -86,7 +100,9 @@ Die App zeigt einen Fortschritt über die fünf Bildschirme. Der Einstieg ist oh
 | 4. So nutzt du die App | Startbildschirm-Widget, Sperrbildschirm-Widget und angezeigter Inhalt, etwa Vers des Tages oder nur die Fundstelle. Mitteilungen nach Typ und Häufigkeit wählen, etwa täglich für den Vers, an gewählten Tagen zum Gebet, bei einem neuen Wochentext oder aus. Für Gebete lässt sich eine Uhrzeit wählen. Der Mitteilungstext kann beispielsweise nur einen Titel oder eine Versvorschau enthalten. Separate Auswahl „Woche im Licht in der App anzeigen“. | Eine Vorschau zeigt den gewählten Inhalt. Die App bietet die Einrichtung unterstützter Widgets an und fragt die Systemberechtigung für Mitteilungen erst nach Aktivierung ab. Die Darstellung auf dem Sperrbildschirm folgt auch den Geräteeinstellungen. Die App-Anzeige des Wochentexts lässt sich unabhängig von ihrer Mitteilung einstellen. |
 | 5. Wie hast du uns gefunden? | Antwortoptionen „Empfehlung“, „Gemeinde oder Kirche“, „App Store oder Google Play“, „Social Media“, „Websuche“, „Sonstiges“ und „Keine Angabe“. Ein vorhandener Einladungslink oder -code kann auf diesem Schritt geprüft oder nachgetragen werden. | Mit „Zur Bibel“ wird das Onboarding abgeschlossen. Die Startansicht zeigt eine zufällig ausgewählte Bibelstelle. Die freiwillige Antwort zur Herkunft und die Zuordnung einer Einladung sind getrennte Angaben. |
 
-Die Glaubensrichtung ist eine freiwillige Angabe. Vorschlag ist, sie zunächst auf dem Gerät für die Personalisierung zu verwenden und eine eventuelle Übermittlung an den Bibel-Chat gezielt zur Wahl zu stellen. Die DSGVO nennt religiöse Überzeugungen als besondere Kategorie personenbezogener Daten. [DSGVO, Art. 5 und 9](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX%3A32016R0679)
+- [x] **Schriftgröße und Heute im iOS-Simulator.** Build 2 wurde auf dem iPhone-17-Pro-Simulator getestet. Die Statusleiste war verborgen, die Heute-Seite hatte keine vertikale Scrollansicht, und die Schriftvorschau reagierte auf die Auswahl. Speichern und Zurücksetzen waren im Profil sichtbar.
+- [x] **Leseposition und kleine Bildschirme.** In der mobilen Webansicht blieb beim Größenwechsel in Psalm 119 Vers 116 an der vorherigen Leseposition. Suche und Sammlung übernahmen die Größe. Ester 8,9 ließ sich bei großer Schrift auf 320 × 568 Punkten vollständig in der Verskarte durchblättern.
+- [ ] **Persönliche Geräteabnahme.** Auf dem eigenen iPhone die bevorzugte Schriftgröße und Lesbarkeit beurteilen.
 
 ## Bibelleser und gespeicherte Stellen
 
@@ -119,16 +135,16 @@ Ein Bibelzitat in der Antwort führt zur genauen Stelle in der genannten Ausgabe
 
 ## Inhalte und Gestaltung von „Heute“
 
-Beim ersten Öffnen steht ein zufällig ausgewählter Psalm oder eine andere Bibelstelle im Mittelpunkt. Beim kurzen Verlassen und Zurückkehren bleibt die Stelle erhalten. Per Wischen lässt sich zum nächsten Inhalt wechseln. Das Widget zeigt unabhängig davon seinen Vers für den Kalendertag. Die Anzeige von „Woche im Licht“ lässt sich separat steuern.
+Beim ersten Öffnen steht ein zufällig ausgewählter Psalm oder eine andere Bibelstelle im Mittelpunkt. Beim kurzen Verlassen und Zurückkehren bleibt die Stelle erhalten. Per Wischen lässt sich zum nächsten Inhalt wechseln. Für den späteren Ausbau sind ein Widget mit einem Vers je Kalendertag und ein separat zuschaltbarer Wochenbeitrag geplant.
 
 | Inhalt | Darstellung auf „Heute“ |
 | --- | --- |
-| Psalm oder andere Bibelstelle | Wortlaut, Fundstelle und Ausgabe. Ein Tipp öffnet das Kapitel. Bei mehreren Versen darf der Text unter dem Motiv weiterlaufen. |
+| Psalm oder andere Bibelstelle | Die Verskarte zeigt Wortlaut, Fundstelle und Ausgabe. Bei langen Versen blättert man innerhalb der Karte. „Im Kapitel lesen“ öffnet die Stelle im Zusammenhang. |
 | Spirituelles Zitat | Ein typografisch gesetztes Zitat mit Autor, Werk und nach Möglichkeit genauer Fundstelle. Das eignet sich auch für weniger bekannte Stimmen und für Stellen ohne eigenes Bild. |
-| „Woche im Licht“ | Der Titel, der Zeitraum und ein kurzer Einstieg führen zum Wochenbeitrag mit Quellen und geistlicher Einordnung. |
+| „Woche im Licht“ (geplant) | Der Titel, der Zeitraum und ein kurzer Einstieg führen zum Wochenbeitrag mit Quellen und geistlicher Einordnung. |
 | Möglicher Tagesrückblick | Ein eigener Inhaltstyp ist denkbar. Offen ist, ob der Rückblick das Tagesgeschehen oder die persönliche Reflexion über den Tag aufgreift. |
 
-Für den Hintergrund wird eine freigegebene Illustration über ihre Zuordnung zur angezeigten Stelle und zum gewählten Theme ausgewählt. Gesichter, Hände und zentrale Gegenstände bleiben sichtbar. Ein örtlich begrenzter Verlauf kann Schrift über Bild lesbar machen. Bei langen Texten oder großer Schrift wächst die Lesefläche. Gibt es kein passendes Motiv, tragen die Farben und die Typografie des Themes die gesamte Ansicht. [Bildkatalog](bildkatalog.json) · [Gestaltung des Classic-Themes](Themes/Classic/Classic_Theme.txt)
+Die App wählt zuerst die Bibelstelle aus. Erst danach sucht sie im Bildkatalog ein freigegebenes Motiv zur Stelle und zum gewählten Theme. Gesichter, Hände und zentrale Gegenstände bleiben sichtbar. Ein örtlich begrenzter Verlauf kann Schrift über Bild lesbar machen. Auch bei großer Schrift passt die Heute-Seite in die verfügbare Bildschirmhöhe. Gibt es kein passendes Motiv, tragen die Farben und die Typografie des Themes die gesamte Ansicht. [Bildkatalog](bildkatalog.json) · [Gestaltung des Classic-Themes](Themes/Classic/Classic_Theme.txt)
 
 Die erste Veröffentlichung bietet ausschließlich Classic. Papierweiß und dunkle Tinte tragen den Lesetext, Salbei und Olivgrün die Navigation, warmer Ocker einzelne Markierungen. Farben nach Funktion, Schriften, Abstände und Formgebung werden zentral je Theme definiert. Der Bildkatalog ordnet Illustrationen über die Theme-ID und die Bibelstelle zu. Dadurch können später weitere Themes dieselben Ansichten verwenden. Modern und Kinder in der Screenshot-Galerie sind Studien für diesen Ausbau. Die Abstimmung von Schrift, Kontrast, Bildausschnitten und Übergang in den Fokusmodus erfolgt, sobald Classic auf dem eigenen iPhone läuft. [Screenshot-Galerie](App-Ansichten/index.html)
 
@@ -144,9 +160,9 @@ Die iOS- und Android-App teilen sich Oberfläche und Anwendungslogik in React Na
 
 Philipp ist Co-Developer. Von ihm stammt die bisherige Implementierung im GitHub-Repository. Sein bestehendes React-Native-/Expo-Projekt auf `main` bildet die Grundlage der Weiterentwicklung. [Ricochet2025/BibelApp](https://github.com/Ricochet2025/BibelApp)
 
-Für die lokale Entwicklung auf dem Mac werden FastAPI und PostgreSQL als Docker-Compose-Dienste eingerichtet. PostgreSQL erhält ein benanntes Volume für die Entwicklungsdaten. FastAPI erreicht die Datenbank über das interne Compose-Netz. [Docker Compose](https://docs.docker.com/compose/intro/compose-application-model/)
+Auf dem Entwicklungs-Mac läuft FastAPI mit einer lokalen PostgreSQL-17-Instanz über einen privaten Unix-Socket. Zusätzlich beschreibt die Compose-Datei den Betrieb über ein internes Datenbanknetz und ein benanntes Volume. [Start und Wiederanlauf](backend/README.md) [Docker Compose](https://docs.docker.com/compose/intro/compose-application-model/)
 
-Der Expo-Entwicklungsserver läuft auf dem Mac. Für den lokalen iOS-Build verwenden wir Xcode. Das eigene iPhone erreicht die Test-API im selben WLAN über die Netzwerkadresse des Mac. [Mac-Einstieg und nächste Arbeitsschritte](MAC-HANDOVER.md)
+Für die Entwicklung auf dem Mac lässt sich Metro starten. Der mit Xcode erstellte Release-Build enthält das App-Bundle und startet eigenständig. Das eigene iPhone erreicht die Test-API im selben WLAN über die Netzwerkadresse des Mac. [Mac-Einstieg und nächste Arbeitsschritte](MAC-HANDOVER.md)
 
 ### Grundlage der Backend-Entscheidung
 
@@ -163,12 +179,12 @@ Die folgende Gegenüberstellung dokumentiert den Vergleich vor der Wahl von Pyth
 
 ### Erste iPhone-Testversion
 
-Der erste Meilenstein ist ein interner Test auf dem eigenen iPhone. Der vereinbarte MVP-Umfang bleibt der Maßstab für die spätere Veröffentlichung. In Philipps am 1. Dezember geprüfter Ausgangsversion sind Expo-Onboarding, Leser mit Beispieldaten, Suche, Favoriten und Lesezeichen angelegt. Die iOS-Konfiguration enthält die Kennung `com.philippbro.Bibel-App`. Zuordnung zum Apple-Team, iPhone-Modell und iOS-Version sind beim Einrichten auf dem Mac zu prüfen. [Geprüfter Repository-Stand](https://github.com/Ricochet2025/BibelApp/tree/7025fbe0db7558542790eecaa254cdc274daf491)
+Philipps Expo-Projekt war die Grundlage für Build 2. Die lokale Testversion ist mit Saschas Team signiert und auf seinem iPhone 16 Pro installiert. Die Wahl des Teams für TestFlight und die Veröffentlichung steht noch aus. Den Installationsnachweis, die Ergebnisse aus Simulator und mobiler Webansicht sowie die offene Geräteabnahme enthält die Mac-Übergabe. [Mac-Übergabe](MAC-HANDOVER.md) · [Ursprünglicher Repository-Stand](https://github.com/Ricochet2025/BibelApp/tree/7025fbe0db7558542790eecaa254cdc274daf491)
 
 | Zeitpunkt | Entscheidung oder Abnahme |
 | --- | --- |
 | Erster Build auf dem iPhone | Oberfläche auf Deutsch, ausschließlich Classic. Die gebündelte Lutherbibel 1912 ersetzt die Beispieldaten. Onboarding und Einstellungen bilden den verfügbaren Bestand ab. Beim Wechsel in den Hintergrund und zurück bleibt die zufällige Bibelstelle auf „Heute“ erhalten. Per Wischen gelangt man zum nächsten Inhalt. Das Widget folgt dem Kalendertag. |
-| Erste durchgängige Backend-Funktion | FastAPI und PostgreSQL lokal über Docker Compose betreiben. Der OpenAI-Zugang liegt auf dem Server. Einen Kostenrahmen und Nutzungsgrenzen für die Testgespräche festlegen. Der Server sucht Belegstellen und liefert Ausgabe und genaue Fundstelle. Der Test ist erfolgreich, wenn auf dem iPhone eine eigene Frage eine belegte Antwort ergibt, das Zitat den passenden Vers öffnet und der Rücksprung an dieselbe Antwort führt. |
+| Erste durchgängige Backend-Funktion | FastAPI und PostgreSQL laufen lokal. Der OpenAI-Zugang liegt auf dem Server. Das Testkontingent wird vor jedem Modellaufruf atomar geprüft und dauerhaft gezählt. Der Server sucht Belegstellen und liefert Ausgabe und genaue Fundstelle. Der Test ist erfolgreich, wenn auf dem iPhone eine eigene Frage eine belegte Antwort ergibt, das Zitat den passenden Vers öffnet und der Rücksprung an dieselbe Antwort führt. |
 | Datenschutz vor echten Gesprächen | Im ersten Test existiert der Chatverlauf im eigenen System nur für die Sitzung. Notizen und die Beichtvorbereitung bleiben auf dem Gerät. Vor der ersten Weitergabe persönlicher Text- oder Spracheingaben an OpenAI den Datenfluss erklären und die ausdrückliche Zustimmung einholen. Die Aufbewahrung beim Anbieter gesondert für die eingesetzte API-Konfiguration prüfen. [Apple, App Review Guidelines 5.1.2(i)](https://developer.apple.com/app-store/review/guidelines/#data-use-and-sharing) |
 | Spätere Verteilung per TestFlight | Apple-Entwicklerteam, Bundle-ID und Testerkreis bestätigen. Für Nutzende außerhalb des eigenen WLANs eine per HTTPS erreichbare Test-API mit begrenztem KI-Budget bereitstellen. Für externe Tester den ersten Build zur Beta-Prüfung einreichen. [Expo, iOS-Build](https://docs.expo.dev/build/setup/) · [Apple, externe Testgruppe](https://developer.apple.com/help/app-store-connect/test-a-beta-version/invite-external-testers/) |
 | Frühe Tests für das vollständige MVP | Auf dem iPhone den Widget-Tageswechsel bei geschlossener App und das Unterbrechen einer gesprochenen Chatantwort erproben. Vor dem Verkauf ein Abo und separat gekauftes Restguthaben nach einer Neuinstallation sowie auf einem neuen iPhone wiederherstellen, auch wenn kein Abo aktiv ist. Tarif, Punkteverbrauch und Wiedererkennung des internen Profils bleiben offen. [Käufe wiederherstellen](#käufe-wiederherstellen) |

@@ -1,0 +1,13 @@
+**
+!backend/
+!backend/requirements.txt
+!backend/*.py
+backend/test_*.py
+!backend/AGENTS.md
+!alt/
+!alt/app/
+!alt/app/assets/
+!alt/app/assets/bibel.sqlite
+!src/
+!src/data/
+!src/data/bookNames.json
