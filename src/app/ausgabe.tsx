@@ -1,9 +1,10 @@
 import { router, useLocalSearchParams } from "expo-router";
-import { useRef, type ComponentRef } from "react";
+import { useEffect, useRef, type ComponentRef } from "react";
 import { Pressable, ScrollView, StyleSheet, Text, View } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import { editionBooks, editions, isEdition, sectionText } from "../data/readingEditions";
-import { useProfile } from "../lib/storage";
+import { ChapterIllustrations } from "../components/ChapterIllustrations";
+import { saveReadingPosition, useProfile } from "../lib/storage";
 import { classicTheme,colors,readingFontSize,spacing } from "../theme";
 
 export default function EditionReader() {
@@ -14,7 +15,13 @@ export default function EditionReader() {
   const book=isEdition(id) ? editionBooks(id).find(b=>b.id===params.book) : undefined;
   const index=Number(params.section ?? 0);
   const text=isEdition(id) && id!=="luther" && book && Number.isInteger(index) ? sectionText(id,book.id,index) : null;
+  useEffect(() => {
+    if (text && book && isEdition(id) && id !== "luther") {
+      void saveReadingPosition({ edition: id, bookId: book.id, section: index });
+    }
+  }, [text, book, id, index]);
   const size=readingFontSize(profile?.textSize);
+  const chapter = /^Kapitel (\d+)$/.exec(book?.sections[index] ?? "");
   function close(){ if(router.canGoBack())router.back(); else router.replace("/bibliothek"); }
   function page(i:number){ router.setParams({section:i});list.current?.scrollTo({y:0,animated:false}); }
   return <SafeAreaView style={styles.page}>
@@ -23,6 +30,8 @@ export default function EditionReader() {
     {text && book && isEdition(id) ? <ScrollView ref={list} contentContainerStyle={styles.content}>
       <Text style={styles.edition}>{editions[id].title} · {editions[id].language}</Text>
       <Text accessibilityRole="header" style={styles.heading}>{book.name} · {book.sections[index]}</Text>
+      <ChapterIllustrations key={id + "/" + book.id + "/" + index} edition={id} bookId={book.id}
+        bookName={book.name} chapter={chapter ? Number(chapter[1]) : undefined} />
       {text.split(/\n\s*\n/).map((part,i)=><Text selectable key={i} style={[styles.body,{fontSize:size,lineHeight:Math.round(size*1.52)}]}>{part}</Text>)}
       <View style={styles.actions}>{index>0 && <Pressable accessibilityRole="button" style={styles.button} onPress={()=>page(index-1)}><Text style={styles.link}>‹ Zurückblättern</Text></Pressable>}
         {index+1<book.sections.length && <Pressable accessibilityRole="button" style={styles.button} onPress={()=>page(index+1)}><Text style={styles.link}>Weiterblättern ›</Text></Pressable>}</View>

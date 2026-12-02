@@ -1,6 +1,7 @@
 import { useRouter } from "expo-router";
 import { StyleSheet, Text, View } from "react-native";
-import { ClassicArtwork, classicPassages } from "../../components/ClassicArtwork";
+import { ClassicArtwork } from "../../components/ClassicArtwork";
+import { classicPassages } from "../../data/classicArtwork";
 import { ClassicStep, useFinishOnboarding } from "../../components/onboarding/ClassicStep";
 import { classicTheme, colors } from "../../theme";
 

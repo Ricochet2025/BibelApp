@@ -14,7 +14,7 @@
         "NSLocalNetworkUsageDescription": "Die Bibel-App verbindet sich für Bibelchat, Profilabgleich und Feedback mit dem Bibelserver auf deinem Mac im selben WLAN.",
         "UIStatusBarHidden": true
       },
-      "buildNumber": "2"
+      "buildNumber": "5"
     },
     "android": {
       "adaptiveIcon": {

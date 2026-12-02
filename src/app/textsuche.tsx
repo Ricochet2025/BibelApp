@@ -1,0 +1,87 @@
+import { useDeferredValue, useMemo, useState } from "react";
+import { FlatList, Pressable, StyleSheet, Text, TextInput, View } from "react-native";
+import { SafeAreaView } from "react-native-safe-area-context";
+import { router } from "expo-router";
+import { formatReference, searchBible } from "../data/bible";
+import { useProfile } from "../lib/storage";
+import { classicTheme, colors, readingFontSize, spacing } from "../theme";
+
+export default function SearchScreen() {
+  const [query, setQuery] = useState("");
+  const fontSize = readingFontSize(useProfile()?.textSize);
+  const term = useDeferredValue(query.trim());
+  const results = useMemo(() => searchBible(term), [term]);
+
+  return (
+    <SafeAreaView style={styles.container} edges={["top", "left", "right", "bottom"]}>
+      <View style={styles.header}>
+        <Pressable accessibilityRole="button" onPress={() => router.canGoBack() ? router.back() : router.replace("/(tabs)/search")}
+          style={{ minHeight: 44, alignSelf: "flex-start", justifyContent: "center" }}><Text style={styles.resultRef}>‹ Zurück</Text></Pressable>
+        <Text accessibilityRole="header" style={styles.title}>Bibel durchsuchen</Text>
+        <TextInput
+          style={styles.input}
+          accessibilityLabel="Suchwort oder Bibelstelle"
+          placeholder="Suchwort oder Bibelstelle"
+          placeholderTextColor={colors.textMuted}
+          value={query}
+          onChangeText={setQuery}
+          autoCorrect={false}
+          autoCapitalize="none"
+          returnKeyType="search"
+          clearButtonMode="while-editing"
+        />
+      </View>
+      <FlatList
+        key={term}
+        data={results}
+        keyExtractor={(item) => `${item.bookId}-${item.chapter}-${item.verse}`}
+        keyboardDismissMode="on-drag"
+        keyboardShouldPersistTaps="handled"
+        contentContainerStyle={styles.resultList}
+        ListHeaderComponent={results.length > 0 ? (
+          <Text style={styles.hint}>{results.length.toLocaleString("de-DE")} Treffer</Text>
+        ) : undefined}
+        ListEmptyComponent={
+          <Text style={styles.hint}>
+            {term ? `Keine Treffer für „${term}“.` : "Suche in der Lutherbibel 1912, zum Beispiel nach „Hirte“ oder „Psalm 23,1“."}
+          </Text>
+        }
+        renderItem={({ item }) => (
+          <Pressable
+            accessibilityRole="button"
+            accessibilityHint="Öffnet den Vers im Kapitel"
+            style={({ pressed }) => [styles.resultItem, pressed && styles.pressed]}
+            onPress={() => router.push({ pathname: "/reader", params: {
+              bookId: item.bookId, chapter: item.chapter, verse: item.verse,
+            } })}
+          >
+            <Text style={styles.resultRef}>{formatReference(item)}</Text>
+            <Text style={[styles.resultText, { fontSize, lineHeight: Math.ceil(fontSize * 1.45) }]}>{item.text}</Text>
+          </Pressable>
+        )}
+      />
+    </SafeAreaView>
+  );
+}
+
+const styles = StyleSheet.create({
+  container: { flex: 1, backgroundColor: colors.background },
+  header: { paddingHorizontal: spacing.lg, paddingTop: spacing.md },
+  title: { fontSize: 32, fontFamily: classicTheme.serif, color: colors.text, marginBottom: spacing.md },
+  input: {
+    borderWidth: 1,
+    borderColor: colors.border,
+    borderRadius: 12,
+    paddingHorizontal: spacing.md,
+    paddingVertical: 12,
+    fontSize: 17,
+    color: colors.text,
+    backgroundColor: colors.surface,
+  },
+  resultList: { paddingHorizontal: spacing.lg, paddingBottom: spacing.xl },
+  resultItem: { paddingVertical: spacing.md, borderBottomWidth: 1, borderBottomColor: colors.border },
+  pressed: { backgroundColor: colors.sage },
+  resultRef: { fontSize: 15, fontWeight: "600", color: colors.primary, marginBottom: spacing.xs },
+  resultText: { fontFamily: classicTheme.serif, color: colors.text },
+  hint: { fontSize: 15, color: colors.textMuted, lineHeight: 22, marginTop: spacing.md },
+});

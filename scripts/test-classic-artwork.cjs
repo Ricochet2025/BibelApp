@@ -1,0 +1,141 @@
+// The Node registry supplies asset handles like Metro while the resolver runs its normal TypeScript.
+const test = require("node:test");
+const assert = require("node:assert/strict");
+const fs = require("node:fs");
+const path = require("node:path");
+const Module = require("node:module");
+const ts = require("typescript");
+const root = path.join(__dirname, "..");
+const catalog = require("../Themes/Classic/motive/stellen.json");
+const names = require("../src/data/bookNames.json");
+const luther = require("../src/data/luther1912.json");
+const editions = require("../src/data/editions/index.json");
+
+function loadArtwork() {
+  const sources = Object.fromEntries(catalog.map(({ id }) => [id, {
+    source: id + "/full", width: 720, height: 1280, thumbnail: { source: id + "/tile", width: 480, height: 480 },
+  }]));
+  const filename = path.join(root, "src/data/classicArtwork.ts");
+  function compile(file) {
+    const mod = new Module(file);
+    const original = Module.createRequire(file);
+    mod.require = (id) => {
+      if (id === "./classicImageFiles") return { classicImageFiles: sources };
+      if (id === "./bible") return compile(path.join(path.dirname(file), "bible.ts"));
+      if (/\.(png|jpg)$/.test(id)) {
+        assert.ok(fs.existsSync(path.resolve(path.dirname(file), id)), id);
+        return id;
+      }
+      return original(id);
+    };
+    mod._compile(ts.transpileModule(fs.readFileSync(file, "utf8"), {
+      compilerOptions: { module: ts.ModuleKind.CommonJS, esModuleInterop: true },
+    }).outputText, file);
+    return mod.exports;
+  }
+  return compile(filename);
+}
+const { artworkFor, chapterArtwork, todayArtwork, bookBackground, bookThumbnail } = loadArtwork();
+
+test("Die Zuordnungen folgen der Verszählung genau der bezeichneten Ausgabe", () => {
+  const ids = new Set(), areas = new Set();
+  for (const entry of catalog) {
+    assert.ok(!ids.has(entry.id), entry.id);
+    ids.add(entry.id);
+    if (entry.sourceId) {
+      assert.equal(todayArtwork(entry.sourceId).id, entry.id);
+      continue;
+    }
+    const { edition, bookId, chapter, start, end } = entry;
+    areas.add(edition);
+    const book = edition === "luther" ? luther[bookId] : undefined;
+    let valid;
+    if (book) {
+      valid = new Set(book[chapter - 1].map((_, i) => i + 1));
+    } else {
+      const metadata = editions[edition].find((item) => item.id === bookId);
+      const section = metadata.sections.indexOf("Kapitel " + chapter);
+      assert.notEqual(section, -1, entry.id);
+      const text = require("../src/data/editions/" + edition + ".json")[bookId][section];
+      valid = new Set([...text.matchAll(/^(\d+)\s/gm)].map((m) => Number(m[1])));
+    }
+    assert.ok(valid.has(start) && valid.has(end) && start <= end, entry.id);
+    assert.ok(chapterArtwork(edition, bookId, chapter).some((image) => image.id === entry.id));
+    const matched = entry.verses ?? Array.from({ length: end - start + 1 }, (_, i) => start + i);
+    assert.ok(matched.length && matched.every((verse) => valid.has(verse) && verse >= start && verse <= end));
+    for (const verse of matched) {
+      assert.equal(artworkFor({ bookId, chapter, verse }, edition).id, entry.id);
+    }
+  }
+  assert.equal(ids.size, 164);
+  assert.deepEqual([...areas].sort(), ["luther", "menge", "septuaginta", "vulgata"]);
+  assert.equal(new Set(catalog.filter((entry) => entry.edition === "luther").map((entry) => entry.bookId)).size, 66);
+});
+
+test("Stellenmotive, Werkzitate und Buchkacheln behalten ihre jeweilige Zuordnung", () => {
+  assert.equal(artworkFor({ bookId: "Psalm", chapter: 23, verse: 1 }).id, "img_000001");
+  assert.equal(artworkFor({ bookId: "psa", chapter: 119, verse: 105 }), undefined);
+  assert.equal(artworkFor({ bookId: "psa", chapter: 151, verse: 2 }, "septuaginta").id, "motif-162");
+  assert.equal(artworkFor({ bookId: "psa", chapter: 151, verse: 2 }, "vulgata"), undefined);
+  assert.equal(artworkFor({ bookId: "bar", chapter: 6, verse: 7 }, "menge"), undefined);
+  assert.equal(artworkFor({ bookId: "ecc", chapter: 3, verse: 7 }).id, "motif-014");
+  assert.equal(artworkFor({ bookId: "ecc", chapter: 3, verse: 3 }), undefined);
+  assert.equal(todayArtwork("augustinus/bekenntnisse/1/1").id, "motif-164");
+  // The lookout in Habakkuk stays above center on the tile, while the full painting stays centered.
+  const watch = artworkFor({ bookId: "hab", chapter: 2, verse: 1 });
+  assert.equal(watch.id, bookThumbnail("hab").id);
+  assert.deepEqual(watch.focus, { x: 0.5, y: 0.5 });
+  assert.ok(bookThumbnail("hab").focus.y < 0.5);
+});
+
+test("Jeder Bucheintrag hat ein gemeinsames hochauflösendes Buchmotiv und die passende Kachel", () => {
+  const allIds = new Set([...Object.keys(names), ...Object.values(editions).flat().map((book) => book.id)]);
+  const mapping = require("../Themes/Classic/motive/buchmotive.json");
+  assert.deepEqual(new Set(Object.keys(mapping.books)), allIds);
+  for (const bookId of allIds) {
+    const full = bookBackground(bookId);
+    assert.equal(full.id, mapping.books[bookId], bookId);
+    assert.equal(full.source, full.id + "/full");
+    assert.equal(bookThumbnail(bookId).source, full.id + "/tile");
+  }
+  for (const edition of ["luther", ...Object.keys(editions)]) {
+    const ref = { bookId: "gen", chapter: 2, verse: 1 };
+    assert.equal(todayArtwork("Genesis 2,1", ref, edition).source, "motif-001/full");
+  }
+  assert.equal(bookBackground("1. Mose").id, bookBackground("gen").id);
+  assert.equal(bookBackground("esg").id, bookBackground("est").id);
+  assert.equal(bookBackground("dag").id, bookBackground("dan").id);
+  assert.equal(bookBackground("lje").id, "motif-163");
+  assert.equal(bookBackground("3ma").title, "Papyrus und Schreibrohr");
+  assert.equal(bookBackground("4ma").title, "Der Wettlauf als Bild der Standhaftigkeit");
+  assert.match(bookBackground("unbekannt").id, /^(wald|wiese|wasser|gewebe)$/);
+});
+
+test("Ein genaues Stellenbild gilt nur in der zugeordneten Ausgabe; sonst erscheint das Buchbild", () => {
+  const ref = { bookId: "bar", chapter: 6, verse: 7 };
+  assert.equal(bookBackground("bar").id, "motif-158");
+  assert.equal(todayArtwork("bar/6/7", ref, "vulgata").id, "motif-163");
+  const psalm = { bookId: "psa", chapter: 150, verse: 4 };
+  assert.equal(todayArtwork("psa/150/4", psalm, "septuaginta").id, "motif-004");
+  assert.equal(todayArtwork("psa/151/2", { ...psalm, chapter: 151, verse: 2 }, "septuaginta").id, "motif-162");
+  const prediger = { bookId: "ecc", chapter: 4, verse: 10 };
+  assert.equal(todayArtwork("ecc/4/10", prediger, "luther").id, "motif-135");
+  assert.equal(todayArtwork("ecc/4/10", prediger, "menge").id, "motif-014");
+});
+
+test("Alle vier verbleibenden Standardbilder behalten ihre bisherige Zuordnung", () => {
+  const slots = ["wiese", "wald", null, "gewebe", "wasser"];
+  const active = new Set(slots.filter(Boolean));
+  const reassigned = new Set();
+  for (let i = 0; i < 500; i++) {
+    const key = "luther1912/gen/1/" + i;
+    let hash = 2166136261;
+    for (const char of key) hash = Math.imul(hash ^ char.charCodeAt(0), 16777619);
+    const old = slots[(hash >>> 0) % slots.length];
+    const current = todayArtwork(key).id;
+    assert.ok(active.has(current));
+    if (old) assert.equal(current, old);
+    else reassigned.add(current);
+  }
+  assert.deepEqual(reassigned, active);
+});

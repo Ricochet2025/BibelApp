@@ -11,12 +11,25 @@ bildkatalog.json
   Ein gemeinsamer Katalog für alle Themes, Bilder und Textzuordnungen.
 Themes/Classic/Classic_Theme.json
   Verbindliche gestalterische Definition des Classic Themes.
+Themes/Classic/Motivplan.md
+  Priorisierte Bildaufträge, Standardmotive und Arbeitsweise für visuelle Abwechslung.
+Themes/Classic/motive/Bildverzeichnis.html
+  Durchsuchbare lokale Galerie der Stellenillustrationen. Jeder Eintrag öffnet das Original oder die App-Fassung als Einzeldatei.
+Themes/Classic/motive/
+  Die unveränderten PNG-Dateien liegen unter originale/. app/ enthält die Hochformate als WebP, kacheln/ die quadratischen Vorschaubilder. Kachelfokus.json hält abweichende Bildausschnitte fest. Frühere Originalfassungen und ihre damaligen Prompts liegen unter archiv/.
+  scripts/optimize-motif.py erzeugt beide App-Größen erneut. Unter SUBPIXEL_CENTERED stehen die 19 automatisch zentrierten Kacheln der ersten Serie, deren Ausschnitt bei einem halben Pixel beginnt. Die Bildkennungen und das damalige Pillow-Verfahren erhalten die Prüfsummen bei der Neuerzeugung.
+  buchmotive.json bestimmt je Buchkennung ein Bild über alle Übersetzungen hinweg. Bücherkachel, Buchansicht und Verse ohne Stellenmotiv verwenden dieselbe Bild-ID. captions enthält abweichende Bildunterschriften für die Verwendung als Buchmotiv.
+  stellen.json verknüpft die Bild-ID mit Ausgabe, Kapitel und Versen oder einem Quellenzitat. Produktionsprompts.json enthält den tatsächlich verwendeten Auftrag pro Bild. Herkunft.json führt Abmessungen, Dateigrößen und Prüfsummen für alle drei Fassungen.
+Themes/Classic/standardbilder/
+  Vier textfreie JPEG-Hintergründe. Die unveränderten PNG-Originale liegen unter standardbilder/originale/. Im Katalog standard_images führen generation.original_file und generation.original_sha256 zum jeweiligen Original.
 Themes/Classic/Classic_Masterprompt.txt
   Vorlage für weitere reine Illustrationen.
 Themes/Classic/bilder/
   Die einzelnen aktuellen PNG-Dateien, zum Beispiel img_000001_v002.png.
 Themes/Classic/prompts/
   Die tatsächlich verwendeten vollständigen Prompts, zum Beispiel img_000001_v002.txt.
+Themes/Classic/Archiv/Stadt-im-Regen/
+  Verworfener moderner Stadtentwurf. Original-PNG, damaliges App-JPEG, Erzeugungsprompt und Herkunft.json bleiben gemeinsam erhalten.
 Themes/Classic/Archiv/Poster_v1/bilder/
   Frühere Poster mit eingebrannten Versen.
 Themes/Classic/Archiv/Poster_v1/prompts/
@@ -72,6 +85,6 @@ EIN NEUES BILD ERGÄNZEN
 1. Vorhandene Textstelle wiederverwenden oder eine neue strukturierte Stelle anlegen.
 2. Eine freie Bild-ID vergeben und das Theme wählen.
 3. Den Masterprompt für eine reine Illustration ausfüllen und geeignete Referenzen festlegen.
-4. Bild und vollständigen verwendeten Prompt als einzelne Dateien speichern.
+4. Originalbild und vollständigen verwendeten Prompt unverändert sichern. Für die App gesonderte optimierte Ableitungen anlegen.
 5. Den Katalogeintrag mit Dateipfad, Textzuordnungen und Herkunft ergänzen.
 6. Tatsächliche Maße eintragen, Darstellung und Schriftfreiheit prüfen und erst danach auf ready setzen.

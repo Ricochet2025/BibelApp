@@ -1,8 +1,38 @@
 # Auf dem Mac weiterarbeiten
 
-## Übergabe vom 1. Dezember 2026 · Build 2
+## 2. Dezember 2026 · Build 5
 
-**Auf Saschas iPhone 16 Pro ist „Bibel-App Test“ 1.0.0 (2) installiert.** Xcode hat das Update über die bestehende Installation bestätigt. Beim anschließenden Öffnen war das iPhone gesperrt. Die persönliche Abnahme steht aus. Dafür auf dem entsperrten Gerät „Profil → Schriftgröße“ öffnen, die gewünschte Größe speichern und auf „Heute“ sowie im Kapitel prüfen.
+„Bibel-App Test“ wurde auf Saschas iPhone 16 Pro auf 1.0.0 (5) aktualisiert und gestartet. Xcode hat die installierte Version auf dem Gerät bestätigt.
+
+Für alle 84 Buchkennungen ist ein [Buchmotiv](Themes/Classic/motive/buchmotive.json) festgelegt. Übersetzungen eines Buches teilen sich die Illustration. Auf „Heute“ zeigen 355 auswählbare Luther-Verse ihre genaue Stellenillustration und die übrigen 30.746 ihr Buchmotiv. Die Versauswahl folgt weiterhin den Leseinteressen. Augustinus behält das Bild zu seinem Werk.
+
+Im Offline-Webtest öffnete 1. Mose 2 in allen vier Ausgaben dasselbe hochauflösende Bild „Das erste Licht“. Abschnitte ohne Stellenillustration bieten „Bild zum Buch ansehen“ an. Auch die unnummerierte Einleitung der Menge-Bibel wurde geprüft. Bei Psalm 151 in der Septuaginta und Baruch 6 in der Clementina bleiben die geprüften Kapitelbilder mit Versangaben erreichbar.
+
+Im iOS-Simulator zeigte Zefanja 1,1 nach dem Update das Buchbild „Freude in Zion“. Der Leser öffnete dieselbe Illustration und kehrte zum Vers zurück. Die Bildschirmaufnahmen liegen im Repository. [Heute mit Zefanja 1,1](App-Ansichten/Build-5/Heute-Zefanja-1-1.png) · [Buchbild im Leser](App-Ansichten/Build-5/Zefanja-im-Leser.png) · [Bücherliste](App-Ansichten/Build-5/Buecherliste.png)
+
+## Archiv · 2. Dezember 2026 · Build 4
+
+„Bibel-App Test“ wurde auf Saschas iPhone 16 Pro über USB von Build 3 auf **1.0.0 (4)** aktualisiert. Xcode hat die installierte Version auf dem Gerät abgefragt und die App erfolgreich gestartet. Der Build ist mit Saschas Team für die bestehende Testkennung `de.saschawirth.bibelapp.test` signiert.
+
+Der Bibel-Tab zeigt die Bücher aller vier Ausgaben als bebilderte Kacheln. In illustrierten Kapiteln öffnet „Bild zum Kapitel ansehen“ die vollständige Illustration. Nach dem Schließen bleibt die Leseposition erhalten. Die 164 Stellenillustrationen sind 369 einzelnen Versen und einem Augustinus-Zitat zugeordnet. Zu Stellen ohne eigenes Bild gehören weiterhin Wiese, Buchenwald, Leinen und Bachkiesel.
+
+Im signierten Gerätepaket wurden **164 App-Bilder, 164 Kacheln und vier Standardbilder** mit den Dateihashes der Projektquellen verglichen. Das Stadtmotiv und die großen Original-PNGs der neuen Serie liegen ausschließlich im Projektarchiv. Das [Bildverzeichnis](Themes/Classic/motive/Bildverzeichnis.html) öffnet pro Motiv die Originaldatei oder die App-Fassung. Die [Herkunftsnachweise](Themes/Classic/motive/Herkunft.json) enthalten auch die früheren Originale der 16 überarbeiteten Motive.
+
+Der finale iOS-Simulatorlauf hat die Bildanzeige, den Einstieg über die Buchkacheln, den Wechsel zwischen Buch und Kapitel, die Rückkehr zum Tagesvers und die Buchsuche geprüft. Im mobilen Offline-Test wurden zusätzlich die Abbildungen zu Sirach 38 in der Menge-Bibel, Psalm 151 in der Septuaginta, Baruch 6 in der Clementina und dem Augustinus-Zitat geöffnet. Das signierte Installationspaket liegt auf Saschas Mac neben diesem Repository unter `iPhone-Build/Bibel-App-1.0.0-4.app`.
+
+## Archiv · 1. Dezember 2026 · Build 3
+
+Auf Saschas iPhone 16 Pro wurde „Bibel-App Test“ von 1.0.0 (2) auf **1.0.0 (3)** aktualisiert. Xcode hat die Installation und den Start dieser Version auf dem Gerät bestätigt. Die lokale Testkennung bleibt `de.saschawirth.bibelapp.test`.
+
+Die Heute-Seite verwendet fünf mitgelieferte Aquarelle für Stellen ohne Einzelillustration. Alle fünf JPEGs im signierten Paket stimmen per SHA-256 mit den Originaldateien im Projekt überein. Im mobilen Offline-Test waren alle fünf Motive sichtbar. Psalm 23,1 behielt sein Hirtenmotiv. Ester 8,9 war in großer Schrift bei 320 × 568 Punkten über fünf Seiten mit gleichbleibendem Hintergrund lesbar. Die Quellenangaben öffnen das Kapitel, die Bücher der Ausgabe oder die Quelle des Zitats.
+
+Im nativen Simulator zeigte Sprüche 29,12 das Bachkiesel-Motiv über die volle Breite. Herz und Lesezeichen ließen sich unabhängig setzen und zurücknehmen. Beide Quellenlinks, die Rückkehr zum Vers und der Impulswechsel wurden geprüft. Auf Saschas Mac liegt neben dem Repository der Ordner `Simulatorbuild/Vorschau` mit den Aufnahmen `04-Heute.png` und `07-Heute-gemerkt.png`.
+
+Bei der späteren Überarbeitung wurde das neuzeitliche Stadtbild aus Build 3 [archiviert](Themes/Classic/Archiv/Stadt-im-Regen/Herkunft.json). Der [Motivplan](Themes/Classic/Motivplan.md) führt die vier aktuellen Standardbilder, die 164 Illustrationsaufträge und die historischen Gestaltungsregeln. Die [Ausbaukarte](Themes/Classic/Ausbaukarte.md) erschließt alle Kapitel der Lutherbibel 1912.
+
+## Archiv · Übergabe vom 1. Dezember 2026 · Build 2
+
+„Bibel-App Test“ 1.0.0 (2) wurde auf Saschas iPhone 16 Pro installiert. Xcode bestätigte das Update über die bestehende Installation. Beim anschließenden Öffnen war das iPhone gesperrt. Für die persönliche Prüfung der Schriftgröße lässt sich unter „Profil → Schriftgröße“ die gewünschte Größe speichern und auf „Heute“ sowie im Kapitel ansehen.
 
 | Was geprüft wurde | Ergebnis am 1. Dezember |
 | --- | --- |

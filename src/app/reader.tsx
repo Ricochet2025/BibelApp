@@ -3,8 +3,11 @@ import { useEffect, useLayoutEffect, useMemo, useRef, useState, type ComponentRe
 import { Alert, Modal, Platform, Pressable, ScrollView, Share, StyleSheet, Text, View } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import { ClassicIcon } from "../components/ClassicIcon";
+import { ChapterIllustrations } from "../components/ChapterIllustrations";
+import { BookTileGrid } from "../components/BookTileGrid";
 import { useLibrary } from "../context/LibraryContext";
 import { books, formatReference, getBook, getChapter } from "../data/bible";
+import { editionBooks } from "../data/readingEditions";
 import { useProfile, saveReadingPosition } from "../lib/storage";
 import { classicTheme, colors, readingFontSize, spacing } from "../theme";
 import type { VerseRef } from "../types/bible";
@@ -109,6 +112,7 @@ function ChapterReader({ location }: { location: VerseRef }) {
       onScroll={(e) => handleScroll(e.nativeEvent.contentOffset.y)}>
       <Text style={styles.edition}>Lutherbibel 1912</Text>
       <Text accessibilityRole="header" style={styles.heading}>{book.id === "psa" ? "Psalm" : book.name} {number}</Text>
+      <ChapterIllustrations edition="luther" bookId={book.id} bookName={book.name} chapter={number} />
       {chapter.verses.map((verse) => <Pressable key={verse.verse} accessibilityRole="button"
         accessibilityLabel={"Vers " + verse.verse + ". " + verse.text} accessibilityState={{ selected: selected === verse.verse }}
         onLayout={({ nativeEvent }) => { offsets.current[verse.verse] = nativeEvent.layout.y; if (verse.verse === layoutAnchor.current) anchorScroll(); }}
@@ -140,11 +144,12 @@ function ChapterReader({ location }: { location: VerseRef }) {
       <SafeAreaView style={styles.page}><View style={styles.bar}>
         <Text style={styles.pickerTitle}>{picker === "books" ? "Buch wählen" : pickerBook.name}</Text>
         <Button title="Schließen" onPress={() => setPicker(null)} /></View>
-        <ScrollView key={picker + pickerBook.id} contentContainerStyle={styles.content}>
-          {picker === "books" ? books.map((b) => <Button key={b.id} title={b.name} onPress={() => { setPickerBook(b); setPicker("chapters"); }} />)
-            : <View style={styles.grid}>{Array.from({ length: pickerBook.chapterCount }, (_, i) =>
-              <Button key={i} title={String(i + 1)} onPress={() => openChapter(pickerBook.id, i + 1)} />)}</View>}
-        </ScrollView></SafeAreaView>
+        {picker === "books" && <BookTileGrid testID="reader-book-picker" edition="luther" books={editionBooks("luther")}
+          onSelect={(entry) => { setPickerBook(getBook(entry.id)!); setPicker("chapters"); }} />}
+        {picker === "chapters" && <ScrollView key={pickerBook.id} contentContainerStyle={styles.content}>
+          <View style={styles.grid}>{Array.from({ length: pickerBook.chapterCount }, (_, i) =>
+            <Button key={i} title={String(i + 1)} onPress={() => openChapter(pickerBook.id, i + 1)} />)}</View>
+        </ScrollView>}</SafeAreaView>
     </Modal>
   </SafeAreaView>;
 }

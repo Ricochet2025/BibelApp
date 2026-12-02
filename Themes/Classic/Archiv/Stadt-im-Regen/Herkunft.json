@@ -1,0 +1,40 @@
+{
+  "id": "classic-standard-stadt",
+  "theme_id": "classic",
+  "revision": 1,
+  "title": "Regennasse Stadtgasse",
+  "file": "Themes/Classic/Archiv/Stadt-im-Regen/stadt.jpg",
+  "width": 887,
+  "height": 1774,
+  "actual_aspect_ratio": "1:2",
+  "text_baked_in": false,
+  "locale_neutral": true,
+  "status": "archived",
+  "tags": [
+    "Stadt",
+    "Backstein",
+    "Aufsicht",
+    "blaue Stunde"
+  ],
+  "display_hints": {
+    "focus": {
+      "x": 0.42,
+      "y": 0.39
+    },
+    "coordinate_space": "source_image"
+  },
+  "generation": {
+    "prompt_file": "Themes/Classic/Archiv/Stadt-im-Regen/standard-stadt.txt",
+    "original_generated_filename": "exec-970c80e7-f2e9-4f93-b753-34b693ec4b3e.png",
+    "created_on": "2026-12-01",
+    "mode": "generate",
+    "tool": "OpenAI ImageGen",
+    "reference_images": [],
+    "transparent_background": false,
+    "requested_aspect_ratio": "1:2",
+    "original_file": "Themes/Classic/Archiv/Stadt-im-Regen/stadt.png",
+    "original_sha256": "bc6ed87100f6fc535c8547f86bd3f85bdeed5898f485c05678e9bba6397ee537"
+  },
+  "sha256": "e274a43a4662ac343cc2d0e8f9bd96682609d15e0014e5b94aae20897c95cee5",
+  "archive_reason": "Neuzeitliches Stadtbild mit Ziegelhäusern und Regenschirm. Aus dem Classic-Bestand für die App entfernt."
+}

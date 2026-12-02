@@ -466,5 +466,171 @@
       }
     }
   ],
-  "updated_on": "2026-11-29"
+  "updated_on": "2026-12-02",
+  "standard_images": [
+    {
+      "id": "classic-standard-wiese",
+      "theme_id": "classic",
+      "revision": 1,
+      "title": "Frühsommerwiese im Wind",
+      "file": "Themes/Classic/standardbilder/wiese.jpg",
+      "width": 887,
+      "height": 1774,
+      "actual_aspect_ratio": "1:2",
+      "text_baked_in": false,
+      "locale_neutral": true,
+      "status": "ready",
+      "tags": [
+        "Wiese",
+        "Gräser",
+        "Bodennähe",
+        "bedecktes Tageslicht"
+      ],
+      "display_hints": {
+        "focus": {
+          "x": 0.53,
+          "y": 0.42
+        },
+        "coordinate_space": "source_image"
+      },
+      "generation": {
+        "prompt_file": "Themes/Classic/prompts/standard-wiese.txt",
+        "original_generated_filename": "exec-4f0f88f5-5e36-45a9-96d7-ea67341c3e49.png",
+        "created_on": "2026-12-01",
+        "mode": "generate",
+        "tool": "OpenAI ImageGen",
+        "reference_images": [],
+        "transparent_background": false,
+        "requested_aspect_ratio": "1:2",
+        "original_file": "Themes/Classic/standardbilder/originale/wiese.png",
+        "original_sha256": "c6a56c5b3a487b24876a80192935366b649b1bd777fb7625c49c148a4c1c69c8"
+      },
+      "sha256": "99bbb695c3878590917e95a2db62f344a9759086e713dcb52636416e2adbc664"
+    },
+    {
+      "id": "classic-standard-wald",
+      "theme_id": "classic",
+      "revision": 1,
+      "title": "Blick in die herbstlichen Buchen",
+      "file": "Themes/Classic/standardbilder/wald.jpg",
+      "width": 887,
+      "height": 1774,
+      "actual_aspect_ratio": "1:2",
+      "text_baked_in": false,
+      "locale_neutral": true,
+      "status": "ready",
+      "tags": [
+        "Wald",
+        "Herbst",
+        "Froschperspektive",
+        "diffuses Himmelslicht"
+      ],
+      "display_hints": {
+        "focus": {
+          "x": 0.43,
+          "y": 0.38
+        },
+        "coordinate_space": "source_image"
+      },
+      "generation": {
+        "prompt_file": "Themes/Classic/prompts/standard-wald.txt",
+        "original_generated_filename": "exec-5061fedf-6886-4975-af58-408ec826b397.png",
+        "created_on": "2026-12-01",
+        "mode": "generate",
+        "tool": "OpenAI ImageGen",
+        "reference_images": [],
+        "transparent_background": false,
+        "requested_aspect_ratio": "1:2",
+        "original_file": "Themes/Classic/standardbilder/originale/wald.png",
+        "original_sha256": "783bcf76debac20a1f6c4360e4023006793836cc25e4362fe61ae960b331b89f"
+      },
+      "sha256": "c54d775dec7f2077cb1580791896193bc1cea425a2789f90ae165689c3ff8a35"
+    },
+    {
+      "id": "classic-standard-gewebe",
+      "theme_id": "classic",
+      "revision": 1,
+      "title": "Leinen und Krapprot",
+      "file": "Themes/Classic/standardbilder/gewebe.jpg",
+      "width": 887,
+      "height": 1774,
+      "actual_aspect_ratio": "1:2",
+      "text_baked_in": false,
+      "locale_neutral": true,
+      "status": "ready",
+      "tags": [
+        "Innenraum",
+        "Textil",
+        "Nahaufnahme",
+        "Seitenlicht"
+      ],
+      "display_hints": {
+        "focus": {
+          "x": 0.46,
+          "y": 0.43
+        },
+        "coordinate_space": "source_image"
+      },
+      "generation": {
+        "prompt_file": "Themes/Classic/prompts/standard-gewebe.txt",
+        "original_generated_filename": "exec-6f9a0a02-9a4d-4042-b3b0-b28ac4a3b0d5.png",
+        "created_on": "2026-12-01",
+        "mode": "generate",
+        "tool": "OpenAI ImageGen",
+        "reference_images": [],
+        "transparent_background": false,
+        "requested_aspect_ratio": "1:2",
+        "original_file": "Themes/Classic/standardbilder/originale/gewebe.png",
+        "original_sha256": "ed129b098b47ed802aa20282533dac820f7c0f175cacf3f1ad0e4962fc41ad36"
+      },
+      "sha256": "7288f8d132bbd3a14da47a62ca26daabcb908dab6accf69d5743218b1c259185"
+    },
+    {
+      "id": "classic-standard-wasser",
+      "theme_id": "classic",
+      "revision": 1,
+      "title": "Kiesel unter klarem Wasser",
+      "file": "Themes/Classic/standardbilder/wasser.jpg",
+      "width": 887,
+      "height": 1774,
+      "actual_aspect_ratio": "1:2",
+      "text_baked_in": false,
+      "locale_neutral": true,
+      "status": "ready",
+      "tags": [
+        "Bach",
+        "Steine",
+        "Draufsicht",
+        "diffuses Tageslicht"
+      ],
+      "display_hints": {
+        "focus": {
+          "x": 0.5,
+          "y": 0.36
+        },
+        "coordinate_space": "source_image"
+      },
+      "generation": {
+        "prompt_file": "Themes/Classic/prompts/standard-wasser.txt",
+        "original_generated_filename": "exec-1083e2c1-3cea-4e61-879d-aff196d5d2da.png",
+        "created_on": "2026-12-01",
+        "mode": "generate",
+        "tool": "OpenAI ImageGen",
+        "reference_images": [],
+        "transparent_background": false,
+        "requested_aspect_ratio": "1:2",
+        "original_file": "Themes/Classic/standardbilder/originale/wasser.png",
+        "original_sha256": "b8acff1cad9fc3e78e2fdc0eac6885f2937bee2f3f6a249497d76ce97e78cac2"
+      },
+      "sha256": "6e1aa9f52f3b4126a3615a7d93d6089f8f14a3c2306d4d7bc67305a77227d467"
+    }
+  ],
+  "passage_collection": {
+    "theme_id": "classic",
+    "passages_file": "Themes/Classic/motive/stellen.json",
+    "book_images_file": "Themes/Classic/motive/buchmotive.json",
+    "images_manifest": "Themes/Classic/motive/Herkunft.json",
+    "production_prompts": "Themes/Classic/motive/Produktionsprompts.json",
+    "gallery": "Themes/Classic/motive/Bildverzeichnis.html"
+  }
 }

@@ -5,7 +5,7 @@ import { colors } from "../../theme";
 
 const tabs = [
   { name: "index", title: "Heute", icon: "today" },
-  { name: "search", title: "Suche", icon: "search" },
+  { name: "search", title: "Bibel", icon: "book" },
   { name: "chat", title: "Begleitung", icon: "chat" },
   { name: "bookmarks", title: "Sammlung", icon: "bookmark" },
   { name: "profil", title: "Profil", icon: "profile" },

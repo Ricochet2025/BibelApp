@@ -3,8 +3,8 @@
   "theme_id": "classic",
   "display_name": "Classic Theme",
   "project": "Bibel",
-  "version": "2.0.0",
-  "updated_on": "2026-11-29",
+  "version": "2.2.0",
+  "updated_on": "2026-12-01",
   "description": "Textfreie, vollflächige Aquarellillustrationen für mobile Bibelansichten. Wortlaut und Bibelstelle werden ausschließlich durch die App eingeblendet.",
   "catalog": "../../bildkatalog.json",
   "preferred_reference_image": "bilder/img_000001_v002.png",
@@ -15,7 +15,7 @@
     "full_bleed": true,
     "preferred_aspect_ratio": "1:2",
     "orientation": "portrait",
-    "file_format": "PNG",
+    "file_format": "Generierte Originaldateien unverändert aufbewahren. WebP für die neue Stellenserie, PNG für bestehende Einzelillustrationen und JPEG für die vier gebündelten Standardbilder.",
     "actual_dimensions_source": "image entries in bildkatalog.json",
     "locale_neutral": true,
     "display_adaptation": "App chooses crop using the per-image focal point and viewport aspect ratio."
@@ -30,9 +30,13 @@
       "Goldocker",
       "Creme",
       "Terrakotta",
-      "Apricot"
+      "Apricot",
+      "Indigo",
+      "Krapprot",
+      "Schiefergrau",
+      "kühles Silber"
     ],
-    "light": "Sanftes warmes Licht; thematisch passende blaue Dämmerung ist möglich",
+    "light": "Lichtquelle und Richtung folgen der Szene. Bedeckter Himmel, Innenlicht, Nacht, Regen und Streiflicht bilden eigenständige Möglichkeiten.",
     "mood": [
       "ruhig",
       "zuversichtlich",
@@ -43,9 +47,9 @@
   },
   "composition": {
     "continuous_painted_scene": true,
-    "important_subject_central": true,
+    "important_subject_central": false,
     "lower_quarter": "Gemalte, möglichst ruhige Szenerie; keine leere Papierfläche und kein bereits gezeichnetes Overlay.",
-    "focal_point": "Pro Bild im Katalog als normierter redaktioneller Hinweis gespeichert.",
+    "focal_point": "Links, Mitte oder rechts gemäß Bildauftrag. Wesentliche Details im gerätespezifischen Beschnitt prüfen und Fokus pro Bild speichern.",
     "overlay_guidance": "Position und empfohlene Höhe pro Bild sind unverbindliche Hinweise für das spätere App-Layout."
   },
   "text_policy": {
@@ -67,13 +71,22 @@
   "archive": {
     "poster_v1": "Archiv/Poster_v1",
     "active_catalog_includes_archived_posters": false,
-    "reason": "Historische Fassungen mit eingebranntem Vers und Bibelstelle."
+    "reason": "Historische Fassungen mit eingebranntem Vers und Bibelstelle.",
+    "former_city_background": "Archiv/Stadt-im-Regen/Herkunft.json"
   },
   "generation": {
     "mode": "built-in image generation/editing",
     "model_version": null,
     "seed": null,
-    "instructions": "Bestehende Szene und Classic-Malweise anhand des Quellbildes bewahren; Text vollständig entfernen und die gesamte Hochformatfläche mit stimmiger Szenerie ausfüllen. Vollständigen tatsächlich verwendeten Prompt je Revision speichern."
-  }
+    "instructions": "Bei Revisionen das Motiv bewahren. Für neue Illustrationen die Stilreferenz nach Malweise und Oberfläche wählen. Handlung, Schauplatz, Perspektive, Licht und Bildaufbau aus dem konkreten Auftrag im Motivplan ableiten. Tatsächlichen Prompt und Referenzen dokumentieren.",
+    "reference_examples": {
+      "Landschaft": "bilder/img_000001_v002.png",
+      "Wald": "standardbilder/wald.jpg",
+      "Textilien": "standardbilder/gewebe.jpg",
+      "Wiese": "standardbilder/wiese.jpg",
+      "Wasser von oben": "standardbilder/wasser.jpg"
+    },
+    "historical_setting": "Erzählzeit, Region und zwei konkrete sichtbare Details im Auftrag nennen. Architektur, Kleidung, Geräte, Licht und Wege daran prüfen. Bei Bildworten und Visionen genügt eine präzise Natur- oder Materialstudie. Bei Augustinus gilt der spätantike nordafrikanische Kontext."
+  },
+  "production_guide": "Motivplan.md"
 }
-

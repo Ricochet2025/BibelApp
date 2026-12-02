@@ -1,4 +1,5 @@
 import AsyncStorage from "@react-native-async-storage/async-storage";
+import { isEdition, type HistoricalEdition } from "../data/readingEditions";
 import { Bookmark, FavoriteVerse, VerseRef } from "../types/bible";
 
 /**
@@ -47,12 +48,18 @@ export function toggleBookmark(ref: VerseRef) {
 export function toggleFavorite(ref: VerseRef, text: string) {
   return changeList<FavoriteVerse>(FAVORITES_KEY, { ...ref, text, createdAt: new Date().toISOString() });
 }
-export async function getReadingPosition() {
-  const ref = await readJson<VerseRef | null>(READING_KEY, null);
-  return ref && typeof ref.bookId === "string" && Number.isInteger(ref.chapter)
-    && Number.isInteger(ref.verse) && ref.chapter > 0 && ref.verse > 0 ? ref : null;
+export type ReadingPosition = VerseRef | { edition: HistoricalEdition; bookId: string; section: number };
+
+export async function getReadingPosition(): Promise<ReadingPosition | null> {
+  const position = await readJson<ReadingPosition | null>(READING_KEY, null);
+  if (!position || typeof position !== "object" || typeof position.bookId !== "string") return null;
+  if ("edition" in position) {
+    return isEdition(position.edition) && Number.isInteger(position.section) && position.section >= 0 ? position : null;
+  }
+  return Number.isInteger(position.chapter) && Number.isInteger(position.verse)
+    && position.chapter > 0 && position.verse > 0 ? position : null;
 }
-export function saveReadingPosition(ref: VerseRef) {
+export function saveReadingPosition(ref: ReadingPosition) {
   return AsyncStorage.setItem(READING_KEY, JSON.stringify(ref));
 }
 

@@ -5,6 +5,8 @@ const icons = {
   search: require("../../assets/classic-icons/search.png"),
   chat: require("../../assets/classic-icons/chat.png"),
   bookmark: require("../../assets/classic-icons/bookmark.png"),
+  heartFilled: require("../../assets/classic-icons/heart-filled.png"),
+  bookmarkFilled: require("../../assets/classic-icons/bookmark-filled.png"),
   heart: require("../../assets/classic-icons/heart.png"),
   book: require("../../assets/classic-icons/book.png"),
   share: require("../../assets/classic-icons/share.png"),
