@@ -2,6 +2,7 @@ import { router } from "expo-router";
 import { Pressable, ScrollView, StyleSheet, Text, View } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import { fieldLabels, type Field } from "../../components/ProfileEditor";
+import { calendarOptions, defaultCalendar } from "../../data/calendarOptions";
 import { goalOptions, scriptureBooks, scriptureGroups, sizeOptions, traditionOptions, type ProfileOption } from "../../data/profileOptions";
 import { retryProfileSync, useProfile, useProfileSyncStatus } from "../../lib/storage";
 import { classicTheme, colors, spacing } from "../../theme";
@@ -20,6 +21,7 @@ export default function ProfileScreen() {
   const profile = useProfile();
   const status = useProfileSyncStatus();
   const summaries = {
+    calendar: calendarOptions.find((entry) => entry.value === (profile?.calendar ?? defaultCalendar))?.label,
     textSize: sizeOptions.find((entry) => entry.value === profile?.textSize)?.label ?? "Mittel",
     name: profile?.name, goals: describe(profile?.goals ?? [], goalOptions),
     traditions: describe(profile?.traditions ?? [], traditionOptions),

@@ -1,6 +1,9 @@
 import catalog from "../../bildkatalog.json";
 import bookMotifCatalog from "../../Themes/Classic/motive/buchmotive.json";
 import references from "../../Themes/Classic/motive/stellen.json";
+import oldTestamentReadings from "../../Themes/Classic/motive/lesungsmotive-at.json";
+import wisdomReadings from "../../Themes/Classic/motive/lesungsmotive-weisheit.json";
+import newTestamentReadings from "../../Themes/Classic/motive/lesungsmotive-nt.json";
 import tileFocalPoints from "../../Themes/Classic/motive/Kachelfokus.json";
 import { getBook, getVerse } from "./bible";
 import { classicImageFiles, type ImageFile } from "./classicImageFiles";
@@ -14,12 +17,16 @@ export type Artwork = ImageFile & {
 };
 
 export type PassageIllustration = Artwork & { start: number; end: number; verses?: number[] };
-type PassageEntry = { edition: string; bookId: string; chapter: number; start: number; end: number; verses?: number[] };
+type PassageEntry = { edition: string; bookId: string; chapter: number; start: number; end: number; verses?: number[]; section?: number[] };
 const neutralFocus = { x: 0.5, y: 0.5 };
 const tileFocusById: Record<string, number[] | undefined> = tileFocalPoints;
 const chapterImages = new Map<string, PassageIllustration[]>();
+const sectionImages = new Map<string, PassageIllustration[]>();
 const sourceImages = new Map<string, Artwork>();
 const motifImages = new Map<string, Artwork>();
+const readingMotifs: Readonly<Record<string, string | undefined>> = {
+  ...oldTestamentReadings, ...wisdomReadings, ...newTestamentReadings,
+};
 const bookMotifs: Readonly<Record<string, string | undefined>> = bookMotifCatalog.books;
 const bookCaptions: Readonly<Record<string, string | undefined>> = bookMotifCatalog.captions;
 
@@ -42,6 +49,12 @@ function indexPassage(entry: PassageEntry, image: Artwork) {
   const list = chapterImages.get(key) ?? [];
   list.push({ ...image, start, end, verses });
   chapterImages.set(key, list);
+  if (entry.section) {
+    const [first, last] = entry.section;
+    const sections = sectionImages.get(key) ?? [];
+    sections.push({ ...image, start: first, end: last });
+    sectionImages.set(key, sections);
+  }
 }
 
 const originals: Record<string, ImageFile["source"]> = {
@@ -82,6 +95,12 @@ for (const entry of references) {
     continue;
   }
   indexPassage(entry, image);
+  for (const edition of entry.parallelEditions ?? []) {
+    indexPassage({ ...entry, edition }, image);
+  }
+  for (const ref of entry.alternateReferences ?? []) {
+    indexPassage({ ...ref, bookId: entry.bookId }, image);
+  }
 }
 
 const standardSources: Record<string, ImageFile["source"]> = {
@@ -134,7 +153,39 @@ export function bookThumbnail(bookId: string): Artwork {
   return thumbnail ? { ...full, ...thumbnail, focus: thumbnailFocus(full.id, full) } : full;
 }
 
-export function todayArtwork(contentId: string, ref?: VerseRef, edition: EditionId = "luther"): Artwork {
-  if (ref) return artworkFor(ref, edition) ?? bookBackground(ref.bookId);
+export function artworkForReading(ref: VerseRef, endVerse: number, edition: EditionId = "luther"): Artwork {
+  if (ref.verse === endVerse) {
+    const exact = artworkFor(ref, edition);
+    if (exact) return exact;
+  }
+  const bookId = edition === "luther" ? (getBook(ref.bookId)?.id ?? ref.bookId) : ref.bookId;
+  const illustrations = chapterArtwork(edition, bookId, ref.chapter);
+  // Prefer one scene containing the entire reading, then the best represented part of a longer reading.
+  let best: PassageIllustration | undefined;
+  let bestCoverage = 0;
+  for (const image of illustrations) {
+    const first = Math.max(image.start, ref.verse);
+    const last = Math.min(image.end, endVerse);
+    if (first > last) continue;
+    const coverage = last - first + 1;
+    if (coverage > bestCoverage || (coverage === bestCoverage && best && image.end - image.start < best.end - best.start)) {
+      best = image;
+      bestCoverage = coverage;
+    }
+  }
+  if (best) return best;
+  const sections = sectionImages.get([edition, bookId, ref.chapter].join("/"));
+  const scene = sections?.find(image => image.start <= ref.verse && image.end >= endVerse);
+  if (scene) return scene;
+  if (edition === "luther") {
+    const range = ref.verse === endVerse ? ref.verse : ref.verse + "-" + endVerse;
+    const related = motifImages.get(readingMotifs[[bookId, ref.chapter, range].join(".")] ?? "");
+    if (related) return related;
+  }
+  return bookBackground(bookId);
+}
+
+export function todayArtwork(contentId: string, ref?: VerseRef, edition: EditionId = "luther", endVerse?: number): Artwork {
+  if (ref) return artworkForReading(ref, endVerse ?? ref.verse, edition);
   return sourceImages.get(contentId) ?? standardArtwork(contentId);
 }

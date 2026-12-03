@@ -35,7 +35,7 @@ function loadArtwork() {
   }
   return compile(filename);
 }
-const { artworkFor, chapterArtwork, todayArtwork, bookBackground, bookThumbnail } = loadArtwork();
+const { artworkFor, artworkForReading, chapterArtwork, todayArtwork, bookBackground, bookThumbnail } = loadArtwork();
 
 test("Die Zuordnungen folgen der Verszählung genau der bezeichneten Ausgabe", () => {
   const ids = new Set(), areas = new Set();
@@ -67,7 +67,7 @@ test("Die Zuordnungen folgen der Verszählung genau der bezeichneten Ausgabe", (
       assert.equal(artworkFor({ bookId, chapter, verse }, edition).id, entry.id);
     }
   }
-  assert.equal(ids.size, 164);
+  assert.equal(ids.size, catalog.length);
   assert.deepEqual([...areas].sort(), ["luther", "menge", "septuaginta", "vulgata"]);
   assert.equal(new Set(catalog.filter((entry) => entry.edition === "luther").map((entry) => entry.bookId)).size, 66);
 });
@@ -111,7 +111,7 @@ test("Jeder Bucheintrag hat ein gemeinsames hochauflösendes Buchmotiv und die p
   assert.match(bookBackground("unbekannt").id, /^(wald|wiese|wasser|gewebe)$/);
 });
 
-test("Ein genaues Stellenbild gilt nur in der zugeordneten Ausgabe; sonst erscheint das Buchbild", () => {
+test("Abgeglichene Parallelstellen teilen das Motiv, abweichende Zählungen behalten das Buchbild", () => {
   const ref = { bookId: "bar", chapter: 6, verse: 7 };
   assert.equal(bookBackground("bar").id, "motif-158");
   assert.equal(todayArtwork("bar/6/7", ref, "vulgata").id, "motif-163");
@@ -120,7 +120,53 @@ test("Ein genaues Stellenbild gilt nur in der zugeordneten Ausgabe; sonst ersche
   assert.equal(todayArtwork("psa/151/2", { ...psalm, chapter: 151, verse: 2 }, "septuaginta").id, "motif-162");
   const prediger = { bookId: "ecc", chapter: 4, verse: 10 };
   assert.equal(todayArtwork("ecc/4/10", prediger, "luther").id, "motif-135");
-  assert.equal(todayArtwork("ecc/4/10", prediger, "menge").id, "motif-014");
+  assert.equal(todayArtwork("ecc/4/10", prediger, "menge").id, "motif-135");
+});
+
+test("Ganze Lesungen und einzelne Verse verwenden ihren jeweiligen Bildausschnitt im Stellenkatalog", () => {
+  for (const edition of ["luther", "menge", "vulgata"]) {
+    const ref = { bookId: "luk", chapter: 24, verse: 28 };
+    assert.equal(artworkForReading(ref, 32, edition).id, "motif-026");
+    assert.equal(artworkFor({ ...ref, verse: 30 }, edition).id, "motif-026");
+    assert.equal(artworkForReading({ bookId: "luk", chapter: 2, verse: 6 }, 7, edition).id, "motif-087");
+    assert.equal(artworkForReading({ bookId: "luk", chapter: 2, verse: 10 }, 11, edition).id, "motif-035");
+    assert.equal(artworkForReading({ bookId: "mat", chapter: 2, verse: 9 }, 11, edition).id, "motif-165");
+  }
+  assert.equal(artworkForReading({ bookId: "rut", chapter: 1, verse: 16 }, 17, "septuaginta").id, "motif-169");
+  assert.equal(artworkForReading({ bookId: "psa", chapter: 4, verse: 9 }, 10, "vulgata").id, "motif-181");
+  assert.equal(artworkForReading({ bookId: "psa", chapter: 25, verse: 4 }, 5, "menge").id, "motif-184");
+  assert.equal(artworkForReading({ bookId: "psa", chapter: 24, verse: 4 }, 5, "septuaginta").id, "motif-184");
+  assert.equal(artworkForReading({ bookId: "luk", chapter: 24, verse: 13 }, 15).id, "motif-026");
+  assert.equal(artworkFor({ bookId: "psa", chapter: 90, verse: 12 }, "vulgata"), undefined);
+  assert.equal(artworkForReading({ bookId: "gen", chapter: 2, verse: 1 }, 3).id, bookBackground("gen").id);
+  for (const item of catalog) {
+    for (const edition of item.parallelEditions ?? []) {
+      const { bookId, chapter, start, end } = item;
+      const index = editions[edition].find(book => book.id === bookId).sections.indexOf("Kapitel " + chapter);
+      assert.notEqual(index, -1, item.id + "/" + edition);
+      const section = require("../src/data/editions/" + edition + ".json")[bookId][index];
+      const verses = new Set([...section.matchAll(/^(\d+)\s/gm)].map(match => Number(match[1])));
+      for (let verse = start; verse <= end; verse++) assert.ok(verses.has(verse), [item.id, edition, verse].join("/"));
+      assert.ok(chapterArtwork(edition, bookId, chapter).some(art => art.id === item.id));
+    }
+  }
+});
+
+test("Jede kuratierte Bildverknüpfung verweist auf eine aktive Lesung und ein vorhandenes Motiv", () => {
+  const { readings } = require("../src/data/todayReadingCatalog.json");
+  const motifIds = new Set(catalog.map(image => image.id));
+  const covered = new Set();
+  for (const group of ["at", "weisheit", "nt"]) {
+    const links = require("../Themes/Classic/motive/lesungsmotive-" + group + ".json");
+    for (const [id, imageId] of Object.entries(links)) {
+      assert.ok(Object.hasOwn(readings, id) && !covered.has(id), id);
+      assert.ok(motifIds.has(imageId), imageId);
+      const [bookId, chapter, range] = id.split(".");
+      const [verse, last = verse] = range.split("-").map(Number);
+      assert.equal(artworkForReading({ bookId, chapter: Number(chapter), verse }, last).id, imageId, id);
+      covered.add(id);
+    }
+  }
 });
 
 test("Alle vier verbleibenden Standardbilder behalten ihre bisherige Zuordnung", () => {

@@ -1,6 +1,16 @@
 # Auf dem Mac weiterarbeiten
 
-## 2. Dezember 2026 · Build 5
+## 2. Dezember 2026 · Build 6
+
+Auf Saschas iPhone 16 Pro ist „Bibel-App Test“ 1.0.0 (6) installiert. Xcode hat die Buildnummer auf dem Gerät bestätigt. Beim anschließenden Startversuch war das iPhone gesperrt. Der Gerätebuild verwendet die bisherige lokale Testkennung. Das signierte Installationspaket liegt neben dem Repository unter `iPhone-Build/Bibel-App-1.0.0-6.app`.
+
+Am 2. Dezember zeigt der voreingestellte westliche Kalender Jesaja 11,1–2 mit dem neuen Bild „Ein Reis aus dem Stamm“. Im iPhone-17-Pro-Simulator blieben Bildausschnitt, Wortlaut der sichtbaren Seite und Position der Quellenzeile beim Ausblenden und erneuten Aufrufen der Bedienung stabil. Die Quellenangabe öffnete das Kapitel und der Rücksprung führte zur selben Lesung. [Heute mit Bedienung](App-Ansichten/Build-6/Heute-mit-Bedienung.png) · [Heute im Fokus](App-Ansichten/Build-6/Heute-ohne-Bedienung.png)
+
+Der Offline-Leseplan enthält 453 Lesungen und zwei viertägige Erzählreihen. Bei der Auswahl lässt sich zwischen westlichen Festen, dem julianisch-orthodoxen Kalender und einem Plan ohne kirchliche Festtage wechseln. Die Gründe für Einzelverse, Lesungen im Verbund und Kontextstellen sowie offene Einzelprüfungen stehen im [Lesungsverzeichnis](Sources/Heute-Lesungen.md). [Regeln und Kalendertests](Sources/Heute-Kalender.md)
+
+23 neue Classic-Aquarelle ergänzen den Bestand auf 187 nummerierte Illustrationen. Im signierten Gerätepaket wurden alle 187 App-Bilder, 187 Kacheln und vier Standardbilder per SHA-256 mit den Projektdateien verglichen. Unkomprimierte bzw. verlustfrei gespeicherte Originale und Generierungsprompts bleiben im Projekt. [Bildverzeichnis](Themes/Classic/motive/Bildverzeichnis.html) · [Bildauswahl im Jahresplan](Themes/Classic/Motivplan.md)
+
+## Archiv · 2. Dezember 2026 · Build 5
 
 „Bibel-App Test“ wurde auf Saschas iPhone 16 Pro auf 1.0.0 (5) aktualisiert und gestartet. Xcode hat die installierte Version auf dem Gerät bestätigt.
 

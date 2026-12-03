@@ -57,6 +57,7 @@ test("Alte Profile, parallele lokale Änderungen und getrennte Freigaben", async
   });
   const old = await device.getOnboardingProfile();
   assert.equal(old.profileSyncEnabled, false);
+  assert.equal(old.calendar, "western");
   assert.deepEqual(old.traditions, ["catholic"]);
   assert.deepEqual(old.goals, ["daily", "altes Ziel"]);
   await Promise.all([device.updateOnboardingProfile({ name: "Eva" }), device.updateOnboardingProfile({ textSize: "large" })]);
@@ -64,11 +65,14 @@ test("Alte Profile, parallele lokale Änderungen und getrennte Freigaben", async
   assert.equal(device.useProfile().textSize, "large");
   assert.equal(sent.length, 0);
 
+  await device.updateOnboardingProfile({ calendar: "none" });
+  assert.equal(sent.length, 0);
   await device.updateOnboardingProfile({ profileSyncEnabled: true, scriptureInterests: ["group:torah"] });
   await device.retryProfileSync();
   assert.equal(device.useProfileSyncStatus(), "synced");
   const { body, token } = sent[0];
   assert.match(token, /^[a-f0-9]{64}$/);
+  assert.equal(body.changes.calendar, "none");
   assert.deepEqual(body.changes.traditions, []);
   assert.deepEqual(body.changes.goals, ["daily"]);
   assert.equal(body.changes.name, "Eva");
@@ -78,10 +82,14 @@ test("Alte Profile, parallele lokale Änderungen und getrennte Freigaben", async
   assert.deepEqual(fields.traditions, ["catholic"]);
 
   // A concurrent server edit advances its revision. Only local dirty fields replay.
-  fields.source = "Websuche"; version++;
+  fields.source = "Websuche"; fields.calendar = "orthodox"; version++;
   await device.updateOnboardingProfile({ textSize: "small" });
   await device.retryProfileSync();
   assert.equal(device.useProfile().source, "Websuche");
+  assert.equal(device.useProfile().calendar, "orthodox");
+  delete fields.calendar; // Ein noch nicht migriertes Serverprofil liefert dieses Feld erst nach der nächsten Änderung.
+  await device.retryProfileSync();
+  assert.equal(device.useProfile().calendar, "orthodox");
   assert.equal(device.useProfile().textSize, "small");
   assert.deepEqual(device.useProfile().goals, ["daily", "altes Ziel"]);
 

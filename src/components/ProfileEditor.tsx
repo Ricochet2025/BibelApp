@@ -2,12 +2,12 @@ import { router } from "expo-router";
 import { useState } from "react";
 import { Pressable, ScrollView, StyleSheet, Text, TextInput, View } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
-import { GoalChoices, ScriptureChoices, SourceChoices, SyncChoice, TextSizeChoices, TraditionChoices, TraditionSyncChoice } from "./onboarding/ProfileFields";
+import { CalendarChoices, GoalChoices, ScriptureChoices, SourceChoices, SyncChoice, TextSizeChoices, TraditionChoices, TraditionSyncChoice } from "./onboarding/ProfileFields";
 import { useProfile, updateOnboardingProfile, type OnboardingProfile } from "../lib/storage";
 import { classicTheme, colors, spacing } from "../theme";
 
 export const fieldLabels = {
-  textSize: "Schriftgröße", name: "Name", goals: "Was mich hierherführt", traditions: "Glaubenstraditionen",
+  textSize: "Schriftgröße", calendar: "Kalender für den Tagesvers", name: "Name", goals: "Was mich hierherführt", traditions: "Glaubenstraditionen",
   scriptureInterests: "Bücher und Schriften", source: "Wie ich die App gefunden habe", sync: "Datenschutz und Profilabgleich",
 };
 export type Field = keyof typeof fieldLabels;
@@ -45,6 +45,7 @@ function Form({ field, initial }: { field: Field; initial: OnboardingProfile }) 
     <ScrollView keyboardShouldPersistTaps="handled" contentContainerStyle={formStyles.content}>
       <Text accessibilityRole="header" style={formStyles.title}>{fieldLabels[field]}</Text>
       {field === "textSize" && <TextSizeChoices value={values.textSize} onChange={(v) => change("textSize", v)} />}
+      {field === "calendar" && <CalendarChoices value={values.calendar} onChange={(v) => change("calendar", v)} />}
       {field === "name" && <><Text style={formStyles.description}>So können wir dich persönlich ansprechen.</Text>
         <TextInput autoCapitalize="words" textContentType="givenName" placeholder="Dein Name" accessibilityLabel="Dein Name" maxLength={120}
           style={formStyles.input} value={values.name} onChangeText={(v) => change("name", v)} /></>}

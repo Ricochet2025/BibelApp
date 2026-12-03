@@ -112,6 +112,33 @@ Jede Zahl gibt die Zahl der Leseabschnitte mit Text unter genau diesem Bucheintr
 | Susanna | `sus` | — | — | — | 1 |
 | Bel und der Drache | `bel` | — | — | — | 1 |
 
+## Redaktionelle Prüfung der 18 zusätzlichen Bucheinträge
+
+„Heute“ bezieht seine Lesungen aus der Lutherbibel 1912. Die Tabelle hält für eine spätere Wahl der Ausgabe fest, welche Texte sich als kurze Lesung eignen und bei welchen der Kapitelleser den nötigen Zusammenhang bietet. Jede Stellenangabe folgt der Zählung der ausdrücklich genannten, offline mitgelieferten Fassung. [Menge-Text](../src/data/editions/menge.json) · [Griechischer Brenton-Text](../src/data/editions/septuaginta.json) · [Clementina-Text](../src/data/editions/vulgata.json)
+
+| Buch und Kennung | Geprüfte Stelle | Redaktionelle Einschätzung |
+| --- | --- | --- |
+| Tobit · `tob` | Menge 4,7–8 | **Kurze Lesung.** Tobits Rat an seinen Sohn verbindet die Zuwendung zu Armen mit der Frage, wie jemand mit wenig Besitz helfen kann. Beide Verse tragen den Gedanken gemeinsam. |
+| Judit · `jdt` | Menge 8,10–17 | **Im Leser.** Judit widerspricht den Stadtältesten, die Gottes Hilfe an eine Frist binden. Erst das Gespräch erklärt, warum sie in Vers 17 zur Geduld rät. |
+| Weisheit · `wis` | Menge 11,24–12,1 | **Lesung über die Kapitelgrenze hinweg.** Die Liebe zur Schöpfung führt zur Anrede Gottes als Freund des Lebens. Die Begründung über seinen Geist steht schon im nächsten Kapitel. |
+| Jesus Sirach · `sir` | Menge 6,13–15 | **Kurze Lesung.** Drei Bilder beschreiben treue Freundschaft als Schutz, Schatz und Arznei. In der gelieferten deutschen Fassung setzt die Reihe mit Vers 13 ein. |
+| Baruch · `bar` | Menge 5,1–4 | **Kurze Lesung.** Jerusalem wechselt das Trauergewand gegen den Mantel der Gerechtigkeit. Die Anrede an die Stadt gibt der Trostrede ihren Bezug. |
+| Brief des Jeremia · `lje` | Brenton 1,59–64 | **Im Leser.** Der Brief stellt Sonne, Wind und Wolken den machtlosen Kultbildern gegenüber. Der Schluss in Vers 64 erschließt den Sinn des Vergleichs. Der Brief steht in der Clementina unter Baruch 6, mit eigener Verszählung. |
+| 1. Makkabäer · `1ma` | Menge 4,54–59 | **Zusammenhängende Lesung.** Auf die Wiedereinweihung des Altars und die Freude der Gemeinde folgt der Beschluss zur jährlichen achttägigen Feier. So bleibt der historische Anlass sichtbar. |
+| 2. Makkabäer · `2ma` | Menge 15,37–39 | **Im Leser als Buchausklang.** Der Erzähler verabschiedet sich und vergleicht seine Darstellung mit einem gemischten Getränk. Der Schluss des Berichts erklärt dieses ungewöhnliche Bild. |
+| 3. Makkabäer · `3ma` | Brenton 6,31–32 | **Kurze Lesung mit Einleitung.** Die eben noch vom Tod bedrohten Juden stimmen ein überliefertes Lied an. Ein Satz zur Rettung vor der geplanten Hinrichtung erschließt den Wechsel von Klage zu Lob. |
+| 4. Makkabäer · `4ma` | Brenton 1,1–4 | **Im Leser.** Die eröffnende Rede fragt, ob fromme Vernunft über die Leidenschaften herrschen kann. Die Beispiele führen in die Argumentation des Buches ein. |
+| 1. Esdras · `1es` | Brenton 4,38–41 | **Zusammenhängende Lesung.** In einem Redewettstreit preist der Sprecher die Wahrheit und ihre Unparteilichkeit. Die Zustimmung der Zuhörer in Vers 41 schließt die Szene. |
+| Gebet des Manasse · `man` | Menge 1,11–15 | **Gebetslesung.** Der Betende bekennt seine Schuld, bittet um Vergebung und endet mit einem Lobversprechen. Der Bogen vom gebeugten Herzen bis zum Amen trägt den Ausschnitt. |
+| Zusätze zu Ester · `addest` | Menge, Kapitel 7,1–6 | **Im Leser nach der Ester-Erzählung.** Mardochai deutet Quelle und Drachen aus seinem Traum auf Ester, sich selbst und Haman. Die deutsche Sammlung enthält die Teile 6 und 7. |
+| Ester, griechische Fassung · `esg` | Brenton 4,17k–17l | **Kurze Lesung.** Ester legt ihren königlichen Schmuck ab und bittet Gott um Hilfe. Beide Versbuchstaben gehören zur lokalen Fundstelle. In der Clementina beginnt dieselbe Gebetsszene in Ester 14,1–3. Im Menge-Sammeltext fehlt sie. |
+| Zusätze zu Daniel · `adddan` | Menge, Kapitel 3,27–33 | **Gebetslesung.** Der erste Vers stellt die drei Singenden im Ofen vor. Die folgenden Lobpreisungen können dadurch den Stimmen in der Erzählung zugeordnet werden. |
+| Daniel, griechische Fassung · `dag` | Brenton 3,57–59 | **Kurze Lesung.** Der wiederholte Ruf an die Schöpfung, den Himmel und die Engel bildet eine Strophe des Ofengesangs. Im Menge-Sammeltext steht dieser Abschnitt in 3,34–36, mit anderer Reihenfolge von Engeln und Himmel. |
+| Susanna · `sus` | Brenton 1,48–62 | **Im Leser.** Daniel fordert die erneute Prüfung der Anklage. Erst die getrennte Befragung und der Ausgang erklären, wie das falsche Zeugnis gegen Susanna offenbar wird. Die Erzählung steht bei Menge in den Daniel-Zusätzen 1 und in der Clementina in Daniel 13. |
+| Bel und der Drache · `bel` | Brenton 1,13–21 | **Im Leser.** Versiegelte Türen, verstreute Asche und die später entdeckten Fußspuren bilden eine zusammenhängende Beweisführung. Die Episode gehört bei Menge zu den Daniel-Zusätzen 2 und in der Clementina zu Daniel 14. |
+
+Bei einer Übernahme in weitere Ausgaben braucht jede Lesung ihre eigenen Stellenkoordinaten. Das gilt auch für parallel erzählte Szenen in Sammeltexten. Psalm 151 ist ein zusätzlicher Leseabschnitt unter der bereits vorhandenen Kennung `psa` und wird deshalb in der folgenden Bestandsnotiz behandelt.
+
 ## Deutsche Buchwünsche und Fassungsunterschiede
 
 - **Brief des Jeremia.** In der verwendeten Menge-Digitalisierung ist die Briefdatei leer, Baruch endet mit 5,9. Auf Latein steht der Brief in Baruch 6, auf Altgriechisch als eigener Eintrag. [Menge-Quelldateien](https://github.com/renehamburger/Menge-Bibel/tree/28648a1bd8779238539509f62ece8b672b6d429f/Bibel.txt/Apokryphen) · [Clementina, Aufbau und Verszählung](https://vulgate.contabulate.org/sources.html)

@@ -6,11 +6,11 @@ import { ClassicIcon } from "../components/ClassicIcon";
 import { ChapterIllustrations } from "../components/ChapterIllustrations";
 import { BookTileGrid } from "../components/BookTileGrid";
 import { useLibrary } from "../context/LibraryContext";
-import { books, formatReference, getBook, getChapter } from "../data/bible";
+import { books, formatReference, getBook, getChapter, passageText } from "../data/bible";
 import { editionBooks } from "../data/readingEditions";
 import { useProfile, saveReadingPosition } from "../lib/storage";
 import { classicTheme, colors, readingFontSize, spacing } from "../theme";
-import type { VerseRef } from "../types/bible";
+import type { PassageRef } from "../types/bible";
 
 function back() {
   if (router.canGoBack()) router.back();
@@ -24,7 +24,7 @@ function Button({ title, label, onPress }: { title: string; label?: string; onPr
 }
 
 export default function Reader() {
-  const params = useLocalSearchParams<{ bookId?: string; chapter?: string; verse?: string }>();
+  const params = useLocalSearchParams<{ bookId?: string; chapter?: string; verse?: string; endVerse?: string }>();
   const book = getBook(typeof params.bookId === "string" ? params.bookId : "gen");
   const chapterNumber = Number(params.chapter ?? 1);
   const verseNumber = Number(params.verse ?? 1);
@@ -33,15 +33,17 @@ export default function Reader() {
     return <SafeAreaView style={styles.page}><View style={styles.bar}><Button title="Zurück" onPress={back} /></View>
       <Text style={styles.heading}>Diese Bibelstelle ist nicht verfügbar.</Text></SafeAreaView>;
   }
-  return <ChapterReader key={[book.id, chapterNumber, verseNumber].join("/")}
-    location={{ bookId: book.id, chapter: chapterNumber, verse: verseNumber }} />;
+  const end = Number(params.endVerse);
+  const endVerse = Number.isInteger(end) && end > verseNumber && end <= chapter.verses.length ? end : undefined;
+  return <ChapterReader key={[book.id, chapterNumber, verseNumber, endVerse].join("/")}
+    location={{ bookId: book.id, chapter: chapterNumber, verse: verseNumber, endVerse }} />;
 }
 
-function ChapterReader({ location }: { location: VerseRef }) {
+function ChapterReader({ location }: { location: PassageRef }) {
   const { bookId, chapter: number, verse: anchor } = location;
   const book = getBook(bookId)!;
   const chapter = useMemo(() => getChapter(bookId, number)!, [bookId, number]);
-  const [selected, setSelected] = useState(anchor);
+  const [selection, setSelection] = useState(location);
   const textSize = readingFontSize(useProfile()?.textSize);
   const [picker, setPicker] = useState<"books" | "chapters" | null>(null);
   const [pickerBook, setPickerBook] = useState(book);
@@ -49,6 +51,7 @@ function ChapterReader({ location }: { location: VerseRef }) {
   const offsets = useRef<number[]>([]);
   const dragging = useRef(false);
   const lastSaved = useRef(anchor);
+  const savedEnd = useRef(location.endVerse);
   const layoutAnchor = useRef(anchor);
   const library = useLibrary();
   // A new font size changes every following verse's offset. Re-anchor the fresh
@@ -59,16 +62,17 @@ function ChapterReader({ location }: { location: VerseRef }) {
     offsets.current = [];
   }, [textSize]);
   useEffect(() => {
-    void saveReadingPosition({ bookId, chapter: number, verse: anchor });
-  }, [bookId, number, anchor]);
+    void saveReadingPosition({ bookId, chapter: number, verse: anchor, endVerse: location.endVerse });
+  }, [bookId, number, anchor, location.endVerse]);
   function remember(verse: number) {
-    if (lastSaved.current === verse) return;
+    if (lastSaved.current === verse && savedEnd.current === undefined) return;
     lastSaved.current = verse;
+    savedEnd.current = undefined;
     void saveReadingPosition({ bookId, chapter: number, verse });
   }
   function openChapter(id: string, value: number) {
     setPicker(null);
-    router.setParams({ bookId: id, chapter: String(value), verse: "1" });
+    router.setParams({ bookId: id, chapter: String(value), verse: "1", endVerse: undefined });
   }
   const index = books.indexOf(book);
   const prev = number > 1 ? [book.id, number - 1] as const
@@ -97,8 +101,9 @@ function ChapterReader({ location }: { location: VerseRef }) {
     }
     remember(visible);
   }
-  const ref = { bookId, chapter: number, verse: selected };
-  const selection = chapter.verses[selected - 1];
+  const ref = selection;
+  const lastSelected = ref.endVerse ?? ref.verse;
+  const selectedText = passageText(ref)!;
   function reportFailure() { Alert.alert("Die Aktion konnte nicht abgeschlossen werden."); }
 
   return <SafeAreaView style={styles.page}>
@@ -114,10 +119,12 @@ function ChapterReader({ location }: { location: VerseRef }) {
       <Text accessibilityRole="header" style={styles.heading}>{book.id === "psa" ? "Psalm" : book.name} {number}</Text>
       <ChapterIllustrations edition="luther" bookId={book.id} bookName={book.name} chapter={number} />
       {chapter.verses.map((verse) => <Pressable key={verse.verse} accessibilityRole="button"
-        accessibilityLabel={"Vers " + verse.verse + ". " + verse.text} accessibilityState={{ selected: selected === verse.verse }}
+        accessibilityLabel={"Vers " + verse.verse + ". " + verse.text}
+        aria-pressed={ref.verse <= verse.verse && verse.verse <= lastSelected}
+        accessibilityState={{ selected: ref.verse <= verse.verse && verse.verse <= lastSelected }}
         onLayout={({ nativeEvent }) => { offsets.current[verse.verse] = nativeEvent.layout.y; if (verse.verse === layoutAnchor.current) anchorScroll(); }}
-        onPress={() => { setSelected(verse.verse); remember(verse.verse); }}
-        style={[styles.verse, verse.verse === selected && styles.selected]}>
+        onPress={() => { setSelection({ bookId, chapter: number, verse: verse.verse }); remember(verse.verse); }}
+        style={[styles.verse, ref.verse <= verse.verse && verse.verse <= lastSelected && styles.selected]}>
         <Text style={[styles.body, { fontSize: textSize, lineHeight: Math.round(textSize * 1.55) }]}>
           <Text style={styles.number}>{verse.verse}{'  '}</Text>{verse.text}
         </Text>
@@ -132,11 +139,11 @@ function ChapterReader({ location }: { location: VerseRef }) {
           style={[styles.action, library.isBookmarked(ref) && styles.selected]} onPress={() => library.toggleBookmark(ref).catch(reportFailure)}>
           <ClassicIcon name="bookmark" color={colors.primary} /></Pressable>
         <Pressable accessibilityRole="button" accessibilityLabel="Favorit" accessibilityState={{ selected: library.isFavorite(ref) }}
-          style={[styles.action, library.isFavorite(ref) && styles.selected]} onPress={() => library.toggleFavorite(ref, selection.text).catch(reportFailure)}>
+          style={[styles.action, library.isFavorite(ref) && styles.selected]} onPress={() => library.toggleFavorite(ref, selectedText).catch(reportFailure)}>
           <ClassicIcon name="heart" color={colors.primary} /></Pressable>
-        {!(bookId === "psa" && number === 119 && selected === 105) &&
+        {!(bookId === "psa" && number === 119 && ref.verse <= 105 && lastSelected >= 105) &&
           <Pressable accessibilityRole="button" accessibilityLabel="Vers teilen" style={styles.action}
-            onPress={() => Share.share({ message: selection.text + "\n" + formatReference(ref) + " · Lutherbibel 1912" }).catch(reportFailure)}>
+            onPress={() => Share.share({ message: selectedText + "\n" + formatReference(ref) + " · Lutherbibel 1912" }).catch(reportFailure)}>
             <ClassicIcon name="share" color={colors.primary} /></Pressable>}
       </View>
     </View>

@@ -1,6 +1,6 @@
 import AsyncStorage from "@react-native-async-storage/async-storage";
 import { isEdition, type HistoricalEdition } from "../data/readingEditions";
-import { Bookmark, FavoriteVerse, VerseRef } from "../types/bible";
+import { samePassage, type Bookmark, type FavoriteVerse, type PassageRef } from "../types/bible";
 
 /**
  * Lokale Persistenz für Lesezeichen & Favoriten (MVP).
@@ -21,17 +21,13 @@ async function readJson<T>(key: string, fallback: T): Promise<T> {
   }
 }
 
-function sameRef(a: VerseRef, b: VerseRef) {
-  return a.bookId === b.bookId && a.chapter === b.chapter && a.verse === b.verse;
-}
-
 // Each list update reads its predecessor's committed state, including rapid taps.
 const pending = new Map<string, Promise<unknown>>();
-function changeList<T extends VerseRef>(key: string, entry: T): Promise<T[]> {
+function changeList<T extends PassageRef>(key: string, entry: T): Promise<T[]> {
   const operation = (pending.get(key) ?? Promise.resolve()).catch(() => undefined).then(async () => {
     const current = await readJson<T[]>(key, []);
-    const next = current.some((item) => sameRef(item, entry))
-      ? current.filter((item) => !sameRef(item, entry)) : [...current, entry];
+    const next = current.some((item) => samePassage(item, entry))
+      ? current.filter((item) => !samePassage(item, entry)) : [...current, entry];
     await AsyncStorage.setItem(key, JSON.stringify(next));
     return next;
   });
@@ -42,13 +38,13 @@ function changeList<T extends VerseRef>(key: string, entry: T): Promise<T[]> {
 export function getBookmarks() { return readJson<Bookmark[]>(BOOKMARKS_KEY, []); }
 export function getFavorites() { return readJson<FavoriteVerse[]>(FAVORITES_KEY, []); }
 
-export function toggleBookmark(ref: VerseRef) {
+export function toggleBookmark(ref: PassageRef) {
   return changeList<Bookmark>(BOOKMARKS_KEY, { ...ref, createdAt: new Date().toISOString() });
 }
-export function toggleFavorite(ref: VerseRef, text: string) {
+export function toggleFavorite(ref: PassageRef, text: string) {
   return changeList<FavoriteVerse>(FAVORITES_KEY, { ...ref, text, createdAt: new Date().toISOString() });
 }
-export type ReadingPosition = VerseRef | { edition: HistoricalEdition; bookId: string; section: number };
+export type ReadingPosition = PassageRef | { edition: HistoricalEdition; bookId: string; section: number };
 
 export async function getReadingPosition(): Promise<ReadingPosition | null> {
   const position = await readJson<ReadingPosition | null>(READING_KEY, null);

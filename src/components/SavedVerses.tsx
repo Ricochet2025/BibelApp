@@ -3,7 +3,7 @@ import { router } from "expo-router";
 import { FlatList, Pressable, StyleSheet, Text, View } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import { useLibrary } from "../context/LibraryContext";
-import { formatReference, getVerse } from "../data/bible";
+import { formatReference, passageText } from "../data/bible";
 import { useProfile } from "../lib/storage";
 import { classicTheme, colors, readingFontSize, spacing } from "../theme";
 import type { Bookmark } from "../types/bible";
@@ -30,17 +30,18 @@ export function SavedVerses({ kind: initialKind }: { kind: Kind }) {
       </Pressable>)}
     </View>
     <FlatList<Bookmark> key={kind} data={sorted} contentContainerStyle={styles.list}
-      keyExtractor={(item) => [item.bookId, item.chapter, item.verse].join("/")}
+      keyExtractor={(item) => [item.bookId, item.chapter, item.verse, item.endVerse ?? item.verse].join("/")}
       ListEmptyComponent={<View style={styles.empty}>
         <Text style={styles.message}>{favorite ? "Deine Lieblingsverse" : "Deine Lesezeichen"}</Text>
         <Text style={styles.body}>{favorite ? "Wähle im Kapitel einen Vers und tippe auf das Herz." : "Wähle im Kapitel einen Vers und tippe auf das Lesezeichen."}</Text>
       </View>}
       renderItem={({ item }) => {
-        const verse = getVerse(item);
-        return <Pressable accessibilityRole="link" disabled={!verse} style={styles.item} onPress={() =>
-          router.push({ pathname: "/reader", params: { bookId: item.bookId, chapter: item.chapter, verse: item.verse } })}>
+        const text = passageText(item);
+        return <Pressable accessibilityRole="link" disabled={!text} style={styles.item} onPress={() =>
+          router.push({ pathname: "/reader", params: { bookId: item.bookId, chapter: item.chapter, verse: item.verse,
+            ...(item.endVerse && { endVerse: item.endVerse }) } })}>
           <Text style={styles.ref}>{formatReference(item)} ›</Text>
-          <Text numberOfLines={3} style={[styles.body, { fontFamily: classicTheme.serif, fontSize, lineHeight: Math.ceil(fontSize * 1.45) }]}>{verse?.text ?? "Diese Stelle ist in der aktuellen Ausgabe nicht verfügbar."}</Text>
+          <Text numberOfLines={3} style={[styles.body, { fontFamily: classicTheme.serif, fontSize, lineHeight: Math.ceil(fontSize * 1.45) }]}>{text ?? "Diese Stelle ist in der aktuellen Ausgabe nicht verfügbar."}</Text>
         </Pressable>;
       }} />
   </SafeAreaView>;

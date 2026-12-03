@@ -1,6 +1,7 @@
 import { useMemo, useState } from "react";
 import { FlatList, Modal, Pressable, StyleSheet, Text, TextInput, View } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
+import { calendarOptions, type CalendarPreference } from "../../data/calendarOptions";
 import { goalOptions, scriptureBooks, scriptureGroups, sizeOptions, sourceOptions, traditionOptions, type ProfileOption } from "../../data/profileOptions";
 import { usesUnencryptedLan } from "../../lib/api";
 import { getVerse } from "../../data/bible";
@@ -27,6 +28,11 @@ export function TraditionChoices(props: MultiProps) {
   return <MultiChoices {...props} options={traditionOptions} />;
 }
 
+export function CalendarChoices({ value, onChange }: SingleProps<CalendarPreference>) {
+  return calendarOptions.map((option) => <Choice key={option.value} label={option.label} detail={option.detail}
+    selected={value === option.value} onPress={() => onChange(option.value)} />);
+}
+
 export function SourceChoices({ value, onChange }: SingleProps<string>) {
   return sourceOptions.map((option) => <Choice key={option} label={option} selected={value === option}
     onPress={() => onChange(value === option ? "" : option)} />);
@@ -46,7 +52,7 @@ export function TextSizeChoices({ value, onChange }: SingleProps<ReadingSize>) {
 }
 
 export function SyncChoice({ value, onChange }: SingleProps<boolean>) {
-  const detail = "Überträgt Anrede, Herkunftsangabe, Ziele, Schriftinteressen, Textgröße, Bibelausgabe und Gestaltung. Du kannst die Freigabe im Profil widerrufen."
+  const detail = "Überträgt Anrede, Herkunftsangabe, Ziele, Schriftinteressen, Textgröße, Kalenderwahl, Bibelausgabe und Gestaltung. Du kannst die Freigabe im Profil widerrufen."
     + (usesUnencryptedLan() ? " Im lokalen Test-WLAN erfolgt die Übertragung unverschlüsselt." : "");
   return <Choice multiple label="Mein Profil auf dem App-Server speichern" detail={detail}
     selected={value} onPress={() => onChange(!value)} />;

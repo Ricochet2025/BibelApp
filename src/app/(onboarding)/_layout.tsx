@@ -1,7 +1,7 @@
 import { Redirect, Stack, useSegments } from "expo-router";
 import { OnboardingProvider } from "../../context/OnboardingContext";
 
-const activeSteps = new Set(["welcome", "name", "goals", "denomination", "interests", "appearance", "source"]);
+const activeSteps = new Set(["welcome", "name", "goals", "denomination", "calendar", "interests", "appearance", "source"]);
 
 export default function OnboardingLayout() {
   const segments = useSegments();

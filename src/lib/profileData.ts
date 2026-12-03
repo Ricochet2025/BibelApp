@@ -1,14 +1,16 @@
+import { normalizeCalendar, type CalendarPreference } from "../data/calendarOptions";
 import { goalOptions, scriptureBooks, scriptureGroups, traditionOptions } from "../data/profileOptions";
 
 export type OnboardingProfile = {
   name: string; source: string; religiousDataConsent: boolean; denomination: string;
   translation: string; faithStage: string; goals: string[]; interests: string[];
   theme: string; iconStyle: string; textSize: "small" | "medium" | "large";
+  calendar: CalendarPreference;
   notificationCount: number; notificationTimes: string[]; completedAt: string;
   traditions: string[]; scriptureInterests: string[]; profileSyncEnabled: boolean; traditionsSyncEnabled: boolean;
 };
 
-type NewFields = "traditions" | "scriptureInterests" | "profileSyncEnabled" | "traditionsSyncEnabled";
+type NewFields = "calendar" | "traditions" | "scriptureInterests" | "profileSyncEnabled" | "traditionsSyncEnabled";
 export type ProfileInput = Omit<OnboardingProfile, NewFields> & Partial<Pick<OnboardingProfile, NewFields>>;
 
 const legacyGoals: Record<string, string> = {
@@ -41,6 +43,7 @@ export function normalizeProfile(raw: Partial<OnboardingProfile>): OnboardingPro
     interests: strings(raw.interests), theme: "classic", translation: "luther1912", iconStyle: raw.iconStyle ?? "klassisch",
     notificationCount: Number.isInteger(raw.notificationCount) ? raw.notificationCount! : 0,
     notificationTimes: strings(raw.notificationTimes), completedAt: raw.completedAt ?? new Date().toISOString(),
+    calendar: normalizeCalendar(raw.calendar),
     textSize: raw.textSize === "large" || raw.textSize === "small" ? raw.textSize : "medium",
     traditions: raw.traditions === undefined && legacyTradition ? [legacyTradition]
       : strings(raw.traditions).filter((t) => traditions.has(t)),
@@ -51,7 +54,7 @@ export function normalizeProfile(raw: Partial<OnboardingProfile>): OnboardingPro
 
 export function remoteProfile(p: OnboardingProfile) {
   return { name: p.name, source: p.source, goals: p.goals.filter((g) => goals.has(g)),
-    textSize: p.textSize, theme: p.theme, translation: p.translation, scriptureInterests: p.scriptureInterests,
+    calendar: p.calendar, textSize: p.textSize, theme: p.theme, translation: p.translation, scriptureInterests: p.scriptureInterests,
     traditionsSyncEnabled: p.traditionsSyncEnabled, traditions: p.traditionsSyncEnabled ? p.traditions : [] };
 }
 

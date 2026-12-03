@@ -8,7 +8,7 @@ export default function AppearanceScreen() {
   const router = useRouter();
   const { data, setTextSize } = useOnboarding();
   const next = () => router.push("/(onboarding)/source");
-  return <ClassicStep step={6} title={profileQuestions.size} onNext={next} onSkip={() => { setTextSize("medium"); next(); }}>
+  return <ClassicStep step={7} title={profileQuestions.size} onNext={next} onSkip={() => { setTextSize("medium"); next(); }}>
     <TextSizeChoices value={data.textSize} onChange={setTextSize} />
   </ClassicStep>;
 }

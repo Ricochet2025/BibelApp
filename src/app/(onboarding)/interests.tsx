@@ -8,7 +8,7 @@ export default function InterestsScreen() {
   const router = useRouter();
   const { data, updateChoices } = useOnboarding();
   const next = () => router.push("/(onboarding)/appearance");
-  return <ClassicStep step={5} title={profileQuestions.scriptures} detail="Wähle ganze Sammlungen oder einzelne Bücher."
+  return <ClassicStep step={6} title={profileQuestions.scriptures} detail="Wähle ganze Sammlungen oder einzelne Bücher."
     onNext={next} onSkip={() => { updateChoices({ scriptureInterests: [] }); next(); }}>
     <ScriptureChoices values={data.scriptureInterests} onChange={(scriptureInterests) => updateChoices({ scriptureInterests })} />
   </ClassicStep>;

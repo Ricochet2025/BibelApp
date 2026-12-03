@@ -1,4 +1,4 @@
-import type { Chapter, Verse, VerseRef } from "../types/bible";
+import type { Chapter, PassageRef, Verse, VerseRef } from "../types/bible";
 import bookNames from "./bookNames.json";
 import luther1912 from "./luther1912.json";
 
@@ -49,10 +49,20 @@ export function getVerse(ref: VerseRef): Verse | undefined {
   if (text) return { verse: ref.verse, text };
 }
 
-export function formatReference(ref: VerseRef): string {
+export function passageText(ref: PassageRef): string | undefined {
+  const end = ref.endVerse ?? ref.verse;
+  const book = getBook(ref.bookId);
+  const chapter = book && luther1912[book.id][ref.chapter - 1];
+  if (!chapter || !Number.isInteger(ref.verse) || ref.verse < 1 ||
+    !Number.isInteger(end) || end < ref.verse || end > chapter.length) return undefined;
+  return chapter.slice(ref.verse - 1, end).join(" ");
+}
+
+export function formatReference(ref: PassageRef): string {
   const book = getBook(ref.bookId);
   const name = book?.id === "psa" ? "Psalm" : (book?.name ?? ref.bookId);
-  return `${name} ${ref.chapter},${ref.verse}`;
+  const end = ref.endVerse && ref.endVerse > ref.verse ? "–" + ref.endVerse : "";
+  return `${name} ${ref.chapter},${ref.verse}${end}`;
 }
 
 const verseCount = books.reduce((total, book) =>

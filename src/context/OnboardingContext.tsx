@@ -1,5 +1,7 @@
 import React, { createContext, useContext, useState } from "react";
 
+import { defaultCalendar, type CalendarPreference } from "../data/calendarOptions";
+
 export type ThemePreference = string;
 export type TextSizePreference = "small" | "medium" | "large";
 
@@ -14,6 +16,7 @@ type OnboardingData = {
   interests: string[];
   traditions: string[];
   scriptureInterests: string[];
+  calendar: CalendarPreference;
   profileSyncEnabled: boolean;
   traditionsSyncEnabled: boolean;
   theme: ThemePreference;
@@ -25,7 +28,7 @@ type OnboardingData = {
 
 type OnboardingContextValue = {
   data: OnboardingData;
-  updateChoices: (change: Partial<Pick<OnboardingData, "goals" | "traditions" | "scriptureInterests" | "profileSyncEnabled" | "traditionsSyncEnabled">>) => void;
+  updateChoices: (change: Partial<Pick<OnboardingData, "goals" | "calendar" | "traditions" | "scriptureInterests" | "profileSyncEnabled" | "traditionsSyncEnabled">>) => void;
   setName: (name: string) => void;
   setSource: (source: string) => void;
   setReligiousDataConsent: (consent: boolean) => void;
@@ -51,6 +54,7 @@ const initialData: OnboardingData = {
   interests: [],
   traditions: [],
   scriptureInterests: [],
+  calendar: defaultCalendar,
   profileSyncEnabled: false,
   traditionsSyncEnabled: false,
   theme: "classic",

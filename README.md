@@ -2,9 +2,11 @@
 
 Der Tab „Bibel“ öffnet die bebilderte Bücherliste der vier Offline-Ausgaben. Ein Tipp auf eine Kachel führt zur Kapitelauswahl. Jedes Buch hat in allen Ausgaben dasselbe Buchbild. Im Kapitel lässt sich die Illustration zur Textstelle oder das Bild zum Buch in voller Ansicht öffnen. Auf „Heute“ führt die verlinkte Editionsangabe direkt zur Bücherauswahl. Die Lutherbibel 1912 enthält 66 Bücher und 31.102 Verse, die deutsche Menge-Bibel 76 lesbare Bucheinträge, die lateinische Vulgata 73 und die altgriechische Septuaginta 52. Suche, Tagesverse, Favoriten, Lesezeichen und Chatbelege verwenden die Lutherbibel 1912. Im Tab „Profil“ lassen sich alle Onboarding-Angaben ändern und Buchwünsche oder Feedback senden. Über „Aa“ im Kapitel lässt sich die Schriftgröße direkt einstellen. Die Begleitung sendet nach Zustimmung eine Bibelfrage an das FastAPI-Backend. Ein Tipp auf die belegte Stelle öffnet den Vers. Über „Zurück“ gelangt man wieder ins Gespräch.
 
+„Heute“ öffnet offline die für das Datum geplante Lesung. Bild, Vers und Quelle bleiben beim Ausblenden der Navigation an ihrem Platz. Im Profil lässt sich der Festkalender wählen. Die Redaktion begründet Einzelauswahl, Versgruppen und Kontextstellen je Buch. [Leseplan](Sources/Heute-Kalender.md) · [Lesungskatalog und Buchprüfung](Sources/Heute-Lesungen.md)
+
 ## Auf dem Mac starten
 
-Der Stand von Build 5 liegt auf dem Branch `handover/ios-mac-classic`. Mit Git lässt sich das Projekt auf dem Mac auschecken.
+Der Übergabebranch für den Mac heißt `handover/ios-mac-classic`.
 
 ```sh
 git clone --branch handover/ios-mac-classic https://github.com/Ricochet2025/BibelApp.git

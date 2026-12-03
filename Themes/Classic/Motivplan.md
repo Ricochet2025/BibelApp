@@ -1,8 +1,25 @@
 # Motivplan für die Bibel-App
 
+## Welche Bilder auf „Heute“ erscheinen
+
+Der Classic-Bestand umfasst **187 nummerierte Illustrationen**. Mit den Motiven 165–187 kamen 23 neue Aquarelle hinzu. Sie begleiten unter anderem Advent, Karwoche und Ostern, zwei weitere Szenen aus der Rut-Reihe und die Erschaffung der Menschen als Gottes Ebenbild. Alle 187 Motive sind als PNG-Original, als optimiertes WebP für die App und als quadratische Bücherkachel vorhanden. In der durchsuchbaren Galerie lassen sich die Dateien einzeln öffnen. [Bildverzeichnis](motive/Bildverzeichnis.html) · [PNG-Originale](motive/originale/) · [App-Bilder](motive/app/) · [Bücherkacheln](motive/kacheln/) · [Produktionsprompts](motive/Produktionsprompts.json)
+
+Die App wählt zuerst die Lesung. Für einen Einzelvers sucht sie die freigegebene Illustration, für eine längere Lesung die Szene mit der größten Überschneidung im Versbereich. Danach folgen ein Bild für den umgebenden Abschnitt, ein redaktionell geprüftes Motiv zu derselben Szene oder Bildsprache und das feste Buchbild. Für die Luther-Lesungen sind **195 Querbezüge** eingetragen. So zeigt Jesaja 25,8 dieselbe vorsichtige Berührung beim Abwischen einer Träne wie Offenbarung 21,4. Feste Werk- und Standardbilder decken weitere Quellen ab. [Stellen und Abschnitte](motive/stellen.json) · [Altes Testament](motive/lesungsmotive-at.json) · [Weisheitsbücher](motive/lesungsmotive-weisheit.json) · [Neues Testament](motive/lesungsmotive-nt.json)
+
+| Auswahl in der ausgelieferten Fassung | Ausgewertete Lesungen bzw. Kalendertage | Verschiedene angezeigte Illustrationen |
+| --- | ---: | ---: |
+| Gesamter Katalog der Luther-Lesungen | 453 Lesungen | **139** |
+| Erste Tageslesung 2027 · westlicher Kirchenkalender | 365 Tage | **125** |
+| Erste Tageslesung 2027 · orthodoxer Kalender (julianisch) | 365 Tage | **124** |
+| Erste Tageslesung 2027 · ohne kirchliche Festtage | 365 Tage | **127** |
+
+Für diese Zahlen wurde jede Lesung mit ihrem vollständigen Versbereich durch die Bildauswahl der App geschickt. Für die drei Jahreswerte lieferte der Offline-Kalender an jedem örtlichen Datum die erste Tageslesung. Mehrfache Verwendungen derselben Bilddatei zählen pro Tabellenzeile einmal. Ein Beispiel ist der 2. Dezember 2026 im westlichen Kalender. Zu Jesaja 11,1–2 zeigt „Heute“ den grünen Trieb am alten Baumstumpf, Motiv 177. [Lesungskatalog](../../src/data/todayReadingCatalog.json) · [Tageskalender](../../src/data/todayCalendar.ts) · [Bildauswahl](../../src/data/classicArtwork.ts) · [Motiv 177 im Original](motive/originale/motif-177.png)
+
+Für weitere Aufträge zählt auch die sichtbare Abwechslung zwischen zwei Tageslesungen. Rut und Boas auf der Tenne, der frische Trieb an der Rinde und das Wachs einer Honigwabe erzählen durch unterschiedliche Ausschnitte, Materialien und Lichtquellen. Die folgenden Gestaltungsregeln halten diese Vielfalt auch bei größeren Serien fest.
+
 ## Vier Standardbilder für die Lücken
 
-Auf „Heute“ bekommt jede ausgewählte Bibelstelle oder Textstelle eine Bildfläche. Ein freigegebenes Einzelmotiv hat Vorrang. Bei Bibelversen ohne Stellenmotiv erscheint das feste Bild des Buches. Alle vier Ausgaben nutzen dieselbe Buchzuordnung. Eine genaue Versillustration folgt weiterhin der Zählung und dem geprüften Inhalt ihrer Ausgabe. Die vier Standardbilder stehen für weitere Quellen ohne Werkbild oder später hinzukommende Bücher ohne Buchmotiv bereit. Dieselbe Stelle soll beim Zurückkehren und beim Blättern durch einen langen Text dasselbe Bild behalten. Die Versauswahl läuft unabhängig vom Bildbestand. Die vier Illustrationen sind als einzelne, textfreie Hochformate von 887 × 1774 Pixeln verfügbar. [Bildkatalog und Herkunft](../../bildkatalog.json)
+Alle vier Bibelausgaben verwenden dieselbe Buchzuordnung. Eine genaue Versillustration folgt der Zählung und dem geprüften Inhalt ihrer Ausgabe. Die vier Standardbilder stehen für weitere Quellen ohne Werkbild oder später hinzukommende Bücher ohne Buchmotiv bereit. Beim Zurückkehren und beim Blättern durch einen langen Text behält die Stelle ihr Bild. Die vier Illustrationen sind als einzelne, textfreie Hochformate von 887 × 1774 Pixeln verfügbar. [Bildkatalog und Herkunft](../../bildkatalog.json)
 
 Die [Buchbildliste](motive/buchmotive.json) umfasst alle 84 Buchkennungen der App. Für 1. Mose ist „Das erste Licht“ hinterlegt. Baruch verwendet „Jerusalem legt das Trauergewand ab“. Das Bild zu Baruch 6,7–8 in der Clementina bleibt der dortigen Stelle zugeordnet und dient auch als Buchmotiv für den griechischen Brief des Jeremia. Ester und Daniel teilen ihr Buchbild mit ihren griechischen Fassungen. Die Zusammenstellung der Schriften und Zusätze ist im [Bücherverzeichnis](../../Sources/Buecherverzeichnis.md) erläutert.
 
@@ -46,11 +63,11 @@ Jeder Auftrag bekommt den **Erzählort, den zeitlichen Rahmen und zwei sichtbare
 
 Bei der Sichtprüfung zuerst den gesamten Bildrand auf zeitfremde Gegenstände prüfen, danach den Beschnitt als Bücherkachel und hinter dem Vers. Aus Psalm-, Daniel- und Esterfassungen eine eigene Zuordnung pro Ausgabe machen. Der Katalog hält Quelle, Prompt, Bildrevision und verwendete Referenzen fest. [Ausgaben und Zählweisen](../../Sources/Buecherverzeichnis.md)
 
-## Die erste Serie von Stellenillustrationen
+## Historischer Bestand der ersten Motivserie
 
-Die Serie umfasst **164 Stellenillustrationen**. 153 davon erschließen alle 66 Bücher der Lutherbibel 1912. Zehn weitere zeigen Stellen aus der Menge-Bibel, der Septuaginta und der Vulgata. Eine Illustration begleitet das Augustinus-Zitat. Die fünf schon zuvor illustrierten Stellen sind im Bestand berücksichtigt.
+Die erste Produktionsserie umfasste **164 Illustrationen** (Motive 001–164). 153 davon erschließen alle 66 Bücher der Lutherbibel 1912. Zehn weitere zeigen Stellen aus der Menge-Bibel, der Septuaginta und der Vulgata. Eine Illustration begleitet das Augustinus-Zitat. Die fünf schon zuvor illustrierten Stellen sind im Bestand berücksichtigt.
 
-Im [Bildverzeichnis](motive/Bildverzeichnis.html) lässt sich die Serie nach Buch, Stelle oder Motiv durchsuchen. Jeder Eintrag öffnet das PNG-Original oder seine optimierte App-Fassung. Für die Bücherliste sind die Motive zusätzlich als kleine, quadratische Ausschnitte gespeichert. Für weitere Serien nach Buchabschnitten gibt es eine [Ausbaukarte](Ausbaukarte.md).
+Im [Bildverzeichnis](motive/Bildverzeichnis.html) lassen sich die erste Serie und ihre Ergänzungen nach Buch, Stelle oder Motiv durchsuchen. Jeder Eintrag öffnet das PNG-Original oder seine optimierte App-Fassung. Für die Bücherliste sind die Motive zusätzlich als kleine, quadratische Ausschnitte gespeichert. Für weitere Serien nach Buchabschnitten gibt es eine [Ausbaukarte](Ausbaukarte.md).
 
 Eine **Erzählung** zeigt eine Handlung der Stelle, ein **Textbild** greift einen im Wortlaut vorhandenen Gegenstand oder Vergleich auf. **Bildsprache** kennzeichnet eine freie bildliche Übertragung. Die Kompositionsdetails sind künstlerische Vorschläge. Der angegebene Versbereich ist der Prüfbereich für die Redaktion. Bei der Freigabe nur diejenigen Einzelverse oder Abschnitte mit dem Motiv verknüpfen, die es tatsächlich trägt. Kontakte, historische Requisiten und örtliche Gegebenheiten können dabei genauer gefasst werden.
 

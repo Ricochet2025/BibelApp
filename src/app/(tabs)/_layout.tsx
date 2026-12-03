@@ -1,6 +1,8 @@
 import { Tabs } from "expo-router";
 import { View } from "react-native";
+import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { ClassicIcon } from "../../components/ClassicIcon";
+import { readingTabStyle } from "../../components/useReadingFocus";
 import { colors } from "../../theme";
 
 const tabs = [
@@ -12,6 +14,7 @@ const tabs = [
 ] as const;
 
 export default function TabsLayout() {
+  const { bottom } = useSafeAreaInsets();
   return (
     <Tabs screenOptions={{
       headerShown: false, tabBarActiveTintColor: colors.primary, tabBarInactiveTintColor: colors.textMuted,
@@ -21,6 +24,7 @@ export default function TabsLayout() {
       {tabs.map(({ name, title, icon }) =>
         <Tabs.Screen key={name} name={name} options={{
           title,
+          ...(name === "index" && { tabBarStyle: readingTabStyle(bottom) }),
           tabBarIcon: ({ focused }) => <View style={{
             borderRadius: 16, paddingHorizontal: 10, paddingVertical: 2,
             backgroundColor: focused ? colors.sage : "transparent",

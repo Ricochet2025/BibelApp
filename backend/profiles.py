@@ -29,6 +29,7 @@ class ProfileFields(BaseModel):
     source: ShortText = ""
     goals: list[Goal] = Field(default_factory=list, max_length=8)
     scriptureInterests: list[str] = Field(default_factory=list, max_length=128)
+    calendar: Literal["western", "orthodox", "none"] = "western"
     textSize: Literal["small", "medium", "large"] = "medium"
     theme: Literal["classic"] = "classic"
     translation: Literal["luther1912"] = "luther1912"

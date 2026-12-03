@@ -8,7 +8,7 @@ import { colors, spacing } from "../../theme";
 export default function SourceScreen() {
   const { data, setSource, updateChoices } = useOnboarding();
   const { finish, saving, error } = useFinishOnboarding();
-  return <ClassicStep step={7} title={profileQuestions.source} nextLabel="Zur Bibel"
+  return <ClassicStep step={8} title={profileQuestions.source} nextLabel="Zur Bibel"
     onNext={finish} busy={saving} error={error}>
     <SourceChoices value={data.source} onChange={setSource} />
     <Text accessibilityRole="header" style={{ fontSize: 19, fontWeight: "600", color: colors.text,

@@ -56,6 +56,15 @@ class ProfileContract:
         self.assertEqual(records[0][0], hashlib.sha256(self.alice.encode()).hexdigest())
         self.assertNotIn("orthodox", records[0][1])
 
+    def test_calendar_preference_survives_older_clients(self):
+        initial = self.write(self.alice, name="Anna")
+        self.assertEqual(initial.json()["profile"]["calendar"], "western")
+        self.assertEqual(self.write(self.alice, 1, calendar="invented").status_code, 422)
+        for version, choice in enumerate(("orthodox", "none"), start=1):
+            self.assertEqual(self.write(self.alice, version, calendar=choice).json()["profile"]["calendar"], choice)
+        self.assertEqual(self.write(self.alice, 3, textSize="large").json()["profile"]["calendar"], "none")
+        self.assertEqual(self.api.get("/profile", headers=self.headers(self.alice)).json()["profile"]["calendar"], "none")
+
     def test_optimistic_updates_replay_and_permanent_revoke(self):
         op = str(uuid.uuid4())
         first = self.write(self.alice, op=op, name="Anna")

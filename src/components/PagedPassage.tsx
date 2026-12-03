@@ -8,7 +8,7 @@ type Props = {
   size: number;
   color: string;
   illustrated: boolean;
-  onFit: (end: number) => void;
+  onFit: (end: number, visibleHeight?: number) => void;
 };
 
 // Measure with the same Text as the displayed page. This also accounts for the
@@ -64,7 +64,7 @@ export function PagedPassage({ text, start, size, color, illustrated, onFit }: P
       <MeasurePage key={key} text={text} start={start} height={height} style={type}
         onFit={(value) => { setPages((old) => ({ ...old, [key]: value })); }} />}
     {end !== undefined && <Text testID="today-passage-page" key={key} style={type}
-      onLayout={() => onFit(end)}>{text.slice(start, end).trimEnd()}</Text>}
+      onLayout={({ nativeEvent }) => onFit(end, nativeEvent.layout.height)}>{text.slice(start, end).trimEnd()}</Text>}
   </View>;
 }
 

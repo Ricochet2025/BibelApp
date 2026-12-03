@@ -117,7 +117,7 @@ function mergeRemote(local: OnboardingProfile, remote: RemoteFields): Onboarding
   const localOnlyGoals = local.goals.filter((goal) => !knownGoals.has(goal));
   return normalizeProfile({ ...local, name: remote.name, source: remote.source,
     goals: [...remote.goals, ...localOnlyGoals], scriptureInterests: remote.scriptureInterests,
-    textSize: remote.textSize, traditionsSyncEnabled: local.traditionsSyncEnabled && remote.traditionsSyncEnabled,
+    calendar: remote.calendar ?? local.calendar, textSize: remote.textSize, traditionsSyncEnabled: local.traditionsSyncEnabled && remote.traditionsSyncEnabled,
     traditions: local.traditionsSyncEnabled && remote.traditionsSyncEnabled ? remote.traditions : local.traditions });
 }
 

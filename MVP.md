@@ -82,10 +82,10 @@ Die erste Veröffentlichung enthält ausschließlich Classic. Farben, Typografie
 
 ### 10. Startansicht „Heute“ und Fokusmodus
 
-- Beim ersten Öffnen von „Heute“ zeigt die App einen zufällig ausgewählten Psalm oder eine andere Bibelstelle mit Fundstelle und Ausgabe. Wer kurz zu einer anderen Ansicht oder App wechselt und zurückkehrt, sieht dieselbe Stelle. Per Wischen lässt sich zum nächsten Inhalt wechseln. Die üblichen Bedienelemente sind zunächst sichtbar.
-- Für jeden Vers und jedes Zitat füllt eine Illustration die Heute-Ansicht. Eine zur Stelle freigegebene Einzelillustration hat Vorrang. Für Bibelverse ohne Stellenmotiv erscheint in jeder Übersetzung das festgelegte Buchbild. Für andere Inhalte ohne eigenes Bild stehen die vier Aquarelle mit Wiese, Blätterdach, Leinen oder Bachkieseln bereit. Beim erneuten Öffnen und bei langen Versen über mehrere Textseiten bleibt das Motiv gleich. Die Bildverfügbarkeit fließt nicht in die Versauswahl ein.
+- „Heute“ zeigt die für das örtliche Datum geplante Lesung mit Fundstelle und Ausgabe. Die Wahl des Kalenders lässt sich im Profil ändern. Wischen öffnet weitere redaktionell ausgewählte Impulse. Beim erneuten Öffnen steht die Tageslesung wieder an erster Stelle. Die üblichen Bedienelemente sind zunächst sichtbar.
+- Für jeden Vers und jedes Zitat füllt eine Illustration die Heute-Ansicht. Eine zur Stelle freigegebene Einzelillustration hat Vorrang. Zusammengehörige Verse teilen ein Abschnittsmotiv. Außerhalb der bebilderten Stellen erscheint das für alle Ausgaben festgelegte Buchbild. Für andere Inhalte ohne eigenes Bild stehen die vier Aquarelle mit Wiese, Blätterdach, Leinen oder Bachkieseln bereit. Beim erneuten Öffnen und bei langen Versen über mehrere Textseiten bleibt das Motiv gleich. Die Bildverfügbarkeit fließt nicht in die Versauswahl ein.
 - Die Fundstelle öffnet den Vers im Kapitel, der Ausgabename die Bücher und bei einem Zitat der Werktitel dessen Quelle. Links oben wird geteilt. Herz und Lesezeichen rechts oben zeigen den gespeicherten Zustand durch Füllung. Der Tab „Bibel“ bündelt Bücherauswahl, Suche und letzte Lesestelle.
-- Nach ungefähr sechs Sekunden ohne Interaktion blendet die Versansicht die Bedienelemente aus. Ein Tipp bringt sie zurück.
+- Nach ungefähr sechs Sekunden ohne Interaktion blendet die Versansicht die Bedienelemente aus. Ein Tipp bringt sie zurück. Der Bildausschnitt, die Verszeilen und die Quelle stehen dabei fest.
 - „Heute“ kann auch spirituelle Zitate mit Autor und Quelle anzeigen. Der Wochenbeitrag „Woche im Licht“ ist für eine spätere Version vorgesehen. Ein Tagesrückblick ist eine weitere Idee. [Inhalte und Gestaltung von „Heute“](Produktplanung.md#inhalte-und-gestaltung-von-heute)
 
 ### 11. Bibelstellen teilen
@@ -119,7 +119,7 @@ Die erste Veröffentlichung enthält ausschließlich Classic. Farben, Typografie
 ### 16. Onboarding
 
 - Der aktuelle Einstieg erfasst freiwillig Anrede, Ziele, nahe Glaubenstraditionen, Interessen an Büchern und Schriften, Schriftgröße sowie die Herkunftsangabe. Diese Einstellungen sind auch im Profil nachträglich einzeln änderbar. Alter, Widgets, Sperrbildschirm, Mitteilungen und „Woche im Licht“ gehören zum späteren Ausbau.
-- Die App fragt außerdem, wie Nutzende auf sie aufmerksam geworden sind. Nach dem Onboarding öffnet sich „Heute“ mit einer zufällig ausgewählten Bibelstelle. [Bildschirme und Vorgaben](Produktplanung.md#onboarding)
+- Die App fragt außerdem, wie Nutzende auf sie aufmerksam geworden sind. Nach dem Onboarding öffnet sich „Heute“ mit der geplanten Tageslesung. [Bildschirme und Vorgaben](Produktplanung.md#onboarding)
 
 ### 17. Käufe wiederherstellen
 

@@ -69,7 +69,8 @@ export function BookCatalog({ inTab = false, preferInterests = false }: { inTab?
   function resume() {
     if (!lastRead) return;
     if ("edition" in lastRead) router.push({ pathname: "/ausgabe", params: { edition: lastRead.edition, book: lastRead.bookId, section: lastRead.section } });
-    else router.push({ pathname: "/reader", params: { bookId: lastRead.bookId, chapter: lastRead.chapter, verse: lastRead.verse } });
+    else router.push({ pathname: "/reader", params: { bookId: lastRead.bookId, chapter: lastRead.chapter,
+      verse: lastRead.verse, endVerse: lastRead.endVerse } });
   }
   const editionLabel = wishes ? "Buchwünsche" : editions[edition].title + " · " + editions[edition].language;
   return <SafeAreaView style={styles.page} edges={inTab ? ["top", "left", "right"] : undefined}>
