@@ -23,10 +23,10 @@ export default function IconPickerScreen() {
     <OnboardingScaffold
       title="Welches App-Icon gefällt dir am besten?"
       subtitle="Nur eine erste Vorliebe – das fertige Icon kommt noch vom Design-Team."
-      step={13}
-      totalSteps={15}
+      step={14}
+      totalSteps={16}
       primaryLabel="Weiter"
-      onPrimaryPress={() => router.push("/(onboarding)/lockscreen-intro")}
+      onPrimaryPress={() => router.push("/(onboarding)/routine-streak")}
     >
       <View style={styles.grid}>
         {iconOptions.map((option) => {

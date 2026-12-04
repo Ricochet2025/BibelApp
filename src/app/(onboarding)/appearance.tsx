@@ -30,8 +30,8 @@ export default function AppearanceScreen() {
     <OnboardingScaffold
       title="Wie soll die App aussehen?"
       subtitle="Ein erster Look – du kannst das später jederzeit anpassen."
-      step={12}
-      totalSteps={15}
+      step={13}
+      totalSteps={16}
       primaryLabel="Weiter"
       onPrimaryPress={() => router.push("/(onboarding)/icon-picker")}
     >

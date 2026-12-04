@@ -14,17 +14,17 @@ export default function TranslationScreen() {
     <OnboardingScaffold
       title="Welche Bibelübersetzung bevorzugst du?"
       subtitle="Du kannst das später jederzeit in den Einstellungen ändern."
-      step={7}
-      totalSteps={15}
+      step={5}
+      totalSteps={16}
       primaryLabel="Weiter"
       primaryDisabled={!selected}
       onPrimaryPress={() => {
         setTranslation(selected);
-        router.push("/(onboarding)/faith-stage");
+        router.push("/(onboarding)/word-familiarity");
       }}
       onSkip={() => {
         setTranslation("Noch unentschlossen");
-        router.push("/(onboarding)/faith-stage");
+        router.push("/(onboarding)/word-familiarity");
       }}
     >
       {translationOptions.map((option) => (

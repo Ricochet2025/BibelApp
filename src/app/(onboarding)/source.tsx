@@ -22,12 +22,12 @@ export default function SourceScreen() {
     <OnboardingScaffold
       title="Wie bist du auf uns aufmerksam geworden?"
       step={3}
-      totalSteps={15}
+      totalSteps={16}
       primaryLabel="Weiter"
       primaryDisabled={!selected}
       onPrimaryPress={() => {
         setSource(selected);
-        router.push("/(onboarding)/faith-intro");
+        router.push("/(onboarding)/verse-1");
       }}
     >
       {sources.map((source) => (

@@ -9,8 +9,9 @@ export default function FaithIntroScreen() {
     <SectionIntro
       eyebrow="TEIL 2 VON 3"
       title="Lass uns über deinen Glauben sprechen"
-      subtitle="Ein paar kurze Fragen dazu, wo du gerade stehst – ganz freiwillig."
-      onContinue={() => router.push("/(onboarding)/faith-consent")}
+      subtitle="Ein paar kurze Fragen dazu, wo du gerade stehst."
+      hint="Du musst keine Frage beantworten – du kannst jede einzelne überspringen. Die Angaben sind nur für dich und werden nirgendwo geteilt."
+      onContinue={() => router.push("/(onboarding)/denomination")}
     />
   );
 }

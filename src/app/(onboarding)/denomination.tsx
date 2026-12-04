@@ -13,8 +13,8 @@ export default function DenominationScreen() {
   return (
     <OnboardingScaffold
       title="Welcher Konfession fühlst du dich zugehörig?"
-      step={6}
-      totalSteps={15}
+      step={4}
+      totalSteps={16}
       primaryLabel="Weiter"
       primaryDisabled={!selected}
       onPrimaryPress={() => {

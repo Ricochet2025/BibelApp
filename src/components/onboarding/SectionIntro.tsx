@@ -9,6 +9,7 @@ type Props = {
   eyebrow: string;
   title: string;
   subtitle?: string;
+  hint?: string;
   buttonLabel?: string;
   onContinue: () => void;
 };
@@ -18,6 +19,7 @@ export default function SectionIntro({
   eyebrow,
   title,
   subtitle,
+  hint,
   buttonLabel = "Weiter",
   onContinue,
 }: Props) {
@@ -40,6 +42,7 @@ export default function SectionIntro({
           <Text style={styles.title}>{title}</Text>
           {subtitle ? <Text style={styles.subtitle}>{subtitle}</Text> : null}
         </View>
+        {hint ? <Text style={styles.hint}>{hint}</Text> : null}
         <Pressable style={styles.button} onPress={onContinue}>
           <Text style={styles.buttonText}>{buttonLabel}</Text>
         </Pressable>
@@ -73,6 +76,12 @@ const styles = StyleSheet.create({
     fontSize: 16,
     lineHeight: 23,
     color: "rgba(255,248,236,0.8)",
+  },
+  hint: {
+    fontSize: 12,
+    lineHeight: 17,
+    color: "rgba(255,248,236,0.6)",
+    marginBottom: spacing.sm,
   },
   button: {
     backgroundColor: "#FFF8EC",

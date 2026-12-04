@@ -59,18 +59,25 @@ export type OnboardingProfile = {
   name: string;
   source: string;
   // Glaubensbezogene Angaben: besondere Kategorie personenbezogener Daten (DSGVO Art. 9).
-  // Nur gespeichert, wenn religiousDataConsent === true; bleibt rein lokal auf dem Gerät.
-  religiousDataConsent: boolean;
+  // Jede Frage ist einzeln überspringbar; bleibt rein lokal auf dem Gerät.
   denomination: string;
   translation: string;
+  wordFamiliarity: string;
   faithStage: string;
+  contentTypes: string[];
   goals: string[];
   interests: string[];
+  strugglingWith: string[];
+  gratefulFor: string[];
   theme: string;
   iconStyle: string;
   textSize: "small" | "medium" | "large";
+  streakDays: string[];
+  habitHelper: string[];
   notificationCount: number;
-  notificationTimes: string[]; // "HH:mm"
+  notificationStartTime: string; // "HH:mm"
+  notificationEndTime: string; // "HH:mm"
+  notificationPermissionGranted: boolean;
   completedAt: string;
 };
 
