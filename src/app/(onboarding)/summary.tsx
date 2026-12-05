@@ -14,6 +14,7 @@ export default function SummaryScreen() {
     await saveOnboardingProfile({
       name: data.name,
       source: data.source,
+      religiousDataConsent: true,
       denomination: data.denomination,
       translation: data.translation,
       wordFamiliarity: data.wordFamiliarity,
