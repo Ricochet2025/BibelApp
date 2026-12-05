@@ -1,3 +1,12 @@
+# .easignore ersetzt .gitignore komplett für den EAS-Upload, daher müssen die
+# generierten/lokalen Ordner aus .gitignore hier noch einmal aufgeführt werden.
+node_modules
+ios
+android
+.expo
+dist
+web-build
+
 # Design-Rohmaterial, das die App zur Laufzeit nicht braucht (nur Referenz/Archiv).
 Themes/Classic/motive/originale
 Themes/Classic/motive/archiv
