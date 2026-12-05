@@ -93,6 +93,19 @@ export async function saveOnboardingProfile(value: ProfileInput): Promise<void> 
   await updateOnboardingProfile(value);
 }
 
+export function resetOnboardingProfile(): Promise<void> {
+  return exclusive(async () => {
+    if (retryTimer) { clearTimeout(retryTimer); retryTimer = null; }
+    retryDelay = 5000;
+    await AsyncStorage.removeItem(KEY);
+    profile = null;
+    sync = emptySync();
+    loaded = null;
+    status = currentStatus();
+    emit();
+  });
+}
+
 function useProfileValue<T>(snapshot: () => T): T {
   const value = useSyncExternalStore(subscribe, snapshot, snapshot);
   useEffect(() => { void load().catch(() => setStatus("error")); }, []);

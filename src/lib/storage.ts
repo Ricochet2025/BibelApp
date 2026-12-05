@@ -60,5 +60,5 @@ export function saveReadingPosition(ref: ReadingPosition) {
 }
 
 export { getOnboardingProfile, saveOnboardingProfile, updateOnboardingProfile, useProfile,
-  useProfileSyncStatus, retryProfileSync } from "./profile";
+  useProfileSyncStatus, retryProfileSync, resetOnboardingProfile } from "./profile";
 export type { OnboardingProfile } from "./profileData";
