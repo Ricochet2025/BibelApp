@@ -1,0 +1,49 @@
+CLASSIC THEME — APPILLUSTRATIONEN
+Projekt Bibel · Version 2.2.0 · 01.12.2026
+
+VERBINDLICHE GESTALTUNG
+Die Bilder enthalten ausschließlich die Illustration. Kein Bibelvers, kein Zitat, keine Bibelstelle, keine Überschrift und keine sonstige Schrift wird in die Bilddatei eingebrannt. Auch ein Buch im Motiv erhält keine lesbaren oder nachgeahmten Schriftzeichen. Den eigentlichen Text und seine Formatierung steuert später die App.
+
+Die Illustration füllt das gesamte Bild bis zu allen Rändern. Die frühere cremefarbene Zitatfläche entfällt. Der Hintergrund ist eine durchgehende gemalte Szene, keine Posterkarte und keine vorgezeichnete Bedienoberfläche.
+
+STIL
+Feine Aquarellillustration mit dezenten Gouacheakzenten, warmer Papierkörnung, lasierenden Farbschichten und sorgfältigen Details. Für jedes Motiv eine eigene kleine Palette ableiten, etwa Salbei mit blassem Ocker, Regengrau mit Mauve oder Indigo mit Silber. Malweise, Papier und natürliche Farbwirkung verbinden die Serie. Schauplatz und Licht folgen der Textstelle. Wiesen, Wälder, Städte, Innenräume, Werkzeuge, Wasser und Stoffdetails bringen das ganze Bildformat auf unterschiedliche Weise zum Tragen. Olivenbäume, Hügelketten, entfernte Berge, sichtbare Sonne und Säulengebäude brauchen einen Grund im Bildauftrag. Motivplan.md beschreibt die Auswahl für die kommenden Serien.
+
+ZEIT UND ORT
+Zur gewählten Textstelle den Erzählort und die Zeit im Prompt benennen. Kleidung, Bauweise, Zahlungsmittel, Gefäße, Werkzeuge, Schiffe und Lichtquellen müssen dort möglich sein. Die Stadt im Regen mit neuzeitlichen Häusern ist archiviert. Eine biblische Stadt kann als konkrete antike Straße, Hausöffnung oder Schwelle erscheinen. Für poetische Texte und Visionen eignen sich textnahe Natur- und Materialstudien. Spätere Autoren bekommen den Kontext ihres Werks, bei Augustinus das spätantike Nordafrika. Zwei Beispiele mit Objektquellen stehen in Motivplan.md.
+
+MOBILES FORMAT
+Bevorzugtes Quellformat: Hochformat 1:2.
+Die tatsächlichen Pixelmaße jeder Ausgabe werden im zentralen Bildkatalog gemessen und eingetragen. Größenangaben aus einem Generierungsprompt sind Zielvorgaben, keine Messwerte. Insbesondere wurde der erste Bearbeitungsprompt mit 9:16 formuliert; das ausgelieferte erste Appbild hat tatsächlich 887 × 1774 Pixel, also 1:2. Dieses vertikale Format ist die Grundlage der neuen Serie.
+
+Die App passt den Bildausschnitt an das jeweilige Display an. Ein pro Bild hinterlegter Fokuspunkt hilft, wichtige Motive bei einem Beschnitt zu erhalten. Eine abweichende Displayhöhe darf nicht durch Verzerren des Bildes ausgeglichen werden.
+
+KOMPOSITION UND OVERLAY
+Gesichter, Hände und tragende Details innerhalb des gut beschneidbaren Bildbereichs platzieren. Die erzählerische Hauptform darf links, mittig oder rechts liegen. Draufsicht, niedriger Blick, Großaufnahme, Gruppenansicht und weiter Raum lösen einander ab. Bildbereiche für Vers und obere Bedienzeichen mit dem tatsächlichen iPhone-Ausschnitt prüfen. Am unteren Rand eine zusammenhängende gemalte Fläche weiterführen, die den Lesetext zulässt.
+
+REFERENZ
+bilder/img_000001_v002.png
+
+Das Hirtenbild ist die historische Stilreferenz. Für neue Arbeiten eine freigegebene Referenz mit passender Malweise aus dem Bestand aussuchen, etwa standardbilder/wasser.jpg für nasse Oberflächen oder standardbilder/gewebe.jpg für Materialdetails. Bei einer Revision des bestehenden Motivs dessen Vorlage beilegen. Den Inhalt eines neuen Bildes gibt der konkrete Auftrag in Motivplan.md vor.
+
+ABLAGE
+Der zentrale Katalog steht unter Bibel/bildkatalog.json. Er enthält feste Bild-IDs, aktuelle Dateien, Theme, zugeordnete Textstellen, getrennte Overlaytexte und die Provenienz.
+Aktuelle PNGs: Themes/Classic/bilder/
+Vollständige tatsächlich verwendete Prompts: Themes/Classic/prompts/
+Historische Poster mit Schrift: Themes/Classic/Archiv/Poster_v1/
+Die Ablageregeln stehen in Bibel/Bildablage.txt.
+
+Ein eigener Ordner je Bild ist nicht vorgesehen. Eine neue Revision behält ihre Bild-ID und bekommt einen neuen Dateinamen, z. B. img_000001_v003.png. Eine eigenständige Motivvariante erhält eine neue Bild-ID. Der Katalog zeigt auf die aktuelle, geprüfte Fassung.
+
+QUALITÄTSPRÜFUNG
+Für jede neue Ausgabe: keine Schrift oder Ziffern; vollflächige gemalte Szene; passende Hochformatausrichtung; lesbare Motivsilhouette; plausible Anatomie; Stilnähe; wichtige Details oberhalb der möglichen Overlayzone. Die tatsächlichen Bildmaße prüfen und die Textstellenzuordnung gesondert kontrollieren. Im vollen Hochformat und als kleine Bücherkachel auf zeitfremde Details, erkennbare Handlung und Hauptmotiv achten.
+
+ÜBERGANG VON VERSION 1
+Version 1 war eine Posterserie mit eingebranntem Text. Diese fünf Bilder, ihre Originalprompts und ihre damaligen Stilvorgaben bleiben gemeinsam archiviert. Sie sind keine aktiven Appbilder. Die bisherigen Wünsche nach Serifenschrift und zentriertem Verssatz sind aus dem Bild-Theme entfernt; Schriftgestaltung ist Aufgabe der App.
+
+WEITERE THEMES
+Weitere Themes erhalten eine eigene Kennung, einen eigenen Theme-Ordner, Stilvorgaben und ein Referenzbild. Der zentrale Bildkatalog bleibt gemeinsam. Textstellen und Übersetzungstexte können über Themes hinweg wiederverwendet werden.
+
+REPRODUZIERBARKEIT
+Die vollständigen tatsächlich verwendeten Prompts und Eingabebilder sind nachvollziehbar. Eine spätere Generierung kann im Detail abweichen. Eine exakte Modellversion oder ein Seed wurde vom Generierungswerkzeug nicht ausgewiesen und wird nicht ergänzt.
+

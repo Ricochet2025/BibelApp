@@ -7,8 +7,8 @@ export default function RootLayout() {
   return (
     <GestureHandlerRootView style={{ flex: 1 }}>
       <LibraryProvider>
-        <Stack screenOptions={{ headerShown: false }} />
-        <StatusBar style="auto" />
+        <Stack screenOptions={{ headerShown: false, statusBarHidden: true }} />
+        <StatusBar hidden />
       </LibraryProvider>
     </GestureHandlerRootView>
   );

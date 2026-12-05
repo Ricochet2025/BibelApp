@@ -1,0 +1,14 @@
+Use case: illustration-story.
+Create one finished, elegant, standalone devotional art print, portrait 2:3 aspect ratio, high resolution. This belongs to a cohesive five-print series.
+STYLE: poetic hand-painted watercolor and a little opaque gouache on warm ivory cotton paper, visible fine paper grain, translucent pigment, soft organic washes and carefully drawn focal details. Refined contemporary book illustration, quietly luminous and contemplative. Restrained colors: sage green, muted blue-grey, golden ochre, cream, delicate terracotta. Warm early sunlight. Atmospheric depth, generous breathing space. No photorealism, no 3D, no cartoon, no heavy outlines, no ornate frame.
+LAYOUT: a single atmospheric illustration fills roughly the upper two-thirds; its edges gently dissolve into the warm ivory paper. The lower third is a calm clean ivory typographic area. Use beautifully legible centered dark umber serif type, moderate weight, elegant and plain, with generous line spacing. Below the verse put the Bible reference in smaller matching serif. Keep the whole quote and reference inside generous margins. Spell every German word exactly as supplied, including umlauts and punctuation. No other lettering, no watermarks, no logos. Render the actual flat print, not a framed wall mockup.
+INPUT IMAGE ROLE: style and layout reference ONLY. Create a new companion print in exactly the same watercolor illustration style, warm ivory paper, restrained palette, pigment detail, soft fading illustration edge, dark umber serif lettering and portrait proportions as the provided Psalm 23 print. Replace both the scene and all text. This is one separate finished image, never a collage or contact sheet.
+PRINT 5: PSALM 119,105.
+SCENE: a beautiful old open Bible lies securely on a broad natural stone in the foreground, beside a narrow path at the edge of an olive grove in soft blue evening light. A gentle warm golden glow rises from the open pages and spills naturally over just the next few stepping stones on the path, making those near steps clearly visible. The path farther away fades into the quiet blue-green dusk. This symbolizes guidance for the next steps. Cream paper pages, a simple worn brown binding, subtle small texture on pages but no legible page lettering. A few grasses and tiny white wildflowers beside the illuminated stones, distant blue hills and pale golden light at the horizon. Intimate, reassuring, restrained, never flashy magical effects. Same warm watercolor paper, painterly detail and palette as the reference, with a little more blue twilight contrast. No additional objects or people.
+
+EXACT VERSE TEXT, centered with these line breaks:
+Dein Wort ist meines Fußes Leuchte
+und ein Licht auf meinem Wege.
+
+EXACT REFERENCE:
+Psalm 119,105

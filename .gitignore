@@ -39,3 +39,10 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# Lokale Konfiguration und reproduzierbare historische Quellen
+.env
+.env.*
+!.env.example
+/Sources/lutherbibel-1545-letzte-hand-zefania.xml
+/alt/bibeltexte/bibel.sqlite

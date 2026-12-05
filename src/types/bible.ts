@@ -21,11 +21,18 @@ export type VerseRef = {
   verse: number;
 };
 
-export type Bookmark = VerseRef & {
+export type PassageRef = VerseRef & { endVerse?: number };
+
+export function samePassage(a: PassageRef, b: PassageRef) {
+  return a.bookId === b.bookId && a.chapter === b.chapter && a.verse === b.verse &&
+    (a.endVerse ?? a.verse) === (b.endVerse ?? b.verse);
+}
+
+export type Bookmark = PassageRef & {
   createdAt: string;
 };
 
-export type FavoriteVerse = VerseRef & {
+export type FavoriteVerse = PassageRef & {
   text: string;
   createdAt: string;
 };

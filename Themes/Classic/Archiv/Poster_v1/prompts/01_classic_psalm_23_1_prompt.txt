@@ -1,0 +1,14 @@
+Use case: illustration-story.
+Create one finished, elegant, standalone devotional art print, portrait 2:3 aspect ratio, high resolution. This belongs to a cohesive five-print series.
+STYLE: poetic hand-painted watercolor and a little opaque gouache on warm ivory cotton paper, visible fine paper grain, translucent pigment, soft organic washes and carefully drawn focal details. Refined contemporary book illustration, quietly luminous and contemplative. Restrained colors: sage green, muted blue-grey, golden ochre, cream, delicate terracotta. Warm early sunlight. Atmospheric depth, generous breathing space. No photorealism, no 3D, no cartoon, no heavy outlines, no ornate frame.
+LAYOUT: a single atmospheric illustration fills roughly the upper two-thirds; its edges gently dissolve into the warm ivory paper. The lower third is a calm clean ivory typographic area. Use beautifully legible centered dark umber serif type, moderate weight, elegant and plain, with generous line spacing. Below the verse put the Bible reference in smaller matching serif. Keep the whole quote and reference inside generous margins. Spell every German word exactly as supplied, including umlauts and punctuation. No other lettering, no watermarks, no logos. Render the actual flat print, not a framed wall mockup.
+
+PRINT 1: PSALM 23,1.
+SCENE: a gently rolling green pasture in a peaceful biblical Mediterranean landscape. A humble shepherd in a natural linen robe stands close to a small flock, with a simple wooden staff. One sheep rests peacefully in the near foreground; the others graze. A narrow clear stream curves through the meadow and catches the warm morning light. Olive trees, distant soft blue hills, a luminous pale sky. The shepherd and flock feel protected, provided for, and at rest. Natural believable scale and anatomy. No supernatural figure in the sky. Keep the main motif in the illustrated upper area.
+
+EXACT VERSE TEXT, centered with these line breaks:
+Der HERR ist mein Hirte;
+mir wird nichts mangeln.
+
+EXACT REFERENCE:
+Psalm 23,1

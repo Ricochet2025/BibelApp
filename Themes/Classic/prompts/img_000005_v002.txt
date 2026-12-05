@@ -1,0 +1,19 @@
+Use case: precise-object-edit / layout adaptation.
+INPUT IMAGE 1: the original illustrated poster is the edit target; preserve its subject, symbolism, scene and painterly quality.
+INPUT IMAGE 2: the new text-free shepherd illustration is ONLY a reference for the Classic Theme watercolor style, full-bleed layout and tall mobile aspect ratio. Do not import its shepherd, sheep or subject into the target scene.
+Produce ONE text-free, full-bleed mobile-app illustration in portrait 1:2 aspect ratio, matching the proportions of image 2.
+
+CRITICAL EDITS:
+Remove ALL letters, words, verse text, Bible references, numbers and typographic elements from image 1. Eliminate the cream caption panel completely. Expand and recompose the painted scene naturally to fill the entire tall canvas, including the lower area that previously held the quotation. No blank paper band, no border, no frame, no mockup, no title, no watermark, no logo, no interface elements.
+
+STYLE TO PRESERVE:
+The refined watercolor with subtle opaque gouache accents, warm ivory cotton-paper grain within the painted surface, translucent pigment washes, softly detailed forms, sage and olive greens, muted blue-grey distance, golden ochre sunlight, cream and delicate terracotta. A calm, contemplative, reassuring mood, painterly rather than photographic. No 3D, no cartoon, no heavy outlines.
+
+MOBILE COMPOSITION:
+Keep the significant subject and its critical details in the central 75% of image width and above the lowest 25% of the canvas. Continue real painted scenery into the bottom quarter, but simplify texture and contrast there so the APP can later add its own text. DO NOT draw any text area, overlay, UI gradient or empty space reserved for lettering. The whole image remains a continuous illustration from edge to edge.
+
+TARGET SCENE:
+Preserve the open old book on a broad stone beside a narrow path in a quiet olive grove at blue dusk. Keep the original warm golden glow coming from its pages, the soft blue hills, delicate grasses and white wildflowers from image 1. The illumination should fall on a few nearby stepping stones and the path, suggesting guidance for the next steps.
+Place the whole open book around the middle of the tall canvas, between 40% and 65% of the image height, fully visible above the lowest quarter. Let its glow gently reveal the path winding behind it and continue a softly lit stone-and-earth foreground to the bottom edge. Keep contrast in the lowest quarter gentle. Preserve the tender blue-evening and golden-light balance while matching the Classic watercolor style.
+The book pages must have no readable letters, numbers, glyphs or imitation script: use paper texture and subtle abstract pigment only.
+Final image contains no text anywhere.

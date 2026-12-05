@@ -1,0 +1,69 @@
+CLASSIC THEME
+Projekt Bibel · Version 1.0 · archiviert am 29.11.2026
+
+STATUS
+Der Nutzer hat die fünf Bilder dieser Serie als stilistische Grundlage ausdrücklich bestätigt. „Classic Theme“ bezeichnet diesen bestehenden Stil. Weitere Themes können später als eigene Geschwisterordner unter Bibel/Themes ergänzt werden.
+
+INHALT
+- bilder/: fünf unveränderte Originalbilder als einzelne PNG-Dateien.
+- prompts/: die fünf vollständigen ursprünglichen Generierungsprompts als UTF-8-Textdateien.
+- Classic_Masterprompt.txt: ausfüllbare Vorlage für weitere Bibelverse.
+- Classic_Theme.json: maschinenlesbare Themendefinition, Verse, Prompts, Referenzzuordnung und Dateiprüfsummen.
+- Classic_Theme.txt: dieser Stilsteckbrief und die Anleitung.
+
+Die Originalprompts wurden aus den im Chat sichtbaren Bildgenerierungsaufrufen übernommen. Alle bei der Generierung verwendeten gemeinsamen Stiltexte sind in jedem Einzelprompt vollständig enthalten. Die Originalprompts sind englisch; der im Bild zu setzende Bibeltext ist deutsch.
+
+STILREFERENZ
+bilder/01_classic_psalm_23_1.png
+
+Dieses erste Bild wurde bei der Erstellung der übrigen vier Bilder tatsächlich als Stil- und Layoutreferenz übergeben. Bei neuen Motiven möglichst wieder dieses Bild verwenden.
+
+FORMAT UND AUFBAU
+Alle fünf Originalbilder: PNG, 1024 × 1536 Pixel, Hochformat 2:3.
+Ein atmosphärisches Hauptmotiv nimmt ungefähr die oberen zwei Drittel ein. Es läuft weich in eine helle elfenbeinfarbene Textfläche aus. Darunter stehen der vollständige Vers und, kleiner, seine Bibelstelle. Zeilenanzahl und Schriftgröße passen sich der Textlänge an.
+
+MEDIUM UND OBERFLÄCHE
+Feine Aquarellillustration mit deckenden Gouacheakzenten. Sichtbare warme Papierstruktur, lasierende Farbschichten, weiche Ränder und sorgfältig gezeichnete Details. Pflanzen, Stoffe, Steine und Figuren wirken malerisch und anschaulich.
+
+FARBEN
+Salbei- und Olivgrün, gedämpftes Graublau, warmes Goldocker, Creme und dezente Terrakotta- bzw. Apricottöne. Helles Elfenbein bildet den gemeinsamen Hintergrund; die Schrift ist dunkelbraun. Die Farben sind gestalterische Beschreibungen, keine gemessenen verbindlichen Farbwerte.
+
+LICHT UND STIMMUNG
+Sanftes goldenes Licht, Ruhe, Geborgenheit und Zuversicht. Das Bild zu Psalm 119,105 zeigt als bewusste Variation eine blaue Dämmerung mit warmem Licht aus dem Buch. Diese Variation bleibt Teil desselben Themes.
+
+TYPOGRAFIE
+Elegante, gut lesbare Serifenschrift in warmem Dunkelbraun; zentrierter Satz. Die Bibelstelle steht kleiner und mit Abstand darunter. Eine konkrete Schriftfamilie wurde bei der Bildgenerierung nicht festgelegt; die vorhandenen Bilder sind die visuelle Referenz. Texttreue, Umlaute, ß und Satzzeichen müssen bei jedem neuen Bild geprüft werden.
+
+MOTIVSPRACHE
+Poetische, leicht verständliche Szenen und Symbole. Mediterrane Landschaften, Olivenbäume, Naturmaterialien, menschliche Nähe, Wege und Licht verbinden die Serie. Menschen werden würdevoll und mit glaubwürdiger Anatomie dargestellt. Das Motiv folgt dem jeweiligen Vers.
+
+DIE FÜNF MOTIVE
+1. Psalm 23,1 — Hirt, ruhende und weidende Schafe, grünes Land und Wasser.
+2. 1. Korinther 13,13 — Drei verbundene Rosenblüten; die größte verkörpert die Liebe.
+3. Philipper 4,13 — Ein Wanderer setzt seinen Weg im stärkenden Licht fort.
+4. Johannes 14,6 — Jesus steht dem Betrachter zugewandt auf dem Weg und lädt mit seiner Hand ein.
+5. Psalm 119,105 — Licht aus einem offenen Buch erhellt die nächsten Steine des Weges.
+
+TEXTGRUNDLAGE
+Die fünf Verse verwenden den im Chat geprüften Wortlaut der Lutherbibel 1912. Für neue Motive Übersetzung und exakten Wortlaut bewusst festlegen und im jeweiligen Datensatz dokumentieren. Die Schreibweise eines gelieferten Verses nicht eigenmächtig modernisieren.
+
+VERMEIDEN
+Fotorealismus, plastische 3D-Optik, Comicstil, Neonfarben, harte Konturen, überladene Rahmen, schwer lesbare Zierschrift, Wasserzeichen und zusätzliche Schrift. Keine neuen Aussagen oder Symbole einführen, die dem Vers eine andere Bedeutung geben.
+
+NEUES BILD IM CLASSIC THEME
+1. Bibelstelle und exakten Wortlaut wählen.
+2. Ein klares Hauptmotiv formulieren, das den Vers anschaulich macht.
+3. Classic_Masterprompt.txt ausfüllen und das Hirtenbild als Stilreferenz beilegen.
+4. Papier, Farbwelt, Malweise, Hochformat und Texthierarchie beibehalten.
+5. Das Ergebnis auf Versvollständigkeit, Schriftfehler, Anatomie und Stilnähe prüfen.
+6. Neues PNG und den tatsächlich verwendeten vollständigen Prompt unter neuer Nummer speichern.
+7. Den neuen Datensatz in Classic_Theme.json ergänzen und die Themenversion bei Bedarf erhöhen.
+
+WEITERE THEMES
+Neue Themes erhalten eigene Ordner und eine eigene Kennung. Malmedium und Papierstruktur, Farbwelt und Licht sowie Layout und Typografie werden pro Theme getrennt definiert. Die bestehenden Classic-Dateien dienen weiterhin als Referenz dieser ersten Serie.
+
+REPRODUZIERBARKEIT
+Originalbilder und Originalprompts sind erhalten; die Bilder wurden für dieses Archiv weder neu generiert noch bearbeitet. Ein identischer Prompt garantiert bei einer späteren Bildgenerierung kein pixelgleiches Ergebnis. Ein Seed oder eine exakte Modellversion wurde in den ursprünglichen Ergebnissen nicht ausgewiesen und wird daher nicht erfunden.
+
+ABLAGE
+Diese Struktur ist als Dateiordner Bibel/Themes/Classic angelegt. Sie ist unabhängig davon, ob die Dateien zusätzlich in der Oberfläche als Projektdateien ausgewählt werden.

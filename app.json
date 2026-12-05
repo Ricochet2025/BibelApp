@@ -11,9 +11,16 @@
       "supportsTablet": true,
       "bundleIdentifier": "com.philippbro.Bibel-App",
       "infoPlist": {
+<<<<<<< HEAD
         "NSLocalNetworkUsageDescription": "Wird im Entwicklungsmodus benötigt, um sich mit dem lokalen Metro-Bundler zu verbinden.",
         "ITSAppUsesNonExemptEncryption": false
       }
+=======
+        "NSLocalNetworkUsageDescription": "Die Bibel-App verbindet sich für Bibelchat, Profilabgleich und Feedback mit dem Bibelserver auf deinem Mac im selben WLAN.",
+        "UIStatusBarHidden": true
+      },
+      "buildNumber": "6"
+>>>>>>> origin/handover/ios-mac-classic
     },
     "android": {
       "adaptiveIcon": {

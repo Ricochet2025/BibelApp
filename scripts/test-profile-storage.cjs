@@ -1,0 +1,138 @@
+// Exercise the app's TypeScript storage module with controllable device I/O.
+const test = require("node:test");
+const assert = require("node:assert/strict");
+const fs = require("node:fs");
+const path = require("node:path");
+const Module = require("node:module");
+const { randomUUID } = require("node:crypto");
+const ts = require("typescript");
+const root = path.resolve(__dirname, "..");
+
+function installation(disk, transport) {
+  const modules = new Map();
+  class ApiError extends Error {
+    constructor(status, version) { super(); this.status = status; this.version = version; }
+  }
+  const mocks = {
+    react: { useSyncExternalStore: (_subscribe, snapshot) => snapshot(), useEffect: () => {} },
+    "react-native": { Platform: { OS: "ios" }, AppState: { addEventListener: () => {}, currentState: "active" } },
+    expo: { uuid: { v4: randomUUID } },
+    "@react-native-async-storage/async-storage": {
+      getItem: async (key) => disk.get(key) || null, setItem: async (key, value) => { disk.set(key, value); },
+    },
+    "./api": { ApiError, newDeviceRequestId: randomUUID, apiRequest: (...args) => transport(...args, ApiError) },
+  };
+  function load(file) {
+    if (modules.has(file)) return modules.get(file);
+    const instance = new Module(file);
+    instance.require = (id) => {
+      if (Object.hasOwn(mocks, id)) return mocks[id];
+      const target = path.resolve(path.dirname(file), id);
+      return id.endsWith(".json") ? require(target) : load(target + ".ts");
+    };
+    instance._compile(ts.transpileModule(fs.readFileSync(file, "utf8"), {
+      compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2022, esModuleInterop: true },
+    }).outputText, file);
+    modules.set(file, instance.exports);
+    return instance.exports;
+  }
+  return load(path.join(root, "src/lib/profile.ts"));
+}
+
+test("Alte Profile, parallele lokale Änderungen und getrennte Freigaben", async () => {
+  const disk = new Map([["onboarding_profile", JSON.stringify({ name: "Anna", textSize: "small",
+    denomination: "Katholisch", religiousDataConsent: true, goals: ["Kapitel lesen", "altes Ziel"] })]]);
+  const sent = [];
+  let fields = {}, version = 0;
+  let offline = false;
+  const device = installation(disk, async (_path, method, body, token, ApiError) => {
+    sent.push({ method, body, token });
+    if (offline) throw Error("offline");
+    if (method === "DELETE") return;
+    if (method === "PATCH") {
+      if (version !== body.expectedVersion) throw new ApiError(409, version);
+      fields = { ...fields, ...body.changes }; version++;
+    }
+    return { version, profile: fields };
+  });
+  const old = await device.getOnboardingProfile();
+  assert.equal(old.profileSyncEnabled, false);
+  assert.equal(old.calendar, "western");
+  assert.deepEqual(old.traditions, ["catholic"]);
+  assert.deepEqual(old.goals, ["daily", "altes Ziel"]);
+  await Promise.all([device.updateOnboardingProfile({ name: "Eva" }), device.updateOnboardingProfile({ textSize: "large" })]);
+  assert.equal(device.useProfile().name, "Eva");
+  assert.equal(device.useProfile().textSize, "large");
+  assert.equal(sent.length, 0);
+
+  await device.updateOnboardingProfile({ calendar: "none" });
+  assert.equal(sent.length, 0);
+  await device.updateOnboardingProfile({ profileSyncEnabled: true, scriptureInterests: ["group:torah"] });
+  await device.retryProfileSync();
+  assert.equal(device.useProfileSyncStatus(), "synced");
+  const { body, token } = sent[0];
+  assert.match(token, /^[a-f0-9]{64}$/);
+  assert.equal(body.changes.calendar, "none");
+  assert.deepEqual(body.changes.traditions, []);
+  assert.deepEqual(body.changes.goals, ["daily"]);
+  assert.equal(body.changes.name, "Eva");
+  assert.ok(!JSON.stringify(body).includes("Katholisch"));
+  await device.updateOnboardingProfile({ traditionsSyncEnabled: true });
+  await device.retryProfileSync();
+  assert.deepEqual(fields.traditions, ["catholic"]);
+
+  // A concurrent server edit advances its revision. Only local dirty fields replay.
+  fields.source = "Websuche"; fields.calendar = "orthodox"; version++;
+  await device.updateOnboardingProfile({ textSize: "small" });
+  await device.retryProfileSync();
+  assert.equal(device.useProfile().source, "Websuche");
+  assert.equal(device.useProfile().calendar, "orthodox");
+  delete fields.calendar; // Ein noch nicht migriertes Serverprofil liefert dieses Feld erst nach der nächsten Änderung.
+  await device.retryProfileSync();
+  assert.equal(device.useProfile().calendar, "orthodox");
+  assert.equal(device.useProfile().textSize, "small");
+  assert.deepEqual(device.useProfile().goals, ["daily", "altes Ziel"]);
+
+  offline = true;
+  await device.updateOnboardingProfile({ traditionsSyncEnabled: false });
+  await device.retryProfileSync();
+  assert.equal(device.useProfileSyncStatus(), "error");
+  assert.deepEqual(JSON.parse(disk.get("onboarding_profile"))._sync.patch.traditions, []);
+  offline = false;
+  await device.retryProfileSync();
+  assert.deepEqual(fields.traditions, []);
+  assert.deepEqual(device.useProfile().traditions, ["catholic"]);
+  await device.updateOnboardingProfile({ profileSyncEnabled: false });
+  await device.retryProfileSync();
+  assert.equal(sent.at(-1).method, "DELETE");
+  assert.equal(device.useProfileSyncStatus(), "local");
+  assert.ok(!disk.get("onboarding_profile").includes(token));
+});
+
+test("Abbruch nach Serverannahme, Neustart und Widerruf geben nie alte Daten frei", async () => {
+  const disk = new Map();
+  const firstCalls = [];
+  let firstOffline = true;
+  const first = installation(disk, async (...args) => { firstCalls.push(args); if (firstOffline) throw Error("abgebrochen"); });
+  await first.updateOnboardingProfile({ name: "Test", profileSyncEnabled: true });
+  await first.retryProfileSync();
+  const snapshot = new Map(disk);
+  // Stop using the first installation, without changing the saved crash snapshot.
+  firstOffline = false;
+  await first.updateOnboardingProfile({ profileSyncEnabled: false });
+  await first.retryProfileSync();
+  const secondCalls = [];
+  let previous = firstCalls[0][2].changes;
+  const recovered = installation(snapshot, async (_p, method, body, key) => {
+    secondCalls.push({ method, body, key });
+    if (method === "PATCH") previous = { ...previous, ...body.changes };
+    return method === "DELETE" ? undefined : { version: 1, profile: previous };
+  });
+  await recovered.getOnboardingProfile();
+  await recovered.retryProfileSync();
+  assert.equal(firstCalls[0][2].operationId, secondCalls[0].body.operationId);
+  assert.equal(firstCalls[0][3], secondCalls[0].key);
+  await recovered.updateOnboardingProfile({ profileSyncEnabled: false });
+  await recovered.retryProfileSync();
+  assert.equal(secondCalls.at(-1).method, "DELETE");
+});

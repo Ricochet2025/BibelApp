@@ -1,0 +1,14 @@
+Use case: precise-object-edit / layout adaptation.
+Input image: the existing Classic Theme Psalm 23 shepherd illustration is the edit target and the definitive style reference.
+Create a polished TEXT-FREE mobile-app illustration in exact 9:16 portrait aspect ratio, target 1152 x 2048 pixels. One standalone full-bleed artwork.
+
+CRITICAL EDIT:
+Remove ALL verse text, ALL Bible-reference text, ALL letters and numbers. Eliminate the cream caption panel and poster layout entirely. Extend and recompose the existing painted landscape to fill the WHOLE tall canvas from top edge to bottom edge. Do not simply erase the words and leave empty paper. No border, no frame, no mockup, no title, no typographic ornaments, no logo, no watermark.
+
+PRESERVE:
+The existing refined watercolor and subtle gouache look, warm ivory paper grain WITHIN the painted surface, sage and olive greens, muted blue hills, golden ochre sunlight, delicate terracotta and cream. Keep the recognizable humble shepherd with his wooden staff, the peaceful sheep, olive trees, green pasture, clear stream, distant Mediterranean village and gentle morning light. Preserve the calm, reassuring meaning and the quality of the original brushwork.
+
+MOBILE COMPOSITION:
+Recompose naturally into the taller and slightly narrower frame. Keep the shepherd, his face and hands, and the most important sheep in the central 75% of image width, mostly between 20% and 70% of image height. One resting sheep should remain visible near the shepherd above the bottom quarter. Let the stream and softly painted meadow continue all the way into the lower foreground. The bottom 25% is real painted scenery with low visual complexity and gentle contrast; the app may later add an overlay there, but DO NOT draw an overlay, gradient UI, blank band, text box or empty text area. No important face or animal head near the bottom edge.
+
+The final image must contain zero text anywhere and must be a continuous, beautiful 9:16 watercolor scene.

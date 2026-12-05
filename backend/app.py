@@ -1,0 +1,208 @@
+import asyncio
+import json
+import logging
+import os
+import sqlite3
+from contextlib import asynccontextmanager
+from pathlib import Path
+from typing import Annotated, Literal
+
+import psycopg
+from fastapi import FastAPI, HTTPException, Request
+from fastapi.concurrency import run_in_threadpool
+from fastapi.exceptions import RequestValidationError
+from fastapi.middleware.cors import CORSMiddleware
+from fastapi.responses import JSONResponse
+from openai import APIError, APIStatusError, APITimeoutError, AsyncOpenAI
+from pydantic import BaseModel, ConfigDict, Field, StrictBool, StringConstraints
+
+from .budget import Budget
+from .profiles import PERSPECTIVES, Tradition, initialize as initialize_profiles, profile_routes
+from .scripture import BOOKS, Citation, find_witnesses
+
+HERE = Path(__file__).resolve().parent
+RULES = (HERE / "AGENTS.md").read_text(encoding="utf-8")
+TIMEOUT = 30
+MAX_BODY = 48 * 1024
+NO_EVIDENCE = "In den gefundenen Stellen der Lutherbibel 1912 fehlt ein sicherer Beleg. Magst du die Frage genauer stellen?"
+OFF_TOPIC = "Hier kannst du Fragen zur Bibel stellen oder nach einem biblischen Impuls für deinen Alltag suchen."
+
+
+class Turn(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+    role: Literal["user", "assistant"]
+    text: Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=1600)]
+
+
+class ChatQuestion(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+    question: Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=1200)]
+    consent: StrictBool = False
+    history: list[Turn] = Field(default_factory=list, max_length=6)
+    perspectiveConsent: StrictBool = False
+    perspectives: list[Tradition] = Field(default_factory=list, max_length=8)
+
+
+class ModelAnswer(BaseModel):
+    kind: Literal["answer", "no_evidence", "off_topic"]
+    answer: str
+    witness_numbers: list[int]
+
+
+class ChatAnswer(BaseModel):
+    answer: str
+    citations: list[Citation] = Field(default_factory=list)
+
+
+class LimitBody:
+    """Bound even chunked requests before FastAPI decodes their JSON body."""
+
+    def __init__(self, app):
+        self.app = app
+
+    async def __call__(self, scope, receive, send):
+        if scope["type"] != "http" or scope["method"] not in ("POST", "PATCH"):
+            return await self.app(scope, receive, send)
+        seen = 0
+
+        async def limited_receive():
+            nonlocal seen
+            message = await receive()
+            seen += len(message.get("body", b""))
+            if seen > MAX_BODY:
+                raise HTTPException(413, "Die Anfrage ist zu groß.")
+            return message
+
+        await self.app(scope, limited_receive, send)
+
+
+def verified_answer(reply, witnesses):
+    if reply.kind == "off_topic":
+        return ChatAnswer(answer=OFF_TOPIC)
+    if reply.kind == "no_evidence":
+        return ChatAnswer(answer=NO_EVIDENCE)
+    numbers = list(dict.fromkeys(reply.witness_numbers))
+    answer = reply.answer.strip()
+    if (not answer or len(answer) > 1600 or not 1 <= len(numbers) <= 3
+            or any(i < 1 or i > len(witnesses) for i in numbers)):
+        raise HTTPException(502, "Die Antwort enthält keine bestätigte Fundstelle.")
+    return ChatAnswer(answer=answer, citations=[witnesses[i - 1] for i in numbers])
+
+
+async def ask_model(client, model, body, witnesses):
+    numbered = [{
+        "number": index,
+        "reference": f"{BOOKS[w.bookId][0]} {w.chapter},{w.verse}",
+        "text": w.text,
+    } for index, w in enumerate(witnesses, 1)]
+    context = {
+        "question": body.question, "history": [turn.model_dump() for turn in body.history],
+        "translation": "Lutherbibel 1912", "witnesses": numbered,
+    }
+    if body.perspectiveConsent and body.perspectives:
+        context["requested_perspectives"] = [PERSPECTIVES[p] for p in dict.fromkeys(body.perspectives)]
+    content = json.dumps(context, ensure_ascii=False)
+    try:
+        # Keep a wall-clock deadline in addition to the SDK's network timeouts.
+        async with asyncio.timeout(TIMEOUT):
+            response = await client.responses.parse(
+                model=model, instructions=RULES, input=content, store=False,
+                max_output_tokens=700, text_format=ModelAnswer,
+            )
+    except (TimeoutError, APITimeoutError):
+        raise HTTPException(504, "Die Antwort hat zu lange gedauert.") from None
+    except APIStatusError as error:
+        if error.code == "insufficient_quota":
+            raise HTTPException(503, "Das OpenAI-Projekt hat kein verfügbares API-Guthaben.") from None
+        if error.status_code in (401, 403, 404):
+            raise HTTPException(503, "Der Modellzugang des OpenAI-Projekts muss geprüft werden.") from None
+        if error.status_code == 429:
+            raise HTTPException(503, "OpenAI ist gerade ausgelastet. Bitte versuche es später erneut.") from None
+        raise HTTPException(502, "Der Bibelchat konnte gerade keine Antwort abrufen.") from None
+    except (APIError, ValueError):
+        raise HTTPException(502, "Der Bibelchat konnte gerade keine Antwort abrufen.") from None
+
+    if response.status != "completed" or response.output_parsed is None:
+        raise HTTPException(502, "Es liegt keine vollständige, belegte Antwort vor.")
+    return verified_answer(response.output_parsed, witnesses)
+
+
+def create_app(budget=None, client_factory=None):
+    if budget is None:
+        budget = Budget(os.getenv("DATABASE_URL"), HERE / ".state/chat.sqlite",
+                        int(os.getenv("BIBLE_CHAT_LIMIT", "10")))
+
+    @asynccontextmanager
+    async def lifespan(app):
+        await run_in_threadpool(budget.initialize)
+        def prepare_profiles():
+            with budget.connect() as db:
+                if budget.database_url:
+                    db.execute("SELECT pg_advisory_xact_lock(hashtext('bibelapp.profiles'))")
+                initialize_profiles(db)
+        await run_in_threadpool(prepare_profiles)
+        for logger in ("openai", "httpx2", "httpcore2"):
+            logging.getLogger(logger).setLevel(logging.CRITICAL)
+        key = os.getenv("OPENAI_API_KEY")
+        app.state.model = os.getenv("OPENAI_MODEL", "gpt-4.1-mini")
+        if client_factory is not None:
+            app.state.client = client_factory()
+        elif key:
+            app.state.client = AsyncOpenAI(api_key=key, base_url="https://api.openai.com/v1",
+                                           max_retries=0, timeout=TIMEOUT)
+        else:
+            app.state.client = None
+        try:
+            yield
+        finally:
+            if app.state.client:
+                await app.state.client.close()
+
+    app = FastAPI(title="Bibel-App", lifespan=lifespan)
+    app.include_router(profile_routes(budget))
+    app.add_middleware(LimitBody)
+    origins = ["http://localhost:8081", "http://127.0.0.1:8081"]
+    if extra_origin := os.getenv("BIBLE_WEB_ORIGIN"):
+        origins.append(extra_origin.rstrip("/"))
+    app.add_middleware(CORSMiddleware, allow_origins=origins, allow_methods=["GET", "POST", "PATCH", "DELETE"],
+                       allow_headers=["Content-Type", "Authorization"])
+
+    @app.exception_handler(RequestValidationError)
+    async def invalid_input(request, error):
+        # The default validation response includes the submitted content.
+        return JSONResponse({"detail": "Frage oder Gesprächsverlauf ungültig oder zu lang."}, 422)
+
+    @app.get("/health")
+    async def health():
+        return {"status": "ok"}
+
+    @app.post("/chat", response_model=ChatAnswer)
+    async def chat(body: ChatQuestion, request: Request):
+        if not body.consent:
+            raise HTTPException(403, "Für die Weitergabe an OpenAI ist eine Zustimmung erforderlich.")
+        if body.perspectives and not body.perspectiveConsent:
+            raise HTTPException(403, "Für diese Gesprächsperspektiven fehlt die separate Zustimmung.")
+        if request.app.state.client is None:
+            raise HTTPException(503, "Der OpenAI-Zugang für den Bibelchat ist noch nicht eingerichtet.")
+        previous = next((t.text for t in reversed(body.history) if t.role == "user"), "")
+        try:
+            witnesses = await run_in_threadpool(find_witnesses, body.question, previous)
+            if not witnesses:
+                return ChatAnswer(answer=NO_EVIDENCE)
+            available = await run_in_threadpool(budget.reserve)
+        except (sqlite3.Error, psycopg.Error):
+            raise HTTPException(503, "Die Datenbank des Bibelchats ist gerade nicht erreichbar.") from None
+        if not available:
+            raise HTTPException(429, "Das Testguthaben für den Bibelchat ist aufgebraucht.")
+        return await ask_model(request.app.state.client, request.app.state.model, body, witnesses)
+
+    @app.middleware("http")
+    async def no_store(request, call_next):
+        response = await call_next(request)
+        response.headers["Cache-Control"] = "no-store"
+        return response
+
+    return app
+
+
+app = create_app()

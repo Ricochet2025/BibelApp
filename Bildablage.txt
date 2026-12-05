@@ -1,0 +1,90 @@
+BILDABLAGE — PROJEKT BIBEL
+Stand: mobile Illustrationen ohne eingebrannten Text
+
+GRUNDREGEL
+Bilder sind eigenständige, sprachunabhängig verwendbare Illustrationen. Verse, Zitate, Bibelstellen und sonstige Schrift stehen außerhalb der Bilddateien. Die App setzt den gewünschten Wortlaut und seine Bibelstelle als Overlay. Schriftfamilie, Schriftgröße, Zeilenumbrüche, Kontrast und gegebenenfalls ein Verlauf gehören zur App-Darstellung, nicht zum Bild-Theme.
+
+ORDNER UND DATEIEN
+Alle folgenden Pfade sind relativ zu diesem Bibel-Ordner:
+
+bildkatalog.json
+  Ein gemeinsamer Katalog für alle Themes, Bilder und Textzuordnungen.
+Themes/Classic/Classic_Theme.json
+  Verbindliche gestalterische Definition des Classic Themes.
+Themes/Classic/Motivplan.md
+  Priorisierte Bildaufträge, Standardmotive und Arbeitsweise für visuelle Abwechslung.
+Themes/Classic/motive/Bildverzeichnis.html
+  Durchsuchbare lokale Galerie der Stellenillustrationen. Jeder Eintrag öffnet das Original oder die App-Fassung als Einzeldatei.
+Themes/Classic/motive/
+  Die unveränderten PNG-Dateien liegen unter originale/. app/ enthält die Hochformate als WebP, kacheln/ die quadratischen Vorschaubilder. Kachelfokus.json hält abweichende Bildausschnitte fest. Frühere Originalfassungen und ihre damaligen Prompts liegen unter archiv/.
+  scripts/optimize-motif.py erzeugt beide App-Größen erneut. Unter SUBPIXEL_CENTERED stehen die 19 automatisch zentrierten Kacheln der ersten Serie, deren Ausschnitt bei einem halben Pixel beginnt. Die Bildkennungen und das damalige Pillow-Verfahren erhalten die Prüfsummen bei der Neuerzeugung.
+  buchmotive.json bestimmt je Buchkennung ein Bild über alle Übersetzungen hinweg. Bücherkachel, Buchansicht und Verse ohne Stellenmotiv verwenden dieselbe Bild-ID. captions enthält abweichende Bildunterschriften für die Verwendung als Buchmotiv.
+  stellen.json verknüpft die Bild-ID mit Ausgabe, Kapitel und Versen oder einem Quellenzitat. Produktionsprompts.json enthält den tatsächlich verwendeten Auftrag pro Bild. Herkunft.json führt Abmessungen, Dateigrößen und Prüfsummen für alle drei Fassungen.
+Themes/Classic/standardbilder/
+  Vier textfreie JPEG-Hintergründe. Die unveränderten PNG-Originale liegen unter standardbilder/originale/. Im Katalog standard_images führen generation.original_file und generation.original_sha256 zum jeweiligen Original.
+Themes/Classic/Classic_Masterprompt.txt
+  Vorlage für weitere reine Illustrationen.
+Themes/Classic/bilder/
+  Die einzelnen aktuellen PNG-Dateien, zum Beispiel img_000001_v002.png.
+Themes/Classic/prompts/
+  Die tatsächlich verwendeten vollständigen Prompts, zum Beispiel img_000001_v002.txt.
+Themes/Classic/Archiv/Stadt-im-Regen/
+  Verworfener moderner Stadtentwurf. Original-PNG, damaliges App-JPEG, Erzeugungsprompt und Herkunft.json bleiben gemeinsam erhalten.
+Themes/Classic/Archiv/Poster_v1/bilder/
+  Frühere Poster mit eingebrannten Versen.
+Themes/Classic/Archiv/Poster_v1/prompts/
+  Die zugehörigen ursprünglichen Posterprompts.
+Themes/Classic/Archiv/Poster_v1/
+  Die historischen Stildateien der ersten Posterfassung.
+
+Es gibt einen Bildordner und einen Promptordner pro Theme, keinen eigenen Ordner pro Bild. Weitere Themes werden als Geschwisterordner von Classic angelegt und in bildkatalog.json unter themes eingetragen. Archivbilder werden nicht als aktuelle Appbilder geführt. Eine Datenbank und ein zusätzliches JSON-Schema sind für diese erste Ablage nicht erforderlich.
+
+STABILE IDENTITÄT UND REVISION
+Die Bild-ID bleibt dauerhaft gleich, etwa img_000001. Sie enthält weder eine Bibelstelle noch ein Theme. Eine zusätzliche Textzuordnung ändert die ID daher nicht. Eine überarbeitete Fassung desselben Motivs erhöht die Revision: img_000001_v002.png gehört zu revision 2. Ein eigenständiges alternatives Motiv bekommt eine neue Bild-ID. Prompt und Bild tragen dieselbe ID und Revisionsnummer.
+
+Der Katalog führt die aktuelle Fassung. Frühere Fassungen bleiben im Archiv nachvollziehbar. schema_version beschreibt die Struktur des Katalogs und ist unabhängig von der Revision eines Bildes. Alle Dateipfade im Katalog sind relativ zum Bibel-Ordner; absolute Computerpfade werden vermieden.
+
+AUFBAU DES KATALOGS
+- themes: stabile Theme-ID, Name und Verweis auf die Theme-Datei.
+- passages: strukturierte Buch-, Kapitel- und Verszuordnungen sowie davon getrennte texts-Einträge für Overlaytexte.
+- images: Bild-ID, aktuelle Datei, Revision, Theme, eine oder mehrere passage_ids, Status, Tags, Darstellungshinweise und Herkunft.
+- book_codes: ausdrückliches Wörterbuch der im Projekt verwendeten Buchcodes.
+- reference_systems: die verwendeten Systeme für Stellen- und Verszählung.
+
+Ein Bild kann mehreren Stellen zugeordnet werden. Mehrere Bilder können dieselbe Stelle illustrieren. Damit kann die App nach Stelle und Theme suchen und bei Bedarf zwischen verschiedenen Motiven wählen. locale_neutral bedeutet hier: Die Bilddatei enthält keinen sprachgebundenen Text; die deutschsprachigen Katalogtitel und Tags sind davon getrennte Metadaten.
+
+BÜCHER UND TEXTBEREICHE
+Die zunächst verwendeten Projekt-Buchcodes sind PSA = Psalmen, 1CO = 1. Korinther, PHP = Philipper und JHN = Johannes. Das Wörterbuch kann um weitere Bücher erweitert werden. Die Codes sind stabile technische Kennungen; ausgeschriebene Namen bleiben Anzeigeinformationen.
+
+Für scope = passage bezeichnen start und end die eingeschlossenen Grenzen, jeweils mit chapter und verse. Eine einzelne Verszuordnung hat identische Start- und Endgrenzen. Ein zusammenhängender Abschnitt kann innerhalb eines Buches auch Kapitelgrenzen überschreiten.
+
+Für scope = chapter enthalten start und end ausschließlich chapter; verse wird weggelassen. Für scope = book genügt book_id, und start sowie end entfallen. Nicht zusammenhängende Stellen oder Stellen aus verschiedenen Büchern werden als mehrere passages erfasst und über mehrere passage_ids einem Bild zugeordnet.
+
+TEXT UND ÜBERSETZUNG
+In passages.texts stehen translation_id, translation_name, locale, reference_label und der vollständige Wortlaut. Ein Bild ist über passage_ids mit der Stelle verbunden, nicht fest mit einer Übersetzung. Zusätzliche geprüfte Sprach- oder Übersetzungsfassungen können als weitere texts-Einträge ergänzt werden. Der Bildbestand muss dafür nicht verändert werden. Die App entscheidet, welcher Text angezeigt und wie er umbrochen wird.
+
+reference_system_id = luther1912 benennt in diesem Projekt die Stellenzählung der Ausgangsausgabe. Das Feld ist von translation_id getrennt. Eine andere Psalm- oder Verszählung, etwa für eine Vulgata-Ausgabe, darf nicht durch pauschales Verschieben einer Nummer ersetzt werden. Solche Zuordnungen werden ausdrücklich geprüft und als eigene passages mit passendem Referenzsystem angelegt. Ein Bild darf anschließend beide Stellen-IDs tragen.
+
+MOBILES FORMAT UND DYNAMISCHER BESCHNITT
+Als mobiles Quellformat ist Hochformat 1:2 festgelegt. default_source_aspect_ratio dokumentiert diese Vorgabe. width und height enthalten nach dem Einmessen die tatsächlichen Pixelmaße; actual_aspect_ratio enthält das daraus ermittelte Verhältnis. Bis dahin bleiben die drei Werte null. Die Maße werden nicht aus einem Prompt übernommen oder geschätzt.
+
+Die App kann das Bild passend zum tatsächlichen Display dynamisch beschneiden. Das Hauptmotiv soll dabei erhalten bleiben. Es gibt keine fest eingemalte Texttafel und keine im Bild reservierte weiße Schriftfläche. Ein ruhiger Bildbereich kann ein Overlay erleichtern; Lesbarkeit wird dennoch von der App gewährleistet.
+
+FOKUS UND OVERLAYHINWEISE
+images.display_hints enthält unverbindliche Kompositionshinweise. Alle Koordinaten sind auf den Bereich 0 bis 1 normiert: x läuft von links nach rechts, y von oben nach unten. focus bezeichnet einen möglichst zu erhaltenden Motivpunkt. overlay_region bezeichnet einen empfohlenen Bereich durch x, y, width und height, bezogen auf das vollständige Quellbild.
+
+Der Ausgangsstatus recommended_unverified kennzeichnet ausdrücklich noch nicht visuell geprüfte Empfehlungen. Die App muss einen eventuellen Beschnitt berücksichtigen und Overlayposition, Textlänge sowie Kontrast selbst prüfen. Die Hinweise sind keine Garantie, dass in diesem Bereich jedes Overlay passt. Nach der Sichtprüfung können die Werte angepasst und ihr Status auf reviewed gesetzt werden.
+
+PRÜFSTATUS UND FREIGABE
+Neue Datensätze beginnen mit status = needs_review. Vor status = ready werden die Bilddatei, gemessene Maße, Schriftfreiheit, Bild-/Promptzuordnung, Theme-Nähe und Kompositionshinweise geprüft. Die App sollte nur ready-Bilder als freigegebenen Bestand behandeln. text_baked_in = false ist die verbindliche Anforderung und wird vor der Freigabe visuell kontrolliert.
+
+HERKUNFT UND PROMPTS
+generation.prompt_file verweist auf den Prompt der aktuellen Bildrevision. source_artwork und source_prompt_file führen zur historischen Vorlage. reference_images hält die Reihenfolge und Rolle der Referenzbilder fest: Für die erste neue Illustration ist das Originalposter die Bearbeitungsvorlage. Für Bilder 2 bis 5 kommt das neue img_000001_v002.png als zweite Referenz für den gemeinsamen Stil hinzu. Eine Modellversion oder ein Seed wird nur gespeichert, wenn diese Information tatsächlich bekannt ist.
+
+EIN NEUES BILD ERGÄNZEN
+1. Vorhandene Textstelle wiederverwenden oder eine neue strukturierte Stelle anlegen.
+2. Eine freie Bild-ID vergeben und das Theme wählen.
+3. Den Masterprompt für eine reine Illustration ausfüllen und geeignete Referenzen festlegen.
+4. Originalbild und vollständigen verwendeten Prompt unverändert sichern. Für die App gesonderte optimierte Ableitungen anlegen.
+5. Den Katalogeintrag mit Dateipfad, Textzuordnungen und Herkunft ergänzen.
+6. Tatsächliche Maße eintragen, Darstellung und Schriftfreiheit prüfen und erst danach auf ready setzen.

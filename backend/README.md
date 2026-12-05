@@ -1,0 +1,79 @@
+# Bibelchat auf dem Mac
+
+Die FastAPI sucht in der vollständigen lokalen Lutherbibel 1912. Sie schickt die aktuelle Frage, die mitgesendeten Sitzungsturns und bis zu zehn gefundene Belegstellen an die OpenAI Responses API. Das Modell liefert eine kurze Auslegung und die Nummern der verwendeten Stellen. Der Server setzt den Wortlaut, die Edition und die Verskoordinaten selbst aus dem lokalen Text ein. Psalm 119,105 bleibt bis zur Klärung der abweichenden Wortfassung für Zitate gesperrt.
+
+## Schnellstart auf dem eingerichteten Mac
+
+Im Repository-Stamm startet ein Befehl die private PostgreSQL-Instanz und die API für den Simulator:
+
+```sh
+backend/.venv/bin/python -m backend.serve_mac
+```
+
+Für den gleichzeitigen Test von Simulator und iPhone die WLAN-Adresse dieses Macs ergänzen, etwa `backend/.venv/bin/python -m backend.serve_mac --lan 192.168.178.111`. Im lokalen Netz ist nur die API auf Port 8000 erreichbar. Der Mac-Befehl liest den Schlüssel aus `backend/.env.local`. Ein vorhandenes `DATABASE_URL` verwendet er als Datenbankverbindung. Mit Strg+C endet die API.
+
+## Start im Repository-Stamm
+
+Für den lokalen Simulator-Test liegen der serverseitige Projektschlüssel in `backend/.env.local` unter `OPENAI_API_KEY` und die Python-Umgebung in `backend/.venv`. Bei einem frischen Checkout die Umgebung einmal anlegen.
+
+```sh
+python3.12 -m venv backend/.venv
+backend/.venv/bin/python -m pip install -r backend/requirements.txt
+```
+
+Auf diesem Mac ist PostgreSQL 17 projektlokal unter `backend/.state/postgres-runtime` eingerichtet. Mit folgenden Befehlen lassen sich Datenbank und API wieder starten.
+
+```sh
+backend/.venv/bin/python -m backend.local_postgres start
+export DATABASE_URL="$(backend/.venv/bin/python -m backend.local_postgres url)"
+backend/.venv/bin/python -m uvicorn backend.app:app --env-file backend/.env.local --host 127.0.0.1 --port 8000 --no-access-log
+```
+
+PostgreSQL nimmt ausschließlich Verbindungen über den privaten Unix-Socket unter `backend/.state/pg/socket` entgegen. Der Serverprozess läuft unter dem macOS-Nutzer. Die API greift über das eigene Datenbankkonto `bibel` zu. Zum Beenden zuerst die API anhalten und dann `backend/.venv/bin/python -m backend.local_postgres stop` ausführen. Beim Wiederstart bleibt der Verbrauchszähler im selben Datenverzeichnis erhalten. Für einen frischen Mac mit vorhandener PostgreSQL-17-Installation kann `BIBLE_PG_BIN` auf deren Verzeichnis mit `pg_ctl` und `initdb` zeigen.
+
+Für einen separaten Test ohne PostgreSQL kann die API mit ungesetzter `DATABASE_URL` laufen. Dann liegt der Zähler in `backend/.state/chat.sqlite`. Für den einmaligen Umstieg die SQLite-API zuerst beenden, PostgreSQL starten und vor dem API-Neustart `backend/.venv/bin/python -m backend.local_postgres import-sqlite-usage` ausführen. Ein bereits höherer PostgreSQL-Verbrauch bleibt erhalten.
+
+Für ein iPhone im eigenen WLAN beim Start die LAN-Adresse des Macs als `--host` angeben. Die Adresse der API für das Telefon lautet dann `http://<Mac-LAN-IP>:8000`. Wer den Dienst im WLAN erreichen kann, teilt das begrenzte Testguthaben. Die lokalen Web-Entwicklungsadressen auf Port 8081 sind für Browser freigegeben. Über `BIBLE_WEB_ORIGIN` lässt sich ein weiterer genauer Ursprung erlauben.
+
+## Start mit PostgreSQL
+
+Docker Compose startet die API und PostgreSQL 17. Im Repository-Stamm das lokale Datenbankpasswort einmal erzeugen. Das Kennwort bleibt für weitere Starts im privaten, von Git und Docker-Builds ausgeschlossenen Verzeichnis.
+
+```sh
+mkdir -p backend/.state
+(umask 077; test -e backend/.state/compose.env || openssl rand -hex 32 | sed 's/^/BIBLE_DB_PASSWORD=/' > backend/.state/compose.env)
+docker compose --env-file backend/.state/compose.env up --build
+```
+
+Die Datenbank ist im internen Compose-Netz erreichbar und behält ihren Zähler im benannten Volume. Die API lauscht standardmäßig am Loopback-Port 8000. Für ein Gerät im eigenen WLAN `BIBLE_BIND_ADDRESS` beim Compose-Aufruf auf die LAN-Adresse des Macs setzen. Die unveränderlichen Bibeltexte samt Suchindex kommen in beiden Betriebsarten aus der eingecheckten SQLite-Referenz.
+
+## Schnittstelle und Verbrauch
+
+`GET /health` meldet die Bereitschaft des lokalen Dienstes. `POST /chat` erwartet `question` mit maximal 1.200 Zeichen und die explizite Zustimmung `consent: true`. Optional enthält `history` bis zu sechs Sitzungsturns mit `role` (`user` oder `assistant`) und `text` mit je maximal 1.600 Zeichen. Die Antwort enthält `answer` und `citations`. Jedes Zitat trägt `bookId`, `chapter`, `verse`, `text` und `translation`. Ohne passenden Beleg bleibt die Liste leer. Bei Fehlern enthält `detail` eine deutsche Meldung.
+
+`OPENAI_MODEL` und `BIBLE_CHAT_LIMIT` lassen sich im Server-Environment konfigurieren. Die Voreinstellung verwendet `gpt-4.1-mini`, zehn Modellaufrufe für die gesamte Testinstallation, höchstens 700 Ausgabetokens pro Aufruf und ein Zeitlimit von 30 Sekunden beim Modell. Jeder abgeschickte Versuch belegt vor dem Modellaufruf atomar einen Platz. Das gilt auch bei einem Verbindungsabbruch, da der Anbieter den Aufruf bereits bearbeiten kann. Das Limit ist ein dauerhaftes Aufrufkontingent. Ein Neustart erhält den Zähler. Ein Wechsel zwischen SQLite und PostgreSQL verwendet den Zähler der jeweiligen Installation.
+
+Für den Chat speichert der Server ausschließlich den Verbrauchszähler. Bei gesondert aktivierter Profilsynchronisierung und eingereichtem Feedback entstehen die unten beschriebenen Datensätze. Der Chat verwendet Sitzungsverlauf aus der App, schaltet HTTP-Caching aus, unterdrückt Zugriffsprotokolle im dokumentierten Startbefehl und setzt `store=false` bei OpenAI. Die Aufbewahrung für Missbrauchskontrollen beim Anbieter hängt von den Einstellungen des OpenAI-Projekts ab. [OpenAI-Datenkontrollen](https://developers.openai.com/api/docs/guides/your-data)
+
+## Profil, Widerruf und Feedback
+
+Die App speichert die Einstellungen zunächst auf dem Gerät. Erst bei Aktivierung des Profilabgleichs erzeugt sie mit dem UUID-v4-Generator von Expo eine zufällige Geräteberechtigung. Der Server verwendet deren SHA-256-Hash als pseudonyme Kennung. `GET`, `PATCH` und `DELETE /profile` erfordern diese Berechtigung als Bearer-Token. Eine Freigabe übermittelt Anrede, Herkunftsangabe, gewählte Ziele und Schriften, Textgröße, Kalender für den Tagesvers, Theme und Bibelausgabe. Traditionen erfordern zusätzlich eine eigene Einwilligung. Ältere lokale Angaben wie Glaubensphase bleiben auf dem Gerät.
+
+Jede Änderung enthält die bekannte Serverversion und eine eindeutige Vorgangskennung. Der Server führt nur Änderungen an den mitgesendeten Feldern aus. Wiederholte Anfragen mit derselben Vorgangskennung liefern die Bestätigung zurück. Die App speichert lokale Änderungen, ausstehende Löschungen und den Synchronisierungsstand zusammen. Beim Wiederöffnen, bei Rückkehr in die App und nach vorübergehendem Ausfall versucht sie die Übertragung erneut. Bei zeitgleichen Änderungen werden nur die noch lokal geänderten Felder mit der aktuellen Serverversion gesendet.
+
+Wer die Traditionsfreigabe zurücknimmt, löscht die Traditionen aus dem aktiven Serverprofil. Abschalten des gesamten Profilabgleichs löscht alle Profilfelder. Bis der Server die Löschung bestätigt hat, zeigt die App den ausstehenden Abgleich an. Ein Sperrvermerk enthält den irreversiblen Hash der alten Geräteberechtigung, damit eine verspätete Änderung das gelöschte Profil nicht erneut anlegt. Bei neuer Einwilligung entsteht eine neue Geräteberechtigung.
+
+Beim Chat gelten separate Einwilligungen je Gespräch. Nur bei `perspectiveConsent: true` und einer expliziten Auswahl über `perspectives` erhält das Modell die bezeichneten Blickwinkel. Anrede, Herkunft, Gerätekennung und restliche Einstellungen gehören nicht zum Chat-Aufruf.
+
+`POST /feedback` akzeptiert Verbesserung, Buchwunsch oder Fehler, einen Text bis 2.000 Zeichen und für Buchwünsche optional Buch und Sprache. Eine eigene zufällige Vorgangskennung erlaubt die Wiederholung nach unterbrochener Bestätigung. Das Feedback wird unabhängig von einem Profil gespeichert. Eine öffentliche Lese- oder Auflistungsroute für Rückmeldungen gibt es nicht.
+
+Im regulären Build erfordern Profil und Feedback einen HTTPS-Endpunkt. Für den ausdrücklich aktivierten Gerätetest mit `EXPO_PUBLIC_TEST_LAN=1` oder im Entwicklungsmodus dürfen die lokalen Testclients einen privaten HTTP-Endpunkt verwenden. Das private WLAN transportiert den Bearer-Token und die freigegebenen Angaben in diesem Fall unverschlüsselt. Der PostgreSQL-Server behält seinen privaten Socket.
+
+## Prüfung
+
+```sh
+backend/.venv/bin/python -m unittest -v backend.test_backend backend.test_profiles
+node --test scripts/test-profile-storage.cjs
+```
+
+Die lokalen Vertragstests verwenden einen simulierten HTTPS-Transport für das echte OpenAI-SDK und vergleichen jeden der 31.102 Datenbankverse mit der VPL-Quelle. Mit `BIBLE_TEST_POSTGRES` als Verbindungsadresse einer Testdatenbank werden das atomare Kontingent sowie Profilabgrenzung, Wiederholung, Widerruf und Feedback in eigenen, kurzlebigen PostgreSQL-Schemata geprüft. Die App-Prüfung deckt gleichzeitige lokale Änderungen, Altdaten, getrennte Freigaben und ausstehende Vorgänge nach Neustart ab.

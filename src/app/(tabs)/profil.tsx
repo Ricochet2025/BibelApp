@@ -1,0 +1,51 @@
+import { router } from "expo-router";
+import { Pressable, ScrollView, StyleSheet, Text, View } from "react-native";
+import { SafeAreaView } from "react-native-safe-area-context";
+import { fieldLabels, type Field } from "../../components/ProfileEditor";
+import { calendarOptions, defaultCalendar } from "../../data/calendarOptions";
+import { goalOptions, scriptureBooks, scriptureGroups, sizeOptions, traditionOptions, type ProfileOption } from "../../data/profileOptions";
+import { retryProfileSync, useProfile, useProfileSyncStatus } from "../../lib/storage";
+import { classicTheme, colors, spacing } from "../../theme";
+
+function describe(values: string[], options: ProfileOption[]) {
+  return options.filter(({ value }) => values.includes(value)).map(({ label }) => label).join(" · ");
+}
+function Row({ label, summary, open }: { label: string; summary?: string; open: () => void }) {
+  return <Pressable accessibilityRole="button" onPress={open} style={styles.row}>
+    <View style={styles.label}><Text style={styles.name}>{label}</Text>{!!summary && <Text numberOfLines={2} style={styles.summary}>{summary}</Text>}</View>
+    <Text accessible={false} style={styles.arrow}>›</Text></Pressable>;
+}
+const statusText = { local: "Auf diesem Gerät", pending: "Abgleich ausstehend", synced: "Mit dem App-Server abgeglichen", error: "Verbindung zum App-Server ausstehend" };
+
+export default function ProfileScreen() {
+  const profile = useProfile();
+  const status = useProfileSyncStatus();
+  const summaries = {
+    calendar: calendarOptions.find((entry) => entry.value === (profile?.calendar ?? defaultCalendar))?.label,
+    textSize: sizeOptions.find((entry) => entry.value === profile?.textSize)?.label ?? "Mittel",
+    name: profile?.name, goals: describe(profile?.goals ?? [], goalOptions),
+    traditions: describe(profile?.traditions ?? [], traditionOptions),
+    scriptureInterests: describe(profile?.scriptureInterests ?? [], [...scriptureGroups, ...scriptureBooks]),
+    source: profile?.source, sync: statusText[status],
+  };
+  return <SafeAreaView edges={["top", "left", "right"]} style={styles.page}>
+    <ScrollView contentContainerStyle={styles.content}>
+      <Text accessibilityRole="header" style={styles.heading}>Profil</Text>
+      <Text style={styles.subheading}>Einstellungen</Text>
+      {(Object.keys(fieldLabels) as Field[]).map((field) => <Row key={field} label={fieldLabels[field]} summary={summaries[field]}
+        open={() => field === "textSize" ? router.push("/schriftgroesse") : router.push({ pathname: "/einstellung", params: { feld: field } })} />)}
+      {status === "error" && <Row label="Abgleich erneut versuchen" open={() => { void retryProfileSync(); }} />}
+      <Text style={styles.subheading}>Feedback</Text>
+      <Row label="Feedback senden" summary="Verbesserung vorschlagen, Buch wünschen oder Fehler melden" open={() => router.push("/feedback")} />
+    </ScrollView>
+  </SafeAreaView>;
+}
+const styles = StyleSheet.create({
+  page: { flex: 1, backgroundColor: colors.background }, content: { paddingHorizontal: spacing.lg, paddingVertical: spacing.md },
+  heading: { fontFamily: classicTheme.serif, fontSize: 34, color: colors.primary },
+  subheading: { fontSize: 17, fontWeight: "600", marginTop: spacing.lg, marginBottom: 5, color: colors.accent },
+  row: { flexDirection: "row", alignItems: "center", minHeight: 54, gap: spacing.sm, paddingVertical: 9,
+    borderBottomWidth: StyleSheet.hairlineWidth, borderColor: colors.border },
+  label: { flex: 1, gap: 2 }, name: { color: colors.text, fontSize: 17 }, summary: { fontSize: 14, lineHeight: 20, color: colors.textMuted },
+  arrow: { fontSize: 24, color: colors.primary },
+});

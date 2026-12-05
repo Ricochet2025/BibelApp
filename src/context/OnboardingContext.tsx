@@ -1,6 +1,7 @@
 import React, { createContext, useContext, useState } from "react";
 
-// Freie Strings statt enger Union, da hier Platzhalter-Looks (noch ohne echtes Theming) zur Auswahl stehen.
+import { defaultCalendar, type CalendarPreference } from "../data/calendarOptions";
+
 export type ThemePreference = string;
 export type TextSizePreference = "small" | "medium" | "large";
 
@@ -16,6 +17,11 @@ type OnboardingData = {
   interests: string[];
   strugglingWith: string[];
   gratefulFor: string[];
+  traditions: string[];
+  scriptureInterests: string[];
+  calendar: CalendarPreference;
+  profileSyncEnabled: boolean;
+  traditionsSyncEnabled: boolean;
   theme: ThemePreference;
   iconStyle: string;
   textSize: TextSizePreference;
@@ -29,6 +35,7 @@ type OnboardingData = {
 
 type OnboardingContextValue = {
   data: OnboardingData;
+  updateChoices: (change: Partial<Pick<OnboardingData, "goals" | "calendar" | "traditions" | "scriptureInterests" | "profileSyncEnabled" | "traditionsSyncEnabled">>) => void;
   setName: (name: string) => void;
   setSource: (source: string) => void;
   setDenomination: (denomination: string) => void;
@@ -54,7 +61,7 @@ const initialData: OnboardingData = {
   name: "",
   source: "",
   denomination: "",
-  translation: "",
+  translation: "luther1912",
   wordFamiliarity: "",
   faithStage: "",
   contentTypes: [],
@@ -62,7 +69,12 @@ const initialData: OnboardingData = {
   interests: [],
   strugglingWith: [],
   gratefulFor: [],
-  theme: "system",
+  traditions: [],
+  scriptureInterests: [],
+  calendar: defaultCalendar,
+  profileSyncEnabled: false,
+  traditionsSyncEnabled: false,
+  theme: "classic",
   iconStyle: "klassisch",
   textSize: "medium",
   streakDays: [],
@@ -86,6 +98,7 @@ export function OnboardingProvider({ children }: { children: React.ReactNode }) 
     <OnboardingContext.Provider
       value={{
         data,
+        updateChoices: (change) => setData((d) => ({ ...d, ...change })),
         setName: (name) => setData((d) => ({ ...d, name })),
         setSource: (source) => setData((d) => ({ ...d, source })),
         setDenomination: (denomination) => setData((d) => ({ ...d, denomination })),

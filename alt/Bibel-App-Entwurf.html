@@ -1,0 +1,948 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>Bibel-App · Mobiler Entwurf</title>
+<style>
+  :root {
+    --canvas: #eaece5;
+    --paper: #fffcf6;
+    --card: #fffefa;
+    --ink: #212e26;
+    --muted: #526057;
+    --green: #193e32;
+    --teal: #dfebe1;
+    --line: #d8ded4;
+    --gold: #f6e9cc;
+    --rust: #92492f;
+    --serif: Georgia, "Times New Roman", serif;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    color: var(--ink);
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  body { margin: 0; background: var(--canvas); }
+  button, select, textarea, input { font: inherit; }
+  button { cursor: pointer; }
+  button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible {
+    outline: 3px solid #8d512e; outline-offset: 3px;
+  }
+  button, input, select, textarea { color: inherit; }
+  p { margin: 0; }
+  a { color: var(--green); text-underline-offset: .22em; }
+  .icon { width: 22px; height: 22px; display: inline-block; flex: 0 0 auto; fill: none; stroke: currentColor; stroke-width: 1.65; stroke-linecap: round; stroke-linejoin: round; vertical-align: middle; }
+  .stage { display: grid; grid-template-columns: minmax(280px, 384px) minmax(0, 432px); gap: clamp(42px, 8vw, 128px); align-items: center; justify-content: center; min-height: 100vh; min-height: 100dvh; padding: 32px 44px; }
+  .overview { padding: 28px 0; max-width: 370px; }
+  .overview .brand-symbol { background: var(--green); color: var(--paper); width: 54px; height: 54px; border-radius: 18px; margin-bottom: 28px; }
+  .overview .brand-symbol .icon { width: 29px; height: 29px; }
+  .kicker { display: block; font-size: .77rem; text-transform: uppercase; font-weight: 750; letter-spacing: .105em; color: var(--muted); margin-bottom: 10px; }
+  .overview h1 { margin: 0 0 15px; font: 500 clamp(3rem, 6vw, 5rem)/.99 var(--serif); letter-spacing: -.06em; }
+  .overview > p { font-size: 1.05rem; line-height: 1.6; color: var(--muted); }
+  .overview nav { margin: 28px 0 0; display: grid; gap: 4px; }
+  .overview nav button { background: transparent; border: 1px solid transparent; display: flex; align-items: center; text-align: left; gap: 13px; min-height: 50px; width: 100%; padding: 10px 13px; border-radius: 12px; color: var(--green); font-weight: 650; }
+  .overview nav button:hover { background: #f3f5ee; }
+  .overview nav button[aria-current="page"], .overview nav button[aria-current="true"], .overview nav button.active { background: #f5f6f0; border-color: #cdd6c9; }
+  .overview nav .chev { width: 17px; height: 17px; margin-left: auto; }
+  .app { position: relative; width: 100%; height: min(810px, calc(100dvh - 64px)); min-height: 550px; display: grid; grid-template-rows: auto minmax(0, 1fr) auto; background: var(--paper); border: 1px solid #c6cec2; border-radius: 29px; box-shadow: 0 28px 68px #233b2924, 0 4px 10px #233b290c; overflow: hidden; }
+  .top { display: flex; align-items: center; gap: 12px; padding: 11px 19px; border-bottom: 1px solid var(--line); background: var(--paper); }
+  .brand-symbol { display: inline-grid; place-items: center; width: 37px; height: 37px; border-radius: 12px; background: var(--teal); color: var(--green); flex: 0 0 auto; }
+  .brand-button { border: 0; padding: 0; }
+  .top-title { display: grid; gap: 0; flex: 1; font-weight: 750; font-size: .98rem; }
+  .top-title span { font-size: .77rem; color: var(--muted); font-weight: 550; }
+  .round-button { display: inline-grid; place-items: center; min-width: 44px; min-height: 44px; border-radius: 12px; border: 0; background: transparent; color: var(--green); }
+  .round-button:hover { background: var(--teal); }
+  #viewport { min-height: 0; overflow: auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: #a8b8a9 transparent; }
+  .panel { padding: 20px 19px 22px; }
+  .panel h2 { font: 500 2.15rem/1.08 var(--serif); letter-spacing: -.038em; margin: 0 0 8px; }
+  .panel h3 { font: 500 1.48rem/1.17 var(--serif); letter-spacing: -.026em; margin: 0 0 8px; }
+  .intro { color: var(--muted); line-height: 1.48; font-size: .93rem; }
+  .hero { position: relative; isolation: isolate; overflow: hidden; padding: 22px 19px 18px; background: var(--green); color: var(--paper); border-radius: 20px; }
+  .hero::before, .hero::after { position: absolute; content: ""; z-index: -1; right: -90px; bottom: -143px; width: 300px; height: 300px; border: 1px solid #b8c6ad55; border-radius: 50%; }
+  .hero::after { width: 340px; height: 340px; right: -111px; bottom: -157px; }
+  .hero h2 { max-width: 250px; font-size: clamp(1.95rem, 8.6vw, 2.55rem); margin-bottom: 8px; }
+  .hero p { color: #e5ede1; font-size: .92rem; line-height: 1.4; }
+  .hero-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+  .button { display: inline-flex; gap: 8px; align-items: center; justify-content: center; min-height: 42px; padding: 8px 12px; border: 1px solid transparent; border-radius: 11px; font-size: .87rem; line-height: 1.3; font-weight: 680; background: transparent; color: var(--green); text-decoration: none; }
+  .button .icon { width: 18px; height: 18px; }
+  .primary { background: var(--green); color: var(--paper); }
+  .primary:hover { background: #245343; }
+  .outline { border-color: #bdcabe; background: var(--card); }
+  .outline:hover { background: var(--teal); }
+  .hero .primary { background: var(--paper); color: var(--green); }
+  .hero .primary:hover { background: var(--teal); }
+  .hero .outline { background: transparent; color: var(--paper); border-color: #9eb4a5; }
+  .hero .outline:hover { background: #2a5347; }
+  .routes { display: grid; gap: 8px; margin: 13px 0; }
+  .route { width: 100%; display: grid; grid-template-columns: auto 1fr auto; gap: 11px; align-items: center; text-align: left; border: 1px solid var(--line); border-radius: 14px; background: var(--card); padding: 9px 10px; min-height: 59px; }
+  .route:hover { border-color: #92ab99; }
+  .route strong { display: block; font-size: .93rem; }
+  .route small { display: block; margin-top: 2px; color: var(--muted); font-size: .81rem; line-height: 1.3; }
+  .route > .icon { width: 16px; height: 16px; color: var(--green); }
+  .route .brand-symbol { width: 35px; height: 35px; }
+  .route .brand-symbol .icon { width: 18px; height: 18px; }
+  .warm { background: var(--gold); color: #704725; }
+  .daily { background: #f1eee4; border-radius: 15px; padding: 12px 13px; }
+  .daily blockquote { font: 500 1.16rem/1.4 var(--serif); margin: 0 0 6px; }
+  .daily .button { margin: 0 0 -5px -7px; min-height: 37px; padding: 6px 7px; }
+  .tabbar { display: grid; grid-template-columns: repeat(3, 1fr); padding: 6px 12px max(6px, env(safe-area-inset-bottom)); gap: 7px; border-top: 1px solid var(--line); background: var(--paper); }
+  .tabbar button { border: 0; border-radius: 11px; display: grid; place-items: center; align-content: center; gap: 3px; min-height: 48px; padding: 4px; background: transparent; color: var(--muted); font-size: .78rem; font-weight: 680; }
+  .tabbar button .icon { width: 20px; height: 20px; }
+  .tabbar button:hover, .tabbar button[aria-current="page"], .tabbar button[aria-current="true"], .tabbar button.active { background: var(--teal); color: var(--green); }
+  .flow-title { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+  .actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .lang { border: 1px solid #c3d3c5; background: #ecf1e9; color: var(--green); padding: 4px 8px; border-radius: 7px; font-size: .76rem; font-weight: 650; white-space: nowrap; }
+  .samples { margin: 13px 0; display: flex; flex-wrap: wrap; gap: 7px; }
+  .sample { text-align: left; background: #e7f0e7; min-height: 39px; padding: 6px 10px; }
+  .sample:hover { background: #dae8db; }
+  .user-bubble { padding: 10px 12px; background: #e5ebdf; border-radius: 13px 13px 4px 13px; margin: 13px 0 13px 27px; font-size: .92rem; line-height: 1.48; overflow-wrap: anywhere; }
+  .answer { border: 1px solid var(--line); background: var(--card); padding: 12px; border-radius: 15px; margin: 12px 0; }
+  .answer .kicker { margin: 0 0 6px; font-size: .73rem; }
+  .answer p { line-height: 1.46; font-size: .92rem; }
+  .citation-card { border-left: 3px solid #517861; background: #edf2e8; border-radius: 4px 10px 10px 4px; margin: 11px 0 8px; padding: 9px 10px 4px; }
+  .citation-card blockquote { font: 500 1.04rem/1.42 var(--serif); margin: 3px 0; }
+  .reference { font-size: .76rem; color: #415c4c; font-weight: 750; line-height: 1.3; }
+  .citation-card .button { margin-left: -6px; padding: 5px 6px; min-height: 35px; }
+  .composer { background: var(--card); border: 1px solid var(--line); border-radius: 15px; padding: 10px; margin-top: 12px; }
+  .composer label { display: block; font-size: .78rem; font-weight: 700; margin: 0 0 4px 2px; color: var(--muted); }
+  textarea, input[type="text"], select { width: 100%; border: 1px solid #bdc8bc; background: #fffefa; border-radius: 9px; min-height: 42px; padding: 9px 10px; font-size: .95rem; }
+  textarea { resize: vertical; line-height: 1.4; font-size: 1rem; }
+  .composer textarea { display: block; }
+  .composer-actions { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; margin-top: 8px; }
+  .feedback { color: var(--muted); font-size: .84rem; line-height: 1.45; margin: 7px 0 0; }
+  .feedback:empty { display: none; }
+  .verses { list-style: none; margin: 14px 0; padding: 0; }
+  .verses li { padding: 7px 7px 7px 28px; position: relative; font: 500 1.12rem/1.48 var(--serif); border-radius: 7px; scroll-margin-block: 18px; }
+  .verses sup { position: absolute; top: .82em; left: 9px; font: 700 .67rem system-ui, sans-serif; color: #466555; }
+  .verses li.is-highlighted, .verses li.highlighted, .verses li[data-highlighted="true"] { background: var(--gold); }
+  .bookmark { padding: 12px; border: 1px solid var(--line); border-radius: 14px; background: #f2f4ed; margin: 14px 0; }
+  .bookmark label { display: block; font-size: .85rem; margin-bottom: 6px; font-weight: 650; }
+  .bookmark form { display: grid; grid-template-columns: 1fr auto; gap: 6px; }
+  .bookmark form label { grid-column: 1/-1; }
+  #bookmark-list { display: grid; gap: 4px; list-style: none; padding: 0; margin: 4px 0 0; }
+  #bookmark-list li { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px; min-width: 0; }
+  #bookmark-list li span { min-width: 0; overflow-wrap: anywhere; }
+  #bookmark-list button { background: transparent; color: var(--green); padding: 7px; border: 1px solid #bdcabe; border-radius: 7px; }
+  .book-section { margin-top: 14px; border-top: 1px solid var(--line); padding-top: 12px; }
+  .back { margin: -6px 0 8px -7px; min-height: 37px; padding: 4px 7px; }
+  .notice { margin: 13px 0; padding: 11px 12px; border-radius: 12px; background: #e8eee5; font-size: .89rem; line-height: 1.46; }
+  .notice strong { display: block; margin-bottom: 2px; }
+  .field { margin: 11px 0; }
+  .field span { display: block; font-size: .83rem; font-weight: 700; margin-bottom: 5px; }
+  .preferences { margin-top: 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--card); }
+  .preferences label { display: flex; align-items: flex-start; gap: 9px; padding: 13px; font-size: .92rem; }
+  .preferences label + label { border-top: 1px solid var(--line); }
+  .preferences input { width: 18px; height: 18px; accent-color: var(--green); flex: 0 0 auto; margin-top: 3px; }
+  .preferences small { display: block; color: var(--muted); margin-top: 4px; line-height: 1.37; }
+  .voice-dialog {
+    width: min(calc(100% - 28px), 392px);
+    max-height: calc(100dvh - 22px);
+    border: 1px solid #6d8e7c;
+    border-radius: 26px;
+    padding: 20px;
+    background: #193e32;
+    color: #fffcf6;
+    box-shadow: 0 20px 54px #112d22a0;
+    overflow: auto;
+  }
+  .voice-dialog::backdrop { background: #162b226b; }
+  .voice-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; }
+  .voice-head h2 { margin: 0 0 4px; font: 500 1.66rem/1.1 var(--serif); letter-spacing: -.03em; }
+  .voice-head p { font-size: .79rem; line-height: 1.38; color: #deece2; }
+  .voice-close { min-height: 42px; flex: 0 0 auto; color: #fffcf6; border-color: #9eb7a6; }
+  .voice-close:hover, .voice-close:focus-visible { background: #2b5344; }
+  .voice-signal {
+    position: relative;
+    display: grid;
+    place-items: center;
+    min-height: 139px;
+    margin: 14px 0 9px;
+    border-radius: 17px;
+    background: radial-gradient(ellipse at 50% 50%, #2e624d, #1e473a 67%);
+    overflow: hidden;
+  }
+  .voice-signal::before, .voice-signal::after {
+    content: "";
+    position: absolute;
+    width: 250px;
+    height: 94px;
+    border: 1px solid #a5c7b641;
+    border-radius: 50%;
+    pointer-events: none;
+  }
+  .voice-signal::after { width: 284px; height: 114px; }
+  .voice-wave { display: flex; justify-content: center; align-items: center; gap: 6px; padding-inline: 14px; z-index: 1; }
+  .voice-wave span {
+    width: 4px;
+    height: var(--height);
+    border-radius: 9px;
+    background: #bde1c9;
+    transform: scaleY(.15);
+    transform-origin: center;
+    animation: voice-listening .92s var(--phase) ease-in-out infinite alternate;
+  }
+  [data-state="speaking"] .voice-wave span { background: #f4d495; animation: voice-speaking .74s var(--phase) ease-in-out infinite; }
+  [data-state="thinking"] .voice-wave span { animation: voice-thinking 1.35s var(--phase) ease-in-out infinite; }
+  [data-state="muted"] .voice-wave span, [data-active="false"][data-state="listening"] .voice-wave span { animation: none; }
+  @keyframes voice-listening { from { transform: scaleY(.25); } to { transform: scaleY(.89); } }
+  @keyframes voice-speaking { 0%, 100% { transform: scaleY(.26); } 40% { transform: scaleY(1.1); } 73% { transform: scaleY(.57); } }
+  @keyframes voice-thinking { 0%, 100% { transform: scaleY(.15); } 42% { transform: scaleY(.44); } }
+  #voice-status {
+    margin: 0 0 11px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 7px;
+    min-height: 23px;
+    font-weight: 680;
+    font-size: .9rem;
+  }
+  #voice-status::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: #bde1c9; }
+  [data-state="speaking"] #voice-status::before { background: #f4d495; }
+  [data-state="muted"] #voice-status::before { background: #b9c3bb; }
+  .captions { display: grid; gap: 7px; }
+  .voice-caption { display: grid; grid-template-columns: 2.3rem 1fr; gap: 7px; padding: 9px; margin: 0; min-height: 57px; background: #285143; border-radius: 9px; }
+  .voice-caption dt { color: #d8eade; font-size: .81rem; font-weight: 750; padding-top: 2px; }
+  .voice-caption dd { margin: 0; font-size: .92rem; line-height: 1.36; overflow-wrap: anywhere; }
+  [data-state="speaking"] .voice-caption:last-child { background: #f2e5c7; color: #23342a; }
+  [data-state="speaking"] .voice-caption:last-child dt { color: #594929; }
+  .voice-controls { display: flex; align-items: center; flex-wrap: wrap; gap: 7px; margin-top: 12px; }
+  .voice-controls .outline { color: #fffcf6; background: transparent; border-color: #9eb7a6; }
+  .voice-controls .outline:hover { background: #2b5344; }
+  .voice-controls .primary { color: #23342a; background: #f2e5c7; }
+  .voice-controls .primary:hover { background: #fbefd2; }
+  #voice-source { color: #f8e4b7; padding-inline: 1px; }
+  #voice-source[hidden] { display: inline-flex !important; visibility: hidden; }
+  #voice-dialog :focus-visible { outline-color: #f4d495; }
+  @media (prefers-reduced-motion: reduce) {
+    .voice-wave span { animation: none !important; transform: scaleY(.5); }
+    [data-state="muted"] .voice-wave span { transform: scaleY(.15); }
+    [data-state="speaking"] .voice-wave span { transform: scaleY(.85); }
+  }
+  #audio-status { position: absolute; z-index: 4; bottom: 66px; left: 12px; right: 12px; background: var(--green); color: var(--paper); border-radius: 9px; padding: 8px 10px; font-size: .81rem; pointer-events: none; }
+  #audio-status:empty { display: none; }
+  .screen-note { margin-top: 12px; color: var(--muted); font-size: .81rem; line-height: 1.43; }
+  .screen-note a { font-size: inherit; }
+  .chat-panel { display: flex; flex-direction: column; height: 100%; padding-bottom: 10px; }
+  #chat-history { min-height: 0; flex: 1 1 auto; overflow: auto; scrollbar-width: thin; overscroll-behavior: contain; }
+  #chat-form { flex: 0 0 auto; margin-top: 9px; }
+  #sample-answer { margin-bottom: 3px; }
+  #return-chat { position: sticky; z-index: 2; top: 0; background: var(--paper); box-shadow: 0 0 7px 3px var(--paper); }
+  .verses li[data-linked-verse] { background: var(--gold); }
+  .bookmark-jump { text-align: left; max-width: 100%; overflow-wrap: anywhere; }
+  .audio-player { position: absolute; z-index: 4; bottom: 68px; left: 12px; right: 12px; display: flex; align-items: center; gap: 7px; flex-wrap: wrap; background: var(--green); color: var(--paper); border-radius: 10px; padding: 7px 10px; box-shadow: 0 3px 12px #263d3b44; }
+  .audio-player span { flex: 1; font-size: .82rem; }
+  .audio-player button { min-height: 37px; color: inherit; background: transparent; border: 1px solid #b0c5b7; padding: 5px 9px; border-radius: 7px; }
+  @media (max-width: 730px) {
+    body { background: var(--paper); }
+    .stage { display: block; min-height: 0; padding: 0; }
+    .overview { display: none; }
+    .app { max-width: 520px; margin: auto; height: 100vh; height: 100dvh; min-height: 0; border: 0; border-radius: 0; box-shadow: none; }
+  }
+  @media (max-width: 365px) {
+    .panel { padding-inline: 13px; }
+    .top { padding-inline: 12px; }
+    .hero { padding-inline: 15px; }
+  }
+</style>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="0" height="0" style="position:absolute">
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 21v-7h6v7"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2-2-5-3-9-3v15c4 0 7 1 9 3 2-2 5-3 9-3V4c-4 0-7 1-9 3Zm0 0v15"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5H4l1.8-3.2A8.5 8.5 0 1 1 21 11.5Z"/><path d="M8.5 10h8m-8 4h4"/></symbol>
+  <symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="2.5" width="6" height="12" rx="3"/><path d="M5 10.5v1a7 7 0 0 0 14 0v-1M12 18.5v3m-3 0h6"/></symbol>
+  <symbol id="i-write" viewBox="0 0 24 24"><path d="m15 4 5 5M5 14l-1 6 6-1L21 8l-5-5Z"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.8 5.7a4.6 4.6 0 0 0-6.5 0L12 8l-2.3-2.3a4.6 4.6 0 0 0-6.5 6.5L12 21l8.8-8.8a4.6 4.6 0 0 0 0-6.5Z"/></symbol>
+  <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 1 1 8 0v3m-4 4v3"/></symbol>
+  <symbol id="i-settings" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="9" cy="6" r="2" fill="#fffcf6"/><circle cx="15" cy="12" r="2" fill="#fffcf6"/><circle cx="11" cy="18" r="2" fill="#fffcf6"/></symbol>
+  <symbol id="i-audio" viewBox="0 0 24 24"><path d="M3 9v6h4l5 4V5L7 9Zm13 0a4 4 0 0 1 0 6m2-9a8 8 0 0 1 0 12"/></symbol>
+</svg>
+<main class="stage">
+  <aside class="overview">
+    <div class="brand-symbol"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg></div>
+    <div class="kicker">Mobiler Entwurf</div>
+    <h1>Bibel-App</h1>
+    <p>Sieh dir Bibel, Gespräch und Beichtbegleitung an. Im Sprachmodus kannst du Zuhören, Antworten und Unterbrechen ausprobieren.</p>
+    <nav aria-label="Ansicht für die Vorschau auswählen">
+      <button type="button" data-nav="start" data-go="start" aria-current="page"><svg class="icon" aria-hidden="true"><use href="#i-home"/></svg> Start <svg class="icon chev" aria-hidden="true"><use href="#i-chevron"/></svg></button>
+      <button type="button" data-nav="bible" data-go="bible"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg> Bibel lesen <svg class="icon chev" aria-hidden="true"><use href="#i-chevron"/></svg></button>
+      <button type="button" data-nav="chat" data-go="chat"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg> Gespräch & Sprache <svg class="icon chev" aria-hidden="true"><use href="#i-chevron"/></svg></button>
+      <button type="button" data-nav="confess" data-go="confess"><svg class="icon" aria-hidden="true"><use href="#i-lock"/></svg> Beichte & Vergebung <svg class="icon chev" aria-hidden="true"><use href="#i-chevron"/></svg></button>
+    </nav>
+  </aside>
+  <article class="app" aria-label="Bibel-App als mobile Vorschau">
+    <header class="top">
+      <button type="button" class="brand-symbol brand-button" data-go="start" aria-label="Zur Startseite"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg></button>
+      <div class="top-title">Bibel-App <span id="screen-label">Start</span></div>
+      <button type="button" class="round-button" data-go="settings" aria-label="Einstellungen"><svg class="icon" aria-hidden="true"><use href="#i-settings"/></svg></button>
+    </header>
+    <div id="viewport">
+      <section class="panel" data-screen="start" aria-label="Startseite">
+        <div class="hero">
+          <h2>Was beschäftigt dich?</h2>
+          <p>Erzähl von deinem Tag oder stell eine Frage zur Bibel.</p>
+          <div class="hero-actions">
+            <button type="button" class="button primary" data-go="chat" data-mode="day" data-start-voice><svg class="icon" aria-hidden="true"><use href="#i-mic"/></svg> Sprechen</button>
+            <button type="button" class="button outline" data-go="chat" data-mode="day"><svg class="icon" aria-hidden="true"><use href="#i-write"/></svg> Schreiben</button>
+          </div>
+        </div>
+        <div class="routes">
+          <button type="button" class="route" data-go="bible"><span class="brand-symbol"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg></span><span><strong>Bibel lesen</strong><small>Bücher, Kapitel und Lesezeichen</small></span><svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></button>
+          <button type="button" class="route" data-go="chat" data-mode="question"><span class="brand-symbol"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg></span><span><strong>Die Bibel fragen</strong><small>Antworten mit Stellen zum Nachlesen</small></span><svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></button>
+          <button type="button" class="route" data-go="confess"><span class="brand-symbol warm"><svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg></span><span><strong>Beichte & Vergebung</strong><small>Gewissen prüfen und einen Schritt finden</small></span><svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></button>
+        </div>
+        <div class="daily">
+          <blockquote id="cover-verse">Der HERR ist mein Hirte; mir wird nichts mangeln.</blockquote>
+          <button type="button" class="button" data-go="bible">Psalm 23,1 · Luther 1912 <svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></button>
+        </div>
+      </section>
+
+      <section class="panel chat-panel" data-screen="chat" aria-labelledby="chat-title" hidden>
+        <div id="chat-history">
+        <h2 id="chat-title">Gespräch</h2>
+        <p class="intro" id="chat-intro">Stell eine Bibelfrage oder erzähl, was dich gerade beschäftigt.</p>
+        <div class="samples">
+          <button type="button" class="button sample" data-sample="question">Beispiel mit Bibelfrage</button>
+          <button type="button" class="button sample" data-sample="day" data-sample-text="Ich habe heute meine Prüfung bestanden und möchte für diesen besonderen Moment gern Danke sagen.">Beispiel mit Dankbarkeit</button>
+        </div>
+        <p id="chat-feedback" class="feedback" role="status"></p>
+        <p class="user-bubble" id="last-message" hidden></p>
+        <div id="sample-answer" hidden>
+          <article class="answer" data-answer-mode="question">
+            <div class="kicker">Beispielantwort</div>
+            <div id="answer-question">
+              <p>Psalm 23 gibt der Angst ein Bild. Der Beter geht durch ein finsteres Tal und findet Trost in Gottes Nähe.</p>
+              <div class="citation-card">
+                <div class="reference">Psalm 23,4 · Luther 1912</div>
+                <blockquote data-bible-text="PSA 23:4"></blockquote>
+                <button type="button" class="button" data-verse-link="4">Im Buch lesen <svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></button>
+              </div>
+            </div>
+            <button type="button" class="button outline" data-speak="answer-question"><svg class="icon" aria-hidden="true"><use href="#i-audio"/></svg> Vorlesen</button>
+          </article>
+          <article class="answer" data-answer-mode="day" hidden>
+            <div class="kicker">Beispielantwort</div>
+            <div id="answer-day">
+              <p>Herzlichen Glückwunsch zur bestandenen Prüfung! Vielleicht findest du in diesem Psalm Worte, um deinen Dank auszudrücken.</p>
+              <div class="citation-card">
+                <div class="reference">Psalm 126,3 · Luther 1912</div>
+                <blockquote data-bible-text="PSA 126:3"></blockquote>
+                <button type="button" class="button" data-verse-link="26">Im Buch lesen <svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></button>
+              </div>
+            </div>
+            <button type="button" class="button outline" data-speak="answer-day"><svg class="icon" aria-hidden="true"><use href="#i-audio"/></svg> Vorlesen</button>
+          </article>
+        </div>
+        </div>
+        <form class="composer" id="chat-form">
+          <label for="message">Deine Nachricht</label>
+          <textarea id="message" rows="2" placeholder="Was möchtest du erzählen oder fragen?"></textarea>
+          <div class="composer-actions">
+            <button type="button" class="button outline" id="record"><svg class="icon" aria-hidden="true"><use href="#i-mic"/></svg> Sprechen</button>
+            <button type="submit" class="button primary">Senden</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="panel" data-screen="bible" aria-labelledby="bible-title" hidden>
+        <button type="button" class="button back" id="return-chat" hidden><svg class="icon" aria-hidden="true"><use href="#i-left"/></svg> Zurück zum Gespräch</button>
+        <div class="flow-title"><h2 id="bible-title">Psalmen</h2><span class="lang">Luther 1912</span></div>
+        <div class="flow-title">
+          <h3>Psalm 23</h3>
+          <button type="button" class="button outline" data-speak="psalm-23"><svg class="icon" aria-hidden="true"><use href="#i-audio"/></svg> Vorlesen</button>
+        </div>
+        <ol class="verses" id="psalm-23">
+          <li id="verse-1"><sup aria-hidden="true">1</sup><span data-bible-text="PSA 23:1"></span></li>
+          <li><sup aria-hidden="true">2</sup><span data-bible-text="PSA 23:2"></span></li>
+          <li><sup aria-hidden="true">3</sup><span data-bible-text="PSA 23:3"></span></li>
+          <li id="verse-4"><sup aria-hidden="true">4</sup><span data-bible-text="PSA 23:4"></span></li>
+          <li><sup aria-hidden="true">5</sup><span data-bible-text="PSA 23:5"></span></li>
+          <li><sup aria-hidden="true">6</sup><span data-bible-text="PSA 23:6"></span></li>
+        </ol>
+        <div class="bookmark">
+          <h3>Lesezeichen in Psalmen</h3>
+          <form id="bookmark-form">
+            <label for="bookmark-label">Psalm 23,4 beschriften</label>
+            <input type="text" id="bookmark-label" placeholder="z. B. Trost in schweren Zeiten" required>
+            <button type="submit" class="button primary">Merken</button>
+          </form>
+          <ul id="bookmark-list" aria-live="polite"></ul>
+        </div>
+        <div class="book-section">
+          <h3>Psalm 126</h3>
+          <ol class="verses">
+            <li><sup aria-hidden="true">1</sup><span data-bible-text="PSA 126:1"></span></li>
+            <li><sup aria-hidden="true">2</sup><span data-bible-text="PSA 126:2"></span></li>
+            <li id="verse-26"><sup aria-hidden="true">3</sup><span data-bible-text="PSA 126:3"></span></li>
+            <li><sup aria-hidden="true">4</sup><span data-bible-text="PSA 126:4"></span></li>
+            <li><sup aria-hidden="true">5</sup><span data-bible-text="PSA 126:5"></span></li>
+            <li><sup aria-hidden="true">6</sup><span data-bible-text="PSA 126:6"></span></li>
+          </ol>
+        </div>
+        <p class="screen-note">Textquelle <a href="https://ebible.org/bible/details.php?id=deu1912" target="_blank" rel="noopener noreferrer">Lutherbibel 1912 auf eBible.org</a>.</p>
+      </section>
+
+      <section class="panel" data-screen="confess" aria-label="Beichtbegleitung" hidden>
+        <h2>Beichte & Vergebung</h2>
+        <p class="intro">Nimm dir Zeit, zu benennen, was dich belastet, und einen nächsten Schritt zu finden.</p>
+        <div class="notice"><strong>Verlauf aus</strong> Diese Vorschau speichert deine Eingabe nicht. Du kannst die Fragen auch für dich beantworten.</div>
+        <form id="confess-form" class="composer">
+          <label class="field">Glaubenstradition
+            <select id="tradition">
+              <option value="">Keine Angabe</option>
+              <option value="katholisch">Katholisch</option>
+              <option value="evangelisch">Evangelisch</option>
+              <option value="orthodox">Orthodox</option>
+            </select>
+          </label>
+          <label class="field">Was möchtest du vor Gott zur Sprache bringen?
+            <textarea rows="3" id="confess-text" placeholder="Du kannst dieses Feld frei lassen."></textarea>
+          </label>
+          <button type="submit" class="button primary">Mit der Reflexion beginnen</button>
+        </form>
+        <p id="confess-status" class="feedback" role="status"></p>
+      </section>
+
+      <section class="panel" data-screen="settings" aria-label="Sprache und Einstellungen" hidden>
+        <h2>Sprache & Audio</h2>
+        <p class="intro">Bibeltext und Antworten lassen sich auf Wunsch vorlesen.</p>
+        <div class="preferences">
+          <label><input id="autoplay" type="checkbox"><span>Antworten automatisch vorlesen<small>Gilt für das normale Gespräch. In der Beichtbegleitung startest du die Ausgabe selbst.</small></span></label>
+        </div>
+        <label class="field"><span>App-Sprache</span><select aria-label="App-Sprache"><option>Deutsch</option></select></label>
+        <label class="field"><span>Bibelausgabe in der Vorschau</span><select aria-label="Bibelausgabe"><option>Luther 1912</option></select></label>
+        <p class="screen-note">Der Sprachmodus zeigt einen Beispieldialog. Die Stimme ist hörbar, wenn eine lokale deutsche Systemstimme verfügbar ist.</p>
+      </section>
+    </div>
+    <nav class="tabbar" aria-label="Hauptnavigation">
+      <button type="button" data-go="start" data-nav="start" aria-current="page"><svg class="icon" aria-hidden="true"><use href="#i-home"/></svg>Start</button>
+      <button type="button" data-go="bible" data-nav="bible"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg>Bibel</button>
+      <button type="button" data-go="chat" data-nav="chat"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg>Gespräch</button>
+    </nav>
+    <aside class="audio-player" id="audio-player" aria-label="Wiedergabe" hidden>
+      <span id="audio-player-label">Wird vorgelesen</span>
+      <button type="button" id="audio-pause">Pause</button>
+      <button type="button" id="audio-stop">Stopp</button>
+    </aside>
+    <p id="audio-status" role="status"></p>
+  </article>
+</main>
+<dialog class="voice-dialog" id="voice-dialog" aria-labelledby="voice-title" aria-describedby="voice-copy">
+  <header class="voice-head">
+    <div>
+      <h2 id="voice-title" tabindex="-1" autofocus>Sprachmodus</h2>
+      <p id="voice-copy">Demo mit Beispieltext · Mikrofon aus</p>
+    </div>
+    <button type="button" class="button voice-close" id="voice-cancel">Beenden</button>
+  </header>
+  <div class="voice-signal" aria-hidden="true">
+    <div class="voice-wave"><span style="--height:12px;--phase:-0.22s"></span><span style="--height:17px;--phase:-0.5s"></span><span style="--height:20px;--phase:-0.13s"></span><span style="--height:30px;--phase:-0.79s"></span><span style="--height:40px;--phase:-0.39s"></span><span style="--height:52px;--phase:-0.07s"></span><span style="--height:65px;--phase:-0.59s"></span><span style="--height:73px;--phase:-0.21s"></span><span style="--height:61px;--phase:-0.66s"></span><span style="--height:49px;--phase:-0.87s"></span><span style="--height:38px;--phase:-0.41s"></span><span style="--height:27px;--phase:-0.13s"></span><span style="--height:21px;--phase:-0.29s"></span><span style="--height:16px;--phase:-0.51s"></span><span style="--height:11px;--phase:-0.71s"></span></div>
+  </div>
+  <p id="voice-status" role="status"></p>
+  <div class="captions" aria-label="Letzte Worte">
+    <dl class="voice-caption"><dt>Du</dt><dd id="voice-caption-user">…</dd></dl>
+    <dl class="voice-caption"><dt>App</dt><dd id="voice-caption-app">…</dd></dl>
+  </div>
+  <div class="voice-controls">
+    <button type="button" class="button outline" id="voice-mute" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-mic"/></svg><span>Stumm</span></button>
+    <button type="button" class="button primary" id="voice-interrupt" hidden>Dazwischenreden</button>
+    <button type="button" class="button outline" id="voice-next" hidden>Weiter sprechen</button>
+  </div>
+  <button type="button" class="button" id="voice-source" hidden></button>
+</dialog>
+<script>
+const bible = {"PSA 23:1": "Ein Psalm Davids. Der HERR ist mein Hirte; mir wird nichts mangeln.", "PSA 23:2": "Er weidet mich auf einer grünen Aue und führet mich zum frischen Wasser.", "PSA 23:3": "Er erquicket meine Seele; er führet mich auf rechter Straße um seines Namens willen.", "PSA 23:4": "Und ob ich schon wanderte im finstern Tal, fürchte ich kein Unglück; denn du bist bei mir, dein Stecken und dein Stab trösten mich.", "PSA 23:5": "Du bereitest vor mir einen Tisch im Angesicht meiner Feinde. Du salbest mein Haupt mit Öl und schenkest mir voll ein.", "PSA 23:6": "Gutes und Barmherzigkeit werden mir folgen mein Leben lang, und ich werde bleiben im Hause des HERRN immerdar.", "PSA 126:1": "Ein Lied im Höhern Chor. Wenn der HERR die Gefangenen Zions erlösen wird, so werden wir sein wie die Träumenden.", "PSA 126:2": "Dann wird unser Mund voll Lachens und unsere Zunge voll Rühmens sein. Da wird man sagen unter den Heiden: Der HERR hat Großes an ihnen getan!", "PSA 126:3": "Der HERR hat Großes an uns getan; des sind wir fröhlich.", "PSA 126:4": "HERR, bringe wieder unsere Gefangenen, wie du die Bäche wiederbringst im Mittagslande.", "PSA 126:5": "Die mit Tränen säen, werden mit Freuden ernten.", "PSA 126:6": "Sie gehen hin und weinen und tragen edlen Samen und kommen mit Freuden und bringen ihre Garben."};
+for (const element of document.querySelectorAll('[data-bible-text]')) {
+  element.textContent = bible[element.dataset.bibleText];
+}
+document.querySelector('[data-speak="answer-question"]').dataset.speechText =
+  document.querySelector('#answer-question > p').textContent + ' Psalm dreiundzwanzig, Vers vier. ' + bible['PSA 23:4'];
+document.querySelector('[data-speak="answer-day"]').dataset.speechText =
+  document.querySelector('#answer-day > p').textContent + ' Psalm hundertsechsundzwanzig, Vers drei. ' + bible['PSA 126:3'];
+document.querySelector('[data-speak="psalm-23"]').dataset.speechText =
+  'Psalm dreiundzwanzig. ' + Object.entries(bible)
+    .filter(([reference]) => reference.startsWith('PSA 23:'))
+    .map(([, verse]) => verse).join(' ');
+
+(() => {
+  const get = (id) => document.getElementById(id);
+  const all = (selector) => [...document.querySelectorAll(selector)];
+  const screens = all('[data-screen]');
+  const navigation = all('[data-nav]');
+  const viewport = get('viewport');
+  const chatHistory = get('chat-history');
+  const message = get('message');
+  const voiceDialog = get('voice-dialog');
+  const sampleAnswer = get('sample-answer');
+  const lastMessage = get('last-message');
+  const chatFeedback = get('chat-feedback');
+  const audioStatus = get('audio-status');
+  const returnToChat = get('return-chat');
+  const confession = get('confess-form');
+  const confessionStatus = get('confess-status');
+  const synthesis = window.speechSynthesis;
+  const audioPlayer = get('audio-player');
+  const audioPause = get('audio-pause');
+  const audioPlayerLabel = get('audio-player-label');
+
+  const chatModes = {
+    question: {
+      title: 'Bibel fragen',
+      intro: 'Frage nach einem Vers, einem Thema oder einer Formulierung.',
+      example: 'Ich mache mir viele Sorgen. Welcher Bibelvers kann mir in einer schweren Zeit Mut machen?'
+    },
+    day: {
+      title: 'Vom Tag erzählen',
+      intro: 'Erzähl, was dich heute beschäftigt oder gefreut hat.',
+      example: 'Heute ist etwas Schönes passiert, für das ich dankbar bin.'
+    }
+  };
+
+  for (const button of all('[data-sample][data-sample-text]')) {
+    if (chatModes[button.dataset.sample]) {
+      chatModes[button.dataset.sample].example = button.dataset.sampleText;
+    }
+  }
+
+  const labels = {
+    start: 'Start',
+    bible: 'Bibel',
+    chat: 'Gespräch',
+    confess: 'Beichte',
+    settings: 'Einstellungen'
+  };
+
+  let screen = 'start';
+  let mode = 'question';
+  let audioButton = null;
+  let chatScroll = 0;
+  let chatReference = null;
+
+  function stopAudio() {
+    if (audioButton) {
+      audioButton.setAttribute('aria-pressed', 'false');
+      audioButton.removeAttribute('data-playing');
+      audioButton = null;
+    }
+    synthesis?.cancel();
+    if (audioPlayer) audioPlayer.hidden = true;
+    if (audioPause) audioPause.textContent = 'Pause';
+    if (audioPlayerLabel) audioPlayerLabel.textContent = 'Wird vorgelesen';
+    if (audioStatus) audioStatus.textContent = '';
+  }
+
+  function showScreen(next, nextMode) {
+    if (!Object.hasOwn(labels, next)) return;
+    if (screen === 'chat' && next !== 'chat') chatScroll = chatHistory?.scrollTop ?? 0;
+    if (screen === 'confess' && next !== 'confess') {
+      confession?.reset();
+      if (confessionStatus) {
+        confessionStatus.textContent = '';
+        confessionStatus.hidden = true;
+      }
+    }
+
+    stopAudio();
+    screen = next;
+    if (nextMode && chatModes[nextMode] && nextMode !== mode) {
+      mode = nextMode;
+      if (get('chat-title')) get('chat-title').textContent = chatModes[mode].title;
+      if (get('chat-intro')) get('chat-intro').textContent = chatModes[mode].intro;
+      if (message) message.value = '';
+      if (sampleAnswer) sampleAnswer.hidden = true;
+      if (lastMessage) lastMessage.hidden = true;
+      if (chatFeedback) chatFeedback.textContent = '';
+    }
+
+    for (const section of screens) {
+      section.hidden = section.dataset.screen !== next;
+    }
+    for (const button of navigation) {
+      const current = (button.dataset.nav || button.dataset.go) === next;
+      if (current) button.setAttribute('aria-current', 'page');
+      else button.removeAttribute('aria-current');
+    }
+    const screenLabel = get('screen-label');
+    if (screenLabel) screenLabel.textContent = labels[next];
+    if (viewport) viewport.scrollTop = 0;
+  }
+
+  function speak(button) {
+    if (screen === 'confess') return;
+    const shouldStop = button === audioButton;
+    stopAudio();
+    if (shouldStop) return;
+
+    const voice = synthesis?.getVoices().find((candidate) =>
+      candidate.localService && /^de(?:-|$)/i.test(candidate.lang)
+    );
+    const source = get(button.dataset.speak.replace(/^#/, ''));
+    const content = (button.dataset.speechText || source?.textContent || '').trim();
+    if (!voice || !window.SpeechSynthesisUtterance) {
+      if (audioStatus) audioStatus.textContent = 'Auf diesem Gerät ist keine lokale deutsche Vorlesestimme verfügbar.';
+      return;
+    }
+    if (!content) return;
+
+    const utterance = new SpeechSynthesisUtterance(content);
+    utterance.voice = voice;
+    utterance.lang = voice.lang;
+    utterance.rate = 0.93;
+    audioButton = button;
+    button.setAttribute('aria-pressed', 'true');
+    button.setAttribute('data-playing', '');
+    if (audioPlayer) audioPlayer.hidden = false;
+    utterance.onend = () => {
+      if (audioButton === button) stopAudio();
+    };
+    utterance.onerror = () => {
+      if (audioButton !== button) return;
+      stopAudio();
+      if (audioStatus) audioStatus.textContent = 'Der Text konnte nicht vorgelesen werden.';
+    };
+    synthesis.speak(utterance);
+  }
+
+  audioPause?.addEventListener('click', () => {
+    if (!audioButton || !synthesis) return;
+    if (synthesis.paused) {
+      synthesis.resume();
+      audioPause.textContent = 'Pause';
+      if (audioPlayerLabel) audioPlayerLabel.textContent = 'Wird vorgelesen';
+    } else {
+      synthesis.pause();
+      audioPause.textContent = 'Fortsetzen';
+      if (audioPlayerLabel) audioPlayerLabel.textContent = 'Wiedergabe pausiert';
+    }
+  });
+  get('audio-stop')?.addEventListener('click', () => {
+    const trigger = audioButton;
+    stopAudio();
+    trigger?.focus();
+  });
+
+  function normalize(text) {
+    return text.trim().replace(/\s+/g, ' ').toLocaleLowerCase('de');
+  }
+
+  function submitChat(value, { allowAutoplay = true } = {}) {
+    const content = value.trim();
+    if (!content) return;
+    const answerMode = Object.keys(chatModes).find((key) =>
+      normalize(chatModes[key].example) === normalize(content)
+    );
+    stopAudio();
+
+    if (lastMessage) {
+      const body = lastMessage.querySelector('[data-message-text]') || lastMessage;
+      body.textContent = content;
+      lastMessage.hidden = false;
+    }
+    if (message) message.value = '';
+    if (sampleAnswer) {
+      const answers = all('[data-answer-mode]');
+      const answer = answers.find((item) => item.dataset.answerMode === answerMode);
+      for (const item of answers) item.hidden = item !== answer;
+      sampleAnswer.hidden = !answerMode || (answers.length > 0 && !answer);
+      if (!sampleAnswer.hidden && allowAutoplay && get('autoplay')?.checked) {
+        const play = (answer || sampleAnswer).querySelector('[data-speak]');
+        if (play) speak(play);
+      }
+    }
+    if (chatFeedback) {
+      chatFeedback.textContent = sampleAnswer && !sampleAnswer.hidden
+        ? ''
+        : 'Freie Fragen werden in der Vorschau nicht an eine KI gesendet. Mit der Beispielfrage kannst du den Ablauf ansehen.';
+      chatFeedback.hidden = !chatFeedback.textContent;
+    }
+    requestAnimationFrame(() => {
+      if (chatHistory) chatHistory.scrollTop = chatHistory.scrollHeight;
+    });
+  }
+
+  function jumpToVerse(id) {
+    const verse = get(id);
+    if (!verse) return;
+    for (const marked of all('[data-linked-verse]')) marked.removeAttribute('data-linked-verse');
+    verse.setAttribute('data-linked-verse', '');
+    verse.scrollIntoView({ block: 'center' });
+    if (!verse.hasAttribute('tabindex')) verse.tabIndex = -1;
+    verse.focus({ preventScroll: true });
+  }
+
+  document.addEventListener('click', (event) => {
+    const sample = event.target.closest('[data-sample]');
+    if (sample && chatModes[sample.dataset.sample]) {
+      const next = sample.dataset.sample;
+      showScreen('chat', next);
+      submitChat(chatModes[next].example);
+      return;
+    }
+
+    const reference = event.target.closest('[data-verse-link]');
+    if (reference) {
+      event.preventDefault();
+      chatReference = reference;
+      showScreen('bible');
+      if (returnToChat) returnToChat.hidden = false;
+      jumpToVerse(reference.dataset.verseLink === '26' ? 'verse-26' : 'verse-4');
+      return;
+    }
+
+    if (event.target.closest('#return-chat')) {
+      if (returnToChat) returnToChat.hidden = true;
+      showScreen('chat');
+      if (chatHistory) chatHistory.scrollTop = chatScroll;
+      chatReference?.focus({ preventScroll: true });
+      chatReference = null;
+      return;
+    }
+
+    const play = event.target.closest('[data-speak]');
+    if (play) {
+      speak(play);
+      return;
+    }
+
+    const go = event.target.closest('[data-go]');
+    if (go) {
+      event.preventDefault();
+      if (returnToChat) returnToChat.hidden = true;
+      showScreen(go.dataset.go, go.dataset.mode);
+      if (go.hasAttribute('data-start-voice')) openVoice();
+    }
+  });
+
+  get('chat-form')?.addEventListener('submit', (event) => {
+    event.preventDefault();
+    submitChat(message?.value || '');
+  });
+
+  const voiceStatus = get('voice-status');
+  const voiceUserCaption = get('voice-caption-user');
+  const voiceAppCaption = get('voice-caption-app');
+  const voiceMute = get('voice-mute');
+  const voiceInterrupt = get('voice-interrupt');
+  const voiceNext = get('voice-next');
+  const voiceSource = get('voice-source');
+  const voiceSources = { question: 'Psalm 23,4', day: 'Psalm 126,3' };
+  const voiceLabels = {
+    listening: 'Ich höre zu',
+    thinking: 'Antwort wird vorbereitet',
+    speaking: 'Die App spricht',
+    muted: 'Mikrofon stumm'
+  };
+
+  let voiceTimer;
+  let voiceUtterance = null;
+  let voiceTurn = 'question';
+  let voiceReply = null;
+
+  function setVoiceState(state, active = true) {
+    voiceDialog.dataset.state = state;
+    voiceDialog.dataset.active = String(active);
+    voiceStatus.textContent = voiceLabels[state];
+    voiceMute.setAttribute('aria-pressed', String(state === 'muted'));
+    voiceMute.querySelector('span').textContent = state === 'muted' ? 'Mikro an' : 'Stumm';
+    voiceInterrupt.hidden = state !== 'speaking';
+    voiceNext.hidden = state !== 'listening' || active;
+  }
+
+  function cancelVoiceTurn() {
+    clearTimeout(voiceTimer);
+    if (voiceUtterance) {
+      voiceUtterance.onend = null;
+      voiceUtterance.onerror = null;
+      voiceUtterance = null;
+      synthesis?.cancel();
+    }
+  }
+
+  function nextTurn() {
+    voiceTurn = voiceTurn === 'question' ? 'day' : 'question';
+  }
+
+  function scrollCaption(caption, words, end) {
+    const start = Math.max(0, end - 13);
+    caption.textContent = (start > 0 ? '… ' : '') + words.slice(start, end).join(' ');
+  }
+
+  function playCaption(caption, text, interval, finished) {
+    const words = text.trim().split(/\s+/);
+    let end = 0;
+    caption.textContent = '…';
+
+    function advance() {
+      end = Math.min(end + 2, words.length);
+      scrollCaption(caption, words, end);
+      voiceTimer = setTimeout(end < words.length ? advance : finished, interval);
+    }
+
+    voiceTimer = setTimeout(advance, 320);
+  }
+
+  function speakPreview(text, audioFinished) {
+    const voice = synthesis?.getVoices().find((item) =>
+      item.localService && /^de(?:-|$)/i.test(item.lang)
+    );
+    if (!voice || !window.SpeechSynthesisUtterance) return false;
+
+    const utterance = new SpeechSynthesisUtterance(text);
+    utterance.voice = voice;
+    utterance.lang = voice.lang;
+    utterance.rate = 0.94;
+    utterance.onend = utterance.onerror = () => {
+      if (voiceUtterance !== utterance) return;
+      voiceUtterance = null;
+      audioFinished();
+    };
+    voiceUtterance = utterance;
+    synthesis.speak(utterance);
+    return true;
+  }
+
+  function completeVoiceReply() {
+    setVoiceState('listening', false);
+    nextTurn();
+  }
+
+  function playVoiceReply() {
+    if (!voiceDialog.open) return;
+    const text = get('answer-' + voiceTurn).querySelector('p').textContent;
+    voiceReply = voiceTurn;
+    voiceSource.hidden = false;
+    voiceSource.textContent = voiceSources[voiceReply] + ' im Buch lesen';
+    setVoiceState('speaking');
+
+    let captionsDone = false;
+    let audioDone = false;
+    const finishWhenReady = () => {
+      if (captionsDone && audioDone) {
+        clearTimeout(voiceTimer);
+        completeVoiceReply();
+      }
+    };
+    audioDone = !speakPreview(text, () => {
+      audioDone = true;
+      finishWhenReady();
+    });
+
+    playCaption(voiceAppCaption, text, 475, () => {
+      captionsDone = true;
+      if (audioDone) {
+        finishWhenReady();
+        return;
+      }
+      voiceTimer = setTimeout(() => {
+        cancelVoiceTurn();
+        completeVoiceReply();
+      }, 5500);
+    });
+  }
+
+  function startVoiceTurn() {
+    cancelVoiceTurn();
+    setVoiceState('listening');
+    voiceAppCaption.textContent = '…';
+    playCaption(voiceUserCaption, chatModes[voiceTurn].example, 510, () => {
+      setVoiceState('thinking');
+      voiceTimer = setTimeout(playVoiceReply, 970);
+    });
+  }
+
+  function openVoice() {
+    if (voiceDialog.open) return;
+    stopAudio();
+    voiceTurn = mode;
+    voiceReply = null;
+    voiceSource.hidden = true;
+    voiceDialog.showModal();
+    startVoiceTurn();
+  }
+
+  function closeVoice() {
+    cancelVoiceTurn();
+    voiceDialog.close();
+    if (voiceReply) {
+      submitChat(chatModes[voiceReply].example, { allowAutoplay: false });
+    }
+    get('record')?.focus({ preventScroll: true });
+  }
+
+  get('record').addEventListener('click', openVoice);
+  get('voice-cancel').addEventListener('click', closeVoice);
+  voiceDialog.addEventListener('cancel', (event) => {
+    event.preventDefault();
+    closeVoice();
+  });
+  voiceInterrupt.addEventListener('click', () => {
+    nextTurn();
+    startVoiceTurn();
+    voiceMute.focus();
+  });
+  voiceNext.addEventListener('click', () => {
+    startVoiceTurn();
+    voiceMute.focus();
+  });
+  voiceMute.addEventListener('click', () => {
+    const state = voiceDialog.dataset.state;
+    if (state === 'muted') {
+      startVoiceTurn();
+      return;
+    }
+    cancelVoiceTurn();
+    if (state === 'speaking') nextTurn();
+    setVoiceState('muted');
+  });
+  voiceSource.addEventListener('click', () => {
+    const answer = all('[data-answer-mode]').find((item) => item.dataset.answerMode === voiceReply);
+    closeVoice();
+    answer?.querySelector('[data-verse-link]')?.click();
+  });
+
+  confession?.addEventListener('submit', (event) => {
+    event.preventDefault();
+    confession.reset();
+    if (confessionStatus) {
+      confessionStatus.textContent = 'Nimm dir Zeit für ein Gebet und überlege, bei wem du um Entschuldigung bitten möchtest.';
+      confessionStatus.hidden = false;
+    }
+  });
+
+  function addBookmark(event) {
+    event.preventDefault();
+    const field = get('bookmark-label');
+    const list = get('bookmark-list');
+    const label = field?.value.trim();
+    if (!field || !list || !label) return;
+
+    const item = document.createElement('li');
+    const title = document.createElement('button');
+    title.type = 'button';
+    title.className = 'bookmark-jump';
+    title.textContent = label + ' · Psalm 23,4';
+    title.addEventListener('click', () => jumpToVerse('verse-4'));
+    const remove = document.createElement('button');
+    remove.type = 'button';
+    remove.textContent = 'Entfernen';
+    remove.setAttribute('aria-label', 'Lesezeichen „' + label + '“ entfernen');
+    remove.addEventListener('click', () => {
+      item.remove();
+      field.focus();
+    });
+    item.append(title, remove);
+    list.append(item);
+    list.hidden = false;
+    field.value = '';
+  }
+
+  get('bookmark-form')?.addEventListener('submit', addBookmark);
+})();
+
+</script>
+</body>
+</html>

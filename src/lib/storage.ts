@@ -1,5 +1,6 @@
 import AsyncStorage from "@react-native-async-storage/async-storage";
-import { Bookmark, FavoriteVerse, VerseRef } from "../types/bible";
+import { isEdition, type HistoricalEdition } from "../data/readingEditions";
+import { samePassage, type Bookmark, type FavoriteVerse, type PassageRef } from "../types/bible";
 
 /**
  * Lokale Persistenz für Lesezeichen & Favoriten (MVP).
@@ -8,7 +9,7 @@ import { Bookmark, FavoriteVerse, VerseRef } from "../types/bible";
 
 const BOOKMARKS_KEY = "bookmarks";
 const FAVORITES_KEY = "favorites";
-const ONBOARDING_KEY = "onboarding_profile";
+const READING_KEY = "reading_position";
 
 async function readJson<T>(key: string, fallback: T): Promise<T> {
   const raw = await AsyncStorage.getItem(key);
@@ -20,71 +21,44 @@ async function readJson<T>(key: string, fallback: T): Promise<T> {
   }
 }
 
-function sameRef(a: VerseRef, b: VerseRef) {
-  return a.bookId === b.bookId && a.chapter === b.chapter && a.verse === b.verse;
+// Each list update reads its predecessor's committed state, including rapid taps.
+const pending = new Map<string, Promise<unknown>>();
+function changeList<T extends PassageRef>(key: string, entry: T): Promise<T[]> {
+  const operation = (pending.get(key) ?? Promise.resolve()).catch(() => undefined).then(async () => {
+    const current = await readJson<T[]>(key, []);
+    const next = current.some((item) => samePassage(item, entry))
+      ? current.filter((item) => !samePassage(item, entry)) : [...current, entry];
+    await AsyncStorage.setItem(key, JSON.stringify(next));
+    return next;
+  });
+  pending.set(key, operation);
+  return operation;
 }
 
-export async function getBookmarks(): Promise<Bookmark[]> {
-  return readJson<Bookmark[]>(BOOKMARKS_KEY, []);
+export function getBookmarks() { return readJson<Bookmark[]>(BOOKMARKS_KEY, []); }
+export function getFavorites() { return readJson<FavoriteVerse[]>(FAVORITES_KEY, []); }
+
+export function toggleBookmark(ref: PassageRef) {
+  return changeList<Bookmark>(BOOKMARKS_KEY, { ...ref, createdAt: new Date().toISOString() });
+}
+export function toggleFavorite(ref: PassageRef, text: string) {
+  return changeList<FavoriteVerse>(FAVORITES_KEY, { ...ref, text, createdAt: new Date().toISOString() });
+}
+export type ReadingPosition = PassageRef | { edition: HistoricalEdition; bookId: string; section: number };
+
+export async function getReadingPosition(): Promise<ReadingPosition | null> {
+  const position = await readJson<ReadingPosition | null>(READING_KEY, null);
+  if (!position || typeof position !== "object" || typeof position.bookId !== "string") return null;
+  if ("edition" in position) {
+    return isEdition(position.edition) && Number.isInteger(position.section) && position.section >= 0 ? position : null;
+  }
+  return Number.isInteger(position.chapter) && Number.isInteger(position.verse)
+    && position.chapter > 0 && position.verse > 0 ? position : null;
+}
+export function saveReadingPosition(ref: ReadingPosition) {
+  return AsyncStorage.setItem(READING_KEY, JSON.stringify(ref));
 }
 
-export async function toggleBookmark(ref: VerseRef): Promise<Bookmark[]> {
-  const current = await getBookmarks();
-  const exists = current.some((b) => sameRef(b, ref));
-  const next = exists
-    ? current.filter((b) => !sameRef(b, ref))
-    : [...current, { ...ref, createdAt: new Date().toISOString() }];
-  await AsyncStorage.setItem(BOOKMARKS_KEY, JSON.stringify(next));
-  return next;
-}
-
-export async function getFavorites(): Promise<FavoriteVerse[]> {
-  return readJson<FavoriteVerse[]>(FAVORITES_KEY, []);
-}
-
-export async function toggleFavorite(
-  ref: VerseRef,
-  text: string
-): Promise<FavoriteVerse[]> {
-  const current = await getFavorites();
-  const exists = current.some((f) => sameRef(f, ref));
-  const next = exists
-    ? current.filter((f) => !sameRef(f, ref))
-    : [...current, { ...ref, text, createdAt: new Date().toISOString() }];
-  await AsyncStorage.setItem(FAVORITES_KEY, JSON.stringify(next));
-  return next;
-}
-
-export type OnboardingProfile = {
-  name: string;
-  source: string;
-  // Glaubensbezogene Angaben: besondere Kategorie personenbezogener Daten (DSGVO Art. 9).
-  // Jede Frage ist einzeln überspringbar; bleibt rein lokal auf dem Gerät.
-  denomination: string;
-  translation: string;
-  wordFamiliarity: string;
-  faithStage: string;
-  contentTypes: string[];
-  goals: string[];
-  interests: string[];
-  strugglingWith: string[];
-  gratefulFor: string[];
-  theme: string;
-  iconStyle: string;
-  textSize: "small" | "medium" | "large";
-  streakDays: string[];
-  habitHelper: string[];
-  notificationCount: number;
-  notificationStartTime: string; // "HH:mm"
-  notificationEndTime: string; // "HH:mm"
-  notificationPermissionGranted: boolean;
-  completedAt: string;
-};
-
-export async function saveOnboardingProfile(profile: OnboardingProfile) {
-  await AsyncStorage.setItem(ONBOARDING_KEY, JSON.stringify(profile));
-}
-
-export async function getOnboardingProfile(): Promise<OnboardingProfile | null> {
-  return readJson<OnboardingProfile | null>(ONBOARDING_KEY, null);
-}
+export { getOnboardingProfile, saveOnboardingProfile, updateOnboardingProfile, useProfile,
+  useProfileSyncStatus, retryProfileSync } from "./profile";
+export type { OnboardingProfile } from "./profileData";

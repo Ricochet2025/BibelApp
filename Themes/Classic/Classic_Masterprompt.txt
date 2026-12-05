@@ -1,0 +1,44 @@
+CLASSIC THEME — MASTERPROMPT FÜR TEXTFREIE APPBILDER
+Version 2.2.0 · Projekt Bibel
+
+ANWENDUNG
+1. In Motivplan.md den Stellenauftrag wählen. Eine passende der freigegebenen Illustrationen als Referenz für Malweise und Papier beilegen. Die vier Standardbilder geben Beispiele für unterschiedliche Umgebungen.
+2. {{MOTIVBESCHREIBUNG}} durch eine konkrete Szene ersetzen, die zur gewünschten Textstelle passt.
+3. {{ORT_UND_ZEIT}} mit Erzählort, Zeitrahmen und zwei plausiblen sichtbaren Details füllen. Bei poetischen Bildern das Bildwort benennen. {{KOMPOSITIONSHINWEISE}} mit Blickrichtung, Bildgröße, Lage der Hauptform, Lichtquelle und zwei oder drei Farbtönen füllen. Die Komposition mit den letzten Produktionen vergleichen.
+4. Den fertigen Prompt und die verwendeten Referenzen mit der Bildrevision speichern. Das unveränderte Original getrennt von den App-Ableitungen sichern.
+5. Bibelstelle, Übersetzung und Wortlaut ausschließlich im Bildkatalog erfassen. Sie werden NICHT als Text in das Bild gesetzt.
+
+BEGIN PROMPT
+
+Use case: illustration-story.
+Create one finished full-bleed, TEXT-FREE watercolor illustration for a Bible mobile app. Portrait 1:2 aspect ratio. One continuous painted scene filling the whole canvas edge to edge.
+
+REFERENCE IMAGE ROLE:
+Use the supplied image to match the watercolor handling and painted paper grain. Draw the environment, viewpoint, arrangement, architecture, light source and weather from the specific commission below. Reserve olive trees, hilly terrain, distant mountains, sun disks, clustered houses and columns for commissions that call for them.
+
+STYLE:
+Refined hand-painted watercolor with subtle opaque gouache accents, warm ivory cotton-paper grain within the painted surface, translucent pigment, soft organic washes and carefully drawn focal details. Use the limited color palette, light direction and atmosphere specified in the commission. Dry pigment, transparent washes and restrained gouache accents can describe rain, darkness, forest canopy, everyday interiors or fine material details. Quiet, poetic, reassuring, dignified. No photorealism, 3D, cartoon styling or heavy outlines.
+
+TIME AND PLACE:
+{{ORT_UND_ZEIT}}
+Use the period and region of the scene to choose building methods, fabrics, tools, lighting and vegetation. For poetry and visions use the concrete image in the text. Keep modern and industrial details out of every part of the frame: electric light, asphalt, umbrellas with wire ribs, modern shopfronts and plate-glass windows.
+
+SCENE:
+{{MOTIVBESCHREIBUNG}}
+
+COMPOSITION:
+{{KOMPOSITIONSHINWEISE}}
+Place the main form at the commissioned location. Keep narratively important faces and hands inside a crop-safe area and distinct from the top controls and lower reading area. Let painted scenery continue naturally through the lower foreground, with gently reduced detail and contrast where possible. The app may later add its own text, but do not paint a text panel, gradient UI, blank band, frame or empty paper area.
+
+STRICT TEXT POLICY:
+The image contains NO words, NO letters, NO numbers, NO Bible quotations, NO verse references, NO titles, NO logos, NO watermark and NO imitation script. Any book pages or surfaces remain free of readable or pseudo-writing. The app renders all text separately.
+
+Output only the finished, opaque, full-bleed portrait illustration. No mockup, no collage.
+
+END PROMPT
+
+NACH DER GENERIERUNG
+Tatsächliche Pixelmaße und Seitenverhältnis messen; nicht aus dem Prompt übernehmen.
+Das Original bewahren. Die App-Fassung als kleines Buchbild und im Hochformat auf zeitlich stimmige Requisiten, Schriftfreiheit, Motivqualität und Stiltreue prüfen. In der Kontaktübersicht mit den letzten Bildern kontrollieren, ob sich Baumarten, Häusergruppen, Sonnenstand oder dieselbe Kameraposition wiederholen.
+Im Katalog die Bild-ID, Theme-ID, Textstellenzuordnung, Dateipfade, Revision und einen geeigneten Fokuspunkt erfassen.
+
