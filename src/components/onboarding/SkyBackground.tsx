@@ -1,5 +1,6 @@
 import React from "react";
 import { View, StyleSheet } from "react-native";
+import { useClassicScheme, useColors } from "../../theme";
 
 type Props = {
   children: React.ReactNode;
@@ -33,7 +34,9 @@ export default function SkyBackground({
   topColor = "#2E2117",
   bottomColor = "#F4D9A0",
 }: Props) {
-  const bands = bandColors(topColor, bottomColor, BAND_COUNT);
+  const dark = useClassicScheme() === "dark";
+  const colors = useColors();
+  const bands = bandColors(dark ? colors.background : topColor, dark ? colors.sage : bottomColor, BAND_COUNT);
 
   return (
     <View style={styles.wrapper}>
@@ -42,7 +45,7 @@ export default function SkyBackground({
           <View key={i} style={{ flex: 1, backgroundColor: color }} />
         ))}
       </View>
-      <View style={styles.glow} pointerEvents="none" />
+      <View style={[styles.glow, dark && styles.nightGlow]} pointerEvents="none" />
       {children}
     </View>
   );
@@ -59,4 +62,5 @@ const styles = StyleSheet.create({
     borderRadius: 140,
     backgroundColor: "rgba(255, 221, 170, 0.28)",
   },
+  nightGlow: { opacity: 0.2 },
 });

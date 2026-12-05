@@ -9,7 +9,7 @@ import { useLibrary } from "../context/LibraryContext";
 import { books, formatReference, getBook, getChapter, passageText } from "../data/bible";
 import { editionBooks } from "../data/readingEditions";
 import { useProfile, saveReadingPosition } from "../lib/storage";
-import { classicTheme, colors, readingFontSize, spacing } from "../theme";
+import { classicTheme, createThemedStyles, readingFontSize, spacing, useColors } from "../theme";
 import type { PassageRef } from "../types/bible";
 
 function back() {
@@ -18,12 +18,14 @@ function back() {
 }
 
 function Button({ title, label, onPress }: { title: string; label?: string; onPress: () => void }) {
+  const styles = useStyles();
   return <Pressable accessibilityRole="button" accessibilityLabel={label} onPress={onPress} style={styles.button}>
     <Text style={styles.buttonText}>{title}</Text>
   </Pressable>;
 }
 
 export default function Reader() {
+  const styles = useStyles();
   const params = useLocalSearchParams<{ bookId?: string; chapter?: string; verse?: string; endVerse?: string }>();
   const book = getBook(typeof params.bookId === "string" ? params.bookId : "gen");
   const chapterNumber = Number(params.chapter ?? 1);
@@ -40,6 +42,8 @@ export default function Reader() {
 }
 
 function ChapterReader({ location }: { location: PassageRef }) {
+  const styles = useStyles();
+  const colors = useColors();
   const { bookId, chapter: number, verse: anchor } = location;
   const book = getBook(bookId)!;
   const chapter = useMemo(() => getChapter(bookId, number)!, [bookId, number]);
@@ -160,7 +164,7 @@ function ChapterReader({ location }: { location: PassageRef }) {
     </Modal>
   </SafeAreaView>;
 }
-const styles = StyleSheet.create({
+const useStyles = createThemedStyles((colors) => StyleSheet.create({
   page: { flex: 1, backgroundColor: colors.background },
   bar: { paddingHorizontal: spacing.md, flexDirection: "row", alignItems: "center", justifyContent: "space-between", flexWrap: "wrap" },
   content: { paddingHorizontal: spacing.md, paddingBottom: spacing.xl },
@@ -176,4 +180,4 @@ const styles = StyleSheet.create({
   reference: { flexShrink: 1, color: colors.primary, fontWeight: "600" }, actions: { flexDirection: "row" },
   action: { width: 44, minHeight: 44, alignItems: "center", justifyContent: "center", borderRadius: 10 },
   grid: { flexDirection: "row", flexWrap: "wrap", alignItems: "center" },
-});
+}));

@@ -37,3 +37,17 @@ test("Philipper 4,13 bleibt im Zusammenhang von Hunger und Überfluss", () => {
   assert.ok(catalogue.readings["phi.4.11-13"]);
   assert.equal(catalogue.readings["phi.4.13"], undefined);
 });
+
+test("Gebete, Gottesrede und Ruf zum Aufbrechen behalten ihre vollständigen Gedanken", () => {
+  for (const [fragment, passage] of [
+    ["exo.3.7", "exo.3.7-8"],
+    ["psa.103.1-2", "psa.103.1-5"],
+    ["sol.2.10-12", "sol.2.10-13"],
+    ["phi.1.3-4", "phi.1.3-6"],
+    ["1pe.1.3-4", "1pe.1.3-5"],
+    ["2pe.1.5-7", "2pe.1.3-7"],
+  ]) {
+    assert.ok(catalogue.readings[passage], passage);
+    assert.equal(catalogue.readings[fragment], undefined, fragment);
+  }
+});

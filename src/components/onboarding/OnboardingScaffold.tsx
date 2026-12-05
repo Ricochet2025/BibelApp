@@ -2,7 +2,7 @@ import React from "react";
 import { View, Text, StyleSheet, Pressable, ScrollView } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import { useRouter } from "expo-router";
-import { colors, spacing } from "../../theme";
+import { createThemedStyles, spacing } from "../../theme";
 
 type Props = {
   title: string;
@@ -29,6 +29,7 @@ export default function OnboardingScaffold({
   step,
   totalSteps,
 }: Props) {
+  const styles = useStyles();
   const router = useRouter();
 
   return (
@@ -70,7 +71,7 @@ export default function OnboardingScaffold({
   );
 }
 
-const styles = StyleSheet.create({
+const useStyles = createThemedStyles(colors => StyleSheet.create({
   container: { flex: 1, backgroundColor: colors.background },
   header: {
     flexDirection: "row",
@@ -110,7 +111,7 @@ const styles = StyleSheet.create({
     alignItems: "center",
   },
   buttonDisabled: { opacity: 0.4 },
-  buttonText: { color: "#fff", fontSize: 16, fontWeight: "600" },
+  buttonText: { color: colors.light, fontSize: 16, fontWeight: "600" },
   skipButton: { marginTop: spacing.sm, alignItems: "center" },
   skipText: { color: colors.textMuted, fontSize: 14 },
-});
+}));

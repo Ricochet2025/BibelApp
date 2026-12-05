@@ -4,7 +4,7 @@ import { KeyboardAvoidingView, Platform, Pressable, ScrollView, StyleSheet, Text
 import { SafeAreaView } from "react-native-safe-area-context";
 import { useOnboarding } from "../../context/OnboardingContext";
 import { saveOnboardingProfile } from "../../lib/storage";
-import { classicTheme, colors, spacing } from "../../theme";
+import { classicTheme, createThemedStyles, spacing } from "../../theme";
 
 const steps = [1, 2, 3, 4, 5, 6, 7, 8];
 
@@ -33,6 +33,7 @@ export function useFinishOnboarding() {
         traditionsSyncEnabled: data.profileSyncEnabled && data.traditionsSyncEnabled,
         interests: [],
         theme: classicTheme.id,
+        appearance: data.appearance,
         iconStyle: "klassisch",
         textSize: data.textSize,
         notificationCount: 0,
@@ -63,6 +64,7 @@ type StepProps = {
 
 export function ClassicStep({ step, title, detail, children, onNext, nextLabel = "Weiter", onSkip,
   skipLabel = "Überspringen", busy, error }: StepProps) {
+  const styles = useStyles();
   const router = useRouter();
   return (
     <SafeAreaView style={styles.safe}>
@@ -97,6 +99,7 @@ export function ClassicStep({ step, title, detail, children, onNext, nextLabel =
 export function Choice({ label, detail, selected, onPress, multiple = false }: {
   label: string; detail?: string; selected: boolean; onPress: () => void; multiple?: boolean;
 }) {
+  const styles = useStyles();
   return (
     <Pressable accessibilityLabel={label} accessibilityHint={detail} accessibilityRole={multiple ? "checkbox" : "radio"} aria-checked={selected}
       onPress={onPress} style={[styles.choice, selected && styles.choiceSelected]}>
@@ -109,7 +112,7 @@ export function Choice({ label, detail, selected, onPress, multiple = false }: {
   );
 }
 
-const styles = StyleSheet.create({
+const useStyles = createThemedStyles(colors => StyleSheet.create({
   safe: { flex: 1, backgroundColor: colors.background },
   step: { width: "100%", maxWidth: 620, alignSelf: "center", flexGrow: 1, paddingHorizontal: spacing.lg, paddingBottom: spacing.xl },
   nav: { flexDirection: "row", alignItems: "center", minHeight: 48, gap: spacing.sm },
@@ -138,4 +141,4 @@ const styles = StyleSheet.create({
     alignItems: "center", justifyContent: "center" },
   checkSelected: { backgroundColor: colors.primary, borderColor: colors.primary },
   mark: { fontSize: 14, lineHeight: 17, color: colors.light, fontWeight: "bold" },
-});
+}));

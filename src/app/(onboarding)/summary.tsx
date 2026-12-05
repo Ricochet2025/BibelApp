@@ -2,11 +2,12 @@ import React from "react";
 import { View, Text, StyleSheet, Pressable } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import { useRouter } from "expo-router";
-import { colors, spacing } from "../../theme";
+import { createThemedStyles, spacing } from "../../theme";
 import { useOnboarding } from "../../context/OnboardingContext";
 import { saveOnboardingProfile } from "../../lib/storage";
 
 export default function SummaryScreen() {
+  const styles = useStyles();
   const router = useRouter();
   const { data } = useOnboarding();
 
@@ -21,6 +22,7 @@ export default function SummaryScreen() {
       goals: data.religiousDataConsent ? data.goals : [],
       interests: data.religiousDataConsent ? data.interests : [],
       theme: data.theme,
+      appearance: data.appearance,
       iconStyle: data.iconStyle,
       textSize: data.textSize,
       notificationCount: data.notificationCount,
@@ -48,7 +50,7 @@ export default function SummaryScreen() {
   );
 }
 
-const styles = StyleSheet.create({
+const useStyles = createThemedStyles(colors => StyleSheet.create({
   container: {
     flex: 1,
     backgroundColor: colors.background,
@@ -64,5 +66,5 @@ const styles = StyleSheet.create({
     paddingVertical: spacing.md,
     alignItems: "center",
   },
-  buttonText: { color: "#fff", fontSize: 16, fontWeight: "600" },
-});
+  buttonText: { color: colors.light, fontSize: 16, fontWeight: "600" },
+}));

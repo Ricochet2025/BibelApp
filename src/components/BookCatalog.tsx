@@ -5,7 +5,7 @@ import { SafeAreaView } from "react-native-safe-area-context";
 import { type CatalogBook, type EditionId, editionBooks, editions, missingGerman } from "../data/readingEditions";
 import { getBook, getVerse, formatReference } from "../data/bible";
 import { getReadingPosition, type ReadingPosition, useProfile } from "../lib/storage";
-import { classicTheme, colors, spacing } from "../theme";
+import { classicTheme, createThemedStyles, spacing, useColors, useClassicScheme } from "../theme";
 import { BookTileGrid, tileGutter } from "./BookTileGrid";
 
 const editionIds = Object.keys(editions) as EditionId[];
@@ -15,6 +15,7 @@ function fold(value: string) {
 }
 
 function Choice({ text, active, onPress }: { text: string; active?: boolean; onPress: () => void }) {
+  const styles = useStyles();
   return <Pressable accessibilityRole={active === undefined ? "button" : "radio"} aria-checked={active} onPress={onPress}
     style={[styles.chip, active && styles.chosen]}><Text style={styles.buttonText}>{text}</Text></Pressable>;
 }
@@ -24,6 +25,9 @@ function sendWish(book: string) {
 }
 
 export function BookCatalog({ inTab = false, preferInterests = false }: { inTab?: boolean; preferInterests?: boolean }) {
+  const styles = useStyles();
+  const colors = useColors();
+  const scheme = useClassicScheme();
   const [lastRead, setLastRead] = useState<ReadingPosition | null>(null);
   useFocusEffect(useCallback(() => {
     let current = true;
@@ -114,13 +118,13 @@ export function BookCatalog({ inTab = false, preferInterests = false }: { inTab?
       </View>}
       empty={wishes ? undefined : <Text style={[styles.subtitle, styles.header]}>Kein Buch gefunden.</Text>} />
     {!selected && !wishes && <View style={styles.searchBar}>
-      <TextInput value={query} onChangeText={setQuery} accessibilityLabel="Buch suchen" placeholder={"Buch suchen · " + all.length + " Bücher"}
+      <TextInput keyboardAppearance={scheme} value={query} onChangeText={setQuery} accessibilityLabel="Buch suchen" placeholder={"Buch suchen · " + all.length + " Bücher"}
         placeholderTextColor={colors.textMuted} autoCorrect={false} clearButtonMode="while-editing" style={styles.input} />
     </View>}
   </SafeAreaView>;
 }
 
-const styles = StyleSheet.create({
+const useStyles = createThemedStyles((colors) => StyleSheet.create({
   page: { flex: 1, backgroundColor: colors.background },
   bar: { paddingHorizontal: spacing.md },
   back: { minHeight: 44, justifyContent: "center", alignSelf: "flex-start", paddingHorizontal: spacing.sm },
@@ -146,4 +150,4 @@ const styles = StyleSheet.create({
   note: { color: colors.textMuted, fontSize: 13, marginTop: 3 },
   searchBar: { paddingHorizontal: spacing.md, paddingVertical: spacing.sm },
   input: { borderWidth: 1, borderColor: colors.border, borderRadius: 10, padding: 12, backgroundColor: colors.surface, color: colors.text, fontSize: 16 },
-});
+}));

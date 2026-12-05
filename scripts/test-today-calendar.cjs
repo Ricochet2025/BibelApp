@@ -30,7 +30,7 @@ test("Westliches und orthodoxes Ostern in gemeinsamen und abweichenden Festjahre
       for (const [offset, id] of [
         [calendar === "western" ? -46 : -48, "joe.2.13"], [-7, "mat.21.8-9"], [-3, "joh.13.34"],
         [-2, "luk.23.46"], [-1, "luk.23.55-56"], [0, "mat.28.5-6"], [1, "luk.24.28-32"],
-        [39, "act.1.9-11"], [49, "act.2.1-4"], [50, "rom.8.14"],
+        [7, "1pe.1.3-5"], [39, "act.1.9-11"], [49, "act.2.1-4"], [50, "rom.8.14"],
       ]) {
         assert.equal(reading(year, month, day + offset, calendar), id, [year, calendar, offset].join(" "));
       }

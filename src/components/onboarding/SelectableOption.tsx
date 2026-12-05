@@ -1,6 +1,6 @@
 import React from "react";
 import { Pressable, Text, StyleSheet } from "react-native";
-import { colors, spacing } from "../../theme";
+import { createThemedStyles, spacing } from "../../theme";
 
 type Props = {
   label: string;
@@ -10,6 +10,7 @@ type Props = {
 };
 
 export default function SelectableOption({ label, description, selected, onPress }: Props) {
+  const styles = useStyles();
   return (
     <Pressable style={[styles.option, selected && styles.optionSelected]} onPress={onPress}>
       <Text style={[styles.label, selected && styles.labelSelected]}>{label}</Text>
@@ -22,7 +23,7 @@ export default function SelectableOption({ label, description, selected, onPress
   );
 }
 
-const styles = StyleSheet.create({
+const useStyles = createThemedStyles(colors => StyleSheet.create({
   option: {
     borderWidth: 1,
     borderColor: colors.border,
@@ -37,7 +38,7 @@ const styles = StyleSheet.create({
     backgroundColor: colors.primary,
   },
   label: { fontSize: 15, color: colors.text, fontWeight: "500" },
-  labelSelected: { color: "#fff", fontWeight: "600" },
+  labelSelected: { color: colors.light, fontWeight: "600" },
   description: { fontSize: 13, color: colors.textMuted, marginTop: 2 },
-  descriptionSelected: { color: "#f1e9dd" },
-});
+  descriptionSelected: { color: colors.light },
+}));

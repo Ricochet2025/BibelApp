@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { useFocusEffect, useRouter } from "expo-router";
-import { Alert, AppState, PanResponder, Pressable, Share, StyleSheet, Text, View, useWindowDimensions } from "react-native";
+import { Alert, AppState, PanResponder, Platform, Pressable, Share, StyleSheet, Text, View, useWindowDimensions } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { TodayArtwork } from "../../components/TodayArtwork";
 import { ClassicIcon } from "../../components/ClassicIcon";
@@ -13,7 +13,7 @@ import { preferredVerseBooks } from "../../data/profileOptions";
 import { todayPlan } from "../../data/todayCalendar";
 import { todayReadings, type TodayReading } from "../../data/todayReadings";
 import { useProfile } from "../../lib/storage";
-import { colors, readingFontSize } from "../../theme";
+import { createThemedStyles, readingFontSize, useColors } from "../../theme";
 import type { PassageRef } from "../../types/bible";
 
 const firstPage = [0];
@@ -112,10 +112,16 @@ type PassageProps = ReadingProps & {
 
 function TodayPassage({ reading, starts, size, canGoBack, focus, tabHeight, occasion,
   move, changePage, reveal, openSource, openBooks }: PassageProps) {
+  const styles = useStyles();
+  const colors = useColors();
   const { isFavorite, isBookmarked, toggleFavorite, toggleBookmark } = useLibrary();
   const insets = useSafeAreaInsets();
   const { width, height } = useWindowDimensions();
   const compact = width < 360 || height < 620;
+  // In portrait, the high iPhone sensor housing occupies the center. Only the corner buttons enter this band.
+  const hasRoomBesideCutout = Platform.OS === "ios" && !Platform.isPad && height > width &&
+    width >= 375 && insets.top >= 54 && insets.left === 0 && insets.right === 0;
+  const actionsTop = hasRoomBesideCutout ? Math.max(36, insets.top - 22) : insets.top;
   const gutter = compact ? 19 : 25;
   const [fit, setFit] = useState({ start: -1, end: 0, height: 0 });
   const [screenHeight, setScreenHeight] = useState(height);
@@ -153,7 +159,8 @@ function TodayPassage({ reading, starts, size, canGoBack, focus, tabHeight, occa
   function share() {
     reveal();
     const source = ref ? citation + " · " + edition : augustine.author + ", " + augustine.work + " · " + augustine.edition;
-    Share.share({ message: "„" + text + "“\n" + source }).catch(() => Alert.alert("Teilen ist hier nicht verfügbar."));
+    const body = ref ? "„" + text + "“" : text;
+    Share.share({ message: body + "\n" + source }).catch(() => Alert.alert("Teilen ist hier nicht verfügbar."));
   }
 
   return <View style={styles.page} testID="today-screen" onLayout={({ nativeEvent }) => setScreenHeight(nativeEvent.layout.height)}>
@@ -162,21 +169,21 @@ function TodayPassage({ reading, starts, size, canGoBack, focus, tabHeight, occa
     {focus && <Pressable testID="today-reveal-background" accessible={false} aria-hidden
       style={StyleSheet.absoluteFill} onPress={reveal} />}
     <View pointerEvents="box-none" style={[styles.content, { paddingLeft: insets.left, paddingRight: insets.right,
-      paddingTop: Math.max(5, insets.top), paddingBottom: bottomSpace }]}>
+      paddingTop: actionsTop, paddingBottom: bottomSpace }]}>
       <View pointerEvents="box-none" style={styles.actions}>
         {!focus && <Pressable testID="today-share" accessibilityRole="button" accessibilityLabel="Text mit Fundstelle teilen"
-          style={styles.iconButton} onPress={share}><ClassicIcon name="share" color={ink} size={21} /></Pressable>}
+          style={styles.iconButton} onPress={share}><ClassicIcon name="share" color={colors.imageText} size={21} /></Pressable>}
         <View pointerEvents="none" style={styles.spacer} />
         {!focus && ref && <>
           <Pressable testID="today-favorite" accessibilityRole="button"
             accessibilityLabel={favorite ? "Aus Favoriten entfernen" : "Als Favorit merken"} aria-pressed={favorite} accessibilityState={{ selected: favorite }}
             style={styles.iconButton} onPress={() => { reveal(); toggleFavorite(ref, text).catch(saveError); }}>
-            <View style={styles.closer}><ClassicIcon name={favorite ? "heartFilled" : "heart"} color={ink} size={21} /></View>
+            <View style={styles.closer}><ClassicIcon name={favorite ? "heartFilled" : "heart"} color={colors.imageText} size={21} /></View>
           </Pressable>
           <Pressable testID="today-bookmark" accessibilityRole="button"
             accessibilityLabel={bookmarked ? "Lesezeichen entfernen" : "Lesezeichen setzen"} aria-pressed={bookmarked} accessibilityState={{ selected: bookmarked }}
             style={styles.iconButton} onPress={() => { reveal(); toggleBookmark(ref).catch(saveError); }}>
-            <ClassicIcon name={bookmarked ? "bookmarkFilled" : "bookmark"} color={ink} size={21} />
+            <ClassicIcon name={bookmarked ? "bookmarkFilled" : "bookmark"} color={colors.imageText} size={21} />
           </Pressable>
         </>}
       </View>
@@ -184,7 +191,7 @@ function TodayPassage({ reading, starts, size, canGoBack, focus, tabHeight, occa
         <View aria-hidden pointerEvents="none" style={[styles.typeset, { paddingHorizontal: gutter }]}>
           <View style={{ flex: compact ? 0.3 : 0.65 }} />
           <View style={styles.textArea}>
-            <PagedPassage text={text} start={start} size={size + (compact ? 5 : 10)} color={ink} illustrated
+            <PagedPassage text={text} start={start} size={size + (compact ? 5 : 10)} color={colors.imageText} illustrated
               onFit={(end, visibleHeight = 0) => setFit((old) => old.start === start && old.end === end &&
                 old.height === visibleHeight ? old : { start, end, height: visibleHeight })} />
           </View>
@@ -227,17 +234,16 @@ function TodayPassage({ reading, starts, size, canGoBack, focus, tabHeight, occa
   </View>;
 }
 
-const ink = "#FFFAEF";
-const styles = StyleSheet.create({
-  page: { flex: 1, minHeight: 0, backgroundColor: colors.primaryDark }, content: { flex: 1, minHeight: 0 },
-  actions: { paddingHorizontal: 9, flexDirection: "row", alignItems: "center", height: 44 },
-  spacer: { flex: 1 }, iconButton: { width: 44, height: 44, alignItems: "center", justifyContent: "center" },
+const useStyles = createThemedStyles((colors) => StyleSheet.create({
+  page: { flex: 1, minHeight: 0, backgroundColor: colors.imageBackground }, content: { flex: 1, minHeight: 0 },
+  actions: { paddingHorizontal: 8, flexDirection: "row", alignItems: "center", height: 48 },
+  spacer: { flex: 1 }, iconButton: { width: 48, height: 48, alignItems: "center", justifyContent: "flex-start", paddingTop: 10 },
   closer: { transform: [{ translateX: 4 }] },
   reading: { flex: 1, minHeight: 0, touchAction: "pan-y" }, typeset: { ...StyleSheet.absoluteFill, flexDirection: "column" },
   textArea: { flex: 1, minHeight: 0 }, zones: { flexDirection: "row", flex: 1 }, edge: { flex: 1 }, center: { flex: 1.25 },
   sources: { flexDirection: "row", alignItems: "center" }, links: { flex: 1, flexDirection: "row", alignItems: "center", flexWrap: "wrap", columnGap: 7 },
   sourceButton: { minHeight: 44, justifyContent: "center", maxWidth: "100%" },
-  sourceText: { color: ink, fontWeight: "500", fontSize: 14, textDecorationLine: "underline" }, author: { color: ink, fontSize: 14 },
-  occasion: { color: ink, fontSize: 13, fontWeight: "600", marginTop: 6 }, dot: { color: ink, fontSize: 14 },
-  pageNumber: { minWidth: 26, alignItems: "flex-end" }, pageText: { color: ink, fontSize: 13 },
-});
+  sourceText: { color: colors.imageText, fontWeight: "500", fontSize: 14, textDecorationLine: "underline" }, author: { color: colors.imageText, fontSize: 14 },
+  occasion: { color: colors.imageText, fontSize: 13, fontWeight: "600", marginTop: 6 }, dot: { color: colors.imageText, fontSize: 14 },
+  pageNumber: { minWidth: 26, alignItems: "flex-end" }, pageText: { color: colors.imageText, fontSize: 13 },
+}));

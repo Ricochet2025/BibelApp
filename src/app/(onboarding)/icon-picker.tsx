@@ -3,7 +3,7 @@ import { View, Text, StyleSheet, Pressable } from "react-native";
 import { useRouter } from "expo-router";
 import OnboardingScaffold from "../../components/onboarding/OnboardingScaffold";
 import { useOnboarding } from "../../context/OnboardingContext";
-import { colors, spacing } from "../../theme";
+import { createThemedStyles, spacing } from "../../theme";
 
 // Platzhalter-Icon-Stile – echte App-Icon-Assets kommen später vom Design.
 const iconOptions = [
@@ -16,6 +16,7 @@ const iconOptions = [
 ];
 
 export default function IconPickerScreen() {
+  const styles = useStyles();
   const router = useRouter();
   const { data, setIconStyle } = useOnboarding();
 
@@ -45,7 +46,7 @@ export default function IconPickerScreen() {
                   selected && styles.iconSelected,
                 ]}
               >
-                <Text style={[styles.cross, { color: isLight ? colors.primary : "#F4E9D8" }]}>{"✝︎"}</Text>
+                <Text style={[styles.cross, { color: isLight ? "#294B38" : "#F4E9D8" }]}>{"✝︎"}</Text>
                 {selected ? (
                   <View style={styles.checkBadge}>
                     <Text style={styles.checkBadgeText}>✓</Text>
@@ -61,7 +62,7 @@ export default function IconPickerScreen() {
   );
 }
 
-const styles = StyleSheet.create({
+const useStyles = createThemedStyles(colors => StyleSheet.create({
   grid: {
     flexDirection: "row",
     flexWrap: "wrap",
@@ -93,6 +94,6 @@ const styles = StyleSheet.create({
     alignItems: "center",
     justifyContent: "center",
   },
-  checkBadgeText: { color: "#fff", fontSize: 11, fontWeight: "700" },
+  checkBadgeText: { color: colors.light, fontSize: 11, fontWeight: "700" },
   label: { marginTop: spacing.xs, fontSize: 13, color: colors.textMuted, fontWeight: "600" },
-});
+}));

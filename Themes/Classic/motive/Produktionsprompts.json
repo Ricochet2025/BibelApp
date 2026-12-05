@@ -1496,9 +1496,10 @@
     "title": "Gaben im Haus",
     "reference": "Matthäus 2,9–11",
     "kind": "Szene",
-    "brief": "In a modest Judean house one visitor from the East kneels beside an opened small gold vessel; mother Mary with her young child on her lap, companions holding resin and myrrh in earthenware. A DIAGONAL close triangular composition at child eye level, terracotta plaster and indigo garments, soft reflected daylight through a door. Avoid crowns, stable, manger and sheep. Dark, quiet earthen floor in bottom third.",
-    "prompt": "Use case: historical-scene. Create one finished full bleed tall portrait 1:2 watercolor for a German Bible app's Classic theme. One continuous composition. Refined handpainted translucent pigments on subtly grained cotton paper, vividly considered color and quiet, dignified human observation, light gouache and broken drybrush. Keep focal detail crop-safe in the central upper two-thirds and paint the whole lower foreground with low contrast for a later app overlay. No text, lettering, pseudo-script, borders, extra panels, sepia wash, sun on horizon, generic mountains, stereotyped olive groves, modern objects or watermark. Historical dress and material details. Matthäus 2,9–11. In a modest Judean house one visitor from the East kneels beside an opened small gold vessel; mother Mary with her young child on her lap, companions holding resin and myrrh in earthenware. A DIAGONAL close triangular composition at child eye level, terracotta plaster and indigo garments, soft reflected daylight through a door. Avoid crowns, stable, manger and sheep. Dark, quiet earthen floor in bottom third.",
-    "generator_filename": "exec-5ff9d9d9-a52e-4e04-98c0-af44cea73fb0.png"
+    "brief": "Maria trägt einen jungen, in Leinen gewickelten Säugling in den Armen. Die drei Sterndeuter wenden sich ihm mit ihren Gaben zu.",
+    "prompt": "Edit the supplied original, Gaben im Haus (Matthew 2:9–11). In this same portrait painting replace the curly-haired upright toddler on Mary's lap with a clearly very young infant only a few weeks old, small with fine sparse dark hair and newborn proportions, cradled horizontally or at a gentle diagonal in Mary's arms, head supported in the crook of her elbow and body wrapped in simple warm ivory linen. Keep the face visible and leave room around its head. Adjust only Mary's hands, forearms, and garment folds where necessary to support this infant naturally. Keep this very same Mary, her face and blue mantle, the three particular visitors and their gifts, poses and gaze toward the baby, the house, the quiet earth foreground, color, tactile handpainted watercolor texture, and the original full 1:2 vertical framing. Entire single finished full bleed illustration. No other changes, no text or border.",
+    "generator_filename": "exec-0eacdb4c-3325-4fe5-a3a4-db664a37b416.png",
+    "revision": 2
   },
   {
     "id": 166,
@@ -1532,18 +1533,37 @@
     "title": "Rut bleibt bei Noomi",
     "reference": "Rut 1,16–17",
     "kind": "Szene",
-    "brief": "On the road from Moab two women decide to travel together. Close eye-level double portrait. Rut takes her older mother-in-law Naomi's travel-worn hand, faces visible in warm side light, faces serious and determined. Woven head coverings, wool mantle, modest travel bundles. Ancient Levant, no city, companions, grainfield or sunset. Background an indistinct wind-grey open plain, madder red and charcoal brown, lower third calm folds of clothing.",
-    "prompt": "Use case: historical-scene. Create one finished full bleed tall portrait 1:2 watercolor for a German Bible app's Classic theme. One continuous composition. Refined handpainted translucent pigments on subtly grained cotton paper, vividly considered color and quiet, dignified human observation, light gouache and broken drybrush. Keep focal detail crop-safe in the central upper two-thirds and paint the whole lower foreground with low contrast for a later app overlay. No text, lettering, pseudo-script, borders, extra panels, sepia wash, sun on horizon, generic mountains, stereotyped olive groves, modern objects or watermark. Historical dress and material details. Rut 1,16–17. On the road from Moab two women decide to travel together. Close eye-level double portrait. Rut takes her older mother-in-law Naomi's travel-worn hand, faces visible in warm side light, faces serious and determined. Woven head coverings, wool mantle, modest travel bundles. Ancient Levant, no city, companions, grainfield or sunset. Background an indistinct wind-grey open plain, madder red and charcoal brown, lower third calm folds of clothing.",
-    "generator_filename": "exec-a1a359b6-e997-4df9-a33a-f64781cbbc01.png"
+    "brief": "Rut hält Noomis Hand. Noomis kleiner Finger liegt leicht eingezogen unter Ruts Handballen.",
+    "prompt": "Precise local retouch of this square detail from the ORIGINAL watercolor Ruth and Naomi painting. In the lower-left outline of the OLDER weathered hand only, directly beneath the heel of the smooth younger hand, the older LITTLE FINGER sticks out sideways as a long rounded nub towards the burgundy cloak. It is the lowermost, leftmost short digit of the hand emerging from the cream cuff on the RIGHT. Tuck that little finger inwards at its joint and shorten its protruding tip by about one third. The resulting pinky should be small and anatomically credible, with one softly rounded knuckle/short fingertip, distinct from its adjacent larger bent ring finger and gently tucked below it. Continue the existing dark brown fabric into the small patch vacated by the old tip; match the exact tempera-watercolor grain, color and soft contact shadows. Retain the original gesture and hand scale, the older hand curled underneath and Ruth's smooth hand covering it from above. Pixel-registered exact original framing. Only the small outer lower-left contour of the older hand needs to change. Leave the young fingers, sleeve, older wrist, knuckles and all the rest in exactly the same place. No added nail-like marks, jewelry or extra digits.",
+    "generator_filename": "exec-f5f449b0-a5ac-4179-b19f-a69e7f601ea2.png",
+    "revision": 6,
+    "reference_image": "archiv/motif-169-r1.png",
+    "retouch": {
+      "file": "archiv/retuschen/motif-169-r6-kleiner-finger.png",
+      "reference_crop_xywh": [
+        260,
+        775,
+        370,
+        370
+      ],
+      "applied_region_xywh": [
+        373,
+        998,
+        72,
+        59
+      ],
+      "feather_pixels": 6
+    }
   },
   {
     "id": 170,
     "title": "Mit Mangel und Fülle leben",
     "reference": "Philipper 4,11–13",
     "kind": "Bildsprache",
-    "brief": "A first-century Mediterranean traveler's low common table in a modest room, a single piece of torn barley flatbread by a nearly empty modest clay bowl, with one weathered hand resting openly in quiet contentment. This is a visual meditation on Paul's learned contentment and endurance in hunger and plenty; no claim to a portrait or prison setting. Intimate overhead still life with stark side light, blue-green glaze-free clay shadows, oat linen and tawny bread. No wine chalice, scroll, words, modern cutlery, feast, religious halos or landscape. Arrange upper-middle for phone crop.",
-    "prompt": "Use case: historical-scene. Create one finished full bleed tall portrait 1:2 watercolor for a German Bible app's Classic theme. One continuous composition. Refined handpainted translucent pigments on subtly grained cotton paper, vividly considered color and quiet, dignified human observation, light gouache and broken drybrush. Keep focal detail crop-safe in the central upper two-thirds and paint the whole lower foreground with low contrast for a later app overlay. No text, lettering, pseudo-script, borders, extra panels, sepia wash, sun on horizon, generic mountains, stereotyped olive groves, modern objects or watermark. Historical dress and material details. Philipper 4,11–13. A first-century Mediterranean traveler's low common table in a modest room, a single piece of torn barley flatbread by a nearly empty modest clay bowl, with one weathered hand resting openly in quiet contentment. This is a visual meditation on Paul's learned contentment and endurance in hunger and plenty; no claim to a portrait or prison setting. Intimate overhead still life with stark side light, blue-green glaze-free clay shadows, oat linen and tawny bread. No wine chalice, scroll, words, modern cutlery, feast, religious halos or landscape. Arrange upper-middle for phone crop.",
-    "generator_filename": "exec-bf7fee7b-6003-484d-b04f-3e810c51c75c.png"
+    "brief": "Eine linke Hand ruht neben dem Brot auf dem Tisch. Der Daumen liegt links im Bild, der kleine Finger zeigt zum Brot.",
+    "prompt": "Use case: precise-object-edit. Image 1 is the edit target, a vertical Classic Bible watercolor still life. Correct just the single hand from wrist to fingertips below the existing sleeve. Paint an anatomically sound LEFT hand of the seated man resting PALM DOWN with the back and fingernails visible, wrist entering from upper left, four relaxed long fingers pointing almost straight down toward the lower edge. The thumb must be the LEFTMOST digit IN THE PICTURE, clearly visible, branching off the wrist on the side nearest the LEFT FRAME EDGE, splayed slightly out into the empty area at image left. Reading the digits from image left to image right, see thumb, index, middle, ring, little finger. The little finger, not the thumb, is on the side nearest the bread on the right. Repaint the full silhouette and wrist if necessary to connect naturally to the forearm. Exactly five natural digits. Keep the existing warm aged skin and painterly texture, identical composition, 1:2 portrait framing, small almost empty earthen bowl, jar, bread, table, ochre and blue-striped linen, soft paper and warm slanting light. Do not mirror the frame. One hand only. No lettering or annotations.",
+    "generator_filename": "exec-9bf05afd-7222-4e20-9334-08983fbc5336.png",
+    "revision": 2
   },
   {
     "id": 171,
@@ -1586,9 +1606,10 @@
     "title": "Die Tage zählen",
     "reference": "Psalm 90,12",
     "kind": "Bildsprache",
-    "brief": "A visual meditation on learning to number our days: an ancient shepherd's weathered hand quietly observing the narrow shadow of a simple standing stone advancing across warm straw-colored rock at the edge of a tent. Soft observational overhead closeup, triangular patch of cool shadow across gray gold, gentle red ochre, quiet low-contrast lower sand. No markings, sundial, clocks, hourglasses, calendar, printed numerals or childish counting fingers.",
-    "prompt": "Use case: historical-scene. Create one finished full bleed tall portrait 1:2 watercolor for a German Bible app's Classic theme. One continuous composition. Refined handpainted translucent pigments on subtly grained cotton paper, vividly considered color and quiet, dignified human observation, light gouache and broken drybrush. Keep focal detail crop-safe in the central upper two-thirds and paint the whole lower foreground with low contrast for a later app overlay. No text, lettering, pseudo-script, borders, extra panels, sepia wash, sun on horizon, generic mountains, stereotyped olive groves, modern objects or watermark. Historical dress and material details. Psalm 90,12. A visual meditation on learning to number our days: an ancient shepherd's weathered hand quietly observing the narrow shadow of a simple standing stone advancing across warm straw-colored rock at the edge of a tent. Soft observational overhead closeup, triangular patch of cool shadow across gray gold, gentle red ochre, quiet low-contrast lower sand. No markings, sundial, clocks, hourglasses, calendar, printed numerals or childish counting fingers.",
-    "generator_filename": "exec-3835e9d0-6f9a-4847-953a-1fe294ffae60.png"
+    "brief": "Der alte Hirte stützt sein Kinn auf die Hand und betrachtet den Schatten des Steins. Der Boden im Vordergrund ist frei.",
+    "prompt": "Use case: precise-object-edit. Image 1 is the edit target, an existing tall 1:2 portrait watercolour for Psalm 90:12. Make one surgical correction: completely remove the disconnected horizontal foreground arm, striped sleeve and large flat hand resting on the ground at lower left, directly beside the tip of the stone's shadow. Continue the ochre rocky ground and the soft wash naturally through that entire area all the way to the left edge. Keep ONLY the naturally bent arm whose hand supports the old shepherd's chin; one visible arm and one visible hand total. His other arm is fully out of sight. Preserve the face and beard, contemplative posture, standing stone and its long cast shadow in exactly the same position, tent, jug, clothing, composition, warm light and original watercolor paper texture. Preserve the uncluttered pale bottom third and the original full-bleed tall framing. No text.",
+    "generator_filename": "exec-f9a9d775-c2e5-4857-aef0-bcfb4609a4de.png",
+    "revision": 2
   },
   {
     "id": 176,

@@ -3,9 +3,10 @@ import { Text, StyleSheet } from "react-native";
 import { useRouter } from "expo-router";
 import OnboardingScaffold from "../../components/onboarding/OnboardingScaffold";
 import { useOnboarding } from "../../context/OnboardingContext";
-import { colors, spacing } from "../../theme";
+import { createThemedStyles, spacing } from "../../theme";
 
 export default function FaithConsentScreen() {
+  const styles = useStyles();
   const router = useRouter();
   const { setReligiousDataConsent } = useOnboarding();
 
@@ -36,7 +37,7 @@ export default function FaithConsentScreen() {
   );
 }
 
-const styles = StyleSheet.create({
+const useStyles = createThemedStyles(colors => StyleSheet.create({
   note: {
     fontSize: 13,
     color: colors.textMuted,
@@ -47,4 +48,4 @@ const styles = StyleSheet.create({
     borderRadius: 12,
     padding: spacing.md,
   },
-});
+}));

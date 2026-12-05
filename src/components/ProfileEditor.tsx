@@ -2,11 +2,13 @@ import { router } from "expo-router";
 import { useState } from "react";
 import { Pressable, ScrollView, StyleSheet, Text, TextInput, View } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
+import { AppearanceChoices } from "./AppearanceChoices";
 import { CalendarChoices, GoalChoices, ScriptureChoices, SourceChoices, SyncChoice, TextSizeChoices, TraditionChoices, TraditionSyncChoice } from "./onboarding/ProfileFields";
 import { useProfile, updateOnboardingProfile, type OnboardingProfile } from "../lib/storage";
-import { classicTheme, colors, spacing } from "../theme";
+import { classicTheme, createThemedStyles, spacing, useAppearancePreview, useClassicScheme, useColors } from "../theme";
 
 export const fieldLabels = {
+  appearance: "Erscheinungsbild",
   textSize: "Schriftgröße", calendar: "Kalender für den Tagesvers", name: "Name", goals: "Was mich hierherführt", traditions: "Glaubenstraditionen",
   scriptureInterests: "Bücher und Schriften", source: "Wie ich die App gefunden habe", sync: "Datenschutz und Profilabgleich",
 };
@@ -18,6 +20,7 @@ export function goBack() {
 }
 
 export default function ProfileEditor({ field }: { field: Field }) {
+  const formStyles = useFormStyles();
   const profile = useProfile();
   if (!profile) return <SafeAreaView style={formStyles.page}><Pressable onPress={goBack} style={formStyles.back}><Text style={formStyles.link}>‹ Zurück</Text></Pressable></SafeAreaView>;
   return <Form key={field} field={field} initial={profile} />;
@@ -27,6 +30,10 @@ function Form({ field, initial }: { field: Field; initial: OnboardingProfile }) 
   const [values, setValues] = useState(initial);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
+  const formStyles = useFormStyles();
+  const colors = useColors();
+  const scheme = useClassicScheme();
+  useAppearancePreview(field === "appearance" ? values.appearance : undefined);
   function change<K extends keyof OnboardingProfile>(key: K, value: OnboardingProfile[K]) {
     setValues((current) => ({ ...current, [key]: value }));
   }
@@ -44,11 +51,13 @@ function Form({ field, initial }: { field: Field; initial: OnboardingProfile }) 
     <Pressable accessibilityRole="button" onPress={goBack} style={formStyles.back}><Text style={formStyles.link}>‹ Zurück</Text></Pressable>
     <ScrollView keyboardShouldPersistTaps="handled" contentContainerStyle={formStyles.content}>
       <Text accessibilityRole="header" style={formStyles.title}>{fieldLabels[field]}</Text>
+      {field === "appearance" && <AppearanceChoices value={values.appearance} onChange={(v) => change("appearance", v)} />}
       {field === "textSize" && <TextSizeChoices value={values.textSize} onChange={(v) => change("textSize", v)} />}
       {field === "calendar" && <CalendarChoices value={values.calendar} onChange={(v) => change("calendar", v)} />}
       {field === "name" && <><Text style={formStyles.description}>So können wir dich persönlich ansprechen.</Text>
         <TextInput autoCapitalize="words" textContentType="givenName" placeholder="Dein Name" accessibilityLabel="Dein Name" maxLength={120}
-          style={formStyles.input} value={values.name} onChangeText={(v) => change("name", v)} /></>}
+          keyboardAppearance={scheme} placeholderTextColor={colors.textMuted} style={formStyles.input}
+          value={values.name} onChangeText={(v) => change("name", v)} /></>}
       {field === "goals" && <GoalChoices values={values.goals} onChange={(v) => change("goals", v)} />}
       {field === "traditions" && <TraditionChoices values={values.traditions} onChange={(v) => change("traditions", v)} />}
       {field === "scriptureInterests" && <ScriptureChoices values={values.scriptureInterests} onChange={(v) => change("scriptureInterests", v)} />}
@@ -63,7 +72,7 @@ function Form({ field, initial }: { field: Field; initial: OnboardingProfile }) 
       <Text style={formStyles.primaryText}>{busy ? "Wird gespeichert …" : "Speichern"}</Text></Pressable></View>
   </SafeAreaView>;
 }
-export const formStyles = StyleSheet.create({
+export const useFormStyles = createThemedStyles((colors) => StyleSheet.create({
   page: { flex: 1, backgroundColor: colors.background },
   back: { alignSelf: "flex-start", minHeight: 44, justifyContent: "center", paddingHorizontal: spacing.lg },
   link: { fontSize: 16, fontWeight: "600", color: colors.primary },
@@ -75,4 +84,4 @@ export const formStyles = StyleSheet.create({
   footer: { paddingHorizontal: spacing.lg, paddingVertical: spacing.sm },
   primary: { borderRadius: 12, backgroundColor: colors.primary, minHeight: 48, paddingHorizontal: spacing.md, justifyContent: "center", alignItems: "center" },
   primaryText: { color: colors.light, fontSize: 16, fontWeight: "700" },
-});
+}));

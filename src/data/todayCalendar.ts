@@ -68,7 +68,7 @@ const passionSundays: readonly string[] = [
 const easterSeason: readonly DayEntry[] = [
   [-7, "Palmsonntag", "mat.21.8-9"], [-4, "Mittwoch der Karwoche", "mic.6.8"],
   [0, "Ostersonntag", "mat.28.5-6"], [1, "Ostermontag", "luk.24.28-32"],
-  [7, "Osterzeit", "1pe.1.3-4"], [14, "Osterzeit", "joh.14.27"],
+  [7, "Osterzeit", "1pe.1.3-5"], [14, "Osterzeit", "joh.14.27"],
   [21, "Osterzeit", "1co.15.20"], [28, "Osterzeit", "rom.6.8-9"], [35, "Osterzeit", "psa.118.24"],
   [39, "Christi Himmelfahrt", "act.1.9-11"], [49, "Pfingsten", "act.2.1-4"],
 ];

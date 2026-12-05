@@ -1,8 +1,10 @@
 import { useState } from "react";
 import { Image, StyleSheet, View } from "react-native";
 import type { Artwork } from "../data/classicArtwork";
+import { useColors } from "../theme";
 
 export function ClassicArtwork({ artwork, testID }: { artwork: Artwork; testID?: string }) {
+  const { imageVeil } = useColors();
   const [size, setSize] = useState({ width: 0, height: 0 });
   const scale = Math.max(size.width / artwork.width, size.height / artwork.height);
   const width = artwork.width * scale;
@@ -19,6 +21,7 @@ export function ClassicArtwork({ artwork, testID }: { artwork: Artwork; testID?:
         left: (size.width - width) * artwork.focus.x,
         top: (size.height - height) * artwork.focus.y,
       }} />}
+      <View style={[StyleSheet.absoluteFill, { backgroundColor: imageVeil }]} />
     </View>
   );
 }

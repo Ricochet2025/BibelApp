@@ -1,6 +1,6 @@
 import React from "react";
 import { View, Text, Pressable, StyleSheet, Share } from "react-native";
-import { colors, spacing } from "../theme";
+import { createThemedStyles, spacing } from "../theme";
 import { Verse } from "../types/bible";
 
 type Props = {
@@ -22,6 +22,7 @@ export default function VerseRow({
   onToggleBookmark,
   onToggleFavorite,
 }: Props) {
+  const styles = useStyles();
   function onShare() {
     Share.share({
       message: `"${verse.text}"\n— ${bookName} ${chapter},${verse.verse}\n\nGeteilt aus der Bibel-App`,
@@ -53,7 +54,7 @@ export default function VerseRow({
   );
 }
 
-const styles = StyleSheet.create({
+const useStyles = createThemedStyles((colors) => StyleSheet.create({
   row: {
     flexDirection: "row",
     alignItems: "flex-start",
@@ -86,4 +87,4 @@ const styles = StyleSheet.create({
   iconActive: {
     color: colors.primary,
   },
-});
+}));

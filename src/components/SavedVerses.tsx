@@ -5,7 +5,7 @@ import { SafeAreaView } from "react-native-safe-area-context";
 import { useLibrary } from "../context/LibraryContext";
 import { formatReference, passageText } from "../data/bible";
 import { useProfile } from "../lib/storage";
-import { classicTheme, colors, readingFontSize, spacing } from "../theme";
+import { classicTheme, createThemedStyles, readingFontSize, spacing } from "../theme";
 import type { Bookmark } from "../types/bible";
 
 type Kind = "bookmarks" | "favorites";
@@ -14,6 +14,7 @@ const sections: { value: Kind; label: string }[] = [
 ];
 
 export function SavedVerses({ kind: initialKind }: { kind: Kind }) {
+  const styles = useStyles();
   const [kind, setKind] = useState(initialKind);
   const fontSize = readingFontSize(useProfile()?.textSize);
   const library = useLibrary();
@@ -46,7 +47,7 @@ export function SavedVerses({ kind: initialKind }: { kind: Kind }) {
       }} />
   </SafeAreaView>;
 }
-const styles = StyleSheet.create({
+const useStyles = createThemedStyles((colors) => StyleSheet.create({
   page: { flex: 1, backgroundColor: colors.background },
   heading: { color: colors.primary, fontFamily: classicTheme.serif, fontSize: 34, paddingHorizontal: spacing.lg, paddingVertical: spacing.sm },
   switcher: { flexDirection: "row", marginHorizontal: spacing.md, marginVertical: spacing.sm,
@@ -59,4 +60,4 @@ const styles = StyleSheet.create({
   ref: { color: colors.primary, fontSize: 15, fontWeight: "700" }, body: { color: colors.text, fontSize: 16, lineHeight: 24 },
   empty: { padding: spacing.lg, gap: spacing.sm, backgroundColor: colors.paper, borderRadius: 16 },
   message: { fontFamily: classicTheme.serif, fontSize: 23, color: colors.primary },
-});
+}));

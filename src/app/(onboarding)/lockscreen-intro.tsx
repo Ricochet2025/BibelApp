@@ -3,11 +3,12 @@ import { View, Text, StyleSheet, Pressable, Platform } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import { useRouter } from "expo-router";
 import SkyBackground from "../../components/onboarding/SkyBackground";
-import { colors, spacing } from "../../theme";
+import { createThemedStyles, spacing } from "../../theme";
 
 // Bookend-Screen: zeigt den Mehrwert von Sperrbildschirm-Erinnerungen, bevor die
 // Benachrichtigungen eingerichtet werden. Noch keine echte Widget-Funktion – reine Vorschau.
 export default function LockscreenIntroScreen() {
+  const styles = useStyles();
   const router = useRouter();
 
   return (
@@ -50,7 +51,7 @@ export default function LockscreenIntroScreen() {
   );
 }
 
-const styles = StyleSheet.create({
+const useStyles = createThemedStyles(colors => StyleSheet.create({
   container: { flex: 1, backgroundColor: colors.background, paddingHorizontal: spacing.lg, paddingBottom: spacing.md },
   header: { height: 28, justifyContent: "center" },
   backButton: { width: 28, height: 28, justifyContent: "center" },
@@ -101,5 +102,5 @@ const styles = StyleSheet.create({
     paddingVertical: spacing.md,
     alignItems: "center",
   },
-  buttonText: { color: "#fff", fontSize: 16, fontWeight: "700" },
-});
+  buttonText: { color: colors.light, fontSize: 16, fontWeight: "700" },
+}));

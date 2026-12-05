@@ -7,7 +7,7 @@ import { useEffect, useRef, useState, type ComponentRef } from "react";
 import { ActivityIndicator, KeyboardAvoidingView, Linking, Platform, Pressable, ScrollView, StyleSheet, Text, TextInput, View } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import { formatReference, getVerse } from "../../data/bible";
-import { classicTheme, colors, readingFontSize, spacing } from "../../theme";
+import { classicTheme, createThemedStyles, readingFontSize, spacing, useColors, useClassicScheme } from "../../theme";
 import type { VerseRef } from "../../types/bible";
 
 type Turn = { role: "user" | "assistant"; text: string; citations?: VerseRef[] };
@@ -28,6 +28,9 @@ function checkedAnswer(value: unknown): Turn {
 }
 
 export default function Chat() {
+  const styles = useStyles();
+  const colors = useColors();
+  const scheme = useClassicScheme();
   const profile = useProfile();
   const verseSize = readingFontSize(profile?.textSize);
   const [usePerspectives, setUsePerspectives] = useState(false);
@@ -112,7 +115,7 @@ export default function Chat() {
         {!!error && <Text accessibilityRole="alert" style={styles.error}>{error}</Text>}
       </ScrollView>
       {consent && <View style={styles.composer}>
-        <TextInput multiline editable={!pending} value={draft} onChangeText={setDraft} maxLength={1200} accessibilityLabel="Deine Bibelfrage"
+        <TextInput keyboardAppearance={scheme} multiline editable={!pending} value={draft} onChangeText={setDraft} maxLength={1200} accessibilityLabel="Deine Bibelfrage"
           placeholder="Deine Bibelfrage …" placeholderTextColor={colors.textMuted} style={styles.input} />
         <Pressable accessibilityRole="button" accessibilityState={{ disabled: pending || !draft.trim() }} disabled={pending || !draft.trim()}
           style={[styles.primary, (pending || !draft.trim()) && styles.disabled]} onPress={send}><Text style={styles.primaryText}>Senden</Text></Pressable>
@@ -121,7 +124,7 @@ export default function Chat() {
   </SafeAreaView>;
 }
 
-const styles = StyleSheet.create({
+const useStyles = createThemedStyles((colors) => StyleSheet.create({
   page: { flex: 1, backgroundColor: colors.background },
   header: { flexDirection: "row", justifyContent: "space-between", alignItems: "center", paddingHorizontal: spacing.lg, paddingVertical: spacing.sm },
   heading: { color: colors.primary, fontFamily: classicTheme.serif, fontSize: 34 },
@@ -137,4 +140,4 @@ const styles = StyleSheet.create({
   composer: { flexDirection: "row", alignItems: "flex-end", gap: spacing.sm, padding: spacing.md, borderTopColor: colors.border, borderTopWidth: StyleSheet.hairlineWidth },
   input: { flex: 1, minHeight: 44, maxHeight: 120, padding: spacing.sm, borderWidth: 1, borderColor: colors.border, backgroundColor: colors.surface, borderRadius: 10, fontSize: 16, color: colors.text },
   error: { color: colors.danger, padding: spacing.sm }, wait: { flexDirection: "row", alignItems: "center", gap: spacing.sm },
-});
+}));

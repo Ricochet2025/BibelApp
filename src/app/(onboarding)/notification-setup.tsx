@@ -3,7 +3,7 @@ import { View, Text, StyleSheet, Pressable, Platform } from "react-native";
 import { useRouter } from "expo-router";
 import DateTimePicker from "@react-native-community/datetimepicker";
 import OnboardingScaffold from "../../components/onboarding/OnboardingScaffold";
-import { colors, spacing } from "../../theme";
+import { createThemedStyles, spacing, useClassicScheme } from "../../theme";
 import { useOnboarding } from "../../context/OnboardingContext";
 
 const MAX_NOTIFICATIONS = 15;
@@ -18,6 +18,8 @@ function defaultTimes(count: number): Date[] {
 }
 
 export default function NotificationSetupScreen() {
+  const styles = useStyles();
+  const scheme = useClassicScheme();
   const router = useRouter();
   const { setNotifications } = useOnboarding();
   const [count, setCount] = useState(2);
@@ -83,6 +85,7 @@ export default function NotificationSetupScreen() {
         <DateTimePicker
           value={times[editingIndex]}
           mode="time"
+          themeVariant={scheme}
           display={Platform.OS === "ios" ? "spinner" : "default"}
           onChange={(_, selected) => {
             if (selected) {
@@ -96,7 +99,7 @@ export default function NotificationSetupScreen() {
   );
 }
 
-const styles = StyleSheet.create({
+const useStyles = createThemedStyles(colors => StyleSheet.create({
   counterRow: {
     flexDirection: "row",
     alignItems: "center",
@@ -135,4 +138,4 @@ const styles = StyleSheet.create({
   },
   timeLabel: { fontSize: 15, color: colors.text },
   timeValue: { fontSize: 15, fontWeight: "600", color: colors.primary },
-});
+}));

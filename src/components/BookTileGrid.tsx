@@ -3,7 +3,7 @@ import { FlatList, Pressable, StyleSheet, Text, useWindowDimensions, View } from
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { bookThumbnail } from "../data/classicArtwork";
 import type { CatalogBook, EditionId } from "../data/readingEditions";
-import { classicTheme, colors, spacing } from "../theme";
+import { classicTheme, createThemedStyles, spacing } from "../theme";
 import { ClassicArtwork } from "./ClassicArtwork";
 
 export const tileGutter = 10;
@@ -12,6 +12,7 @@ const sidePadding = spacing.lg - tileGutter / 2;
 function BookTile({ book, edition, preferred, columns, minHeight, onPress }: {
   book: CatalogBook; edition: EditionId; preferred: boolean; columns: number; minHeight: number; onPress: () => void;
 }) {
+  const styles = useStyles();
   const count = book.sections.length;
   const unit = edition === "luther" ? "Kapitel" : count === 1 ? "Abschnitt" : "Abschnitte";
   const detail = count + " " + unit + (preferred ? " · Deine Auswahl" : "");
@@ -39,6 +40,7 @@ export function BookTileGrid({ edition, books, onSelect, preferredBooks = [], he
   hidden?: boolean;
   testID?: string;
 }) {
+  const styles = useStyles();
   const { width, fontScale } = useWindowDimensions();
   const insets = useSafeAreaInsets();
   const [listWidth, setListWidth] = useState(0);
@@ -56,16 +58,16 @@ export function BookTileGrid({ edition, books, onSelect, preferredBooks = [], he
       columns={columns} minHeight={tileHeight} onPress={() => onSelect(item)} />} />;
 }
 
-const styles = StyleSheet.create({
+const useStyles = createThemedStyles((colors) => StyleSheet.create({
   list: { flex: 1 },
   hidden: { display: "none" },
   content: { paddingHorizontal: sidePadding, paddingBottom: spacing.lg },
   tileCell: { paddingHorizontal: tileGutter / 2, paddingBottom: tileGutter },
-  tile: { flexGrow: 1, justifyContent: "flex-end", paddingTop: 24, overflow: "hidden", borderRadius: 8, backgroundColor: colors.primaryDark },
+  tile: { flexGrow: 1, justifyContent: "flex-end", paddingTop: 24, overflow: "hidden", borderRadius: 8, backgroundColor: colors.imageBackground },
   pressed: { opacity: 0.85 },
   shade: { position: "absolute", top: -30, bottom: 0, left: 0, right: 0,
     backgroundImage: "linear-gradient(to bottom, rgba(13,23,17,0) 0px, rgba(13,23,17,0.71) 30px, rgba(13,23,17,0.88) 100%)" },
   caption: { paddingHorizontal: 10, paddingVertical: 9, gap: 2 },
-  bookName: { fontFamily: classicTheme.serif, color: colors.light, fontSize: 19, fontWeight: "600" },
-  bookDetail: { color: colors.light, fontSize: 12, fontWeight: "500" },
-});
+  bookName: { fontFamily: classicTheme.serif, color: colors.imageText, fontSize: 19, fontWeight: "600" },
+  bookDetail: { color: colors.imageText, fontSize: 12, fontWeight: "500" },
+}));

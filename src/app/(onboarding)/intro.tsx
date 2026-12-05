@@ -2,7 +2,7 @@ import React from "react";
 import { View, Text, StyleSheet } from "react-native";
 import { useRouter } from "expo-router";
 import OnboardingScaffold from "../../components/onboarding/OnboardingScaffold";
-import { colors, spacing } from "../../theme";
+import { createThemedStyles, spacing } from "../../theme";
 
 const steps = [
   { title: "Bibel lesen & durchsuchen", text: "Finde Verse, setze Lesezeichen, speichere Favoriten." },
@@ -11,6 +11,7 @@ const steps = [
 ];
 
 export default function IntroScreen() {
+  const styles = useStyles();
   const router = useRouter();
 
   return (
@@ -31,8 +32,8 @@ export default function IntroScreen() {
   );
 }
 
-const styles = StyleSheet.create({
+const useStyles = createThemedStyles(colors => StyleSheet.create({
   step: { marginBottom: spacing.lg },
   stepTitle: { fontSize: 17, fontWeight: "600", color: colors.text, marginBottom: 4 },
   stepText: { fontSize: 14, color: colors.textMuted, lineHeight: 20 },
-});
+}));

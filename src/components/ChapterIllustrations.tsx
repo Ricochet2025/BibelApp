@@ -3,11 +3,12 @@ import { Image, Modal, Pressable, ScrollView, StyleSheet, Text, View, useWindowD
 import { SafeAreaView } from "react-native-safe-area-context";
 import { bookBackground, chapterArtwork } from "../data/classicArtwork";
 import type { EditionId } from "../data/readingEditions";
-import { classicTheme, colors, spacing } from "../theme";
+import { classicTheme, createThemedStyles, spacing } from "../theme";
 
 type Props = { edition: EditionId; bookId: string; bookName: string; chapter?: number };
 
 export function ChapterIllustrations({ edition, bookId, bookName, chapter }: Props) {
+  const styles = useStyles();
   const [visible, setVisible] = useState(false);
   const { width, height } = useWindowDimensions();
   const passages = chapter === undefined ? [] : chapterArtwork(edition, bookId, chapter);
@@ -51,7 +52,7 @@ export function ChapterIllustrations({ edition, bookId, bookName, chapter }: Pro
   );
 }
 
-const styles = StyleSheet.create({
+const useStyles = createThemedStyles((colors) => StyleSheet.create({
   sheet: { flex: 1, backgroundColor: colors.background },
   header: { flexDirection: "row", alignItems: "center", justifyContent: "space-between", paddingHorizontal: spacing.lg, gap: spacing.sm },
   heading: { flexShrink: 1, fontFamily: classicTheme.serif, color: colors.primary, fontSize: 24 },
@@ -61,4 +62,4 @@ const styles = StyleSheet.create({
   figure: { alignItems: "center", gap: spacing.xs },
   caption: { fontFamily: classicTheme.serif, color: colors.text, fontSize: 21, textAlign: "center" },
   range: { color: colors.textMuted, fontSize: 14 },
-});
+}));

@@ -1,6 +1,6 @@
-// Device storage before and after the first daily readings with a verse range.
 const { test } = require("node:test");
 const assert = require("node:assert/strict");
+const { createHash } = require("node:crypto");
 const fs = require("node:fs");
 const path = require("node:path");
 const Module = require("node:module");
@@ -16,6 +16,13 @@ function load(relative, mocks) {
   instance._compile(result.outputText, file);
   return instance.exports;
 }
+
+test("Der Augustinus-Lesetext entspricht dem gesamten Abschnitt Bekenntnisse I, 1", () => {
+  const { augustine } = load("src/data/augustine.ts", {});
+  // Prüfsumme des Absatzes aus der Hofmann-EPUB ohne Fußnotenziffern und Seitenverweis.
+  const expected = "b5ed0c59258ef1091766321ebcfd3b1150adc24e4e4a95e5eb5a128f22568421";
+  assert.equal(createHash("sha256").update(augustine.text).digest("hex"), expected);
+});
 
 test("Ein gespeicherter Einzelvers und zwei Bereiche mit gleichem Anfang bleiben unabhängig", async () => {
   const single = { bookId: "luk", chapter: 2, verse: 10 };

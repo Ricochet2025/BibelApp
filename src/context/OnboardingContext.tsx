@@ -1,6 +1,7 @@
 import React, { createContext, useContext, useState } from "react";
 
 import { defaultCalendar, type CalendarPreference } from "../data/calendarOptions";
+import { useAppearancePreview, type AppearancePreference } from "../theme";
 
 export type ThemePreference = string;
 export type TextSizePreference = "small" | "medium" | "large";
@@ -20,6 +21,7 @@ type OnboardingData = {
   profileSyncEnabled: boolean;
   traditionsSyncEnabled: boolean;
   theme: ThemePreference;
+  appearance: AppearancePreference;
   iconStyle: string;
   textSize: TextSizePreference;
   notificationCount: number;
@@ -28,7 +30,7 @@ type OnboardingData = {
 
 type OnboardingContextValue = {
   data: OnboardingData;
-  updateChoices: (change: Partial<Pick<OnboardingData, "goals" | "calendar" | "traditions" | "scriptureInterests" | "profileSyncEnabled" | "traditionsSyncEnabled">>) => void;
+  updateChoices: (change: Partial<Pick<OnboardingData, "goals" | "appearance" | "calendar" | "traditions" | "scriptureInterests" | "profileSyncEnabled" | "traditionsSyncEnabled">>) => void;
   setName: (name: string) => void;
   setSource: (source: string) => void;
   setReligiousDataConsent: (consent: boolean) => void;
@@ -58,6 +60,7 @@ const initialData: OnboardingData = {
   profileSyncEnabled: false,
   traditionsSyncEnabled: false,
   theme: "classic",
+  appearance: "system",
   iconStyle: "klassisch",
   textSize: "medium",
   notificationCount: 0,
@@ -72,6 +75,7 @@ function toggleInArray(list: string[], value: string) {
 
 export function OnboardingProvider({ children }: { children: React.ReactNode }) {
   const [data, setData] = useState<OnboardingData>(initialData);
+  useAppearancePreview(data.appearance);
 
   return (
     <OnboardingContext.Provider

@@ -1,16 +1,18 @@
 import { normalizeCalendar, type CalendarPreference } from "../data/calendarOptions";
 import { goalOptions, scriptureBooks, scriptureGroups, traditionOptions } from "../data/profileOptions";
+import type { AppearancePreference } from "../theme";
 
 export type OnboardingProfile = {
   name: string; source: string; religiousDataConsent: boolean; denomination: string;
   translation: string; faithStage: string; goals: string[]; interests: string[];
   theme: string; iconStyle: string; textSize: "small" | "medium" | "large";
+  appearance: AppearancePreference;
   calendar: CalendarPreference;
   notificationCount: number; notificationTimes: string[]; completedAt: string;
   traditions: string[]; scriptureInterests: string[]; profileSyncEnabled: boolean; traditionsSyncEnabled: boolean;
 };
 
-type NewFields = "calendar" | "traditions" | "scriptureInterests" | "profileSyncEnabled" | "traditionsSyncEnabled";
+type NewFields = "appearance" | "calendar" | "traditions" | "scriptureInterests" | "profileSyncEnabled" | "traditionsSyncEnabled";
 export type ProfileInput = Omit<OnboardingProfile, NewFields> & Partial<Pick<OnboardingProfile, NewFields>>;
 
 const legacyGoals: Record<string, string> = {
@@ -44,6 +46,7 @@ export function normalizeProfile(raw: Partial<OnboardingProfile>): OnboardingPro
     notificationCount: Number.isInteger(raw.notificationCount) ? raw.notificationCount! : 0,
     notificationTimes: strings(raw.notificationTimes), completedAt: raw.completedAt ?? new Date().toISOString(),
     calendar: normalizeCalendar(raw.calendar),
+    appearance: raw.appearance === "light" || raw.appearance === "dark" ? raw.appearance : "system",
     textSize: raw.textSize === "large" || raw.textSize === "small" ? raw.textSize : "medium",
     traditions: raw.traditions === undefined && legacyTradition ? [legacyTradition]
       : strings(raw.traditions).filter((t) => traditions.has(t)),

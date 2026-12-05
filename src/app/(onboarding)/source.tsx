@@ -3,9 +3,10 @@ import { ClassicStep, useFinishOnboarding } from "../../components/onboarding/Cl
 import { SourceChoices, SyncChoice, TraditionSyncChoice } from "../../components/onboarding/ProfileFields";
 import { useOnboarding } from "../../context/OnboardingContext";
 import { profileQuestions } from "../../data/profileOptions";
-import { colors, spacing } from "../../theme";
+import { spacing, useColors } from "../../theme";
 
 export default function SourceScreen() {
+  const colors = useColors();
   const { data, setSource, updateChoices } = useOnboarding();
   const { finish, saving, error } = useFinishOnboarding();
   return <ClassicStep step={8} title={profileQuestions.source} nextLabel="Zur Bibel"

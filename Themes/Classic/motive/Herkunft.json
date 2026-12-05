@@ -4430,29 +4430,39 @@
     },
     {
       "id": "motif-165",
-      "revision": 1,
-      "generator_filename": "exec-5ff9d9d9-a52e-4e04-98c0-af44cea73fb0.png",
+      "revision": 2,
+      "generator_filename": "exec-0eacdb4c-3325-4fe5-a3a4-db664a37b416.png",
       "original": {
         "file": "originale/motif-165.png",
         "width": 887,
         "height": 1774,
-        "bytes": 3086207,
-        "sha256": "287de8eceb59d81e2ec8013570f3e893a6a23aed0a09409bf15ff9c2b126a7ef"
+        "bytes": 2754360,
+        "sha256": "2ea6b5cbe8d80087106c251e3f661339f80cff64b4c0be3f878a3cc7954d4c2d"
       },
       "app": {
         "file": "app/motif-165.webp",
         "width": 887,
         "height": 1774,
-        "bytes": 280184,
-        "sha256": "e0a0ed3374a0d9077664bffebb4ddb12be604196fdc15a35a775ccc740e60041"
+        "bytes": 221828,
+        "sha256": "a29ec25415a40b33fa9d34595c6cf6e65450a62327bdee92ab3e8758edea555f"
       },
       "thumbnail": {
         "file": "kacheln/motif-165.webp",
         "width": 384,
         "height": 384,
-        "bytes": 33324,
-        "sha256": "4ae63ff6ca9d186852b45f2a3da0bfba2daa56395ed59681c63be88e91907fb7"
-      }
+        "bytes": 29152,
+        "sha256": "3cca9e187eeb4f0720adfb31621d3ff721518775e8a6b5de6b91c6bee17af170"
+      },
+      "previous_originals": [
+        {
+          "file": "archiv/motif-165-r1.png",
+          "width": 887,
+          "height": 1774,
+          "bytes": 3086207,
+          "sha256": "287de8eceb59d81e2ec8013570f3e893a6a23aed0a09409bf15ff9c2b126a7ef",
+          "prompt_file": "archiv/motif-165-r1.json"
+        }
+      ]
     },
     {
       "id": "motif-166",
@@ -4534,55 +4544,75 @@
     },
     {
       "id": "motif-169",
-      "revision": 1,
-      "generator_filename": "exec-a1a359b6-e997-4df9-a33a-f64781cbbc01.png",
+      "revision": 6,
+      "generator_filename": "exec-f5f449b0-a5ac-4179-b19f-a69e7f601ea2.png",
       "original": {
         "file": "originale/motif-169.png",
         "width": 887,
         "height": 1774,
-        "bytes": 3062054,
-        "sha256": "14a1be0f7ec3a03c410f6c44042a64cbfa61e2c170ca8b1f6c178f1d64190a82"
+        "bytes": 2782113,
+        "sha256": "21d96bc44b4d824f5f2cb6203f42bb4800ede9d513ac2987359a87245772fcb4"
       },
       "app": {
         "file": "app/motif-169.webp",
         "width": 887,
         "height": 1774,
-        "bytes": 257308,
-        "sha256": "474d29bf9d73b7bb7a0af64dea08ccbc7445da4e3d9232e6ef12c4c61d92162d"
+        "bytes": 257342,
+        "sha256": "2af6965153fbd637f562c49a152137c6f7d390c2ca615ae44ccedeb160ea3c20"
       },
       "thumbnail": {
         "file": "kacheln/motif-169.webp",
         "width": 384,
         "height": 384,
-        "bytes": 27702,
-        "sha256": "a46e9cb9244daa1b2ff49d6207d397d56d9b9b9d6d156768fd39c6ecb306550a"
-      }
+        "bytes": 27620,
+        "sha256": "13caa13f7863429e3944a444fadce4cf955e1cae1b47d9dc13a861a9497ed3b6"
+      },
+      "previous_originals": [
+        {
+          "file": "archiv/motif-169-r1.png",
+          "width": 887,
+          "height": 1774,
+          "bytes": 3062054,
+          "sha256": "14a1be0f7ec3a03c410f6c44042a64cbfa61e2c170ca8b1f6c178f1d64190a82",
+          "prompt_file": "archiv/motif-169-r1.json"
+        }
+      ]
     },
     {
       "id": "motif-170",
-      "revision": 1,
-      "generator_filename": "exec-bf7fee7b-6003-484d-b04f-3e810c51c75c.png",
+      "revision": 2,
+      "generator_filename": "exec-9bf05afd-7222-4e20-9334-08983fbc5336.png",
       "original": {
         "file": "originale/motif-170.png",
         "width": 887,
         "height": 1774,
-        "bytes": 2962416,
-        "sha256": "7aa3e193e21d48ef69630a5682e20104448f0fa6cc6de44a44a48b5f92a3a2ee"
+        "bytes": 2732753,
+        "sha256": "a06fb5b8f9e824ed54b5073737a3658573e8d04058afaedd712d3ac217ead922"
       },
       "app": {
         "file": "app/motif-170.webp",
         "width": 887,
         "height": 1774,
-        "bytes": 240730,
-        "sha256": "fe6438fd1859f9739dd864990e1e8d9211f458393f8bbda92839a2af69e12be3"
+        "bytes": 207170,
+        "sha256": "6a8cba9dba36960da7a0702bdbeddbf987a0da54e524101272f76652336727d5"
       },
       "thumbnail": {
         "file": "kacheln/motif-170.webp",
         "width": 384,
         "height": 384,
-        "bytes": 25084,
-        "sha256": "f859844667e4bc0949a762fe94798d6d37234815d037b2f4b6086db0ddab6d3e"
-      }
+        "bytes": 25566,
+        "sha256": "46e90e975ee00ec5fbb0efef141305fe13e853888f5f57ee35a5e382e3331aac"
+      },
+      "previous_originals": [
+        {
+          "file": "archiv/motif-170-r1.png",
+          "width": 887,
+          "height": 1774,
+          "bytes": 2962416,
+          "sha256": "7aa3e193e21d48ef69630a5682e20104448f0fa6cc6de44a44a48b5f92a3a2ee",
+          "prompt_file": "archiv/motif-170-r1.json"
+        }
+      ]
     },
     {
       "id": "motif-171",
@@ -4690,29 +4720,39 @@
     },
     {
       "id": "motif-175",
-      "revision": 1,
-      "generator_filename": "exec-3835e9d0-6f9a-4847-953a-1fe294ffae60.png",
+      "revision": 2,
+      "generator_filename": "exec-f9a9d775-c2e5-4857-aef0-bcfb4609a4de.png",
       "original": {
         "file": "originale/motif-175.png",
         "width": 887,
         "height": 1774,
-        "bytes": 2904590,
-        "sha256": "505b7ca65ec59aa61e8f15ed7a61713cfc73e17fc01dcc01969b3fcae7937b5c"
+        "bytes": 2622745,
+        "sha256": "5ff1ee7c9ba7bd48eb288a6ca4fd66f566df9572ecbe30aa6d4c08e5bcc444be"
       },
       "app": {
         "file": "app/motif-175.webp",
         "width": 887,
         "height": 1774,
-        "bytes": 227570,
-        "sha256": "4138ce4f5487b520ca60981a874b26b446c4f313f2d5a67b121b4e0ba1d1f338"
+        "bytes": 178758,
+        "sha256": "103207456047c95cf6256248195ec6e2882a731652df21e5f1c05982e03b7195"
       },
       "thumbnail": {
         "file": "kacheln/motif-175.webp",
         "width": 384,
         "height": 384,
-        "bytes": 26344,
-        "sha256": "2660183ff5715f4d211393108c7f0847bb5ff2ade02aa04c8e93058b3ce41f62"
-      }
+        "bytes": 26416,
+        "sha256": "bbae831e99964ab65c1338352fc2df9441b35213fdccf71dd88105bd42782272"
+      },
+      "previous_originals": [
+        {
+          "file": "archiv/motif-175-r1.png",
+          "width": 887,
+          "height": 1774,
+          "bytes": 2904590,
+          "sha256": "505b7ca65ec59aa61e8f15ed7a61713cfc73e17fc01dcc01969b3fcae7937b5c",
+          "prompt_file": "archiv/motif-175-r1.json"
+        }
+      ]
     },
     {
       "id": "motif-176",

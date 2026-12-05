@@ -4,9 +4,12 @@ import { SafeAreaView } from "react-native-safe-area-context";
 import { router } from "expo-router";
 import { formatReference, searchBible } from "../data/bible";
 import { useProfile } from "../lib/storage";
-import { classicTheme, colors, readingFontSize, spacing } from "../theme";
+import { classicTheme, createThemedStyles, readingFontSize, spacing, useColors, useClassicScheme } from "../theme";
 
 export default function SearchScreen() {
+  const styles = useStyles();
+  const colors = useColors();
+  const scheme = useClassicScheme();
   const [query, setQuery] = useState("");
   const fontSize = readingFontSize(useProfile()?.textSize);
   const term = useDeferredValue(query.trim());
@@ -19,6 +22,7 @@ export default function SearchScreen() {
           style={{ minHeight: 44, alignSelf: "flex-start", justifyContent: "center" }}><Text style={styles.resultRef}>‹ Zurück</Text></Pressable>
         <Text accessibilityRole="header" style={styles.title}>Bibel durchsuchen</Text>
         <TextInput
+          keyboardAppearance={scheme}
           style={styles.input}
           accessibilityLabel="Suchwort oder Bibelstelle"
           placeholder="Suchwort oder Bibelstelle"
@@ -64,7 +68,7 @@ export default function SearchScreen() {
   );
 }
 
-const styles = StyleSheet.create({
+const useStyles = createThemedStyles((colors) => StyleSheet.create({
   container: { flex: 1, backgroundColor: colors.background },
   header: { paddingHorizontal: spacing.lg, paddingTop: spacing.md },
   title: { fontSize: 32, fontFamily: classicTheme.serif, color: colors.text, marginBottom: spacing.md },
@@ -84,4 +88,4 @@ const styles = StyleSheet.create({
   resultRef: { fontSize: 15, fontWeight: "600", color: colors.primary, marginBottom: spacing.xs },
   resultText: { fontFamily: classicTheme.serif, color: colors.text },
   hint: { fontSize: 15, color: colors.textMuted, lineHeight: 22, marginTop: spacing.md },
-});
+}));

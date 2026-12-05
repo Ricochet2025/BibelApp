@@ -5,9 +5,10 @@ import { SafeAreaView } from "react-native-safe-area-context";
 import { editionBooks, editions, isEdition, sectionText } from "../data/readingEditions";
 import { ChapterIllustrations } from "../components/ChapterIllustrations";
 import { saveReadingPosition, useProfile } from "../lib/storage";
-import { classicTheme,colors,readingFontSize,spacing } from "../theme";
+import { classicTheme, createThemedStyles, readingFontSize, spacing } from "../theme";
 
 export default function EditionReader() {
+  const styles = useStyles();
   const params=useLocalSearchParams<{edition?:string;book?:string;section?:string}>();
   const profile=useProfile();
   const list=useRef<ComponentRef<typeof ScrollView>>(null);
@@ -38,7 +39,7 @@ export default function EditionReader() {
     </ScrollView> : <Text style={styles.edition}>Dieser Abschnitt ist nicht verfügbar.</Text>}
   </SafeAreaView>;
 }
-const styles=StyleSheet.create({page:{flex:1,backgroundColor:colors.background},actions:{flexDirection:"row",justifyContent:"space-between",paddingHorizontal:spacing.md},
+const useStyles=createThemedStyles((colors) => StyleSheet.create({page:{flex:1,backgroundColor:colors.background},actions:{flexDirection:"row",justifyContent:"space-between",paddingHorizontal:spacing.md},
   button:{minHeight:44,paddingHorizontal:8,justifyContent:"center"},link:{color:colors.primary,fontWeight:"600",fontSize:16},content:{paddingHorizontal:spacing.lg,paddingBottom:spacing.xl},
   edition:{color:colors.accent,fontSize:14,marginVertical:spacing.md},heading:{fontSize:29,fontFamily:classicTheme.serif,color:colors.primary,marginBottom:spacing.md},
-  body:{fontFamily:classicTheme.serif,color:colors.text,marginBottom:spacing.sm}});
+  body:{fontFamily:classicTheme.serif,color:colors.text,marginBottom:spacing.sm}}));

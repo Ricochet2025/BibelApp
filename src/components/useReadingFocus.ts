@@ -1,19 +1,22 @@
-import { useCallback, useRef, useState } from "react";
+import { useCallback, useMemo, useRef, useState } from "react";
 import { AccessibilityInfo, AppState, Platform, type ViewStyle } from "react-native";
 import { useFocusEffect, useNavigation } from "expo-router";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
-import { colors } from "../theme";
+import { useColors, type ClassicColors } from "../theme";
 
-const controlBarHeight = 52;
-
-export function readingTabStyle(bottomInset: number, hidden = false): ViewStyle {
-  return { position: "absolute", bottom: 0, left: 0, right: 0, height: controlBarHeight + bottomInset,
-    display: hidden ? "none" : "flex", borderTopColor: colors.border, backgroundColor: colors.background };
+export function tabBarStyle(bottomInset: number, colors: ClassicColors) {
+  // Use the outer part of the iPhone's gesture area while keeping the home indicator clear.
+  const paddingBottom = Platform.OS === "ios" && bottomInset > 20 ? Math.max(20, bottomInset - 12) : bottomInset;
+  return { height: 52 + paddingBottom, paddingBottom, borderTopColor: colors.border, backgroundColor: colors.background };
 }
+
+export const readingTabOverlay = { position: "absolute", bottom: 0, left: 0, right: 0 } satisfies ViewStyle;
 
 export function useReadingFocus() {
   const navigation = useNavigation();
   const { bottom } = useSafeAreaInsets();
+  const colors = useColors();
+  const bar = useMemo(() => tabBarStyle(bottom, colors), [bottom, colors]);
   const [focusedReading, setFocusedReading] = useState(false);
   const timer = useRef<ReturnType<typeof setTimeout> | undefined>(undefined);
   const active = useRef(false);
@@ -22,8 +25,8 @@ export function useReadingFocus() {
   const setFocus = useCallback((value: boolean) => {
     clearTimeout(timer.current);
     setFocusedReading(value);
-    navigation.setOptions({ tabBarStyle: readingTabStyle(bottom, value) });
-  }, [bottom, navigation]);
+    navigation.setOptions({ tabBarStyle: [bar, readingTabOverlay, { display: value ? "none" : "flex" }] });
+  }, [bar, navigation]);
 
   const reveal = useCallback(() => {
     setFocus(false);
@@ -74,5 +77,5 @@ export function useReadingFocus() {
     };
   }, [reveal, setFocus]));
 
-  return { focusedReading, reveal, tabHeight: controlBarHeight + bottom };
+  return { focusedReading, reveal, tabHeight: bar.height };
 }

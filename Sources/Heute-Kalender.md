@@ -40,7 +40,7 @@ Die Redaktion hat die Bibelstellen für die App ausgewählt. Offizielle liturgis
 | Weihnachten und Erscheinungsfest | Die Botschaft an die Hirten, Johannes 1,14 und Jesaja 9,6 begleiten den Vorabend und die beiden Weihnachtstage. Am westlichen Epiphanias folgen die Weisen dem Stern. Zur orthodoxen Theophanie steht die Taufe Jesu in Matthäus 3,16–17 im Mittelpunkt. |
 | Fastenzeit | An Aschermittwoch beziehungsweise am ersten Montag der Großen Fastenzeit eröffnet Joel 2,13 die Reihe. An den folgenden fünf Sonntagen führen Psalm 51,12, Jesaja 58,6–7, Matthäus 6,21, Johannes 12,24 und Psalm 130,1–2 von der Umkehr bis zum Gebet aus der Tiefe. |
 | Karwoche | Palmsonntag zeigt den Einzug in Jerusalem. Am Mittwoch folgt Micha 6,8. Von Donnerstag bis Samstag stehen Jesu Gebot der Liebe, seine letzten Worte und die Sabbatruhe im Mittelpunkt. |
-| Ostern und Osterzeit | Matthäus 28,5–6 führt zum leeren Grab. Am Montag erinnern Lukas 24,28–32 an das Brotbrechen in Emmaus. An fünf folgenden Sonntagen sprechen die Lesungen von Hoffnung, Frieden, Auferstehung und Freude. |
+| Ostern und Osterzeit | Matthäus 28,5–6 führt zum leeren Grab. Am Montag erinnern Lukas 24,28–32 an das Brotbrechen in Emmaus. Am ersten Sonntag danach führt 1. Petrus 1,3–5 von der Auferstehung zur Hoffnung der Gemeinde. Vier weitere Sonntage sprechen von Frieden, Auferstehung und Freude. |
 | Himmelfahrt und Pfingsten | Der Ostertermin bestimmt Himmelfahrt am Donnerstag 39 Tage später und Pfingsten 49 Tage später. Es folgen Apostelgeschichte 1,9–11, Apostelgeschichte 2,1–4 und am Montag Römer 8,14. |
 | Erntedank und Jahreswechsel | Der westliche Kalender zeigt Psalm 107,1 am ersten Sonntag im Oktober. Psalm 90,12 beschließt das Jahr und der Segen in 4. Mose 6,24–26 eröffnet das neue. |
 

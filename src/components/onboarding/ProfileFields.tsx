@@ -5,7 +5,7 @@ import { calendarOptions, type CalendarPreference } from "../../data/calendarOpt
 import { goalOptions, scriptureBooks, scriptureGroups, sizeOptions, sourceOptions, traditionOptions, type ProfileOption } from "../../data/profileOptions";
 import { usesUnencryptedLan } from "../../lib/api";
 import { getVerse } from "../../data/bible";
-import { classicTheme, colors, readingFontSize, spacing, type ReadingSize } from "../../theme";
+import { classicTheme, createThemedStyles, readingFontSize, spacing, useClassicScheme, useColors, type ReadingSize } from "../../theme";
 import { Choice } from "./ClassicStep";
 
 type MultiProps = { values: string[]; onChange: (values: string[]) => void };
@@ -39,9 +39,10 @@ export function SourceChoices({ value, onChange }: SingleProps<string>) {
 }
 
 export function TextSizeChoices({ value, onChange }: SingleProps<ReadingSize>) {
+  const styles = useStyles();
   return <>
     <View style={styles.sample}>
-      <Text style={{ color: colors.primaryDark, fontFamily: classicTheme.serif, fontSize: readingFontSize(value) }}>
+      <Text style={[styles.sampleText, { fontSize: readingFontSize(value) }]}>
         {getVerse({ bookId: "psa", chapter: 23, verse: 1 })?.text}
       </Text>
       <Text style={styles.citation}>Psalm 23,1 · Lutherbibel 1912</Text>
@@ -69,6 +70,9 @@ function searchable(value: string) {
 }
 
 export function ScriptureChoices({ values, onChange }: MultiProps) {
+  const styles = useStyles();
+  const colors = useColors();
+  const scheme = useClassicScheme();
   const [choosing, setChoosing] = useState(false);
   const [filter, setFilter] = useState("");
   const matches = useMemo(() => {
@@ -95,7 +99,8 @@ export function ScriptureChoices({ values, onChange }: MultiProps) {
         </View>
         <TextInput value={filter} onChangeText={setFilter} style={styles.search}
           placeholder="Buch oder Schrift suchen" accessibilityLabel="Buch oder Schrift suchen"
-          placeholderTextColor={colors.textMuted} autoCorrect={false} clearButtonMode="while-editing" />
+          placeholderTextColor={colors.textMuted} selectionColor={colors.primary} keyboardAppearance={scheme}
+          autoCorrect={false} clearButtonMode="while-editing" />
         <FlatList data={matches} extraData={values} keyExtractor={(item) => item.value}
           contentContainerStyle={styles.results} keyboardShouldPersistTaps="handled"
           ListEmptyComponent={<Text style={styles.chosen}>Keine passende Schrift gefunden.</Text>}
@@ -106,8 +111,9 @@ export function ScriptureChoices({ values, onChange }: MultiProps) {
   </>;
 }
 
-const styles = StyleSheet.create({
+const useStyles = createThemedStyles(colors => StyleSheet.create({
   sample: { padding: 18, backgroundColor: colors.sage, borderRadius: 12, marginBottom: 18 },
+  sampleText: { color: colors.primaryDark, fontFamily: classicTheme.serif },
   citation: { color: colors.textMuted, marginTop: 10 },
   choose: { minHeight: 50, flexDirection: "row", alignItems: "center", justifyContent: "space-between", gap: 12,
     paddingHorizontal: 14, paddingVertical: 10, borderColor: colors.primary, borderWidth: 1, borderRadius: 10 },
@@ -123,4 +129,4 @@ const styles = StyleSheet.create({
     borderWidth: 1, borderRadius: 10, fontSize: 16, paddingHorizontal: 12, paddingVertical: 10,
     color: colors.text, backgroundColor: colors.surface },
   results: { padding: spacing.md, paddingTop: 4 },
-});
+}));
