@@ -12,6 +12,7 @@ export default function FaithIntroScreen() {
       subtitle="Ein paar kurze Fragen dazu, wo du gerade stehst."
       hint="Du musst keine Frage beantworten – du kannst jede einzelne überspringen. Die Angaben sind nur für dich und werden nirgendwo geteilt."
       onContinue={() => router.push("/(onboarding)/denomination")}
+      backgroundImage={require("../../../assets/onboarding/faith-shepherd.webp")}
     />
   );
 }

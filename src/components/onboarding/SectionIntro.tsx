@@ -1,7 +1,8 @@
 import React from "react";
-import { View, Text, StyleSheet, Pressable, Platform } from "react-native";
+import { View, Text, StyleSheet, Pressable, Platform, Image, type ImageSourcePropType } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import { useRouter } from "expo-router";
+import { LinearGradient } from "expo-linear-gradient";
 import SkyBackground from "./SkyBackground";
 import { spacing } from "../../theme";
 
@@ -12,6 +13,7 @@ type Props = {
   hint?: string;
   buttonLabel?: string;
   onContinue: () => void;
+  backgroundImage?: ImageSourcePropType;
 };
 
 // Full-bleed "section divider" screen between groups of onboarding questions.
@@ -22,21 +24,52 @@ export default function SectionIntro({
   hint,
   buttonLabel = "Weiter",
   onContinue,
+  backgroundImage,
 }: Props) {
   const router = useRouter();
+
+  const backButton = (
+    <View style={styles.header}>
+      {router.canGoBack() ? (
+        <Pressable onPress={() => router.back()} hitSlop={12} style={styles.backButton}>
+          <Text style={styles.backIcon}>‹</Text>
+        </Pressable>
+      ) : (
+        <View style={styles.backButton} />
+      )}
+    </View>
+  );
+
+  if (backgroundImage) {
+    return (
+      <View style={styles.imageBackground}>
+        <Image source={backgroundImage} style={styles.image} resizeMode="cover" />
+        <LinearGradient
+          colors={["transparent", "rgba(20,16,10,0.35)", "rgba(15,12,8,0.88)"]}
+          locations={[0, 0.45, 1]}
+          style={StyleSheet.absoluteFill}
+        />
+        <SafeAreaView style={styles.container}>
+          {backButton}
+          <View style={styles.imageSpacer} />
+          <View style={styles.bottomContent}>
+            <Text style={styles.eyebrow}>{eyebrow}</Text>
+            <Text style={styles.title}>{title}</Text>
+            {subtitle ? <Text style={styles.subtitle}>{subtitle}</Text> : null}
+            {hint ? <Text style={styles.hint}>{hint}</Text> : null}
+          </View>
+          <Pressable style={styles.button} onPress={onContinue}>
+            <Text style={styles.buttonText}>{buttonLabel}</Text>
+          </Pressable>
+        </SafeAreaView>
+      </View>
+    );
+  }
 
   return (
     <SkyBackground>
       <SafeAreaView style={styles.container}>
-        <View style={styles.header}>
-          {router.canGoBack() ? (
-            <Pressable onPress={() => router.back()} hitSlop={12} style={styles.backButton}>
-              <Text style={styles.backIcon}>‹</Text>
-            </Pressable>
-          ) : (
-            <View style={styles.backButton} />
-          )}
-        </View>
+        {backButton}
         <View style={styles.content}>
           <Text style={styles.eyebrow}>{eyebrow}</Text>
           <Text style={styles.title}>{title}</Text>
@@ -53,6 +86,10 @@ export default function SectionIntro({
 
 const styles = StyleSheet.create({
   container: { flex: 1, paddingHorizontal: spacing.lg, paddingBottom: spacing.md },
+  imageBackground: { flex: 1, overflow: "hidden" },
+  image: { position: "absolute", top: 0, left: 0, right: 0, bottom: 0, width: "100%", height: "100%" },
+  imageSpacer: { flex: 1 },
+  bottomContent: { marginBottom: spacing.lg },
   header: { height: 28, justifyContent: "center" },
   backButton: { width: 28, height: 28, justifyContent: "center" },
   backIcon: { fontSize: 26, color: "rgba(255,248,236,0.9)", fontWeight: "600" },
