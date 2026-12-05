@@ -1,15 +1,25 @@
 import React from "react";
-import { View, Text, StyleSheet, Pressable, Platform } from "react-native";
+import { View, Text, StyleSheet, Pressable, Platform, Image } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import { useRouter } from "expo-router";
-import SkyBackground from "../../components/onboarding/SkyBackground";
+import { LinearGradient } from "expo-linear-gradient";
 import { spacing } from "../../theme";
 
 export default function WelcomeScreen() {
   const router = useRouter();
 
   return (
-    <SkyBackground>
+    <View style={styles.background}>
+      <Image
+        source={require("../../../assets/onboarding/welcome-jesus.webp")}
+        style={styles.image}
+        resizeMode="cover"
+      />
+      <LinearGradient
+        colors={["transparent", "rgba(20,16,10,0.35)", "rgba(15,12,8,0.88)"]}
+        locations={[0, 0.45, 1]}
+        style={StyleSheet.absoluteFill}
+      />
       <SafeAreaView style={styles.container}>
         <View style={styles.content}>
           <Text style={styles.eyebrow}>BIBEL · APP</Text>
@@ -29,11 +39,13 @@ export default function WelcomeScreen() {
           </Text>
         </View>
       </SafeAreaView>
-    </SkyBackground>
+    </View>
   );
 }
 
 const styles = StyleSheet.create({
+  background: { flex: 1, overflow: "hidden" },
+  image: { position: "absolute", top: 0, left: 0, right: 0, bottom: 0, width: "100%", height: "100%" },
   container: {
     flex: 1,
     justifyContent: "space-between",
@@ -42,7 +54,7 @@ const styles = StyleSheet.create({
   },
   content: {
     flex: 1,
-    justifyContent: "center",
+    justifyContent: "flex-end",
   },
   eyebrow: {
     fontSize: 13,
