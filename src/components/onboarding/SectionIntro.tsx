@@ -132,7 +132,7 @@ const styles = StyleSheet.create({
   container: { flex: 1, paddingHorizontal: spacing.lg, paddingBottom: spacing.md },
   imageBackground: { flex: 1, overflow: "hidden" },
   image: { position: "absolute", top: 0, left: 0, right: 0, bottom: 0, width: "100%", height: "100%" },
-  imageSpacer: { flex: 2 },
+  imageSpacer: { flex: 3 },
   bottomContent: { marginBottom: spacing.lg },
   belowContentSpacer: { flex: 1 },
   header: { height: 28, justifyContent: "center" },
