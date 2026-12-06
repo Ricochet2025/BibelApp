@@ -2,7 +2,6 @@ import React from "react";
 import { View, Text, StyleSheet, Pressable } from "react-native";
 import { useRouter } from "expo-router";
 import OnboardingScaffold from "../../components/onboarding/OnboardingScaffold";
-import SelectableOption from "../../components/onboarding/SelectableOption";
 import { useOnboarding, TextSizePreference } from "../../context/OnboardingContext";
 import { colors, spacing } from "../../theme";
 
@@ -30,10 +29,11 @@ export default function AppearanceScreen() {
     <OnboardingScaffold
       title="Wie soll die App aussehen?"
       subtitle="Ein erster Look – du kannst das später jederzeit anpassen."
-      step={13}
-      totalSteps={16}
+      step={12}
+      totalSteps={15}
       primaryLabel="Weiter"
       onPrimaryPress={() => router.push("/(onboarding)/icon-picker")}
+      scrollable={false}
     >
       <Text style={styles.sectionTitle}>Darstellung</Text>
       <View style={styles.grid}>
@@ -54,21 +54,29 @@ export default function AppearanceScreen() {
       </View>
 
       <Text style={[styles.sectionTitle, styles.sectionTitleSpaced]}>Textgröße</Text>
-      {textSizeOptions.map((option) => (
-        <SelectableOption
-          key={option.value}
-          label={option.label}
-          selected={data.textSize === option.value}
-          onPress={() => setTextSize(option.value)}
-        />
-      ))}
+      <View style={styles.sizeRow}>
+        {textSizeOptions.map((option) => {
+          const selected = data.textSize === option.value;
+          return (
+            <Pressable
+              key={option.value}
+              style={[styles.sizeOption, selected && styles.sizeOptionSelected]}
+              onPress={() => setTextSize(option.value)}
+            >
+              <Text style={[styles.sizeOptionText, selected && styles.sizeOptionTextSelected]}>
+                {option.label}
+              </Text>
+            </Pressable>
+          );
+        })}
+      </View>
     </OnboardingScaffold>
   );
 }
 
 const styles = StyleSheet.create({
   sectionTitle: { fontSize: 14, fontWeight: "600", color: colors.textMuted, marginBottom: spacing.sm },
-  sectionTitleSpaced: { marginTop: spacing.lg },
+  sectionTitleSpaced: { marginTop: spacing.sm },
   grid: {
     flexDirection: "row",
     flexWrap: "wrap",
@@ -77,14 +85,33 @@ const styles = StyleSheet.create({
   },
   swatch: {
     width: "31%",
-    aspectRatio: 0.78,
+    aspectRatio: 1.05,
     borderRadius: 16,
     borderWidth: 1,
     borderColor: colors.border,
     alignItems: "center",
     justifyContent: "center",
-    padding: spacing.sm,
+    padding: spacing.xs,
   },
+  sizeRow: {
+    flexDirection: "row",
+    gap: spacing.sm,
+  },
+  sizeOption: {
+    flex: 1,
+    borderWidth: 1,
+    borderColor: colors.border,
+    borderRadius: 12,
+    paddingVertical: spacing.sm,
+    alignItems: "center",
+    backgroundColor: colors.surface,
+  },
+  sizeOptionSelected: {
+    borderColor: colors.primary,
+    backgroundColor: colors.primary,
+  },
+  sizeOptionText: { fontSize: 14, fontWeight: "600", color: colors.text },
+  sizeOptionTextSelected: { color: "#fff" },
   swatchSelected: {
     borderColor: colors.primary,
     borderWidth: 2,

@@ -13,8 +13,8 @@ export default function GratefulForScreen() {
     <OnboardingScaffold
       title="Wofür bist du gerade dankbar?"
       subtitle="Mehrfachauswahl möglich."
-      step={12}
-      totalSteps={16}
+      step={11}
+      totalSteps={15}
       primaryLabel="Weiter"
       onPrimaryPress={() => router.push("/(onboarding)/verse-2")}
       onSkip={() => router.push("/(onboarding)/verse-2")}

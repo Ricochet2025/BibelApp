@@ -13,8 +13,8 @@ export default function ContentTypeScreen() {
     <OnboardingScaffold
       title="Welche Art von Inhalten bevorzugst du?"
       subtitle="Mehrfachauswahl möglich."
-      step={8}
-      totalSteps={16}
+      step={7}
+      totalSteps={15}
       primaryLabel="Weiter"
       onPrimaryPress={() => router.push("/(onboarding)/goals-intro")}
       onSkip={() => router.push("/(onboarding)/goals-intro")}

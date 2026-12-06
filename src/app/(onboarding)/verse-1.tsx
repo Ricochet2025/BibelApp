@@ -9,7 +9,7 @@ export default function Verse1Screen() {
     <TypewriterVerse
       verse="Gott ist unsre Zuversicht und Stärke, eine Hilfe in den großen Nöten, die uns getroffen haben."
       reference="Psalm 46,2"
-      onContinue={() => router.push("/(onboarding)/faith-intro")}
+      onContinue={() => router.push("/(onboarding)/denomination")}
     />
   );
 }

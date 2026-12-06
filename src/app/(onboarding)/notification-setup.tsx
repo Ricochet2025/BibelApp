@@ -61,8 +61,8 @@ export default function NotificationSetupScreen() {
     <OnboardingScaffold
       title="Lass Gott dich zur richtigen Zeit finden"
       subtitle="Kurze Momente der Besinnung können viel für deinen Glauben bewirken."
-      step={16}
-      totalSteps={16}
+      step={15}
+      totalSteps={15}
       primaryLabel={requesting ? "Einen Moment …" : "Erlauben & speichern"}
       primaryDisabled={requesting}
       onPrimaryPress={allowAndSave}

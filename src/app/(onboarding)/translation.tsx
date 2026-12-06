@@ -15,16 +15,16 @@ export default function TranslationScreen() {
       title="Welche Bibelübersetzung bevorzugst du?"
       subtitle="Du kannst das später jederzeit in den Einstellungen ändern."
       step={5}
-      totalSteps={16}
+      totalSteps={15}
       primaryLabel="Weiter"
       primaryDisabled={!selected}
       onPrimaryPress={() => {
         setTranslation(selected);
-        router.push("/(onboarding)/word-familiarity");
+        router.push("/(onboarding)/faith-stage");
       }}
       onSkip={() => {
         setTranslation("Noch unentschlossen");
-        router.push("/(onboarding)/word-familiarity");
+        router.push("/(onboarding)/faith-stage");
       }}
     >
       {translationOptions.map((option) => (

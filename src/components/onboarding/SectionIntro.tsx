@@ -7,8 +7,8 @@ import SkyBackground from "./SkyBackground";
 import { spacing } from "../../theme";
 
 type Props = {
-  eyebrow: string;
-  title: string;
+  eyebrow?: string;
+  title?: string;
   subtitle?: string;
   hint?: string;
   buttonLabel?: string;
@@ -53,8 +53,8 @@ export default function SectionIntro({
           {backButton}
           <View style={styles.imageSpacer} />
           <View style={styles.bottomContent}>
-            <Text style={styles.eyebrow}>{eyebrow}</Text>
-            <Text style={styles.title}>{title}</Text>
+            {eyebrow ? <Text style={styles.eyebrow}>{eyebrow}</Text> : null}
+            {title ? <Text style={styles.title}>{title}</Text> : null}
             {subtitle ? <Text style={styles.subtitle}>{subtitle}</Text> : null}
             {hint ? <Text style={styles.hint}>{hint}</Text> : null}
           </View>
@@ -71,8 +71,8 @@ export default function SectionIntro({
       <SafeAreaView style={styles.container}>
         {backButton}
         <View style={styles.content}>
-          <Text style={styles.eyebrow}>{eyebrow}</Text>
-          <Text style={styles.title}>{title}</Text>
+          {eyebrow ? <Text style={styles.eyebrow}>{eyebrow}</Text> : null}
+          {title ? <Text style={styles.title}>{title}</Text> : null}
           {subtitle ? <Text style={styles.subtitle}>{subtitle}</Text> : null}
         </View>
         {hint ? <Text style={styles.hint}>{hint}</Text> : null}

@@ -13,8 +13,8 @@ export default function InterestsScreen() {
     <OnboardingScaffold
       title="Welche Themen interessieren dich?"
       subtitle="Optional – hilft uns, passende Verse & Lektionen vorzuschlagen."
-      step={10}
-      totalSteps={16}
+      step={9}
+      totalSteps={15}
       primaryLabel="Weiter"
       onPrimaryPress={() => router.push("/(onboarding)/struggling-with")}
       onSkip={() => router.push("/(onboarding)/struggling-with")}

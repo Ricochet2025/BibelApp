@@ -15,6 +15,7 @@ type Props = {
   skipLabel?: string;
   step?: number;
   totalSteps?: number;
+  scrollable?: boolean;
 };
 
 export default function OnboardingScaffold({
@@ -28,8 +29,17 @@ export default function OnboardingScaffold({
   skipLabel = "Überspringen",
   step,
   totalSteps,
+  scrollable = true,
 }: Props) {
   const router = useRouter();
+
+  const body = (
+    <>
+      <Text style={styles.title}>{title}</Text>
+      {subtitle ? <Text style={styles.subtitle}>{subtitle}</Text> : null}
+      <View style={styles.content}>{children}</View>
+    </>
+  );
 
   return (
     <SafeAreaView style={styles.container}>
@@ -47,11 +57,11 @@ export default function OnboardingScaffold({
           </View>
         ) : null}
       </View>
-      <ScrollView contentContainerStyle={styles.scroll}>
-        <Text style={styles.title}>{title}</Text>
-        {subtitle ? <Text style={styles.subtitle}>{subtitle}</Text> : null}
-        <View style={styles.content}>{children}</View>
-      </ScrollView>
+      {scrollable ? (
+        <ScrollView contentContainerStyle={styles.scroll}>{body}</ScrollView>
+      ) : (
+        <View style={styles.scroll}>{body}</View>
+      )}
       <View style={styles.footer}>
         <Pressable
           style={[styles.button, primaryDisabled && styles.buttonDisabled]}
