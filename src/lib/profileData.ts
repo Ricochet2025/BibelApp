@@ -3,6 +3,7 @@ import { goalOptions, scriptureBooks, scriptureGroups, traditionOptions } from "
 import type { AppearancePreference } from "../theme";
 
 export type OnboardingProfile = {
+  chatConsent: boolean; chatPerspectives: string[];
   name: string; source: string; religiousDataConsent: boolean; denomination: string;
   translation: string; faithStage: string; goals: string[]; interests: string[];
   theme: string; iconStyle: string; textSize: "small" | "medium" | "large";
@@ -12,7 +13,7 @@ export type OnboardingProfile = {
   traditions: string[]; scriptureInterests: string[]; profileSyncEnabled: boolean; traditionsSyncEnabled: boolean;
 };
 
-type NewFields = "appearance" | "calendar" | "traditions" | "scriptureInterests" | "profileSyncEnabled" | "traditionsSyncEnabled";
+type NewFields = "chatConsent" | "chatPerspectives" | "appearance" | "calendar" | "traditions" | "scriptureInterests" | "profileSyncEnabled" | "traditionsSyncEnabled";
 export type ProfileInput = Omit<OnboardingProfile, NewFields> & Partial<Pick<OnboardingProfile, NewFields>>;
 
 const legacyGoals: Record<string, string> = {
@@ -40,6 +41,8 @@ export function normalizeProfile(raw: Partial<OnboardingProfile>): OnboardingPro
   return {
     name: typeof raw.name === "string" ? raw.name.trim().slice(0, 120) : "",
     source: typeof raw.source === "string" ? raw.source.slice(0, 120) : "",
+    chatConsent: raw.chatConsent === true,
+    chatPerspectives: raw.chatConsent === true ? strings(raw.chatPerspectives).filter((t) => traditions.has(t)) : [],
     denomination, religiousDataConsent, faithStage: religiousDataConsent && typeof raw.faithStage === "string" ? raw.faithStage : "",
     goals: [...new Set(strings(raw.goals).map((g) => Object.prototype.hasOwnProperty.call(legacyGoals, g) ? legacyGoals[g] : g))],
     interests: strings(raw.interests), theme: "classic", translation: "luther1912", iconStyle: raw.iconStyle ?? "klassisch",

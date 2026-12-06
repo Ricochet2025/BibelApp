@@ -1,4 +1,5 @@
 import asyncio
+import base64
 import json
 import logging
 import os
@@ -21,7 +22,7 @@ from .commentary import STUDIES, SourceCredit, select_studies, study_query, topi
 from .glossary import match_terms, model_glossary
 from .people import match_people, model_people, person_witnesses
 from .profiles import PERSPECTIVES, Tradition, initialize as initialize_profiles, profile_routes
-from .scripture import BOOKS, Citation, find_witnesses
+from .scripture import BOOKS, REFERENCE, Citation, find_witnesses, folded
 
 HERE = Path(__file__).resolve().parent
 RULES = (HERE / "AGENTS.md").read_text(encoding="utf-8")
@@ -41,22 +42,36 @@ class ChatQuestion(BaseModel):
     model_config = ConfigDict(extra="forbid")
     question: Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=1200)]
     consent: StrictBool = False
+    speak: StrictBool = False
     includeCommentary: StrictBool = False
     history: list[Turn] = Field(default_factory=list, max_length=6)
     perspectiveConsent: StrictBool = False
     perspectives: list[Tradition] = Field(default_factory=list, max_length=8)
 
 
+Tone = Literal["warm", "calm", "bright", "reflective"]
+VOICE_DIRECTION = {
+    "warm": "Warm und behutsam. Leicht gedämpft, mit Raum zwischen den Gedanken.",
+    "calm": "Ruhig, klar und zugewandt. Natürliches Tempo mit kurzen Pausen.",
+    "bright": "Freundlich und lebendig, leicht fließender Rhythmus und sanfte Akzente.",
+    "reflective": "Nachdenklich und getragen. Langsamer Rhythmus, dezente Betonung.",
+}
+
+
 class ModelAnswer(BaseModel):
-    kind: Literal["answer", "no_evidence", "off_topic"]
+    kind: Literal["answer", "conversation", "no_evidence", "off_topic"]
     answer: str
     witness_numbers: list[int]
     commentary_ids: list[str]
+    tone: Tone
 
 
 class ChatAnswer(BaseModel):
     answer: str
     citations: list[Citation] = Field(default_factory=list)
+    tone: Tone = "calm"
+    audio: str | None = None
+    voiceNotice: str | None = None
     commentarySources: list[SourceCredit] = Field(default_factory=list)
 
 
@@ -89,6 +104,10 @@ def verified_answer(reply, witnesses, studies):
         return ChatAnswer(answer=NO_EVIDENCE)
     numbers = list(dict.fromkeys(reply.witness_numbers))
     answer = reply.answer.strip()
+    if reply.kind == "conversation":
+        if not answer or len(answer) > 1600 or numbers or reply.commentary_ids:
+            raise HTTPException(502, "Die Gesprächsantwort war unvollständig.")
+        return ChatAnswer(answer=answer, tone=reply.tone)
     if (not answer or len(answer) > 1600 or not 1 <= len(numbers) <= 3
             or any(i < 1 or i > len(witnesses) for i in numbers)):
         raise HTTPException(502, "Die Antwort enthält keine bestätigte Fundstelle.")
@@ -96,7 +115,7 @@ def verified_answer(reply, witnesses, studies):
     ids = list(dict.fromkeys(reply.commentary_ids))
     if any(source_id not in offered for source_id in ids):
         raise HTTPException(502, "Die Antwort enthält eine unbestätigte Studienquelle.")
-    return ChatAnswer(answer=answer, citations=[witnesses[i - 1] for i in numbers],
+    return ChatAnswer(answer=answer, tone=reply.tone, citations=[witnesses[i - 1] for i in numbers],
                       commentarySources=[offered[source_id] for source_id in ids])
 
 
@@ -218,7 +237,7 @@ def create_app(budget=None, client_factory=None):
             glossary_refs = [ref for term in terms for ref in term["belege"]]
             witnesses = await run_in_threadpool(find_witnesses, query, previous if query != previous else "",
                                                 topic_refs=[*topic_refs, *glossary_refs, *person_witnesses(people)])
-            if not witnesses:
+            if not witnesses and REFERENCE.search(folded(body.question)):
                 return ChatAnswer(answer=NO_EVIDENCE)
             available = await run_in_threadpool(budget.reserve)
         except (sqlite3.Error, psycopg.Error):
@@ -228,7 +247,22 @@ def create_app(budget=None, client_factory=None):
         studies = []
         if body.includeCommentary:
             studies = select_studies(query, witnesses, topic_refs, body.perspectives, body.question)
-        return await ask_model(request.app.state.client, request.app.state.model, body, witnesses, studies, terms, people)
+        reply = await ask_model(request.app.state.client, request.app.state.model, body, witnesses, studies, terms, people)
+        if body.speak:
+            try:
+                if not await run_in_threadpool(budget.reserve):
+                    reply.voiceNotice = "Die Textantwort ist da. Für die Stimme ist das Testguthaben aufgebraucht."
+                else:
+                    async with asyncio.timeout(TIMEOUT):
+                        speech = await request.app.state.client.audio.speech.create(
+                            model="gpt-4o-mini-tts", voice="onyx", input=reply.answer, response_format="pcm",
+                            instructions="Sprich Deutsch mit sonorer männlicher Stimme. Lies nur den Antworttext. "
+                                         + VOICE_DIRECTION[reply.tone],
+                        )
+                    reply.audio = base64.b64encode(speech.content).decode("ascii")
+            except (TimeoutError, APIError, sqlite3.Error, psycopg.Error):
+                reply.voiceNotice = "Die Stimme ist momentan nicht verfügbar. Du kannst die Antwort hier lesen."
+        return reply
 
     @app.middleware("http")
     async def no_store(request, call_next):

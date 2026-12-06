@@ -40,7 +40,7 @@ export function useFinishOnboarding() {
         notificationTimes: [],
         completedAt: new Date().toISOString(),
       });
-      router.replace("/(tabs)");
+      router.replace({ pathname: "/chatfreigabe", params: { einstieg: "1" } });
     } catch {
       setError("Die Einstellungen konnten nicht gespeichert werden. Versuche es bitte erneut.");
       setSaving(false);

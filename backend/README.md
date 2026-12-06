@@ -55,6 +55,10 @@ Die Datenbank ist im internen Compose-Netz erreichbar und behält ihren Zähler 
 
 Für den Chat speichert der Server ausschließlich den Verbrauchszähler. Bei gesondert aktivierter Profilsynchronisierung und eingereichtem Feedback entstehen die unten beschriebenen Datensätze. Der Chat verwendet Sitzungsverlauf aus der App, schaltet HTTP-Caching aus, unterdrückt Zugriffsprotokolle im dokumentierten Startbefehl und setzt `store=false` bei OpenAI. Die Aufbewahrung für Missbrauchskontrollen beim Anbieter hängt von den Einstellungen des OpenAI-Projekts ab. [OpenAI-Datenkontrollen](https://developers.openai.com/api/docs/guides/your-data)
 
+## Persönliche Gespräche und iPhone-Sprachchat
+
+Bei persönlichen Anliegen kann die KI frei und ohne Versangabe antworten. Für Bibelauslegungen prüft der Server weiter die Belegverse. Mit `speak: true` kann der Client die Antwort zusätzlich als Base64-kodiertes Mono-PCM (24 kHz, 16 Bit Little Endian) anfordern. Das iPhone liefert ein lokal erkanntes Transkript. Pro Gesprächsbeitrag reserviert der Server einen Modellaufruf für den Text und einen weiteren für die verlangte Sprachausgabe. Bei erschöpftem Stimmkontingent bleibt die Textantwort lesbar. Die KI wählt eine von vier Sprechweisen; die konkreten Regieanweisungen stammen vom Server.
+
 ## Bibelglossar
 
 Für Begriffe wie Bund, Gnade, Sabbat und Reich Gottes lädt der Server eigene deutsche Erläuterungen aus dem [Bibelglossar](../Sources/Bibelglossar.json). Jeder Eintrag enthält einen Begriff, Suchformen und Beispielverse aus der Lutherbibel 1912. Bei einer passenden Frage gelangen bis zu drei Erklärungen in den bestehenden Modellaufruf. Der Chat zeigt die vom Modell ausgewählten und vom Server geprüften Bibelverse an. Eine ausdrücklich genannte Fundstelle hat Vorrang vor den Beispielversen. Das Glossar ist auch ohne aktivierte Studiennotizen verfügbar.
@@ -81,7 +85,7 @@ Jede Änderung enthält die bekannte Serverversion und eine eindeutige Vorgangsk
 
 Wer die Traditionsfreigabe zurücknimmt, löscht die Traditionen aus dem aktiven Serverprofil. Abschalten des gesamten Profilabgleichs löscht alle Profilfelder. Bis der Server die Löschung bestätigt hat, zeigt die App den ausstehenden Abgleich an. Ein Sperrvermerk enthält den irreversiblen Hash der alten Geräteberechtigung, damit eine verspätete Änderung das gelöschte Profil nicht erneut anlegt. Bei neuer Einwilligung entsteht eine neue Geräteberechtigung.
 
-Beim Chat gelten separate Einwilligungen je Gespräch. Nur bei `perspectiveConsent: true` und einer expliziten Auswahl über `perspectives` erhält das Modell die bezeichneten Blickwinkel. Anrede, Herkunft, Gerätekennung und restliche Einstellungen gehören nicht zum Chat-Aufruf.
+Die App speichert die Freigabe zur Übermittlung und die separat ausgewählten religiösen Sichtweisen bis zum Widerruf auf dem Gerät. Die API prüft die Freigaben weiterhin bei jeder Anfrage. Nur bei `perspectiveConsent: true` und einer expliziten Auswahl über `perspectives` erhält das Modell die bezeichneten Blickwinkel. Anrede, Herkunft, Gerätekennung und restliche Einstellungen gehören nicht zum Chat-Aufruf.
 
 `POST /feedback` akzeptiert Verbesserung, Buchwunsch oder Fehler, einen Text bis 2.000 Zeichen und für Buchwünsche optional Buch und Sprache. Eine eigene zufällige Vorgangskennung erlaubt die Wiederholung nach unterbrochener Bestätigung. Das Feedback wird unabhängig von einem Profil gespeichert. Eine öffentliche Lese- oder Auflistungsroute für Rückmeldungen gibt es nicht.
 

@@ -12,9 +12,11 @@
       "bundleIdentifier": "com.philippbro.Bibel-App",
       "infoPlist": {
         "NSLocalNetworkUsageDescription": "Die Bibel-App verbindet sich für Bibelchat, Profilabgleich und Feedback mit dem Bibelserver auf deinem Mac im selben WLAN.",
+        "NSMicrophoneUsageDescription": "Das Mikrofon hört dir im Sprachchat zu.",
+        "NSSpeechRecognitionUsageDescription": "Dein iPhone wandelt deine gesprochenen Nachrichten auf dem Gerät in Text um.",
         "UIStatusBarHidden": true
       },
-      "buildNumber": "13"
+      "buildNumber": "14"
     },
     "android": {
       "adaptiveIcon": {

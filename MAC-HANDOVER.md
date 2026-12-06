@@ -1,5 +1,11 @@
 # Auf dem Mac weiterarbeiten
 
+## 6. Dezember 2026 · Build 14
+
+„Bibel-App Test“ 1.0.0 (14) wurde auf Saschas iPhone 16 Pro installiert. Die Versionsabfrage am Gerät und der Start waren erfolgreich. Unter „Profil → Chat & Sprache“ lassen sich die Freigabe zur Übermittlung an OpenAI sowie die optionalen religiösen Sichtweisen bis zum Widerruf speichern. Neue Installationen erreichen diese Einstellungen im Onboarding.
+
+Im Chat öffnet „Sprachchat“ das Gespräch mit lokaler deutscher Spracherkennung und einer serverseitig erzeugten Stimme. Beim Sprechen der KI zeigt das Kreuz den Wiedergabepegel. Der gemeinsame Textverlauf bleibt beim Wechsel des Modus erhalten. 31 Backendtests einschließlich PostgreSQL, drei Profilspeichertests, TypeScript und Expo-Lint waren erfolgreich. Das Sprachmodell war mit dem Projektschlüssel erreichbar. Das erste hörbare Gespräch auf dem iPhone bleibt dem Gerätetest vorbehalten.
+
 ## 6. Dezember 2026 · Build 13
 
 „Bibel-App Test“ 1.0.0 (13) ist auf Saschas iPhone 16 Pro installiert. Xcode hat die Buildnummer auf dem Gerät bestätigt und die App geöffnet.

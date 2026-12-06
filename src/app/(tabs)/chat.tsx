@@ -1,11 +1,10 @@
 import { apiUrl } from "../../lib/api";
 import { useProfile } from "../../lib/storage";
-import { traditionOptions } from "../../data/profileOptions";
-import { Choice } from "../../components/onboarding/ClassicStep";
+import { voiceBridge, VoiceCross, toneColors, type Tone, type VoiceEvent } from "../../components/VoiceCross";
 import { PassageNames } from "../../components/ScriptureNames";
-import { router } from "expo-router";
-import { useEffect, useRef, useState, type ComponentRef } from "react";
-import { ActivityIndicator, KeyboardAvoidingView, Linking, Platform, Pressable, ScrollView, StyleSheet, Text, TextInput, View } from "react-native";
+import { router, useFocusEffect } from "expo-router";
+import { useCallback, useEffect, useRef, useState, type ComponentRef } from "react";
+import { ActivityIndicator, AppState, KeyboardAvoidingView, Platform, Pressable, ScrollView, StyleSheet, Text, TextInput, View } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import { formatReference, getVerse } from "../../data/bible";
 import { classicTheme, createThemedStyles, readingFontSize, spacing, useColors, useClassicScheme } from "../../theme";
@@ -28,50 +27,73 @@ function checkedAnswer(value: unknown): Turn {
   return { role: "assistant", text: value.answer, citations };
 }
 
-export default function Chat() {
+export default function ChatScreen() {
+  const profile = useProfile();
+  return <Chat key={JSON.stringify([profile?.chatConsent, profile?.chatPerspectives])} />;
+}
+
+function Chat() {
   const styles = useStyles();
   const colors = useColors();
   const scheme = useClassicScheme();
   const profile = useProfile();
   const verseSize = readingFontSize(profile?.textSize);
-  const [usePerspectives, setUsePerspectives] = useState(false);
-  const [perspectives, setPerspectives] = useState<string[]>([]);
-  const [consent, setConsent] = useState(false);
+  const consent = profile?.chatConsent === true;
+  const perspectives = profile?.chatPerspectives ?? [];
+  const [voice, setVoice] = useState<"off" | "starting" | "listening" | "thinking" | "speaking" | "muted">("off");
+  const [tone, setTone] = useState<Tone>("calm");
+  const [partial, setPartial] = useState("");
+  const engaged = useRef(false);
   const [turns, setTurns] = useState<Turn[]>([]);
   const [draft, setDraft] = useState("");
   const [pending, setPending] = useState(false);
   const [error, setError] = useState("");
   const request = useRef<AbortController | null>(null);
   const scroll = useRef<ComponentRef<typeof ScrollView>>(null);
-  useEffect(() => () => { request.current?.abort(); request.current = null; }, []);
-  function clear() {
+  const stop = useCallback(() => {
+    engaged.current = false;
     request.current?.abort(); request.current = null;
-    setTurns([]); setConsent(false); setUsePerspectives(false); setPerspectives([]); setDraft(""); setPending(false); setError("");
-  }
-  async function send() {
-    const question = draft.trim();
+    setPending(false); setPartial(""); setVoice("off");
+    void voiceBridge?.stop();
+  }, [setPartial, setVoice, setPending]);
+  useFocusEffect(useCallback(() => {
+    const sub = AppState.addEventListener("change", state => { if (state === "background") stop(); });
+    return () => { sub.remove(); stop(); };
+  }, [stop]));
+
+  function clear() { stop(); setTurns([]); setDraft(""); setError(""); }
+  async function send(question = draft.trim(), spoken = false) {
     if (!question || !consent || request.current) return;
+    if (question.length > 1200) { stop(); setError("Die Nachricht ist zu lang. Bitte fasse dich etwas kürzer."); return; }
     const url = apiUrl("/chat");
-    if (!url) { setError("Für diesen Build ist noch kein Bibelserver eingerichtet."); return; }
+    if (!url) { stop(); setError("Für diesen Build ist noch kein Bibelserver eingerichtet."); return; }
     const controller = new AbortController();
     request.current = controller;
     setPending(true); setError("");
-    const timeout = setTimeout(() => controller.abort(), 65000);
+    if (spoken) { setVoice("thinking"); setPartial(question); }
+    const timeout = setTimeout(() => controller.abort(), spoken ? 75000 : 45000);
     try {
       const result = await fetch(url, {
         method: "POST", headers: { "Content-Type": "application/json" }, signal: controller.signal,
-        body: JSON.stringify({ question, consent: true,
-          ...(usePerspectives && perspectives.length ? { perspectiveConsent: true, perspectives } : {}),
+        body: JSON.stringify({ question, consent: true, speak: spoken,
+          ...(perspectives.length ? { perspectiveConsent: true, perspectives } : {}),
           history: turns.slice(-6).map(({ role, text }) => ({ role, text: text.slice(0, 1600) })) }),
       });
       const value = await result.json().catch(() => null);
       if (!result.ok) throw new Error(typeof value?.detail === "string" ? value.detail : "Der Bibelserver konnte die Frage nicht beantworten.");
       const answer = checkedAnswer(value);
       if (request.current !== controller) return;
-      setTurns((prior) => [...prior, { role: "user", text: question }, answer]); setDraft("");
+      setTurns((prior) => [...prior, { role: "user", text: question }, answer]); setDraft(""); setPartial("");
+      if (spoken && engaged.current) {
+        setTone(Object.hasOwn(toneColors, value.tone) ? value.tone : "calm");
+        if (typeof value.audio === "string" && value.audio) await voiceBridge?.play(value.audio);
+        else { stop(); setError(value.voiceNotice ?? "Die Sprachausgabe ist gerade nicht verfügbar."); }
+      }
     } catch (e) {
       if (request.current !== controller) return;
-      setError(controller.signal.aborted ? "Die Antwort hat zu lange gedauert. Du kannst es erneut versuchen."
+      const timedOut = controller.signal.aborted;
+      if (spoken) stop();
+      setError(timedOut ? "Die Antwort hat zu lange gedauert. Du kannst es erneut versuchen."
         : e instanceof Error && !(e instanceof TypeError) ? e.message
         : "Der Bibelserver ist nicht erreichbar. Prüfe die Verbindung zum Mac und versuche es erneut.");
     } finally {
@@ -79,30 +101,40 @@ export default function Chat() {
       if (request.current === controller) { request.current = null; setPending(false); }
     }
   }
+  async function startVoice() {
+    if (!voiceBridge || !consent || engaged.current || request.current) return;
+    engaged.current = true; setVoice("starting"); setError(""); setTone("calm");
+    try { await voiceBridge.start(); }
+    catch (e) { if (engaged.current) { stop(); setError(e instanceof Error ? e.message : "Das Mikrofon konnte nicht starten."); } }
+  }
+  const receive = useRef<(e: VoiceEvent) => void>(() => {});
+  useEffect(() => {
+    receive.current = e => {
+      if (!engaged.current) return;
+      if (e.error) { stop(); setError(e.error); }
+      else if (e.utterance) void send(e.utterance, true);
+      else if (e.state) { setVoice(e.state); setPartial(""); }
+      else if (e.partial) setPartial(e.partial);
+    };
+  });
+  useEffect(() => {
+    const sub = voiceBridge?.addListener("voice", e => { if (e.level === undefined) receive.current(e); });
+    return () => sub?.remove();
+  }, []);
+  const voiceLabel = { off: "", starting: "Mikrofon wird vorbereitet", listening: "Ich höre zu", thinking: "Antwort wird vorbereitet",
+    speaking: "KI-Stimme spricht", muted: "Mikrofon aus" }[voice];
   return <SafeAreaView edges={["top", "left", "right"]} style={styles.page}>
     <KeyboardAvoidingView style={styles.page} behavior={Platform.OS === "ios" ? "padding" : undefined}>
       <View style={styles.header}>
-        <Text accessibilityRole="header" style={styles.heading}>Begleitung</Text>
+        <Text accessibilityRole="header" style={[styles.heading, { flex: 1, fontSize: 29 }]}>Was möchtest du besprechen?</Text>
         {consent && <Pressable accessibilityRole="button" onPress={clear} style={styles.smallButton}><Text style={styles.link}>Beenden</Text></Pressable>}
       </View>
-      <ScrollView ref={scroll} keyboardShouldPersistTaps="handled" contentContainerStyle={styles.messages}
+      <ScrollView ref={scroll} style={voice !== "off" ? { flexGrow: 0, maxHeight: "30%" } : undefined} keyboardShouldPersistTaps="handled" contentContainerStyle={styles.messages}
         onContentSizeChange={() => { if (turns.length) scroll.current?.scrollToEnd({ animated: false }); }}>
-        {!consent ? <View style={styles.card}>
-          <Text style={styles.title}>Eine Frage zur Bibel</Text>
-          <Text style={styles.body}>Deine Frage und die letzten Nachrichten dieses Gesprächs werden über unseren Bibelserver an OpenAI gesendet. Die Fundstellen kannst du in der Lutherbibel 1912 nachlesen.</Text>
-          <Text style={styles.body}>Die App hält das Gespräch für diese Sitzung im Speicher. Unser Server speichert keine Gesprächsinhalte. OpenAI kann Inhalte zur Missbrauchskontrolle vorübergehend aufbewahren.</Text>
-          <Pressable accessibilityRole="link" onPress={() => Linking.openURL("https://developers.openai.com/api/docs/guides/your-data")} style={styles.smallButton}>
-            <Text style={styles.link}>Datenverarbeitung bei OpenAI ↗</Text></Pressable>
-          <Choice label="Religiöse Sichtweisen einbeziehen" multiple selected={usePerspectives}
-            detail="Die ausgewählten Sichtweisen werden für dieses Gespräch mit deinen Fragen an OpenAI übermittelt."
-            onPress={() => { setPerspectives(usePerspectives ? [] : [...(profile?.traditions ?? [])]); setUsePerspectives(!usePerspectives); }} />
-          {usePerspectives && traditionOptions.map(({ value, label }) => <Choice key={value} label={label} multiple
-            selected={perspectives.includes(value)} onPress={() => setPerspectives((current) =>
-              current.includes(value) ? current.filter((id) => id !== value) : [...current, value])} />)}
-          <Pressable accessibilityRole="button" style={styles.primary} onPress={() => setConsent(true)}>
-            <Text style={styles.primaryText}>Zustimmen und Gespräch öffnen</Text></Pressable>
-        </View> : null}
-        {consent && !turns.length && <Text style={styles.prompt}>Welche Bibelstelle möchtest du besser verstehen?</Text>}
+        {!consent && <Pressable accessibilityRole="button" onPress={() => router.push("/chatfreigabe")} style={styles.card}>
+          <Text style={styles.title}>Chat &amp; Sprache freigeben</Text>
+          <Text style={styles.link}>Einstellungen öffnen ›</Text>
+        </Pressable>}
         {turns.map((turn, i) => <View key={i} style={[styles.turn, turn.role === "user" && styles.question]}>
           <Text style={styles.label}>{turn.role === "user" ? "Du" : "Bibelbegleitung · KI"}</Text>
           <Text selectable style={styles.body}>{turn.text}</Text>
@@ -116,20 +148,36 @@ export default function Chat() {
             </View>;
           })}
         </View>)}
-        {pending && <View accessibilityLiveRegion="polite" style={styles.wait}><ActivityIndicator color={colors.primary} /><Text style={styles.label}>Antwort wird vorbereitet …</Text></View>}
+        {pending && voice === "off" && <View accessibilityLiveRegion="polite" style={styles.wait}><ActivityIndicator color={colors.primary} /><Text style={styles.label}>Antwort wird vorbereitet …</Text></View>}
         {!!error && <Text accessibilityRole="alert" style={styles.error}>{error}</Text>}
       </ScrollView>
-      {consent && <View style={styles.composer}>
-        <TextInput keyboardAppearance={scheme} multiline editable={!pending} value={draft} onChangeText={setDraft} maxLength={1200} accessibilityLabel="Deine Bibelfrage"
-          placeholder="Deine Bibelfrage …" placeholderTextColor={colors.textMuted} style={styles.input} />
+      {voice !== "off" && <View style={styles.voicePanel}>
+        <VoiceCross tone={tone} speaking={voice === "speaking"} />
+        <Text accessibilityLiveRegion="polite" style={styles.title}>{voiceLabel}</Text>
+        {!!partial && <Text style={styles.body} numberOfLines={3}>{partial}</Text>}
+        <View style={styles.composer}>
+          {(voice === "listening" || voice === "speaking" || voice === "muted") && <Pressable accessibilityRole="button" style={styles.smallButton}
+            onPress={() => {
+              if (voice === "listening") { setVoice("muted"); setPartial(""); void voiceBridge?.pause(); }
+              else void voiceBridge?.listen();
+            }}><Text style={styles.link}>{voice === "listening" ? "Stummschalten" : voice === "speaking" ? "Unterbrechen" : "Mikrofon an"}</Text></Pressable>}
+          <Pressable accessibilityRole="button" style={styles.smallButton} onPress={stop}><Text style={styles.link}>Zum Textchat</Text></Pressable>
+        </View>
+      </View>}
+      {consent && voice === "off" && <View style={styles.composer}>
+        <TextInput keyboardAppearance={scheme} multiline editable={!pending} value={draft} onChangeText={setDraft} maxLength={1200} accessibilityLabel="Deine Nachricht"
+          placeholder="Deine Nachricht …" placeholderTextColor={colors.textMuted} style={styles.input} />
         <Pressable accessibilityRole="button" accessibilityState={{ disabled: pending || !draft.trim() }} disabled={pending || !draft.trim()}
-          style={[styles.primary, (pending || !draft.trim()) && styles.disabled]} onPress={send}><Text style={styles.primaryText}>Senden</Text></Pressable>
+          style={[styles.primary, (pending || !draft.trim()) && styles.disabled]} onPress={() => void send()}><Text style={styles.primaryText}>Senden</Text></Pressable>
+        {voiceBridge && <Pressable accessibilityRole="button" accessibilityLabel="Sprachchat starten" disabled={pending}
+          onPress={() => void startVoice()} style={styles.smallButton}><Text style={styles.link}>Sprachchat</Text></Pressable>}
       </View>}
     </KeyboardAvoidingView>
   </SafeAreaView>;
 }
 
 const useStyles = createThemedStyles((colors) => StyleSheet.create({
+  voicePanel: { flex: 1, justifyContent: "center", alignItems: "center", paddingHorizontal: spacing.md, backgroundColor: colors.paper },
   page: { flex: 1, backgroundColor: colors.background },
   header: { flexDirection: "row", justifyContent: "space-between", alignItems: "center", paddingHorizontal: spacing.lg, paddingVertical: spacing.sm },
   heading: { color: colors.primary, fontFamily: classicTheme.serif, fontSize: 34 },

@@ -140,3 +140,20 @@ test("Abbruch nach Serverannahme, Neustart und Widerruf geben nie alte Daten fre
   await recovered.retryProfileSync();
   assert.equal(secondCalls.at(-1).method, "DELETE");
 });
+
+test("Chatfreigabe und Sichtweisen bleiben lokal, überstehen Neustarts und sind widerrufbar", async () => {
+  const disk = new Map([["onboarding_profile", JSON.stringify({ traditions: ["catholic"] })]]);
+  const noSync = () => { throw new Error("Unerwarteter Profilabgleich"); };
+  const first = installation(disk, noSync);
+  const old = await first.getOnboardingProfile();
+  assert.equal(old.chatConsent, false);
+  assert.deepEqual(old.chatPerspectives, []);
+  await first.updateOnboardingProfile({ chatConsent: true, chatPerspectives: ["orthodox"] });
+  const next = installation(disk, noSync);
+  assert.deepEqual((await next.getOnboardingProfile()).chatPerspectives, ["orthodox"]);
+  await next.updateOnboardingProfile({ chatConsent: false });
+  const revoked = await installation(disk, noSync).getOnboardingProfile();
+  assert.equal(revoked.chatConsent, false);
+  assert.deepEqual(revoked.chatPerspectives, []);
+  assert.deepEqual(revoked.traditions, ["catholic"]);
+});

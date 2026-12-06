@@ -29,7 +29,7 @@ class ChatContract(unittest.TestCase):
         self.addCleanup(self.temp.cleanup)
         self.budget = Budget(None, Path(self.temp.name) / "budget.sqlite", 3)
         self.outgoing = []
-        self.generated = {"kind": "answer", "answer": "Das Bild drückt Fürsorge aus.",
+        self.generated = {"tone": "calm", "kind": "answer", "answer": "Das Bild drückt Fürsorge aus.",
                           "witness_numbers": [1], "commentary_ids": []}
         self.provider_status = 200
 
@@ -37,6 +37,8 @@ class ChatContract(unittest.TestCase):
             self.outgoing.append(json.loads(request.content))
             if self.provider_status != 200:
                 return httpx2.Response(self.provider_status, json={"error": {"message": "Test"}})
+            if request.url.path.endswith("/audio/speech"):
+                return httpx2.Response(200, content=b"\x00\x01", headers={"Content-Type": "application/octet-stream"})
             return httpx2.Response(200, json={
                 "id": "test", "object": "response", "model": "local-test", "created_at": 1,
                 "status": "completed", "output": [{
@@ -53,6 +55,28 @@ class ChatContract(unittest.TestCase):
 
     def post(self, **fields):
         return self.api.post("/chat", json={"consent": True, "question": "Was bedeutet Psalm 23,1?", **fields})
+
+    def test_conversation_without_citations(self):
+        self.generated.update(kind="conversation", answer="Er fehlt dir heute besonders.", tone="warm", witness_numbers=[])
+        reply = self.post(question="Heute hätte mein Vater Geburtstag.")
+        self.assertEqual(reply.status_code, 200)
+        self.assertEqual(reply.json()["citations"], [])
+        self.assertEqual(reply.json()["tone"], "warm")
+        self.generated["witness_numbers"] = [1]
+        self.assertEqual(self.post().status_code, 502)
+
+    def test_voice_uses_verified_text_fixed_direction_and_budget(self):
+        self.generated.update(kind="conversation", answer="Ich höre dir zu.", tone="warm", witness_numbers=[])
+        reply = self.post(question="Heute fehlt er mir.", speak=True)
+        self.assertEqual(reply.status_code, 200, reply.text)
+        self.assertEqual(reply.json()["audio"], "AAE=")
+        speech = self.outgoing[-1]
+        self.assertEqual((speech["input"], speech["voice"], speech["response_format"]), ("Ich höre dir zu.", "onyx", "pcm"))
+        self.assertIn("behutsam", speech["instructions"])
+        self.assertNotIn("Heute fehlt", speech["instructions"])
+        self.assertEqual(self.post(speak=True).json()["audio"], None)
+        self.assertEqual(len(self.outgoing), 3)
+        self.assertEqual(self.post().status_code, 429)
 
     def test_exact_citation_and_provider_contract(self):
         reply = self.post(history=[{"role": "user", "text": "Was ist ein Psalm?"}])

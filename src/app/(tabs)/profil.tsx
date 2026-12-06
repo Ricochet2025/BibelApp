@@ -38,6 +38,8 @@ export default function ProfileScreen() {
       <Text style={styles.subheading}>Einstellungen</Text>
       {(Object.keys(fieldLabels) as Field[]).map((field) => <Row key={field} label={fieldLabels[field]} summary={summaries[field]}
         open={() => field === "textSize" ? router.push("/schriftgroesse") : router.push({ pathname: "/einstellung", params: { feld: field } })} />)}
+      <Row label="Chat & Sprache" summary={profile?.chatConsent ? "KI-Gespräche freigegeben" : "KI-Gespräche ausgeschaltet"}
+        open={() => router.push("/chatfreigabe")} />
       {status === "error" && <Row label="Abgleich erneut versuchen" open={() => { void retryProfileSync(); }} />}
       <Text style={styles.subheading}>Feedback</Text>
       <Row label="Feedback senden" summary="Verbesserung vorschlagen, Buch wünschen oder Fehler melden" open={() => router.push("/feedback")} />
