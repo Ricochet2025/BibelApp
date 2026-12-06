@@ -3,7 +3,6 @@ import { View, Text, StyleSheet, Pressable, Animated, Platform } from "react-nat
 import { SafeAreaView } from "react-native-safe-area-context";
 import { useRouter } from "expo-router";
 import { LinearGradient } from "expo-linear-gradient";
-import { BlurView } from "expo-blur";
 import { colors, spacing } from "../../theme";
 
 const DAYS = ["M", "D", "M", "D", "F", "S", "S"];
@@ -123,9 +122,15 @@ export default function HomeWidgetsIntroScreen() {
             </View>
 
             <Animated.View style={[styles.widgetCard, { opacity }]}>
-              <BlurView intensity={40} tint="dark" style={styles.widgetBlur}>
+              <View style={styles.widgetGlass}>
+                <LinearGradient
+                  colors={["rgba(255,255,255,0.32)", "rgba(255,255,255,0.06)"]}
+                  start={{ x: 0, y: 0 }}
+                  end={{ x: 1, y: 1 }}
+                  style={StyleSheet.absoluteFill}
+                />
                 {WIDGETS[index].render()}
-              </BlurView>
+              </View>
             </Animated.View>
 
             <View style={styles.lockBottomRow}>
@@ -201,9 +206,12 @@ const styles = StyleSheet.create({
     borderRadius: 18,
     overflow: "hidden",
   },
-  widgetBlur: {
+  widgetGlass: {
     padding: spacing.sm + 2,
-    backgroundColor: "rgba(20,16,30,0.28)",
+    backgroundColor: "rgba(30,24,45,0.4)",
+    borderWidth: 1,
+    borderColor: "rgba(255,255,255,0.25)",
+    overflow: "hidden",
   },
   widgetRow: { flexDirection: "row", alignItems: "center", gap: spacing.sm },
   streakBadge: {
