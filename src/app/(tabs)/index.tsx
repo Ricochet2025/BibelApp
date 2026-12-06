@@ -1,6 +1,6 @@
-import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
+import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type ComponentRef } from "react";
 import { useFocusEffect, useRouter } from "expo-router";
-import { Alert, AppState, PanResponder, Platform, Pressable, Share, StyleSheet, Text, View, useWindowDimensions } from "react-native";
+import { Alert, AppState, PanResponder, Platform, Pressable, StyleSheet, Text, View, useWindowDimensions } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { TodayArtwork } from "../../components/TodayArtwork";
 import { ClassicIcon } from "../../components/ClassicIcon";
@@ -9,10 +9,12 @@ import { useReadingFocus } from "../../components/useReadingFocus";
 import { useLibrary } from "../../context/LibraryContext";
 import { augustine } from "../../data/augustine";
 import { formatReference, passageText } from "../../data/bible";
+import { passageMentions } from "../../data/figureMentions";
 import { preferredVerseBooks } from "../../data/profileOptions";
 import { todayPlan } from "../../data/todayCalendar";
 import { todayReadings, type TodayReading } from "../../data/todayReadings";
 import { useProfile } from "../../lib/storage";
+import { captureVerseImage, shareVerseImage } from "../../lib/shareVerseImage";
 import { createThemedStyles, readingFontSize, useColors } from "../../theme";
 import type { PassageRef } from "../../types/bible";
 
@@ -83,13 +85,14 @@ export default function TodayScreen() {
   };
   return <ReadingFeed key={[day, session.visit, profile?.calendar, plan.reading.id, interests.join("/")].join("|")}
     entries={entries} occasion={plan.occasion} size={readingFontSize(profile?.textSize)} focus={focusedReading}
-    reveal={reveal} tabHeight={tabHeight} openSource={openSource}
+    reveal={reveal} tabHeight={tabHeight} openSource={openSource} onOpenFigure={() => { returningFromSource.current = true; }}
     openBooks={() => { returningFromSource.current = true; router.push("/bibliothek"); }} />;
 }
 
 type ReadingProps = {
   occasion?: string; size: number; focus: boolean; tabHeight: number;
   reveal: () => void; openSource: (ref?: PassageRef) => void; openBooks: () => void;
+  onOpenFigure: () => void;
 };
 
 function ReadingFeed({ entries, ...props }: ReadingProps & { entries: (TodayReading | null)[] }) {
@@ -111,7 +114,7 @@ type PassageProps = ReadingProps & {
 };
 
 function TodayPassage({ reading, starts, size, canGoBack, focus, tabHeight, occasion,
-  move, changePage, reveal, openSource, openBooks }: PassageProps) {
+  move, changePage, reveal, openSource, openBooks, onOpenFigure }: PassageProps) {
   const styles = useStyles();
   const colors = useColors();
   const { isFavorite, isBookmarked, toggleFavorite, toggleBookmark } = useLibrary();
@@ -126,8 +129,13 @@ function TodayPassage({ reading, starts, size, canGoBack, focus, tabHeight, occa
   const [fit, setFit] = useState({ start: -1, end: 0, height: 0 });
   const [screenHeight, setScreenHeight] = useState(height);
   const [sourceHeight, setSourceHeight] = useState(44);
-  const ref = reading ? { bookId: reading.bookId, chapter: reading.chapter, verse: reading.firstVerse,
-    ...(reading.lastVerse > reading.firstVerse && { endVerse: reading.lastVerse }) } : undefined;
+  const picture = useRef<ComponentRef<typeof View>>(null);
+  const sharing = useRef(false);
+  const [imageLoaded, setImageLoaded] = useState(false);
+  const [capturing, setCapturing] = useState(false);
+  const ref = useMemo(() => reading ? { bookId: reading.bookId, chapter: reading.chapter, verse: reading.firstVerse,
+    ...(reading.lastVerse > reading.firstVerse && { endVerse: reading.lastVerse }) } : undefined, [reading]);
+  const mentions = useMemo(() => ref && passageMentions(ref), [ref]);
   const text = ref ? passageText(ref)! : augustine.text;
   const citation = ref ? formatReference(ref) : augustine.work;
   const edition = ref ? "Lutherbibel 1912" : augustine.author;
@@ -156,22 +164,43 @@ function TodayPassage({ reading, starts, size, canGoBack, focus, tabHeight, occa
     onMoveShouldSetPanResponderCapture: (_, g) => Math.abs(g.dx) > 15 && Math.abs(g.dx) > Math.abs(g.dy) * 1.5,
     onPanResponderRelease: (_, g) => { if (Math.abs(g.dx) >= 42) turnRef.current(g.dx < 0 ? 1 : -1); },
   }), []);
+  useEffect(() => {
+    if (!capturing) return;
+    let active = true;
+    let frame = requestAnimationFrame(() => {
+      frame = requestAnimationFrame(async () => {
+        if (!active || !picture.current) return;
+        try {
+          const uri = await captureVerseImage(picture.current);
+          if (!active) return;
+          setCapturing(false);
+          await shareVerseImage(uri, citation);
+        } catch {
+          setCapturing(false);
+          Alert.alert("Bild konnte nicht geteilt werden", "Bitte versuche es erneut.");
+        } finally {
+          sharing.current = false;
+        }
+      });
+    });
+    return () => { active = false; cancelAnimationFrame(frame); };
+  }, [capturing, citation]);
+
   function share() {
-    reveal();
-    const source = ref ? citation + " · " + edition : augustine.author + ", " + augustine.work + " · " + augustine.edition;
-    const body = ref ? "„" + text + "“" : text;
-    Share.share({ message: body + "\n" + source }).catch(() => Alert.alert("Teilen ist hier nicht verfügbar."));
+    if (sharing.current || !ready || !imageLoaded) return;
+    sharing.current = true;
+    setCapturing(true);
   }
 
-  return <View style={styles.page} testID="today-screen" onLayout={({ nativeEvent }) => setScreenHeight(nativeEvent.layout.height)}>
-    <TodayArtwork verse={ref} endVerse={reading?.lastVerse} contentId={reading?.id ?? augustine.id} />
+  return <View ref={picture} collapsable={false} style={styles.page} testID="today-screen" onLayout={({ nativeEvent }) => setScreenHeight(nativeEvent.layout.height)}>
+    <TodayArtwork verse={ref} endVerse={reading?.lastVerse} contentId={reading?.id ?? augustine.id} onLoad={() => setImageLoaded(true)} />
     <View pointerEvents="none" style={[StyleSheet.absoluteFill, { backgroundImage: shade }]} />
     {focus && <Pressable testID="today-reveal-background" accessible={false} aria-hidden
       style={StyleSheet.absoluteFill} onPress={reveal} />}
     <View pointerEvents="box-none" style={[styles.content, { paddingLeft: insets.left, paddingRight: insets.right,
       paddingTop: actionsTop, paddingBottom: bottomSpace }]}>
-      <View pointerEvents="box-none" style={styles.actions}>
-        {!focus && <Pressable testID="today-share" accessibilityRole="button" accessibilityLabel="Text mit Fundstelle teilen"
+      <View pointerEvents={capturing ? "none" : "box-none"} style={[styles.actions, capturing && styles.invisible]}>
+        {!focus && <Pressable testID="today-share" accessibilityRole="button" accessibilityLabel="Vers als Bild teilen" disabled={!ready || !imageLoaded}
           style={styles.iconButton} onPress={share}><ClassicIcon name="share" color={colors.imageText} size={21} /></Pressable>}
         <View pointerEvents="none" style={styles.spacer} />
         {!focus && ref && <>
@@ -188,14 +217,6 @@ function TodayPassage({ reading, starts, size, canGoBack, focus, tabHeight, occa
         </>}
       </View>
       <View style={styles.reading} {...swipe.panHandlers}>
-        <View aria-hidden pointerEvents="none" style={[styles.typeset, { paddingHorizontal: gutter }]}>
-          <View style={{ flex: compact ? 0.3 : 0.65 }} />
-          <View style={styles.textArea}>
-            <PagedPassage text={text} start={start} size={size + (compact ? 5 : 10)} color={colors.imageText} illustrated
-              onFit={(end, visibleHeight = 0) => setFit((old) => old.start === start && old.end === end &&
-                old.height === visibleHeight ? old : { start, end, height: visibleHeight })} />
-          </View>
-        </View>
         <View style={styles.zones}>
           <Pressable testID="today-previous" accessibilityRole="button" accessibilityLabel={starts.length > 1 ? "Vorherige Textseite" : "Vorheriger Impuls"}
             accessibilityState={{ disabled: !focus && !backAvailable }} style={styles.edge} onPress={() => focus ? reveal() : turn(-1)} />
@@ -207,6 +228,23 @@ function TodayPassage({ reading, starts, size, canGoBack, focus, tabHeight, occa
           <Pressable testID="today-next" accessibilityRole="button" accessibilityLabel={moreText ? "Nächste Textseite" : "Nächster Impuls"}
             accessibilityState={{ disabled: !focus && !ready }} style={styles.edge} onPress={() => focus ? reveal() : turn(1)} />
         </View>
+        <View aria-hidden={!mentions?.length} pointerEvents={mentions?.length ? "box-none" : "none"}
+          style={[styles.typeset, { paddingHorizontal: gutter }]}>
+          <View pointerEvents="none" style={{ flex: compact ? 0.3 : 0.65 }} />
+          <View pointerEvents="box-none" style={styles.textArea}>
+            <PagedPassage text={text} start={start} size={size + (compact ? 5 : 10)} color={colors.imageText} illustrated
+              mentions={capturing ? undefined : mentions} onOpenFigure={onOpenFigure}
+              onTextPress={mentions?.length ? ({ nativeEvent }) => {
+                const fraction = (nativeEvent.pageX - insets.left) / (width - insets.left - insets.right);
+                if (focus) reveal();
+                else if (fraction < 1 / 3.25) turn(-1);
+                else if (fraction > 2.25 / 3.25) turn(1);
+                else reveal();
+              } : undefined}
+              onFit={(end, visibleHeight = 0) => setFit((old) => old.start === start && old.end === end &&
+                old.height === visibleHeight ? old : { start, end, height: visibleHeight })} />
+          </View>
+        </View>
       </View>
       <View testID="today-sources" style={{ paddingHorizontal: gutter }}
         onLayout={({ nativeEvent }) => setSourceHeight(nativeEvent.layout.height)}>
@@ -215,15 +253,15 @@ function TodayPassage({ reading, starts, size, canGoBack, focus, tabHeight, occa
           <View style={styles.links}>
             <Pressable testID="today-source" accessibilityRole="link" accessibilityHint={ref ? "Öffnet diese Lesung im Kapitel." : "Öffnet die Quelle des Zitats."}
               style={styles.sourceButton} onPress={() => { reveal(); openSource(ref); }}>
-              <Text style={styles.sourceText} maxFontSizeMultiplier={1.6}>{citation}</Text>
+              <Text style={[styles.sourceText, capturing && styles.plainSource]} maxFontSizeMultiplier={1.6}>{citation}</Text>
             </Pressable>
             <Text aria-hidden style={styles.dot}>·</Text>
             {ref ? <Pressable testID="today-edition" accessibilityRole="link" accessibilityHint="Öffnet die Bücher dieser Ausgabe."
               style={styles.sourceButton} onPress={() => { reveal(); openBooks(); }}>
-              <Text style={styles.sourceText} maxFontSizeMultiplier={1.6}>{edition}</Text>
+              <Text style={[styles.sourceText, capturing && styles.plainSource]} maxFontSizeMultiplier={1.6}>{edition}</Text>
             </Pressable> : <Text style={styles.author} maxFontSizeMultiplier={1.6}>{edition}</Text>}
           </View>
-          <View style={styles.pageNumber}>
+          <View style={[styles.pageNumber, capturing && styles.invisible]}>
             {!focus && (moreText || starts.length > 1) && <Text style={styles.pageText} accessibilityLabel={"Textseite " + starts.length}>
               {starts.length}{moreText ? " ›" : ""}
             </Text>}
@@ -235,6 +273,7 @@ function TodayPassage({ reading, starts, size, canGoBack, focus, tabHeight, occa
 }
 
 const useStyles = createThemedStyles((colors) => StyleSheet.create({
+  invisible: { opacity: 0 }, plainSource: { textDecorationLine: "none" },
   page: { flex: 1, minHeight: 0, backgroundColor: colors.imageBackground }, content: { flex: 1, minHeight: 0 },
   actions: { paddingHorizontal: 8, flexDirection: "row", alignItems: "center", height: 48 },
   spacer: { flex: 1 }, iconButton: { width: 48, height: 48, alignItems: "center", justifyContent: "flex-start", paddingTop: 10 },

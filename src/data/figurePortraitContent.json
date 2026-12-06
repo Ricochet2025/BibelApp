@@ -1,0 +1,3070 @@
+[
+  {
+    "id": "tipnr-H7327",
+    "name": "Rut",
+    "aliases": [
+      "Ruth"
+    ],
+    "scenes": [
+      {
+        "key": "motif-169",
+        "title": "Rut bleibt bei Noomi",
+        "reference": "Rut 1,16–17",
+        "description": "Auf dem Weg aus Moab hält Rut die Hände ihrer Schwiegermutter. Sie hat sich entschieden, bei Noomi zu bleiben und mit ihr nach Betlehem zu gehen."
+      },
+      {
+        "key": "motif-003",
+        "title": "Rut beim Ährenlesen",
+        "reference": "Rut 2,2–7",
+        "description": "Zwischen den Stoppeln sammelt Rut, was die Schnitter liegen lassen. Mit dem Getreide sorgt sie in Betlehem für sich und Noomi."
+      },
+      {
+        "key": "szene-rut-boas",
+        "title": "Boas spricht mit Rut auf dem Feld",
+        "reference": "Rut 2,8–12",
+        "description": "Boas spricht Rut bei der Ernte an und lädt sie ein, auf seinem Feld zu bleiben. Als sie fragt, warum er ihr als Fremder hilft, erzählt er, was er über ihre Treue zu Noomi gehört hat."
+      },
+      {
+        "key": "motif-185",
+        "title": "Rut bittet um Schutz",
+        "reference": "Rut 3,9–11",
+        "description": "Nachts auf der Tenne spricht Rut mit Boas. Sie fasst seinen Mantelsaum und bittet ihn um Schutz, denn er ist ein naher Verwandter der Familie."
+      },
+      {
+        "key": "motif-186",
+        "title": "Die Frauen sprechen Noomi Mut zu",
+        "reference": "Rut 4,13–15",
+        "description": "Rut hält ihren neugeborenen Sohn im Arm. Während die Frauen im Vordergrund Noomi beglückwünschen, ist die Mutter mit ihrem Kind rechts im Hintergrund zu sehen."
+      }
+    ],
+    "portrait": {
+      "phase": "Nach dem Tod ihres Mannes, beim Aufbruch mit Noomi",
+      "ref": "Rut 1,14–17"
+    }
+  },
+  {
+    "id": "tipnr-H0635",
+    "name": "Ester",
+    "aliases": [
+      "Esther",
+      "Hadassa"
+    ],
+    "scenes": [
+      {
+        "key": "motif-060",
+        "title": "Esters Entschluss",
+        "reference": "Ester 4,13–17",
+        "description": "Ester sitzt im Palast und lässt Mordechai ihren Entschluss übermitteln. Ihr Volk soll drei Tage fasten. Dann will sie vor den König treten, obwohl sie nicht gerufen wurde."
+      },
+      {
+        "key": "szene-ester-vor-dem-koenig",
+        "title": "Ester tritt vor den König",
+        "reference": "Ester 5,1–2",
+        "description": "Am dritten Tag tritt Ester vor den König. Er streckt ihr das goldene Zepter entgegen und gewährt ihr damit Gehör. Die Illustration zeigt Ester vor dem Thron, als sie die Spitze des Zepters berührt."
+      },
+      {
+        "key": "szene-atlas-mordechai-ring",
+        "title": "Der Siegelring für Mordechai",
+        "reference": "Ester 8,1–2",
+        "description": "Ester hat dem König erklärt, in welcher Beziehung Mordechai zu ihr steht. Er wird vorgelassen und erhält den Siegelring. Ester betraut ihn anschließend mit Hamans Haus."
+      }
+    ],
+    "portrait": {
+      "phase": "Vor der ersten Audienz beim König",
+      "ref": "Ester 2,12–17"
+    }
+  },
+  {
+    "id": "tipnr-H7259",
+    "name": "Rebekka",
+    "aliases": [
+      "Rebecca"
+    ],
+    "scenes": [
+      {
+        "key": "szene-rebekka-wasser",
+        "title": "Rebekka schöpft Wasser",
+        "reference": "1. Mose 24,17–20",
+        "description": "Am Brunnen gießt Rebekka Wasser aus ihrem Krug in die Schale des Reisenden. Auch für seine Kamele, die hinter den beiden warten, bietet sie an zu schöpfen."
+      },
+      {
+        "key": "szene-rebekka-aufbruch",
+        "title": "Rebekka bricht auf",
+        "reference": "1. Mose 24,57–61",
+        "description": "Rebekka hat sich entschieden, mit Abrahams Knecht zu reisen. Mit dem Gepäck über der Schulter nimmt sie Abschied von ihrer Familie. Bei den Kamelen wartet bereits ihre Begleitung."
+      }
+    ],
+    "portrait": {
+      "phase": "Bei der Begegnung am Brunnen",
+      "ref": "1. Mose 24,15–20"
+    }
+  },
+  {
+    "id": "tipnr-H3812",
+    "name": "Lea",
+    "aliases": [
+      "Leah"
+    ],
+    "scenes": [
+      {
+        "key": "szene-lea-juda",
+        "title": "Lea gibt Juda seinen Namen",
+        "reference": "1. Mose 29,35",
+        "description": "Lea hält ihr viertes Kind, einen Sohn, im Arm. Sie gibt ihm den Namen Juda und verbindet die Namensgebung mit ihrem Dank an Gott."
+      },
+      {
+        "key": "szene-atlas-ruben-feld",
+        "title": "Ruben bringt seiner Mutter Früchte",
+        "reference": "1. Mose 30,14",
+        "description": "Lea empfängt die Früchte, die ihr Sohn Ruben auf dem Feld gefunden hat. Daraufhin bittet Rahel sie um einen Teil davon."
+      },
+      {
+        "key": "szene-schwestern-feld",
+        "title": "Rahel und Lea beraten sich mit Jakob",
+        "reference": "1. Mose 31,4–16",
+        "description": "Bei der Herde hört Lea mit Rahel, weshalb Jakob fortziehen will. Lea sitzt rechts und wendet sich ihrer Schwester zu. Gemeinsam erklären die beiden, dass sie mitgehen."
+      }
+    ],
+    "portrait": {
+      "phase": "Als ältere Tochter Labans",
+      "ref": "1. Mose 29,16–17"
+    }
+  },
+  {
+    "id": "tipnr-H7354",
+    "name": "Rahel",
+    "aliases": [
+      "Rachel"
+    ],
+    "scenes": [
+      {
+        "key": "szene-rahel-herde",
+        "title": "Rahel kommt mit der Herde",
+        "reference": "1. Mose 29,6–10",
+        "description": "Rahel kommt mit den Schafen ihres Vaters zur Tränke. Jakob sieht sie am Brunnen, wälzt den Stein von der Öffnung und tränkt ihre Herde."
+      },
+      {
+        "key": "szene-atlas-ruben-feld",
+        "title": "Ruben bringt seiner Mutter Früchte",
+        "reference": "1. Mose 30,14",
+        "description": "Rahel sieht, was Ruben seiner Mutter Lea gebracht hat. Sie wendet sich an ihre Schwester und bittet sie um einige der Früchte."
+      },
+      {
+        "key": "szene-schwestern-feld",
+        "title": "Rahel und Lea beraten sich mit Jakob",
+        "reference": "1. Mose 31,4–16",
+        "description": "Jakob bespricht mit Rahel und Lea den Aufbruch aus Labans Haus. Rahel steht zwischen den beiden und hält ihren Umhang zusammen. Die Schwestern unterstützen Jakobs Entschluss zur Rückkehr."
+      }
+    ],
+    "portrait": {
+      "phase": "Als Hirtin am Brunnen",
+      "ref": "1. Mose 29,6–12"
+    }
+  },
+  {
+    "id": "tipnr-G3137G",
+    "name": "Maria, Mutter Jesu",
+    "aliases": [
+      "Maria",
+      "Maria von Nazareth",
+      "Maria aus Nazareth",
+      "Mutter Jesu"
+    ],
+    "scenes": [
+      {
+        "key": "motif-168",
+        "title": "Maria hört die Botschaft",
+        "reference": "Lukas 1,30–33",
+        "description": "In Nazareth unterbricht Maria ihre Arbeit und wendet sich Gabriel zu. Er kündigt ihr an, dass sie einen Sohn bekommen und ihm den Namen Jesus geben soll."
+      },
+      {
+        "key": "motif-086",
+        "title": "Maria und Elisabeth begrüßen sich",
+        "reference": "Lukas 1,39–45",
+        "description": "An der Schwelle begrüßt Maria ihre Verwandte Elisabeth. Die beiden Frauen erwarten ein Kind. Elisabeth spricht Maria beim Empfang ihren Segen zu."
+      },
+      {
+        "key": "motif-087",
+        "title": "In Windeln gewickelt",
+        "reference": "Lukas 2,6–7",
+        "description": "Nach der Geburt in Betlehem legt Maria das gewickelte Kind in eine Krippe. Ihre Hände ruhen am Tuch um den Säugling."
+      },
+      {
+        "key": "szene-atlas-hanna-kind",
+        "title": "Hanna spricht von dem Kind",
+        "reference": "Lukas 2,36–38",
+        "description": "Maria hat ihren neugeborenen Sohn in den Tempel gebracht. Dort begegnet ihr die alte Prophetin Hanna, die Gott dankt und anderen von dem Kind erzählt."
+      },
+      {
+        "key": "motif-165",
+        "title": "Gaben im Haus",
+        "reference": "Matthäus 2,9–11",
+        "description": "Die Sterndeuter haben das Haus erreicht, in dem sie das Kind und seine Mutter finden. Maria hält Jesus auf dem Schoß, als die Besucher ihre Gaben bringen."
+      },
+      {
+        "key": "motif-033",
+        "title": "Gemeinschaft unter dem Kreuz",
+        "reference": "Johannes 19,25–27",
+        "description": "Am Kreuz stehen Maria und der Jünger, den Jesus liebt. Jesus vertraut sie einander an. Im Bild wenden sich der Jünger und die Mutter einander zu."
+      }
+    ],
+    "portrait": {
+      "phase": "Bei der Ankündigung in Nazareth",
+      "ref": "Lukas 1,26–38"
+    }
+  },
+  {
+    "id": "tipnr-G2424G",
+    "name": "Jesus von Nazareth",
+    "aliases": [
+      "Jesus",
+      "Christus",
+      "Immanuel",
+      "Jesus Christus"
+    ],
+    "scenes": [
+      {
+        "key": "motif-087",
+        "title": "In Windeln gewickelt",
+        "reference": "Lukas 2,6–7",
+        "description": "Das neugeborene Kind liegt in Windeln im Stroh. Maria beugt sich über die Krippe, während Josef neben ihr steht."
+      },
+      {
+        "key": "szene-atlas-hanna-kind",
+        "title": "Hanna spricht von dem Kind",
+        "reference": "Lukas 2,36–38",
+        "description": "Noch als Säugling wird Jesus von seinen Eltern in den Tempel gebracht. Hanna erkennt in dem Kind einen Grund zur Hoffnung und berichtet anderen von ihm."
+      },
+      {
+        "key": "motif-165",
+        "title": "Gaben im Haus",
+        "reference": "Matthäus 2,9–11",
+        "description": "Jesus sitzt als kleines Kind auf Marias Schoß. Die Sterndeuter treten heran und bringen ihre Gaben."
+      },
+      {
+        "key": "motif-031",
+        "title": "Die Taufe am Jordan",
+        "reference": "Matthäus 3,13–17",
+        "description": "Johannes tauft Jesus im Jordan. Jesus steht im Wasser und schaut hinauf. Über ihm erscheint der Geist Gottes wie eine Taube."
+      },
+      {
+        "key": "szene-atlas-andreas-simon",
+        "title": "Andreas bringt Simon zu Jesus",
+        "reference": "Johannes 1,40–42",
+        "description": "Andreas stellt Jesus seinen Bruder vor. Jesus spricht Simon mit Namen an und kündigt an, dass er Kephas heißen wird."
+      },
+      {
+        "key": "szene-atlas-zebedaeus-ruf",
+        "title": "Die Brüder verlassen das Boot",
+        "reference": "Markus 1,19–20",
+        "description": "Am See begegnet Jesus den beiden Söhnen des Zebedäus bei der Arbeit. Er ruft sie, während sie im Boot ihre Netze instand setzen."
+      },
+      {
+        "key": "motif-088",
+        "title": "Das schwere Netz",
+        "reference": "Lukas 5,4–7",
+        "description": "Jesus hat Simon gebeten, die Netze noch einmal auszuwerfen. Im Boot weist er auf den Fang, während die Fischer das schwere Netz einholen."
+      },
+      {
+        "key": "motif-090",
+        "title": "Das Gespräch am Brunnen",
+        "reference": "Johannes 4,7–14",
+        "description": "Am Jakobsbrunnen in Samarien bittet Jesus eine Frau um Wasser. Vom Schöpfen und Trinken kommen sie auf das lebendige Wasser zu sprechen."
+      },
+      {
+        "key": "motif-084",
+        "title": "Das geöffnete Dach",
+        "reference": "Markus 2,3–5",
+        "description": "Ein Gelähmter wird durch das geöffnete Dach ins überfüllte Haus hinabgelassen. Jesus blickt zur Trage und spricht dem Mann die Vergebung seiner Sünden zu."
+      },
+      {
+        "key": "szene-atlas-johanna-galilaea",
+        "title": "Frauen unterstützen die Reise durch Galiläa",
+        "reference": "Lukas 8,1–3",
+        "description": "Jesus zieht verkündigend durch Städte und Dörfer. Lukas nennt neben den Zwölf auch Frauen, die die Reise mit ihrem eigenen Besitz ermöglichen."
+      },
+      {
+        "key": "motif-007",
+        "title": "Der Sturm legt sich",
+        "reference": "Markus 4,35–41",
+        "description": "Mitten zwischen den Bootsinsassen wendet sich Jesus dem See zu. Nach seinem Wort legt sich der Sturm, und die Jünger fragen, wer er ist."
+      },
+      {
+        "key": "motif-142",
+        "title": "Eine Hand am Gewandsaum",
+        "reference": "Lukas 8,43–48",
+        "description": "Eine Frau berührt von hinten den Saum von Jesu Gewand. Der Ausschnitt folgt ihrer ausgestreckten Hand. Jesus bleibt stehen und hört ihr zu."
+      },
+      {
+        "key": "motif-085",
+        "title": "Das geteilte Essen",
+        "reference": "Markus 6,38–44",
+        "description": "Jesus lässt die Menschen im Gras Platz nehmen, segnet die Brote und gibt sie den Jüngern zum Verteilen. Das Bild folgt dem Brot von Hand zu Hand."
+      },
+      {
+        "key": "motif-091",
+        "title": "Gerstenbrote des Jungen",
+        "reference": "Johannes 6,9–13",
+        "description": "Von einem Kind kommen fünf Gerstenbrote und zwei Fische. Jesus nimmt die Gaben entgegen, dankt und teilt das Essen mit den Versammelten."
+      },
+      {
+        "key": "motif-141",
+        "title": "Jesus lässt die Kinder zu sich",
+        "reference": "Markus 10,13–16",
+        "description": "Die Jünger wollen die Kinder zurückhalten. Jesus lässt sie zu sich kommen, nimmt sie in die Arme und segnet sie."
+      },
+      {
+        "key": "szene-atlas-brueder-plaetze",
+        "title": "Jakobus und Johannes äußern eine Bitte",
+        "reference": "Markus 10,35–40",
+        "description": "Die Söhne des Zebedäus bitten Jesus um Ehrenplätze. Mit dem Bild vom Kelch lenkt er ihre Aufmerksamkeit auf das, was ihm bevorsteht."
+      },
+      {
+        "key": "motif-089",
+        "title": "Zachäus im Baum",
+        "reference": "Lukas 19,2–6",
+        "description": "Auf dem Weg durch Jericho sieht Jesus zu Zachäus hinauf. Der Zöllner ist auf einen Baum geklettert, und Jesus kündigt an, bei ihm einzukehren."
+      },
+      {
+        "key": "szene-atlas-zachaeus-entschluss",
+        "title": "Zachäus sagt Wiedergutmachung zu",
+        "reference": "Lukas 19,5–9",
+        "description": "Jesus ist bei Zachäus eingekehrt. Er hört dessen Ankündigung, Besitz zu teilen und begangenes Unrecht wiedergutzumachen, und spricht dem Haus Heil zu."
+      },
+      {
+        "key": "motif-143",
+        "title": "Jesus weint mit den Trauernden",
+        "reference": "Johannes 11,32–36",
+        "description": "Maria aus Betanien trauert um ihren Bruder Lazarus. Jesus begegnet ihr und weint. Die Zeichnung rückt die Gesichter der beiden nahe zusammen."
+      },
+      {
+        "key": "szene-atlas-lazarus-heraustreten",
+        "title": "Lazarus kommt aus dem Grab",
+        "reference": "Johannes 11,38–44",
+        "description": "Jesus lässt den Stein von der Grabhöhle wegnehmen und ruft Lazarus mit Namen. Als er herauskommt, fordert Jesus die Umstehenden auf, ihm die Tücher abzunehmen."
+      },
+      {
+        "key": "szene-atlas-betanien-narde",
+        "title": "Ein Mahl und der Duft der Narde",
+        "reference": "Johannes 12,1–3",
+        "description": "Sechs Tage vor dem Passafest ist Jesus beim Mahl in Betanien. Lazarus liegt mit ihm zu Tisch, Marta dient und Maria salbt seine Füße."
+      },
+      {
+        "key": "motif-166",
+        "title": "Mäntel auf dem Weg",
+        "reference": "Matthäus 21,8–9",
+        "description": "Beim Einzug in Jerusalem reitet Jesus auf einem Esel. Vor ihm breiten Menschen Kleidungsstücke auf der Straße aus und streuen Zweige."
+      },
+      {
+        "key": "szene-atlas-andreas-philippus",
+        "title": "Eine Bitte der Festbesucher",
+        "reference": "Johannes 12,20–22",
+        "description": "Philippus und Andreas bringen Jesus die Bitte von Menschen, die zum Fest nach Jerusalem gekommen sind und ihn sehen möchten."
+      },
+      {
+        "key": "motif-028",
+        "title": "Die zwei kleinen Münzen",
+        "reference": "Markus 12,41–44",
+        "description": "Jesus beobachtet die Gaben am Tempel. Vorne hält die arme Witwe zwei kleine Münzen in der offenen Hand. Jesus sagt seinen Jüngern, was diese Gabe sie kostet."
+      },
+      {
+        "key": "motif-009",
+        "title": "Die Fußwaschung",
+        "reference": "Johannes 13,3–5",
+        "description": "Jesus bindet sich ein Tuch um und wäscht den Jüngern die Füße. Die Schüssel und seine gebeugte Haltung machen den Dienst sichtbar."
+      },
+      {
+        "key": "motif-032",
+        "title": "Brot und Kelch beim letzten Mahl",
+        "reference": "Lukas 22,19–20",
+        "description": "Beim letzten Mahl bricht Jesus das Brot. Er reicht es den Jüngern und spricht anschließend über den Kelch."
+      },
+      {
+        "key": "motif-179",
+        "title": "Einander lieben",
+        "reference": "Johannes 13,34–35",
+        "description": "Im Kreis seiner Jünger spricht Jesus beim Abschied von der Liebe. Ihre Zuwendung zueinander soll zeigen, dass sie zu ihm gehören."
+      },
+      {
+        "key": "img_000004",
+        "title": "Jesus auf dem Weg",
+        "reference": "Johannes 14,6",
+        "description": "Im Abschiedsgespräch antwortet Jesus auf die Frage des Thomas nach dem Weg. Die Illustration übersetzt sein Wort in das Bild eines Weges und einer offen ausgestreckten Hand."
+      },
+      {
+        "key": "motif-171",
+        "title": "Das letzte Gebet",
+        "reference": "Lukas 23,44–46",
+        "description": "In der Dunkelheit am Kreuz erhebt Jesus noch einmal die Stimme und vertraut sein Leben dem Vater an. Das Bild zeigt sein Gesicht von der Seite."
+      },
+      {
+        "key": "motif-029",
+        "title": "Maria hört ihren Namen",
+        "reference": "Johannes 20,14–17",
+        "description": "Maria Magdalena erkennt Jesus zunächst nicht. Als er sie bei ihrem Namen ruft, wendet sie sich ihm zu. Jesus ist hier über die Schulter zu sehen."
+      },
+      {
+        "key": "motif-026",
+        "title": "Das gebrochene Brot in Emmaus",
+        "reference": "Lukas 24,28–32",
+        "description": "In Emmaus nimmt Jesus am Abend das Brot, segnet und bricht es. In diesem vertrauten Tun erkennen ihn seine beiden Weggefährten."
+      },
+      {
+        "key": "szene-atlas-thomas-begegnung",
+        "title": "Jesus spricht Thomas an",
+        "reference": "Johannes 20,26–29",
+        "description": "Jesus tritt zu den versammelten Jüngern und wendet sich eigens an Thomas. Er lädt ihn ein, seine Hände zu sehen, und antwortet auf dessen Bekenntnis."
+      },
+      {
+        "key": "motif-144",
+        "title": "Frühstück am Ufer",
+        "reference": "Johannes 21,9–13",
+        "description": "Am See brennt ein Kohlenfeuer. Nach dem Fischfang lädt der auferstandene Jesus die Jünger ein und reicht ihnen Brot und Fisch."
+      },
+      {
+        "key": "motif-167",
+        "title": "Die Wolke nimmt ihn auf",
+        "reference": "Apostelgeschichte 1,9–11",
+        "description": "Die Jünger schauen dem auffahrenden Jesus nach. Eine Wolke entzieht ihn ihren Blicken. Im Bild bleibt seine Gestalt im hellen Wolkenraum nur angedeutet."
+      }
+    ],
+    "portrait": {
+      "phase": "Am Beginn seines öffentlichen Wirkens",
+      "ref": "Lukas 3,21–23"
+    }
+  },
+  {
+    "id": "tipnr-H4872",
+    "name": "Mose",
+    "aliases": [
+      "Moses"
+    ],
+    "scenes": [
+      {
+        "key": "motif-002",
+        "title": "Der Korb im Schilf",
+        "reference": "2. Mose 2,3–6",
+        "description": "Als Säugling liegt Mose in einem Korb im Schilf. Die Tochter des Pharaos entdeckt das Kind am Nilufer."
+      },
+      {
+        "key": "szene-atlas-amme-nil",
+        "title": "Eine Amme für das Kind am Nil",
+        "reference": "2. Mose 2,7–9",
+        "description": "Das Kind aus dem Korb darf wieder bei seiner Mutter trinken. Die Tochter des Pharao kennt die Frau als Amme, die ihr die Schwester des Kindes gerufen hat."
+      },
+      {
+        "key": "szene-atlas-mose-adoption",
+        "title": "Der Junge kommt zur Königstochter",
+        "reference": "2. Mose 2,10",
+        "description": "Der Junge kommt aus dem Haushalt der Amme zur Tochter des Pharao. Sie nimmt ihn als Sohn an und gibt ihm den Namen Mose."
+      },
+      {
+        "key": "motif-044",
+        "title": "Am brennenden Busch",
+        "reference": "2. Mose 3,2–5",
+        "description": "In der Wüste sieht Mose einen brennenden Dornbusch, der nicht verbrennt. Er zieht auf Gottes Ruf die Sandalen aus. Eine davon liegt vor seinen nackten Füßen."
+      },
+      {
+        "key": "szene-atlas-aaron-mose",
+        "title": "Aaron begegnet Mose am Gottesberg",
+        "reference": "2. Mose 4,27–28",
+        "description": "Mose trifft auf seinen Bruder Aaron und erzählt ihm die Worte und Zeichen seines Auftrags. Ihre Zusammenarbeit beginnt mit einer persönlichen Begrüßung."
+      },
+      {
+        "key": "szene-atlas-mirjam-aaron",
+        "title": "Drei Geschwister vor dem Zelt",
+        "reference": "4. Mose 12,1–5",
+        "description": "Mose tritt mit seinen Geschwistern vor das Zelt. Die Erzählung legt die Antwort auf Mirjams und Aarons Kritik in Gottes Mund."
+      }
+    ],
+    "portrait": {
+      "phase": "Als Hirte am Dornbusch",
+      "ref": "2. Mose 3,1–6"
+    }
+  },
+  {
+    "id": "tipnr-H1732",
+    "name": "David",
+    "aliases": [
+      "Δαυὶδ",
+      "Λαυὶδ"
+    ],
+    "scenes": [
+      {
+        "key": "motif-162",
+        "title": "Davids Instrument",
+        "reference": "Psalm 151,2 · Brenton, Altgriechisch",
+        "description": "Im griechischen Psalm 151 erinnert sich David an das Instrument, das er mit eigenen Händen gemacht hat. Die Zeichnung zeigt ihn beim Stimmen seiner Saiten."
+      },
+      {
+        "key": "szene-david-salbung",
+        "title": "Samuel salbt David",
+        "reference": "1. Samuel 16,13",
+        "description": "David ist vom Schafehüten zurückgekehrt und kniet vor Samuel. Während seine Brüder zusehen, gießt der Prophet Öl auf Davids Kopf und salbt ihn zum künftigen König."
+      },
+      {
+        "key": "motif-051",
+        "title": "David spielt für Saul",
+        "reference": "1. Samuel 16,14–23",
+        "description": "Der junge David spielt auf dem Saiteninstrument, wenn Saul von Unruhe bedrängt wird. Während David die Saiten zupft, lehnt sich der König zurück."
+      },
+      {
+        "key": "szene-atlas-jonatan-mantel",
+        "title": "Jonatan gibt David seinen Mantel",
+        "reference": "1. Samuel 18,1–4",
+        "description": "Nach der Begegnung mit Saul gewinnt David dessen Sohn Jonatan zum Freund. David empfängt von ihm den Mantel als Teil der Gaben, mit denen Jonatan ihren Bund bekräftigt."
+      },
+      {
+        "key": "szene-atlas-michal-fenster",
+        "title": "Michal hilft David durch das Fenster",
+        "reference": "1. Samuel 19,11–12",
+        "description": "David kann sein bewachtes Haus mit Michals Hilfe durch ein Fenster verlassen. Seine Flucht beginnt noch in der Nacht."
+      },
+      {
+        "key": "szene-atlas-abigail-weg",
+        "title": "Abigail begegnet David auf dem Weg",
+        "reference": "1. Samuel 25,18–24",
+        "description": "Unterwegs begegnet David Abigail und den beladenen Tieren. Er lässt sich auf ihre Bitte ein. In der anschließenden Aussprache hält sie ihn davon ab, sich an Nabals Haus zu rächen."
+      },
+      {
+        "key": "szene-atlas-michal-festzug",
+        "title": "Michal sieht den Einzug der Lade",
+        "reference": "2. Samuel 6,14–16",
+        "description": "Als die Lade nach Jerusalem gebracht wird, tanzt David in einem leinenen Gewand vor ihr her. Vom Fenster aus beobachtet Michal den Einzug."
+      },
+      {
+        "key": "motif-052",
+        "title": "Ein Platz an Davids Tafel",
+        "reference": "2. Samuel 9,10–13",
+        "description": "Als König lässt David Mefi-Boschet, den Sohn seines Freundes Jonatan, regelmäßig an seinem Tisch essen. David ist links im königlichen Mantel zu sehen."
+      },
+      {
+        "key": "szene-atlas-nathan-schaf",
+        "title": "Nathan erzählt vom einzigen Lamm",
+        "reference": "2. Samuel 12,1–7",
+        "description": "David hört Nathans Geschichte vom geraubten Lamm und empört sich über den reichen Mann. Nathan macht ihm daraufhin deutlich, dass das Urteil sein eigenes Handeln trifft."
+      },
+      {
+        "key": "szene-atlas-batseba-nathan",
+        "title": "Nathan kommt zu Batsebas Audienz",
+        "reference": "1. Könige 1,22–24",
+        "description": "Schon hochbetagt hört David Batseba und dann Nathan zur ungeklärten Nachfolge an. Sie machen ihn auf Adonijas Vorgehen aufmerksam."
+      }
+    ],
+    "portrait": {
+      "phase": "Als junger Musiker bei Saul",
+      "ref": "1. Samuel 16,21–23"
+    }
+  },
+  {
+    "id": "tipnr-H3130G",
+    "name": "Josef, Sohn Jakobs",
+    "aliases": [
+      "Joseph",
+      "Josef von Ägypten",
+      "Josef"
+    ],
+    "scenes": [
+      {
+        "key": "motif-122",
+        "title": "Der besondere Rock",
+        "reference": "1. Mose 37,3–4",
+        "description": "Josef empfängt von seinem Vater Jakob ein besonderes Gewand. Hinter den beiden stehen seine Brüder, denen die Bevorzugung ihres jüngeren Bruders auffällt."
+      },
+      {
+        "key": "szene-atlas-ruben-zisterne",
+        "title": "Ruben erhebt Einspruch",
+        "reference": "1. Mose 37,19–24",
+        "description": "Josef ist zu seinen Brüdern gekommen. Während er noch abseits steht, versucht sein ältester Bruder Ruben, ihn vor ihrem tödlichen Vorhaben zu schützen."
+      },
+      {
+        "key": "motif-043",
+        "title": "Josef lagert Korn ein",
+        "reference": "1. Mose 41,47–49",
+        "description": "In den Jahren der reichen Ernte lässt Josef in Ägypten Getreide sammeln. Er überwacht die Einlagerung, damit in der kommenden Hungersnot Vorräte bereitstehen."
+      },
+      {
+        "key": "szene-atlas-ephraim-haus",
+        "title": "Josefs Söhne in Ägypten",
+        "reference": "1. Mose 41,50–52",
+        "description": "In Ägypten gibt Josef seinen beiden Söhnen Namen. Mit dem Namen Ephraim verbindet er die Fruchtbarkeit, die er im Land seines Elends erfahren hat."
+      },
+      {
+        "key": "szene-atlas-benjamin-tisch",
+        "title": "Benjamins Anteil am Tisch",
+        "reference": "1. Mose 43,31–34",
+        "description": "Josef lässt seinen Brüdern Speisen bringen. Seinem jüngeren Bruder Benjamin schickt er eine besonders große Portion, während er seine Herkunft weiter verbirgt."
+      },
+      {
+        "key": "szene-atlas-juda-benjamin",
+        "title": "Juda tritt für Benjamin ein",
+        "reference": "1. Mose 44,30–34",
+        "description": "Josef hört Juda erklären, was Benjamins Verlust für ihren Vater bedeuten würde. Sein Bruder ist bereit, für den Jüngsten selbst zurückzubleiben."
+      },
+      {
+        "key": "szene-atlas-josefssoehne-segen",
+        "title": "Jakob kreuzt beim Segen die Hände",
+        "reference": "1. Mose 48,13–20",
+        "description": "Josef führt seine Söhne zum Segen und ordnet sie nach ihrer Geburtsfolge. Als Jakob die Hände kreuzt, versucht Josef, die rechte auf Manasses Kopf zu lenken."
+      }
+    ],
+    "portrait": {
+      "phase": "Bei der Verwaltung der Ernte in Ägypten",
+      "ref": "1. Mose 41,42–49"
+    }
+  },
+  {
+    "id": "tipnr-G4074G",
+    "name": "Petrus",
+    "aliases": [
+      "Kephas",
+      "Simon",
+      "Simon Petrus"
+    ],
+    "scenes": [
+      {
+        "key": "szene-atlas-andreas-simon",
+        "title": "Andreas bringt Simon zu Jesus",
+        "reference": "Johannes 1,40–42",
+        "description": "Simon steht zwischen seinem Bruder Andreas und Jesus. Andreas hat ihn hierhergeführt. Jesus sieht ihn an und gibt ihm den Namen Kephas, den das Evangelium als Petrus wiedergibt."
+      },
+      {
+        "key": "motif-088",
+        "title": "Das schwere Netz",
+        "reference": "Lukas 5,4–7",
+        "description": "Nach einer erfolglosen Nacht fährt Simon auf Jesu Wort noch einmal hinaus. Mit anderen Fischern zieht er ein so volles Netz heran, dass sie Hilfe vom zweiten Boot brauchen."
+      },
+      {
+        "key": "szene-atlas-juenger-nachtfang",
+        "title": "Vor dem nächtlichen Fischfang",
+        "reference": "Johannes 21,1–3",
+        "description": "Am See von Tiberias kündigt Simon Petrus an, dass er fischen gehen will. Die anderen schließen sich ihm an. Erst am folgenden Morgen begegnen sie Jesus am Ufer."
+      },
+      {
+        "key": "motif-144",
+        "title": "Frühstück am Ufer",
+        "reference": "Johannes 21,9–13",
+        "description": "Am Morgen nach dem großen Fang erreicht Simon Petrus mit den anderen Jüngern das Ufer. Im Bericht zieht er das Netz an Land, bevor Jesus sie zum Essen einlädt."
+      },
+      {
+        "key": "szene-atlas-tabita-aufstehen",
+        "title": "Petrus reicht Tabita die Hand",
+        "reference": "Apostelgeschichte 9,40–41",
+        "description": "Petrus reicht Tabita die Hand und wendet sich zur offenen Tür. Nach seinem Gebet hat sie die Augen geöffnet; nun ruft er die Glaubenden und die Witwen zu ihr."
+      }
+    ],
+    "portrait": {
+      "phase": "Als Fischer am See",
+      "ref": "Matthäus 4,18–20"
+    }
+  },
+  {
+    "id": "tipnr-G3972G",
+    "name": "Paulus",
+    "aliases": [
+      "Saul",
+      "Saulus",
+      "Paul"
+    ],
+    "scenes": [
+      {
+        "key": "szene-atlas-salamis-helfer",
+        "title": "Johannes hilft in Salamis",
+        "reference": "Apostelgeschichte 13,4–5",
+        "description": "Noch unter dem Namen Saulus erreicht er mit Barnabas die Insel Zypern. In Salamis sprechen die beiden in den Synagogen; Johannes ist als Helfer bei ihnen."
+      },
+      {
+        "key": "szene-atlas-timotheus-lystra",
+        "title": "Timotheus schließt sich der Reise an",
+        "reference": "Apostelgeschichte 16,1–4",
+        "description": "In Lystra begegnet Paulus Timotheus und gewinnt ihn für die gemeinsame Reise. Der jüngere Mitarbeiter schließt sich Paulus und Silas an."
+      },
+      {
+        "key": "motif-010",
+        "title": "Lydia am Fluss",
+        "reference": "Apostelgeschichte 16,13–15",
+        "description": "Vor Philippi spricht Paulus am Fluss zu einer Gruppe von Frauen. Unter den Zuhörerinnen ist Lydia, die ihn später in ihr Haus einlädt."
+      },
+      {
+        "key": "szene-atlas-lydia-haus",
+        "title": "Wieder im Haus der Lydia",
+        "reference": "Apostelgeschichte 16,40",
+        "description": "Vor dem Aufbruch aus Philippi sucht Paulus mit Silas Lydias Haus auf. Dort begegnen sie den Glaubenden und ermutigen sie."
+      },
+      {
+        "key": "motif-145",
+        "title": "Handwerk in Korinth",
+        "reference": "Apostelgeschichte 18,1–3",
+        "description": "In Korinth findet Paulus bei Aquila und Priska Unterkunft und Arbeit, weil sie dasselbe Handwerk ausüben. Am gespannten Gewebe arbeiten zwei Männer, eine Frau hält im Hintergrund den Faden."
+      }
+    ],
+    "portrait": {
+      "phase": "Als Handwerker und Verkündiger in Korinth",
+      "ref": "Apostelgeschichte 18,1–4"
+    }
+  },
+  {
+    "id": "tipnr-H5281",
+    "name": "Noomi",
+    "aliases": [
+      "Mara",
+      "Naemi",
+      "Noemi",
+      "Naomi",
+      "Noëmí"
+    ],
+    "scenes": [
+      {
+        "key": "motif-169",
+        "title": "Rut bleibt bei Noomi",
+        "reference": "Rut 1,16–17",
+        "description": "Auf der Rückreise aus Moab hört Noomi Ruts Versprechen, sie zu begleiten. Die ältere Frau nimmt die Hände ihrer Schwiegertochter und blickt ihr ins Gesicht."
+      },
+      {
+        "key": "motif-186",
+        "title": "Die Frauen sprechen Noomi Mut zu",
+        "reference": "Rut 4,13–15",
+        "description": "In Betlehem wenden sich die Frauen Noomi nach der Geburt von Ruts Sohn zu. Die Zeichnung stellt Noomis Gesicht in die Mitte ihres Glückwunsches."
+      }
+    ],
+    "portrait": {
+      "phase": "Bei der Rückkehr nach Bethlehem",
+      "ref": "Rut 1,19–21"
+    }
+  },
+  {
+    "id": "tipnr-H0085",
+    "name": "Abraham",
+    "aliases": [
+      "Abram"
+    ],
+    "scenes": [
+      {
+        "key": "szene-atlas-aufbruch-haran",
+        "title": "Aufbruch aus Haran",
+        "reference": "1. Mose 12,4–5",
+        "description": "Abram zieht mit Sarai und Lot von Haran nach Kanaan. Die gepackten Bündel lassen erkennen, dass die Familie ihren bisherigen Wohnort aufgibt."
+      },
+      {
+        "key": "szene-atlas-lot-ebene",
+        "title": "Lot wählt die Jordanebene",
+        "reference": "1. Mose 13,8–12",
+        "description": "Nach dem Streit unter ihren Hirten schlägt Abram seinem Neffen die Trennung vor. Er überlässt Lot die erste Wahl und bleibt selbst im Land Kanaan."
+      },
+      {
+        "key": "motif-040",
+        "title": "Abram zählt Sterne",
+        "reference": "1. Mose 15,5",
+        "description": "Gott führt Abram aus dem Zelt und lässt ihn zum Nachthimmel blicken. So unzählbar wie die Sterne sollen seine Nachkommen sein."
+      },
+      {
+        "key": "szene-hagar-abschied",
+        "title": "Abraham verabschiedet Hagar und Ismael",
+        "reference": "1. Mose 21,14",
+        "description": "Früh am Morgen gibt Abraham Hagar Brot und einen Schlauch Wasser mit. Er schickt sie und ihren gemeinsamen Sohn Ismael fort. Ihr Weg führt in die Wüste bei Beerscheba."
+      }
+    ],
+    "portrait": {
+      "phase": "Bei der Verheißung unter dem Sternenhimmel",
+      "ref": "1. Mose 15,2–6"
+    }
+  },
+  {
+    "id": "tipnr-H1904",
+    "name": "Hagar",
+    "aliases": [
+      "Agar"
+    ],
+    "scenes": [
+      {
+        "key": "szene-hagar-abschied",
+        "title": "Abraham verabschiedet Hagar und Ismael",
+        "reference": "1. Mose 21,14",
+        "description": "Hagar nimmt von Abraham Brot und einen Wasserschlauch entgegen. Ihr Sohn Ismael wartet mit einem Stab hinter ihr. Ihr Weg führt in die Wüste bei Beerscheba."
+      },
+      {
+        "key": "motif-041",
+        "title": "Hagar sieht den Brunnen",
+        "reference": "1. Mose 21,17–19",
+        "description": "In der Wüste sind Hagars Wasservorräte erschöpft. Gott öffnet ihr die Augen für einen Brunnen. Sie füllt den Schlauch und gibt ihrem Sohn zu trinken."
+      }
+    ],
+    "portrait": {
+      "phase": "An der Wasserquelle auf dem Weg nach Schur",
+      "ref": "1. Mose 16,6–11"
+    }
+  },
+  {
+    "id": "tipnr-G3137I",
+    "name": "Maria Magdalena",
+    "aliases": [
+      "Maria",
+      "Maria von Magdala",
+      "Maria aus Magdala"
+    ],
+    "scenes": [
+      {
+        "key": "szene-atlas-johanna-galilaea",
+        "title": "Frauen unterstützen die Reise durch Galiläa",
+        "reference": "Lukas 8,1–3",
+        "description": "Maria Magdalena gehört zu den Frauen, die Jesus auf dem Weg durch die Städte und Dörfer begleiten. Im Bild hilft sie Johanna bei den Vorbereitungen für die Reise."
+      },
+      {
+        "key": "motif-034",
+        "title": "Am offenen Grab",
+        "reference": "Markus 16,1–6",
+        "description": "Maria Magdalena kommt mit Maria, der Mutter des Jakobus, und Salome zum Grab, um Jesus zu salben. Im geöffneten Felsengrab begegnen die drei Frauen einem jungen Mann im weißen Gewand."
+      },
+      {
+        "key": "motif-173",
+        "title": "Der Bote am Grab",
+        "reference": "Matthäus 28,5–6",
+        "description": "Im Matthäusevangelium besuchen Maria Magdalena und die andere Maria das Grab. Ein Engel spricht die beiden an und zeigt ihnen die Stelle, an der Jesus gelegen hat."
+      },
+      {
+        "key": "motif-029",
+        "title": "Maria hört ihren Namen",
+        "reference": "Johannes 20,14–17",
+        "description": "Im Garten hält Maria den Auferstandenen zunächst für den Gärtner. Erst als Jesus ihren Namen sagt, erkennt sie ihn. Ihr aufblickendes Gesicht steht im Zentrum."
+      },
+      {
+        "key": "szene-atlas-johanna-zeugnis",
+        "title": "Die Frauen berichten den Aposteln",
+        "reference": "Lukas 24,8–11",
+        "description": "Lukas nennt Maria Magdalena neben Johanna und Maria, der Mutter des Jakobus. Gemeinsam berichten sie den Elf und den übrigen Anwesenden von ihrer Erfahrung am Grab."
+      }
+    ],
+    "portrait": {
+      "phase": "Am Grab, als sie ihren Namen hört",
+      "ref": "Johannes 20,14–18"
+    }
+  },
+  {
+    "id": "tipnr-G2491G",
+    "name": "Johannes der Täufer",
+    "aliases": [
+      "Johannes"
+    ],
+    "scenes": [
+      {
+        "key": "szene-atlas-johannes-schreibtafel",
+        "title": "Der Name des Kindes",
+        "reference": "Lukas 1,57–64",
+        "description": "Elisabeth hält ihren neugeborenen Sohn. Bei seiner Beschneidung am achten Tag erhält er den Namen Johannes, den beide Eltern gegen den Vorschlag der Verwandten bestätigen."
+      },
+      {
+        "key": "motif-031",
+        "title": "Die Taufe am Jordan",
+        "reference": "Matthäus 3,13–17",
+        "description": "Johannes tauft Jesus im Jordan. Die Zeichnung zeigt ihn links im rauen Gewand, eine Hand an Jesu Schulter. Über dem Wasser ist die Taube zu sehen."
+      },
+      {
+        "key": "szene-johannes-boten",
+        "title": "Johannes sendet zwei Boten",
+        "reference": "Lukas 7,18–20",
+        "description": "Johannes empfängt in der Gefangenschaft zwei seiner Jünger. Er beauftragt sie, Jesus zu fragen, ob er der Erwartete sei oder ob sie auf einen anderen warten sollen."
+      }
+    ],
+    "portrait": {
+      "phase": "Als Prediger am Jordan",
+      "ref": "Markus 1,4–8"
+    }
+  },
+  {
+    "id": "tipnr-H1162G",
+    "name": "Boas",
+    "aliases": [
+      "Boaz"
+    ],
+    "scenes": [
+      {
+        "key": "szene-rut-boas",
+        "title": "Boas spricht mit Rut auf dem Feld",
+        "reference": "Rut 2,8–12",
+        "description": "Mitten auf dem Erntefeld spricht Boas mit Rut, die gesammelte Halme im Arm hält. Er lädt sie ein, bei seinen Erntearbeiterinnen zu bleiben und vom bereitstehenden Wasser zu trinken."
+      },
+      {
+        "key": "motif-185",
+        "title": "Rut bittet um Schutz",
+        "reference": "Rut 3,9–11",
+        "description": "Auf der Tenne hört Boas Rut zu. Sie bittet ihn als Verwandten ihrer Familie um Schutz. Er segnet sie und verspricht, sich für sie einzusetzen."
+      }
+    ],
+    "portrait": {
+      "phase": "Bei der Begegnung auf dem Feld",
+      "ref": "Rut 2,4–12"
+    }
+  },
+  {
+    "id": "tipnr-H8050G",
+    "name": "Samuel",
+    "aliases": [],
+    "scenes": [
+      {
+        "key": "szene-atlas-samuel-gebracht",
+        "title": "Hanna bringt Samuel nach Schilo",
+        "reference": "1. Samuel 1,24–28",
+        "description": "Noch als kleines Kind kommt Samuel mit seiner Mutter nach Schilo. Hanna stellt ihn Eli vor. Hier wird Samuel später im Heiligtum dienen."
+      },
+      {
+        "key": "motif-012",
+        "title": "Samuel hört den Ruf",
+        "reference": "1. Samuel 3,3–10",
+        "description": "Der junge Samuel hört nachts seinen Namen. Nachdem Eli ihm erklärt hat, wie er antworten soll, lauscht Samuel in der Nähe seines Lagers auf Gottes Ruf."
+      },
+      {
+        "key": "szene-david-salbung",
+        "title": "Samuel salbt David",
+        "reference": "1. Samuel 16,13",
+        "description": "Samuel hebt das Ölhorn über Davids Kopf. Die Brüder stehen hinter dem jungen Hirten und sehen zu, wie Samuel ihn in Betlehem salbt."
+      }
+    ],
+    "portrait": {
+      "phase": "Als Junge beim nächtlichen Ruf in Schilo",
+      "ref": "1. Samuel 3,3–10"
+    }
+  },
+  {
+    "id": "tipnr-H0452G",
+    "name": "Elia",
+    "aliases": [
+      "Elias",
+      "Elija"
+    ],
+    "scenes": [
+      {
+        "key": "motif-053",
+        "title": "Mehl und Öl in Sarepta",
+        "reference": "1. Könige 17,12–16",
+        "description": "Elia ist zu Gast bei einer Witwe in Sarepta. Sie bereitet aus ihren letzten Vorräten Brot. Hinter der Frau und ihrem Sohn wartet Elia mit seinem Stab."
+      },
+      {
+        "key": "motif-054",
+        "title": "Elia am Eingang der Höhle",
+        "reference": "1. Könige 19,11–13",
+        "description": "Am Horeb hört Elia ein leises Sausen. Er verhüllt sein Gesicht im Mantel und tritt an den Eingang der Höhle."
+      },
+      {
+        "key": "szene-atlas-elisa-pflug",
+        "title": "Elia wirft seinen Mantel über Elisa",
+        "reference": "1. Könige 19,19–21",
+        "description": "Elia tritt auf den pflügenden Elisa zu und wirft ihm den Mantel über. Aus der Begegnung auf dem Feld geht ihre gemeinsame Zeit als Lehrer und Schüler hervor."
+      }
+    ],
+    "portrait": {
+      "phase": "Am Eingang der Höhle am Horeb",
+      "ref": "1. Könige 19,11–13"
+    }
+  },
+  {
+    "id": "tipnr-H0121G",
+    "name": "Adam",
+    "aliases": [],
+    "scenes": [
+      {
+        "key": "szene-atlas-eden-weg",
+        "title": "Der Weg aus dem Garten",
+        "reference": "1. Mose 3,21–24",
+        "description": "Adam verlässt mit Eva den Garten. Außerhalb seiner vertrauten Umgebung wird er den Ackerboden bearbeiten, von dem die Erzählung auch seine Herkunft ableitet."
+      },
+      {
+        "key": "szene-atlas-set-geburt",
+        "title": "Eva gibt Set seinen Namen",
+        "reference": "1. Mose 4,25",
+        "description": "Adam wird nach dem Verlust Abels erneut Vater. Der Stammbaum der Lutherbibel von 1912 gibt für die Geburt Sets 130 Jahre an (1. Mose 5,3). Im Familienbild ist der Abstand zur Zeit im Garten an seinen Zügen abzulesen."
+      }
+    ],
+    "portrait": {
+      "phase": "Außerhalb des Gartens",
+      "ref": "1. Mose 3,21–24"
+    }
+  },
+  {
+    "id": "tipnr-H2332",
+    "name": "Eva",
+    "aliases": [],
+    "scenes": [
+      {
+        "key": "szene-atlas-eden-weg",
+        "title": "Der Weg aus dem Garten",
+        "reference": "1. Mose 3,21–24",
+        "description": "Eva geht mit Adam aus dem Garten. Beide tragen die Kleider, mit denen Gott sie vor dem Aufbruch bekleidet hat."
+      },
+      {
+        "key": "szene-atlas-set-geburt",
+        "title": "Eva gibt Set seinen Namen",
+        "reference": "1. Mose 4,25",
+        "description": "Eva gibt ihrem neugeborenen Sohn den Namen Set. Mit diesem Namen verbindet sie die Erinnerung an Abel, den sie verloren hat."
+      }
+    ],
+    "portrait": {
+      "phase": "Mutterschaft nach dem Verlust",
+      "ref": "1. Mose 4,25"
+    }
+  },
+  {
+    "id": "tipnr-H7014B",
+    "name": "Kain",
+    "aliases": [],
+    "scenes": [
+      {
+        "key": "szene-atlas-brueder-arbeit",
+        "title": "Hirte und Ackerbauer",
+        "reference": "1. Mose 4,2",
+        "description": "Kain bearbeitet den Boden. Die Furche vor ihm und die Herde bei seinem Bruder zeigen, woher später ihre unterschiedlichen Gaben kommen."
+      },
+      {
+        "key": "szene-atlas-gaben-brueder",
+        "title": "Die Gaben der Brüder",
+        "reference": "1. Mose 4,3–5",
+        "description": "Kain bringt Früchte des Bodens dar. Als seine Gabe anders aufgenommen wird als die seines Bruders, wird er zornig und senkt den Blick."
+      }
+    ],
+    "portrait": {
+      "phase": "Ackerbauer und Bruder",
+      "ref": "1. Mose 4,2–7"
+    }
+  },
+  {
+    "id": "tipnr-H1893",
+    "name": "Abel",
+    "aliases": [],
+    "scenes": [
+      {
+        "key": "szene-atlas-brueder-arbeit",
+        "title": "Hirte und Ackerbauer",
+        "reference": "1. Mose 4,2",
+        "description": "Abel hütet die Schafe, während sein Bruder den Acker bestellt. Die Illustration stellt die beiden Tätigkeiten nebeneinander, mit denen die Erzählung die Brüder vorstellt."
+      },
+      {
+        "key": "szene-atlas-gaben-brueder",
+        "title": "Die Gaben der Brüder",
+        "reference": "1. Mose 4,3–5",
+        "description": "Abel gibt von den Erstlingen seiner Herde. Die Erzählung stellt seine Gabe den Feldfrüchten Kains gegenüber und berichtet, dass Gott Abel und seine Gabe ansieht."
+      }
+    ],
+    "portrait": {
+      "phase": "Hirte und Opfernder",
+      "ref": "1. Mose 4,2–5"
+    }
+  },
+  {
+    "id": "tipnr-H5146",
+    "name": "Noah",
+    "aliases": [
+      "Noa"
+    ],
+    "scenes": [
+      {
+        "key": "szene-atlas-arche-eintritt",
+        "title": "Die Familie betritt die Arche",
+        "reference": "1. Mose 7,7",
+        "description": "Noah betritt mit seiner Familie die Arche, bevor das Wasser steigt. Am Eingang bleibt im Bild noch der Weg sichtbar, auf dem die Angehörigen nachkommen."
+      },
+      {
+        "key": "szene-atlas-arche-austritt",
+        "title": "Wieder auf festem Boden",
+        "reference": "1. Mose 8,15–19",
+        "description": "Auf Gottes Wort geht Noah mit seiner Familie aus der Arche. Nach der langen Zeit auf dem Wasser betritt er wieder festen Boden."
+      },
+      {
+        "key": "motif-024",
+        "title": "Der Bogen in der Wolke",
+        "reference": "1. Mose 9,12–16",
+        "description": "Noah sieht mit Angehörigen zum Bogen in der Regenwolke hinauf. In der Erzählung ist er das Zeichen des Bundes, den Gott mit Noah und allen Lebewesen schließt."
+      }
+    ],
+    "portrait": {
+      "phase": "Bau und Vorbereitung",
+      "ref": "1. Mose 6,13–22"
+    }
+  },
+  {
+    "id": "sz-frau-noahs",
+    "name": "Frau Noahs",
+    "aliases": [],
+    "scenes": [
+      {
+        "key": "szene-atlas-arche-eintritt",
+        "title": "Die Familie betritt die Arche",
+        "reference": "1. Mose 7,7",
+        "description": "Die ungenannte Frau Noahs geht mit ihrem Mann, ihren Söhnen und deren Frauen in die Arche. Das Bild hält ihren Schritt über die hölzerne Schwelle fest."
+      },
+      {
+        "key": "szene-atlas-arche-austritt",
+        "title": "Wieder auf festem Boden",
+        "reference": "1. Mose 8,15–19",
+        "description": "Noahs Frau verlässt das Schiff mit den anderen Angehörigen. Die offene Landschaft gibt dem Schritt ins Freie ein anderes Gewicht als zuvor der enge Eingang."
+      }
+    ],
+    "portrait": {
+      "phase": "Beim Eintritt in die Arche",
+      "ref": "1. Mose 7,7"
+    }
+  },
+  {
+    "id": "tipnr-H8283",
+    "name": "Sara",
+    "aliases": [
+      "Sarai",
+      "Sarah"
+    ],
+    "scenes": [
+      {
+        "key": "szene-atlas-aufbruch-haran",
+        "title": "Aufbruch aus Haran",
+        "reference": "1. Mose 12,4–5",
+        "description": "In dieser frühen Szene heißt Sara noch Sarai. Mit Abram und dessen Neffen Lot verlässt sie Haran und gehört zu denen, die auf dem Weg nach Kanaan ihren Haushalt mitnehmen."
+      },
+      {
+        "key": "szene-atlas-sara-isaak",
+        "title": "Sara spricht über ihr Lachen",
+        "reference": "1. Mose 21,1–7",
+        "description": "Sara hält den Sohn, dessen Geburt sie sich in ihrem Alter kaum vorstellen konnte. Jetzt spricht sie vom Lachen, das Gott ihr bereitet hat."
+      }
+    ],
+    "portrait": {
+      "phase": "Gelächter an der Zeltöffnung",
+      "ref": "1. Mose 18,9–15"
+    }
+  },
+  {
+    "id": "tipnr-H3327",
+    "name": "Isaak",
+    "aliases": [
+      "Isaac"
+    ],
+    "scenes": [
+      {
+        "key": "szene-atlas-sara-isaak",
+        "title": "Sara spricht über ihr Lachen",
+        "reference": "1. Mose 21,1–7",
+        "description": "Isaak erscheint als neugeborenes Kind im Arm seiner alten Mutter. Ihr Lachen und Abrahams Namengebung begleiten seinen Eintritt in die Familiengeschichte."
+      },
+      {
+        "key": "szene-atlas-machpela-brueder",
+        "title": "Isaak und Ismael in Machpela",
+        "reference": "1. Mose 25,8–10",
+        "description": "Mit 75 Jahren begräbt Isaak seinen Vater in der Höhle Machpela. Neben ihm steht sein älterer Halbbruder Ismael. Die Altersangabe ergibt sich aus Abrahams Alter bei Isaaks Geburt und bei seinem Tod (1. Mose 21,5 und 25,7)."
+      },
+      {
+        "key": "szene-atlas-esau-vater",
+        "title": "Esau kommt zu seinem Vater",
+        "reference": "1. Mose 27,30–38",
+        "description": "Der alte Isaak erkennt an Esaus Stimme, dass gerade sein anderer Sohn vor ihm steht. Er erschrickt über die Verwechslung und erinnert sich an den schon erteilten Segen."
+      }
+    ],
+    "portrait": {
+      "phase": "Begegnung mit Rebekka",
+      "ref": "1. Mose 24,63–67"
+    }
+  },
+  {
+    "id": "tipnr-H3458G",
+    "name": "Ismael",
+    "aliases": [
+      "Ismail"
+    ],
+    "scenes": [
+      {
+        "key": "szene-hagar-abschied",
+        "title": "Abraham verabschiedet Hagar und Ismael",
+        "reference": "1. Mose 21,14",
+        "description": "Während Abraham seiner Mutter Brot und Wasser gibt, wartet Ismael mit seinem Stab. Gemeinsam mit Hagar muss er den Haushalt seines Vaters verlassen."
+      },
+      {
+        "key": "szene-atlas-machpela-brueder",
+        "title": "Isaak und Ismael in Machpela",
+        "reference": "1. Mose 25,8–10",
+        "description": "Ismael bestattet seinen Vater zusammen mit seinem vierzehn Jahre jüngeren Halbbruder Isaak. Ismael ist hier bereits 89 Jahre alt, wie sich aus Abrahams Alter bei seiner Geburt und bei seinem Tod ergibt (1. Mose 16,16 und 25,7)."
+      }
+    ],
+    "portrait": {
+      "phase": "Bogenschütze in Paran",
+      "ref": "1. Mose 21,20–21"
+    }
+  },
+  {
+    "id": "tipnr-H3478",
+    "name": "Jakob",
+    "aliases": [
+      "Israel"
+    ],
+    "scenes": [
+      {
+        "key": "motif-042",
+        "title": "Jakobs Traum",
+        "reference": "1. Mose 28,10–13",
+        "description": "Auf dem Weg nach Haran schläft Jakob neben einem Stein. Im Traum sieht er die Verbindung zwischen Erde und Himmel und hört die Zusage, auf seinem Weg begleitet zu werden."
+      },
+      {
+        "key": "szene-rahel-herde",
+        "title": "Rahel kommt mit der Herde",
+        "reference": "1. Mose 29,6–10",
+        "description": "Jakob ist am Brunnen angekommen. Hinter Rahel und ihrer Herde ist am Wasser der Mann bei der Arbeit zu sehen, der den Stein fortwälzt und die Tiere tränkt."
+      },
+      {
+        "key": "szene-atlas-laban-begruessung",
+        "title": "Laban begrüßt seinen Neffen",
+        "reference": "1. Mose 29,12–14",
+        "description": "Jakob begegnet nach seiner Reise dem Bruder seiner Mutter. Laban begrüßt ihn als Verwandten, und Jakob erzählt ihm, was ihn hergeführt hat."
+      },
+      {
+        "key": "szene-schwestern-feld",
+        "title": "Rahel und Lea beraten sich mit Jakob",
+        "reference": "1. Mose 31,4–16",
+        "description": "Jakob lässt Rahel und Lea zu seiner Herde aufs Feld rufen. Dort erzählt er ihnen von seinem Entschluss zur Rückkehr und hört die gemeinsame Antwort der Schwestern."
+      },
+      {
+        "key": "szene-atlas-laban-vereinbarung",
+        "title": "Steine als Zeugen",
+        "reference": "1. Mose 31,44–52",
+        "description": "Jakob richtet einen Stein auf, seine Angehörigen sammeln weitere Steine zu einem Haufen. Dieser Ort soll die Abmachung mit Laban bezeugen."
+      },
+      {
+        "key": "szene-atlas-brueder-begegnung",
+        "title": "Esau umarmt Jakob",
+        "reference": "1. Mose 33,3–4",
+        "description": "Zwanzig Jahre hat Jakob bei Laban verbracht, bevor er ins Land seines Vaters zurückkehrt (1. Mose 31,38.41). Nun umarmt Esau seinen Bruder; nach der langen Trennung weinen beide."
+      },
+      {
+        "key": "motif-122",
+        "title": "Der besondere Rock",
+        "reference": "1. Mose 37,3–4",
+        "description": "Jakob gibt seinem Sohn Josef einen besonderen Rock. Seine sichtbare Bevorzugung weckt bei den Brüdern, die im Hintergrund warten, neue Feindschaft."
+      },
+      {
+        "key": "szene-atlas-josefssoehne-segen",
+        "title": "Jakob kreuzt beim Segen die Hände",
+        "reference": "1. Mose 48,13–20",
+        "description": "Der alte Jakob kreuzt beim Segen die Arme und legt seine rechte Hand auf den jüngeren Ephraim. Als Josef ihn korrigieren will, bleibt Jakob bei dieser Entscheidung."
+      }
+    ],
+    "portrait": {
+      "phase": "Allein auf dem Weg",
+      "ref": "1. Mose 28,10–17"
+    }
+  },
+  {
+    "id": "tipnr-H6215G",
+    "name": "Esau",
+    "aliases": [
+      "Edom"
+    ],
+    "scenes": [
+      {
+        "key": "szene-atlas-esau-vater",
+        "title": "Esau kommt zu seinem Vater",
+        "reference": "1. Mose 27,30–38",
+        "description": "Esau bringt seinem Vater das zubereitete Jagdessen und bittet um seinen Segen. Erst im Gespräch erfährt er, dass sein Bruder ihm zuvorgekommen ist."
+      },
+      {
+        "key": "szene-atlas-brueder-begegnung",
+        "title": "Esau umarmt Jakob",
+        "reference": "1. Mose 33,3–4",
+        "description": "Esau läuft Jakob entgegen, fällt ihm um den Hals und küsst ihn. Die Tränen beider Brüder lösen die Spannung nach der langen Trennung."
+      }
+    ],
+    "portrait": {
+      "phase": "Als erwachsener Jäger im Haus seines Vaters",
+      "ref": "1. Mose 25,27–28"
+    }
+  },
+  {
+    "id": "tipnr-H3837A",
+    "name": "Laban",
+    "aliases": [
+      "Laban, Sohn Betuels"
+    ],
+    "scenes": [
+      {
+        "key": "szene-atlas-laban-begruessung",
+        "title": "Laban begrüßt seinen Neffen",
+        "reference": "1. Mose 29,12–14",
+        "description": "Als Laban hört, dass der Sohn seiner Schwester angekommen ist, eilt er ihm entgegen. Er umarmt Jakob und nimmt ihn in sein Haus auf."
+      },
+      {
+        "key": "szene-atlas-laban-vereinbarung",
+        "title": "Steine als Zeugen",
+        "reference": "1. Mose 31,44–52",
+        "description": "Laban und sein Schwiegersohn stehen nach zwanzig gemeinsamen Jahren vor der Trennung. Laban erklärt den Steinhaufen zum Zeugen ihrer Abmachung, einander jenseits der Grenze keinen Schaden zuzufügen."
+      }
+    ],
+    "portrait": {
+      "phase": "Abschied an der Grenze",
+      "ref": "1. Mose 31,44–49"
+    }
+  },
+  {
+    "id": "tipnr-H3063G",
+    "name": "Juda",
+    "aliases": [
+      "Judah",
+      "Ἰούδα",
+      "Juda in 1. Esdras 5,5"
+    ],
+    "scenes": [
+      {
+        "key": "szene-lea-juda",
+        "title": "Lea gibt Juda seinen Namen",
+        "reference": "1. Mose 29,35",
+        "description": "Juda liegt als neugeborenes Kind in Leas Armen. Seine Mutter gibt ihm den Namen, während sie ihren Dank an Gott ausspricht."
+      },
+      {
+        "key": "szene-atlas-tamar-vaterhaus",
+        "title": "Tamar kehrt in ihr Elternhaus zurück",
+        "reference": "1. Mose 38,11",
+        "description": "Juda fordert Tamar auf, im Elternhaus zu warten. Seine ausgesprochene Bitte und seine unausgesprochene Sorge um Sela bestimmen den Abstand zwischen beiden."
+      },
+      {
+        "key": "szene-atlas-tamar-pfand",
+        "title": "Siegel, Schnur und Stab",
+        "reference": "1. Mose 38,16–18",
+        "description": "Juda erkennt seine verschleierte Schwiegertochter am Weg nicht. Er überlässt ihr Siegel, Schnur und Stab als Pfand für das versprochene Ziegenböckchen."
+      },
+      {
+        "key": "szene-atlas-juda-benjamin",
+        "title": "Juda tritt für Benjamin ein",
+        "reference": "1. Mose 44,30–34",
+        "description": "Juda erinnert an die Bindung seines Vaters an Benjamin. Er bietet an, selbst in Ägypten zu bleiben, damit der jüngste Bruder heimkehren kann."
+      }
+    ],
+    "portrait": {
+      "phase": "Für Benjamin eintreten",
+      "ref": "1. Mose 44,30–34"
+    }
+  },
+  {
+    "id": "tipnr-H7205",
+    "name": "Ruben",
+    "aliases": [
+      "Reuben"
+    ],
+    "scenes": [
+      {
+        "key": "szene-atlas-ruben-feld",
+        "title": "Ruben bringt seiner Mutter Früchte",
+        "reference": "1. Mose 30,14",
+        "description": "Zur Zeit der Weizenernte findet Ruben Feldfrüchte und bringt sie seiner Mutter Lea. Seine kleine Gabe löst ein Gespräch zwischen den Schwestern aus."
+      },
+      {
+        "key": "szene-atlas-ruben-zisterne",
+        "title": "Ruben erhebt Einspruch",
+        "reference": "1. Mose 37,19–24",
+        "description": "Ruben widerspricht seinen Brüdern, als sie Josef töten wollen. Sein Vorschlag, ihn in die Zisterne zu werfen, soll ihm die Möglichkeit geben, Josef später zum Vater zurückzubringen."
+      }
+    ],
+    "portrait": {
+      "phase": "Ältester bei der Grube",
+      "ref": "1. Mose 37,21–22"
+    }
+  },
+  {
+    "id": "tipnr-H1144G",
+    "name": "Benjamin",
+    "aliases": [
+      "Ben-Oni",
+      "Ben-Jamin"
+    ],
+    "scenes": [
+      {
+        "key": "szene-atlas-benjamin-tisch",
+        "title": "Benjamins Anteil am Tisch",
+        "reference": "1. Mose 43,31–34",
+        "description": "Benjamin bekommt bei der Mahlzeit einen fünfmal so großen Anteil wie die übrigen Brüder. Noch weiß er nicht, dass ihr ägyptischer Gastgeber sein eigener Bruder Josef ist."
+      },
+      {
+        "key": "szene-atlas-juda-benjamin",
+        "title": "Juda tritt für Benjamin ein",
+        "reference": "1. Mose 44,30–34",
+        "description": "Benjamin soll in Ägypten zurückbleiben. Während er bei seinen Brüdern wartet, tritt Juda für ihn ein und bietet sich an seiner Stelle an."
+      }
+    ],
+    "portrait": {
+      "phase": "Begegnung in Ägypten",
+      "ref": "1. Mose 43,29–31"
+    }
+  },
+  {
+    "id": "tipnr-H0669G",
+    "name": "Ephraim",
+    "aliases": [
+      "Ephron",
+      "Efraim"
+    ],
+    "scenes": [
+      {
+        "key": "szene-atlas-ephraim-haus",
+        "title": "Josefs Söhne in Ägypten",
+        "reference": "1. Mose 41,50–52",
+        "description": "Vor der Hungersnot wird Ephraim als zweiter Sohn Josefs und Asenats geboren. Die Illustration führt beide Brüder in einer häuslichen Szene zusammen."
+      },
+      {
+        "key": "szene-atlas-josefssoehne-segen",
+        "title": "Jakob kreuzt beim Segen die Hände",
+        "reference": "1. Mose 48,13–20",
+        "description": "Ephraim empfängt mit seinem älteren Bruder Manasse den Segen. Jakob legt ihm die rechte Hand auf den Kopf, die Josef für den Erstgeborenen vorgesehen hatte."
+      }
+    ],
+    "portrait": {
+      "phase": "Der jüngere beim Segen",
+      "ref": "1. Mose 48,13–20"
+    }
+  },
+  {
+    "id": "tipnr-H4519G",
+    "name": "Manasse (Sohn Josefs)",
+    "aliases": [
+      "Manasse",
+      "Manasses"
+    ],
+    "scenes": [
+      {
+        "key": "szene-atlas-ephraim-haus",
+        "title": "Josefs Söhne in Ägypten",
+        "reference": "1. Mose 41,50–52",
+        "description": "Manasse ist Josefs und Asenats erster Sohn. Die Familienansicht zeigt ihn neben seinem jüngeren Bruder Ephraim; die Erzählung gibt ihre Namen in dieser Reihenfolge an."
+      },
+      {
+        "key": "szene-atlas-josefssoehne-segen",
+        "title": "Jakob kreuzt beim Segen die Hände",
+        "reference": "1. Mose 48,13–20",
+        "description": "Manasse erhält als der ältere der beiden Brüder den Segen unter Jakobs linker Hand. Josef bemerkt die vertauschte Reihenfolge, doch der Großvater lässt seine Hände liegen."
+      }
+    ],
+    "portrait": {
+      "phase": "Unter der linken Hand",
+      "ref": "1. Mose 48,13–19"
+    }
+  },
+  {
+    "id": "tipnr-H4813G",
+    "name": "Mirjam",
+    "aliases": [
+      "Miriam"
+    ],
+    "scenes": [
+      {
+        "key": "szene-atlas-amme-nil",
+        "title": "Eine Amme für das Kind am Nil",
+        "reference": "2. Mose 2,7–9",
+        "description": "Die hier noch namenlose Schwester des Kindes bietet an, eine hebräische Amme zu holen. Die Darstellung folgt der verbreiteten Zuordnung zu Mirjam."
+      },
+      {
+        "key": "motif-045",
+        "title": "Mirjams Handpauke",
+        "reference": "2. Mose 15,20–21",
+        "description": "Nach dem Durchzug durch das Meer nimmt Mirjam die Handpauke. Die Frauen folgen ihr mit Musik und Tanz, und sie antwortet ihnen mit einem Lied."
+      },
+      {
+        "key": "szene-atlas-mirjam-aaron",
+        "title": "Drei Geschwister vor dem Zelt",
+        "reference": "4. Mose 12,1–5",
+        "description": "Mirjam spricht mit Aaron über Mose und stellt die Frage, ob Gott nur durch ihn rede. Alle drei Geschwister werden zum Zelt der Begegnung gerufen."
+      }
+    ],
+    "portrait": {
+      "phase": "Prophetin nach dem Durchzug",
+      "ref": "2. Mose 15,20–21"
+    }
+  },
+  {
+    "id": "tipnr-H0175",
+    "name": "Aaron",
+    "aliases": [
+      "Aharon",
+      "Ἀαρὼν"
+    ],
+    "scenes": [
+      {
+        "key": "szene-atlas-aaron-mose",
+        "title": "Aaron begegnet Mose am Gottesberg",
+        "reference": "2. Mose 4,27–28",
+        "description": "Aaron macht sich auf den Weg und begegnet seinem Bruder am Gottesberg. Mit einem Kuss empfängt er Mose; danach hört er von dessen Auftrag."
+      },
+      {
+        "key": "szene-atlas-mirjam-aaron",
+        "title": "Drei Geschwister vor dem Zelt",
+        "reference": "4. Mose 12,1–5",
+        "description": "Aaron hat sich mit Mirjam gegen Mose ausgesprochen. Am Zelt hört er mit seiner Schwester die Antwort auf ihre Frage nach Moses besonderer Rolle."
+      }
+    ],
+    "portrait": {
+      "phase": "Sprecher an Moses Seite",
+      "ref": "2. Mose 4,14–16"
+    }
+  },
+  {
+    "id": "tipnr-H3115",
+    "name": "Jochebed",
+    "aliases": [
+      "Jochebet"
+    ],
+    "scenes": [
+      {
+        "key": "szene-atlas-amme-nil",
+        "title": "Eine Amme für das Kind am Nil",
+        "reference": "2. Mose 2,7–9",
+        "description": "Jochebed erhält den Auftrag, ihr eigenes Kind als Amme zu nähren. Die Erzählung am Nil nennt sie die Mutter; ihr Name steht in der späteren Familienliste."
+      },
+      {
+        "key": "szene-atlas-mose-adoption",
+        "title": "Der Junge kommt zur Königstochter",
+        "reference": "2. Mose 2,10",
+        "description": "Nach der Zeit als Amme bringt die Mutter ihren herangewachsenen Jungen zur Tochter des Pharao. Damit endet die gemeinsame Zeit, die der Fund am Nil ermöglicht hatte."
+      }
+    ],
+    "portrait": {
+      "phase": "Mutter baut den Korb",
+      "ref": "2. Mose 2,2–4"
+    }
+  },
+  {
+    "id": "tipnr-H6547O",
+    "name": "Tochter des Pharao, die Mose aufnimmt",
+    "aliases": [],
+    "scenes": [
+      {
+        "key": "szene-atlas-amme-nil",
+        "title": "Eine Amme für das Kind am Nil",
+        "reference": "2. Mose 2,7–9",
+        "description": "Die Tochter des Pharao beauftragt eine hebräische Frau, das gefundene Kind für sie zu stillen. Die Frau, die ihr die Schwester des Kindes bringt, ist dessen eigene Mutter."
+      },
+      {
+        "key": "szene-atlas-mose-adoption",
+        "title": "Der Junge kommt zur Königstochter",
+        "reference": "2. Mose 2,10",
+        "description": "Als die Amme ihr den herangewachsenen Jungen bringt, nimmt die Königstochter ihn als Sohn an. Sie gibt ihm den Namen Mose und erinnert dabei an das Wasser."
+      }
+    ],
+    "portrait": {
+      "phase": "Bei der Entdeckung des Kindes im Schilf",
+      "ref": "2. Mose 2,5–6"
+    }
+  },
+  {
+    "id": "tipnr-H8236",
+    "name": "Schifra",
+    "aliases": [
+      "Siphra",
+      "Schiphra"
+    ],
+    "scenes": [
+      {
+        "key": "szene-atlas-schifra-befehl",
+        "title": "Die Hebammen vor dem König",
+        "reference": "2. Mose 1,15–16",
+        "description": "Schifra hört zusammen mit Pua den Auftrag des ägyptischen Königs, die neugeborenen Jungen nicht am Leben zu lassen. Die Erzählung nennt die Hebammen beim Namen, während der König ohne Eigennamen bleibt."
+      },
+      {
+        "key": "szene-atlas-pua-kinder",
+        "title": "Die Hebammen lassen die Kinder leben",
+        "reference": "2. Mose 1,17",
+        "description": "Schifra und Pua lassen die neugeborenen Jungen leben. Die häusliche Szene gibt ihrer im Text knapp berichteten Entscheidung ein Gesicht."
+      }
+    ],
+    "portrait": {
+      "phase": "Hebamme vor dem König",
+      "ref": "2. Mose 1,15–17"
+    }
+  },
+  {
+    "id": "tipnr-H6326",
+    "name": "Pua",
+    "aliases": [
+      "Pua, Hebamme"
+    ],
+    "scenes": [
+      {
+        "key": "szene-atlas-schifra-befehl",
+        "title": "Die Hebammen vor dem König",
+        "reference": "2. Mose 1,15–16",
+        "description": "Pua wird mit Schifra vor den ägyptischen König gestellt. Sein Befehl bringt ihre Arbeit als Hebammen in einen unmittelbaren Gewissenskonflikt."
+      },
+      {
+        "key": "szene-atlas-pua-kinder",
+        "title": "Die Hebammen lassen die Kinder leben",
+        "reference": "2. Mose 1,17",
+        "description": "Pua sorgt mit Schifra dafür, dass die Kinder leben. Im Bild legt sie ein gewickeltes Kind in die Arme seiner Mutter."
+      }
+    ],
+    "portrait": {
+      "phase": "Antwort der beiden Hebammen",
+      "ref": "2. Mose 1,17–21"
+    }
+  },
+  {
+    "id": "tipnr-H3091G",
+    "name": "Josua",
+    "aliases": [
+      "Hosea",
+      "Jesua",
+      "Hosea, Sohn Nuns",
+      "Joschua",
+      "Josua, Sohn Nuns"
+    ],
+    "scenes": [
+      {
+        "key": "szene-atlas-kaleb-josua",
+        "title": "Zwei Kundschafter sprechen zum Volk",
+        "reference": "4. Mose 14,6–9",
+        "description": "Josua tritt mit Kaleb vor die versammelte Gemeinde. Beide haben das Land selbst gesehen und bitten die Menschen, sich nicht vor seinen Bewohnern zu fürchten."
+      },
+      {
+        "key": "szene-atlas-kaleb-gebirge",
+        "title": "Kaleb bittet um das Bergland",
+        "reference": "Josua 14,10–14",
+        "description": "Josua hört den inzwischen fünfundachtzigjährigen Kaleb an und segnet ihn. Mit der Übergabe Hebrons erfüllt sich die ältere Zusage an seinen Weggefährten."
+      }
+    ],
+    "portrait": {
+      "phase": "Führung nach Mose",
+      "ref": "Josua 1,1–9"
+    }
+  },
+  {
+    "id": "tipnr-H3612G",
+    "name": "Kaleb",
+    "aliases": [],
+    "scenes": [
+      {
+        "key": "szene-atlas-kaleb-josua",
+        "title": "Zwei Kundschafter sprechen zum Volk",
+        "reference": "4. Mose 14,6–9",
+        "description": "Mit vierzig Jahren hat Kaleb das Land erkundet, wie er später erzählt (Josua 14,7). Vor der Gemeinde widersprechen er und Josua der Furcht der Rückkehrenden. Ihre eingerissenen Kleider geben dem Einspruch Nachdruck."
+      },
+      {
+        "key": "szene-atlas-kaleb-gebirge",
+        "title": "Kaleb bittet um das Bergland",
+        "reference": "Josua 14,10–14",
+        "description": "Mit fünfundachtzig Jahren erinnert Kaleb an die frühere Erkundung des Landes. Er bittet Josua um das Bergland, das ihm zugesagt worden ist."
+      }
+    ],
+    "portrait": {
+      "phase": "Mit 85 bittet er um das Bergland",
+      "ref": "Josua 14,10–13"
+    }
+  },
+  {
+    "id": "tipnr-H1683H",
+    "name": "Debora",
+    "aliases": [
+      "Deborah"
+    ],
+    "scenes": [
+      {
+        "key": "motif-126",
+        "title": "Debora unter der Palme",
+        "reference": "Richter 4,4–5",
+        "description": "Debora sitzt unter der Palme, an der die Menschen sie aufsuchen. Ihre zugewandte Haltung im Kreis der Ratsuchenden zeigt ihre Rolle als Richterin."
+      },
+      {
+        "key": "szene-atlas-debora-barak",
+        "title": "Barak bittet Debora mitzugehen",
+        "reference": "Richter 4,6–10",
+        "description": "Debora übermittelt Barak den Auftrag, Männer am Tabor zu sammeln. Als er sie bittet mitzugehen, sagt sie ihm ihre Begleitung zu."
+      },
+      {
+        "key": "szene-atlas-debora-lied",
+        "title": "Debora und Barak singen",
+        "reference": "Richter 5,1–3",
+        "description": "Debora singt mit Barak vom Geschehen und ruft zum Hören auf. Die Frau, die zuvor unter der Palme Recht sprach, erscheint hier als Sängerin vor der Gemeinde."
+      }
+    ],
+    "portrait": {
+      "phase": "Gericht unter der Palme",
+      "ref": "Richter 4,4–5"
+    }
+  },
+  {
+    "id": "tipnr-H1301",
+    "name": "Barak",
+    "aliases": [
+      "Bedan",
+      "Barak, Sohn Abinoams"
+    ],
+    "scenes": [
+      {
+        "key": "szene-atlas-debora-barak",
+        "title": "Barak bittet Debora mitzugehen",
+        "reference": "Richter 4,6–10",
+        "description": "Barak macht sich auf Deboras Ruf hin bereit. Er bittet die Prophetin, an seiner Seite zu bleiben, und zieht mit ihr nach Kedesch."
+      },
+      {
+        "key": "szene-atlas-debora-lied",
+        "title": "Debora und Barak singen",
+        "reference": "Richter 5,1–3",
+        "description": "Barak steht mit Debora im Lied, das auf den Sieg folgt. Die Eröffnung nennt beide als diejenigen, die an diesem Tag singen."
+      },
+      {
+        "key": "szene-atlas-jael-barak",
+        "title": "Jaël geht Barak entgegen",
+        "reference": "Richter 4,22",
+        "description": "Barak verfolgt Sisera bis zum Zelt Jaëls. Sie kommt ihm entgegen und führt ihn hinein; der Augenblick vor dem Eintritt steht im Mittelpunkt des Bildes."
+      }
+    ],
+    "portrait": {
+      "phase": "Befehl und Rückfrage",
+      "ref": "Richter 4,6–10"
+    }
+  },
+  {
+    "id": "tipnr-H3278",
+    "name": "Jaël",
+    "aliases": [
+      "Jael",
+      "Jahel"
+    ],
+    "scenes": [
+      {
+        "key": "szene-atlas-jael-milch",
+        "title": "Jaël bietet Sisera Milch an",
+        "reference": "Richter 4,18–19",
+        "description": "Jaël empfängt den fliehenden Sisera im Zelt. Als er nach Wasser fragt, öffnet sie einen Schlauch mit Milch und gibt ihm zu trinken."
+      },
+      {
+        "key": "szene-atlas-jael-barak",
+        "title": "Jaël geht Barak entgegen",
+        "reference": "Richter 4,22",
+        "description": "Als Barak auf der Suche nach Sisera herankommt, tritt Jaël aus dem Zelt. Sie bietet an, ihm den Mann zu zeigen, den er sucht."
+      }
+    ],
+    "portrait": {
+      "phase": "Am Eingang des Zeltes",
+      "ref": "Richter 4,17–20"
+    }
+  },
+  {
+    "id": "tipnr-H3876G",
+    "name": "Lot",
+    "aliases": [
+      "Lot, Sohn Harans"
+    ],
+    "scenes": [
+      {
+        "key": "szene-atlas-aufbruch-haran",
+        "title": "Aufbruch aus Haran",
+        "reference": "1. Mose 12,4–5",
+        "description": "Lot schließt sich seinem Onkel Abram und Sarai an. Von Haran aus beginnt der gemeinsame Weg nach Kanaan, bevor die beiden Haushalte eigene Weideplätze brauchen."
+      },
+      {
+        "key": "szene-atlas-lot-ebene",
+        "title": "Lot wählt die Jordanebene",
+        "reference": "1. Mose 13,8–12",
+        "description": "Lot blickt auf die bewässerte Jordanebene und wählt sie für seine Herden. Mit dieser Entscheidung trennen sich die Wege seines Haushalts und Abrams."
+      }
+    ],
+    "portrait": {
+      "phase": "Entscheidung über das Weideland",
+      "ref": "1. Mose 13,8–12"
+    }
+  },
+  {
+    "id": "tipnr-H8559G",
+    "name": "Tamar",
+    "aliases": [
+      "Thamar"
+    ],
+    "scenes": [
+      {
+        "key": "szene-atlas-tamar-vaterhaus",
+        "title": "Tamar kehrt in ihr Elternhaus zurück",
+        "reference": "1. Mose 38,11",
+        "description": "Nach dem Tod zweier Ehemänner schickt Juda seine Schwiegertochter zurück in das Haus ihres Vaters. Tamar soll dort als Witwe warten, bis sein Sohn Sela herangewachsen ist."
+      },
+      {
+        "key": "szene-atlas-tamar-pfand",
+        "title": "Siegel, Schnur und Stab",
+        "reference": "1. Mose 38,16–18",
+        "description": "Tamar fordert ein Pfand für die zugesagte Gabe. Sie erhält Judas Siegel, die Schnur und seinen Stab; genau diese Gegenstände kann sie später wieder vorweisen."
+      }
+    ],
+    "portrait": {
+      "phase": "Witwe im Elternhaus",
+      "ref": "1. Mose 38,11"
+    }
+  },
+  {
+    "id": "tipnr-H2584",
+    "name": "Hanna",
+    "aliases": [
+      "Hannah"
+    ],
+    "scenes": [
+      {
+        "key": "szene-atlas-hanna-eli",
+        "title": "Eli hört Hanna an",
+        "reference": "1. Samuel 1,12–17",
+        "description": "Hanna betet so leise, dass Eli sie zunächst für betrunken hält. Sie erklärt ihm, dass sie aus großer Not gesprochen hat. Eli hört ihr zu und lässt sie mit einem Friedenswunsch gehen."
+      },
+      {
+        "key": "szene-atlas-samuel-gebracht",
+        "title": "Hanna bringt Samuel nach Schilo",
+        "reference": "1. Samuel 1,24–28",
+        "description": "Nach dem Abstillen bringt Hanna ihren kleinen Sohn nach Schilo. Sie erinnert Eli an ihr früheres Gebet und erklärt, dass sie Samuel nun wie versprochen Gott anvertraut."
+      }
+    ],
+    "portrait": {
+      "phase": "Beim Gebet in Schilo",
+      "ref": "1. Samuel 1,9–16"
+    }
+  },
+  {
+    "id": "tipnr-H5941",
+    "name": "Eli",
+    "aliases": [],
+    "scenes": [
+      {
+        "key": "szene-atlas-hanna-eli",
+        "title": "Eli hört Hanna an",
+        "reference": "1. Samuel 1,12–17",
+        "description": "Von seinem Platz am Eingang aus hat Eli nur gesehen, wie Hanna die Lippen bewegt. Als sie ihm ihre Not schildert, nimmt er ihre Erklärung an und wünscht ihr die Erfüllung ihrer Bitte."
+      },
+      {
+        "key": "szene-atlas-samuel-gebracht",
+        "title": "Hanna bringt Samuel nach Schilo",
+        "reference": "1. Samuel 1,24–28",
+        "description": "Vor Eli steht die Frau, die einst an diesem Ort gebetet hat. Hanna stellt ihm Samuel vor und erzählt dem Priester, dass ihr Gebet erhört wurde."
+      }
+    ],
+    "portrait": {
+      "phase": "Am Eingang des Heiligtums von Schilo",
+      "ref": "1. Samuel 1,9–17"
+    }
+  },
+  {
+    "id": "tipnr-H7586G",
+    "name": "Saul",
+    "aliases": [
+      "Saul, Sohn des Kisch"
+    ],
+    "scenes": [
+      {
+        "key": "motif-051",
+        "title": "David spielt für Saul",
+        "reference": "1. Samuel 16,14–23",
+        "description": "Hinter dem jungen Musiker sitzt Saul zurückgelehnt. Wenn David für ihn auf den Saiten spielt, findet der von Unruhe geplagte König zeitweilig Erleichterung."
+      },
+      {
+        "key": "szene-atlas-saul-festtafel",
+        "title": "Der leere Platz an Sauls Tafel",
+        "reference": "1. Samuel 20,24–29",
+        "description": "Beim Neumondmahl bleibt Davids Platz leer. Als er auch am zweiten Tag fehlt, verlangt Saul von seinem Sohn Jonatan eine Erklärung."
+      }
+    ],
+    "portrait": {
+      "phase": "Als König mit David als Musiker",
+      "ref": "1. Samuel 16,21–23"
+    }
+  },
+  {
+    "id": "tipnr-H3083H",
+    "name": "Jonatan",
+    "aliases": [
+      "Jonathan"
+    ],
+    "scenes": [
+      {
+        "key": "szene-atlas-jonatan-mantel",
+        "title": "Jonatan gibt David seinen Mantel",
+        "reference": "1. Samuel 18,1–4",
+        "description": "Jonatan schließt einen Bund mit David. Dass er ihm seinen eigenen Mantel und weitere Ausrüstung überlässt, macht die neue Bindung vor aller Augen greifbar."
+      },
+      {
+        "key": "szene-atlas-saul-festtafel",
+        "title": "Der leere Platz an Sauls Tafel",
+        "reference": "1. Samuel 20,24–29",
+        "description": "Jonatan sitzt beim Neumondmahl mit seinem Vater. Auf Sauls Frage nach dem abwesenden David gibt er die zuvor mit seinem Freund vereinbarte Antwort."
+      }
+    ],
+    "portrait": {
+      "phase": "Bei der Freundschaftsgabe an David",
+      "ref": "1. Samuel 18,1–4"
+    }
+  },
+  {
+    "id": "tipnr-H4324G",
+    "name": "Michal",
+    "aliases": [
+      "Michol"
+    ],
+    "scenes": [
+      {
+        "key": "szene-atlas-michal-fenster",
+        "title": "Michal hilft David durch das Fenster",
+        "reference": "1. Samuel 19,11–12",
+        "description": "Sauls Leute bewachen das Haus, um David am Morgen zu töten. Michal warnt ihren Mann und lässt ihn durch ein Fenster hinab, damit er noch in der Nacht entkommt."
+      },
+      {
+        "key": "szene-atlas-michal-festzug",
+        "title": "Michal sieht den Einzug der Lade",
+        "reference": "2. Samuel 6,14–16",
+        "description": "Michal blickt aus dem Fenster, als die Lade in die Stadt kommt. Sie sieht David vor ihr tanzen. Die Erzählung beschreibt, wie sie sich innerlich von ihm abwendet."
+      }
+    ],
+    "portrait": {
+      "phase": "In der Nacht, in der David flieht",
+      "ref": "1. Samuel 19,11–12"
+    }
+  },
+  {
+    "id": "tipnr-H0026G",
+    "name": "Abigail",
+    "aliases": [
+      "Abigajil"
+    ],
+    "scenes": [
+      {
+        "key": "szene-atlas-abigail-weg",
+        "title": "Abigail begegnet David auf dem Weg",
+        "reference": "1. Samuel 25,18–24",
+        "description": "Abigail bringt David Brot und weitere Vorräte entgegen. Sie steigt von ihrem Reittier und bittet ihn, ihr zuzuhören. Ihr Eingreifen bewahrt Nabals Haushalt vor einem Racheakt."
+      },
+      {
+        "key": "szene-atlas-abigail-aufbruch",
+        "title": "Abigail macht sich auf den Weg zu David",
+        "reference": "1. Samuel 25,39–42",
+        "description": "Nach Nabals Tod bringen Davids Boten Abigail einen Heiratsantrag. Sie nimmt ihn an. Das Bild zeigt sie beim Aufbruch neben dem bepackten Esel, auf dem sie den Boten mit ihren Begleiterinnen nachreiten wird."
+      }
+    ],
+    "portrait": {
+      "phase": "Auf dem Weg zu David",
+      "ref": "1. Samuel 25,18–24"
+    }
+  },
+  {
+    "id": "tipnr-H1339",
+    "name": "Batseba",
+    "aliases": [
+      "Bath-Seba",
+      "Bathseba"
+    ],
+    "scenes": [
+      {
+        "key": "szene-atlas-batseba-nathan",
+        "title": "Nathan kommt zu Batsebas Audienz",
+        "reference": "1. Könige 1,22–24",
+        "description": "Am Bett des alten David fragt Batseba nach der versprochenen Nachfolge für ihren Sohn Salomo. Während sie noch mit dem König spricht, wird Nathan gemeldet."
+      },
+      {
+        "key": "szene-atlas-batseba-salomo",
+        "title": "Salomo empfängt seine Mutter",
+        "reference": "1. Könige 2,19–20",
+        "description": "Als Batseba ihren Sohn um eine Audienz bittet, lässt Salomo ihr zu seiner Rechten einen Sitz aufstellen. Von dort aus trägt sie die Bitte vor, die Adonija ihr anvertraut hat."
+      }
+    ],
+    "portrait": {
+      "phase": "Als Königsmutter beim Empfang durch Salomo",
+      "ref": "1. Könige 2,19–20"
+    }
+  },
+  {
+    "id": "tipnr-H5416H",
+    "name": "Nathan (Prophet)",
+    "aliases": [
+      "Nathan",
+      "Natan"
+    ],
+    "scenes": [
+      {
+        "key": "szene-atlas-nathan-schaf",
+        "title": "Nathan erzählt vom einzigen Lamm",
+        "reference": "2. Samuel 12,1–7",
+        "description": "Nathan erzählt David von einem reichen Mann, der einem Armen dessen einziges Lamm nahm. Erst nachdem David sein Urteil ausgesprochen hat, deckt Nathan den Bezug zum König selbst auf."
+      },
+      {
+        "key": "szene-atlas-batseba-nathan",
+        "title": "Nathan kommt zu Batsebas Audienz",
+        "reference": "1. Könige 1,22–24",
+        "description": "Nathan kommt, wie zuvor mit Batseba verabredet, ebenfalls zur Audienz. Vor dem alten König spricht er an, dass Adonija bereits als künftiger König auftritt."
+      }
+    ],
+    "portrait": {
+      "phase": "Während seiner Erzählung vor David",
+      "ref": "2. Samuel 12,1–7"
+    }
+  },
+  {
+    "id": "tipnr-H8010",
+    "name": "Salomo",
+    "aliases": [
+      "Jedidja",
+      "Salomon",
+      "Jedidjah"
+    ],
+    "scenes": [
+      {
+        "key": "szene-atlas-batseba-salomo",
+        "title": "Salomo empfängt seine Mutter",
+        "reference": "1. Könige 2,19–20",
+        "description": "Salomo erhebt sich vor seiner Mutter und empfängt sie mit einer Verbeugung. Als König lässt er ihr einen eigenen Platz neben seinem Sitz geben und hört sie an."
+      },
+      {
+        "key": "szene-atlas-saba-fragen",
+        "title": "Die Königin von Saba stellt ihre Fragen",
+        "reference": "1. Könige 10,1–5",
+        "description": "In Jerusalem antwortet Salomo auf die Fragen der Königin von Saba. Die Besucherin beurteilt seine Weisheit im direkten Gespräch."
+      },
+      {
+        "key": "szene-atlas-saba-gaben",
+        "title": "Gaben für Salomo",
+        "reference": "1. Könige 10,9–13",
+        "description": "Salomo empfängt die kostbaren Gaben der Königin von Saba. Die Erzählung schildert auch, wie großzügig er sie vor ihrer Abreise beschenkt."
+      }
+    ],
+    "portrait": {
+      "phase": "Als junger König in Gibeon",
+      "ref": "1. Könige 3,5–12"
+    }
+  },
+  {
+    "id": "tipnr-H4436G",
+    "name": "Königin von Saba",
+    "aliases": [
+      "Königin von Reicharabien",
+      "Königin von Scheba"
+    ],
+    "scenes": [
+      {
+        "key": "szene-atlas-saba-fragen",
+        "title": "Die Königin von Saba stellt ihre Fragen",
+        "reference": "1. Könige 10,1–5",
+        "description": "Die Königin ist mit ihrem Gefolge nach Jerusalem gereist, um Salomo mit schwierigen Fragen zu prüfen. Sie bringt zur Sprache, was sie beschäftigt, und hört seine Antworten."
+      },
+      {
+        "key": "szene-atlas-saba-gaben",
+        "title": "Gaben für Salomo",
+        "reference": "1. Könige 10,9–13",
+        "description": "Nach dem Gespräch überreicht die Königin Gold, Gewürze und Edelsteine. Bevor sie mit ihrem Gefolge heimreist, erhält sie ihrerseits Gaben von Salomo."
+      }
+    ],
+    "portrait": {
+      "phase": "Als Besucherin am Hof in Jerusalem",
+      "ref": "1. Könige 10,1–5"
+    }
+  },
+  {
+    "id": "tipnr-H0477",
+    "name": "Elisa",
+    "aliases": [
+      "Elischa",
+      "Eliseus"
+    ],
+    "scenes": [
+      {
+        "key": "szene-atlas-elisa-pflug",
+        "title": "Elia wirft seinen Mantel über Elisa",
+        "reference": "1. Könige 19,19–21",
+        "description": "Am Pflug begegnet Elisa zum ersten Mal Elia. Als der Prophet seinen Mantel über ihn wirft, lässt Elisa die Rinder stehen und läuft ihm nach."
+      },
+      {
+        "key": "szene-atlas-naaman-elisa",
+        "title": "Naaman kehrt zu Elisa zurück",
+        "reference": "2. Könige 5,14–16",
+        "description": "Nach der Waschung im Jordan steht der aramäische Heerführer wieder vor Elisa. Der Prophet hört Naamans Bekenntnis an und lehnt selbst auf Drängen ein Geschenk ab."
+      }
+    ],
+    "portrait": {
+      "phase": "Beim Pflügen vor seiner Berufung",
+      "ref": "1. Könige 19,19–21"
+    }
+  },
+  {
+    "id": "tipnr-H5283I",
+    "name": "Naaman",
+    "aliases": [
+      "Naeman"
+    ],
+    "scenes": [
+      {
+        "key": "motif-127",
+        "title": "Naaman im Jordan",
+        "reference": "2. Könige 5,10–14",
+        "description": "Bis an die Schultern steht Naaman im Jordan. Er folgt schließlich der Weisung Elisas, sich siebenmal im Fluss zu waschen. Die Erzählung berichtet, dass seine Haut wieder heil wird."
+      },
+      {
+        "key": "szene-atlas-naaman-elisa",
+        "title": "Naaman kehrt zu Elisa zurück",
+        "reference": "2. Könige 5,14–16",
+        "description": "Nach seiner Heilung kehrt Naaman mit seinem Gefolge zu Elisa zurück. Er möchte dem Propheten ein Geschenk geben, doch Elisa nimmt es nicht an."
+      }
+    ],
+    "portrait": {
+      "phase": "Auf der Reise zum Propheten in Israel",
+      "ref": "2. Könige 5,4–9"
+    }
+  },
+  {
+    "id": "tipnr-H3414L",
+    "name": "Jeremia",
+    "aliases": [
+      "Jeremias"
+    ],
+    "scenes": [
+      {
+        "key": "szene-atlas-jeremia-toepfer",
+        "title": "Jeremia schaut dem Töpfer zu",
+        "reference": "Jeremia 18,1–6",
+        "description": "In der Werkstatt beobachtet Jeremia, wie dem Töpfer ein Gefäß unter den Händen missrät. Der Mann formt den weichen Ton neu. Diese Erfahrung wird zum Ausgangspunkt für Gottes Rede an Israel."
+      },
+      {
+        "key": "szene-atlas-jeremia-kauf",
+        "title": "Jeremia unterzeichnet den Kaufvertrag",
+        "reference": "Jeremia 32,8–12",
+        "description": "Obwohl Jerusalem belagert wird, kauft Jeremia im Wachthof das Feld seines Verwandten Hanamel. Er wägt das Silber ab und unterzeichnet den Kaufvertrag vor Zeugen."
+      }
+    ],
+    "portrait": {
+      "phase": "Als Beobachter in der Werkstatt des Töpfers",
+      "ref": "Jeremia 18,1–6"
+    }
+  },
+  {
+    "id": "tipnr-H1840G",
+    "name": "Daniel",
+    "aliases": [
+      "Beltsazar",
+      "Beltschazzar"
+    ],
+    "scenes": [
+      {
+        "key": "szene-atlas-daniel-speisen",
+        "title": "Daniel spricht über die Speisen am Hof",
+        "reference": "Daniel 1,8–9",
+        "description": "Der junge Daniel soll am babylonischen Hof von der königlichen Tafel essen und trinken. Er nimmt sich vor, sich dadurch nicht zu verunreinigen, und bringt seine Bitte beim zuständigen Hofbeamten vor."
+      },
+      {
+        "key": "motif-073",
+        "title": "Daniel wird aus der Grube gerufen",
+        "reference": "Daniel 6,19–23",
+        "description": "Von unten sieht Daniel zum Rand der Löwengrube hinauf. Am frühen Morgen ruft der König nach ihm. Daniel kann antworten, dass Gott ihn zwischen den Löwen bewahrt hat."
+      }
+    ],
+    "portrait": {
+      "phase": "Als junger Judäer in der Ausbildung in Babylon",
+      "ref": "Daniel 1,3–8"
+    }
+  },
+  {
+    "id": "tipnr-H4782H",
+    "name": "Mordechai",
+    "aliases": [
+      "Mardochai",
+      "Mordechaj",
+      "Mardochäus"
+    ],
+    "scenes": [
+      {
+        "key": "szene-atlas-mordechai-trauer",
+        "title": "Mordechai klagt öffentlich in Susa",
+        "reference": "Ester 4,1–3",
+        "description": "Als Mordechai von dem Erlass gegen die Juden erfährt, zieht er ein Trauergewand an. In Susa klagt er mitten in der Stadt, bis er an das Königstor kommt."
+      },
+      {
+        "key": "szene-atlas-mordechai-ring",
+        "title": "Der Siegelring für Mordechai",
+        "reference": "Ester 8,1–2",
+        "description": "Nachdem Ester dem König von ihrer Verwandtschaft mit Mordechai erzählt hat, erhält Mordechai den königlichen Siegelring. Ester überträgt ihm die Aufsicht über Hamans Besitz."
+      }
+    ],
+    "portrait": {
+      "phase": "Als wachsamer Angehöriger am Königstor",
+      "ref": "Ester 2,19–23"
+    }
+  },
+  {
+    "id": "zus-judit",
+    "name": "Judit",
+    "aliases": [
+      "Judith"
+    ],
+    "scenes": [
+      {
+        "key": "motif-155",
+        "title": "Judits Hütte auf dem Dach",
+        "reference": "Judit 8,5–6 · Menge",
+        "description": "Judit sitzt im Schatten ihrer Hütte auf dem Dach. Nach dem Tod ihres Mannes hat sie dort einen Platz für ihr zurückgezogenes Leben eingerichtet."
+      },
+      {
+        "key": "szene-atlas-judit-proviant",
+        "title": "Judit und ihre Vertraute packen den Proviant",
+        "reference": "Judit 10,4–6 · Menge",
+        "description": "Judit legt ihr Trauergewand ab und rüstet sich für den Weg aus Betylua. Gemeinsam mit ihrer Vertrauten nimmt sie eigene Speisen und Getränke mit."
+      },
+      {
+        "key": "szene-atlas-judit-freilassung",
+        "title": "Judit schenkt ihrer Vertrauten die Freiheit",
+        "reference": "Judit 16,22–23 · Menge",
+        "description": "Am Ende des Buches wird von Judits langem Leben in Betylua erzählt. Zu ihren späten Entscheidungen zählt, dass sie der Frau die Freiheit schenkt, die sie auf ihrem Weg begleitet hat."
+      }
+    ],
+    "portrait": {
+      "phase": "In ihrer Dachhütte in Betylua",
+      "ref": "Judit 8,5–6"
+    }
+  },
+  {
+    "id": "zus-tobias",
+    "name": "Tobias",
+    "aliases": [
+      "Tobias der Jüngere"
+    ],
+    "scenes": [
+      {
+        "key": "motif-154",
+        "title": "Der Sohn bricht auf",
+        "reference": "Tobit 5,16–17 · Menge",
+        "description": "Von der Tür aus sieht man Tobias und seinen Begleiter aufbrechen. Sein Vater hat den beiden eine gute Reise gewünscht, und der Hund läuft mit ihnen."
+      },
+      {
+        "key": "szene-atlas-tobias-sara",
+        "title": "Sara und Tobias beten miteinander",
+        "reference": "Tobit 8,4–8 · Menge",
+        "description": "Am Abend ihrer Hochzeit bittet Tobias Sara aufzustehen und mit ihm zu beten. Er bittet um ein gemeinsames Leben bis ins Alter, und beide schließen das Gebet zusammen ab."
+      },
+      {
+        "key": "szene-atlas-tobit-raphael",
+        "title": "Raphael nennt seinen Namen",
+        "reference": "Tobit 12,11–16 · Menge",
+        "description": "Tobias erkennt, dass der Mann, der ihn bis nach Medien und zurück begleitet hat, Raphael ist. Er und sein Vater beugen sich vor dem Reisenden, dessen Auftrag nun offenliegt."
+      }
+    ],
+    "portrait": {
+      "phase": "Beim Aufbruch aus Ninive",
+      "ref": "Tobit 5,16–17"
+    }
+  },
+  {
+    "id": "zus-tobit",
+    "name": "Tobit",
+    "aliases": [
+      "Tobi",
+      "Tobias der Ältere"
+    ],
+    "scenes": [
+      {
+        "key": "szene-atlas-anna-ziegenbock",
+        "title": "Anna bringt ihren Lohn nach Hause",
+        "reference": "Tobit 2,11–14 · Menge",
+        "description": "Tobit hört das Böckchen, das Anna nach Hause gebracht hat. Weil er sich seine Herkunft nicht erklären kann, gerät er mit seiner Frau über das Geschenk ihrer Auftraggeber in Streit."
+      },
+      {
+        "key": "szene-atlas-tobit-sara",
+        "title": "Tobit begrüßt Sara am Tor von Ninive",
+        "reference": "Tobit 11,15–16 · Menge",
+        "description": "Nachdem Tobit wieder sehen kann, geht er der Schwiegertochter ans Tor von Ninive entgegen. Er begrüßt Sara als Tochter und spricht einen Segen über sie und ihre Eltern."
+      },
+      {
+        "key": "szene-atlas-tobit-raphael",
+        "title": "Raphael nennt seinen Namen",
+        "reference": "Tobit 12,11–16 · Menge",
+        "description": "Zusammen mit seinem Sohn erfährt Tobit, wer ihr Reisebegleiter ist. Als Raphael sich als Engel zu erkennen gibt, werfen Vater und Sohn sich voller Furcht nieder."
+      }
+    ],
+    "portrait": {
+      "phase": "Als erblindeter Vater in Ninive",
+      "ref": "Tobit 2,9–10"
+    }
+  },
+  {
+    "id": "zus-sara-tochter-raguels",
+    "name": "Sara, Tochter Raguels",
+    "aliases": [
+      "Sarah von Ekbatana"
+    ],
+    "scenes": [
+      {
+        "key": "szene-atlas-tobias-sara",
+        "title": "Sara und Tobias beten miteinander",
+        "reference": "Tobit 8,4–8 · Menge",
+        "description": "Sara steht in ihrer Hochzeitsnacht mit Tobias zum Gebet auf. Nach den früheren Verlusten beginnt die gemeinsame Ehe für sie mit einer Bitte um Schutz und mit dem gemeinsam gesprochenen Amen."
+      },
+      {
+        "key": "szene-atlas-tobit-sara",
+        "title": "Tobit begrüßt Sara am Tor von Ninive",
+        "reference": "Tobit 11,15–16 · Menge",
+        "description": "Am Tor von Ninive kommt Tobit seiner neuen Schwiegertochter entgegen. Er heißt Sara willkommen und erwähnt in seinem Segenswunsch ausdrücklich ihre Eltern in Ekbatana."
+      }
+    ],
+    "portrait": {
+      "phase": "Beim Gebet in Ekbatana",
+      "ref": "Tobit 3,10–11"
+    }
+  },
+  {
+    "id": "zus-raphael",
+    "name": "Raphael",
+    "aliases": [
+      "Rafael",
+      "Asarja, Begleiter des Tobias"
+    ],
+    "scenes": [
+      {
+        "key": "motif-154",
+        "title": "Der Sohn bricht auf",
+        "reference": "Tobit 5,16–17 · Menge",
+        "description": "Zusammen mit Tobias verlässt der als Asarja bekannte Reisegefährte das Haus in Ninive. Dass der Begleiter ein Engel ist, weiß die Familie zu diesem Zeitpunkt noch nicht."
+      },
+      {
+        "key": "szene-atlas-tobit-raphael",
+        "title": "Raphael nennt seinen Namen",
+        "reference": "Tobit 12,11–16 · Menge",
+        "description": "Vor Vater und Sohn nennt der bisherige Reisegefährte seinen Namen. Raphael erklärt, dass er zu den sieben Engeln gehört, und deutet im Rückblick seinen Auftrag."
+      }
+    ],
+    "portrait": {
+      "phase": "Als Reisebegleiter unter dem Namen Asarja",
+      "ref": "Tobit 5,12"
+    }
+  },
+  {
+    "id": "zus-anna-frau-tobits",
+    "name": "Anna, Frau Tobits",
+    "aliases": [
+      "Hanna"
+    ],
+    "scenes": [
+      {
+        "key": "szene-atlas-anna-ziegenbock",
+        "title": "Anna bringt ihren Lohn nach Hause",
+        "reference": "Tobit 2,11–14 · Menge",
+        "description": "Für ihre Wollarbeiten erhält Anna neben ihrem Lohn ein junges Ziegenböckchen. Als Tobit misstrauisch nach dessen Herkunft fragt, erklärt sie ihm, wie sie dazu gekommen ist."
+      },
+      {
+        "key": "motif-154",
+        "title": "Der Sohn bricht auf",
+        "reference": "Tobit 5,16–17 · Menge",
+        "description": "Anna bleibt an der Tür zurück, während ihr Sohn und sein Reisegefährte aufbrechen. Kurz darauf fragt sie ihren Mann Tobit, warum er den Sohn weggeschickt hat."
+      }
+    ],
+    "portrait": {
+      "phase": "Als Textilarbeiterin in Ninive",
+      "ref": "Tobit 2,11–12"
+    }
+  },
+  {
+    "id": "zus-judits-hausverwalterin",
+    "name": "Judits Hausverwalterin",
+    "aliases": [
+      "Zofe der Judith",
+      "Magd Judits"
+    ],
+    "scenes": [
+      {
+        "key": "szene-atlas-judit-proviant",
+        "title": "Judit und ihre Vertraute packen den Proviant",
+        "reference": "Judit 10,4–6 · Menge",
+        "description": "Zum Aufbruch übernimmt die Vertraute den Weinschlauch, das Öl und einen Beutel mit Speisen. Gemeinsam verlassen die beiden Frauen die Stadt."
+      },
+      {
+        "key": "szene-atlas-judit-freilassung",
+        "title": "Judit schenkt ihrer Vertrauten die Freiheit",
+        "reference": "Judit 16,22–23 · Menge",
+        "description": "Die frühere Weggefährtin erhält von Judit die Freiheit. Von ihren eigenen Lebensjahren nennt die Erzählung keine Zahl. Das Bild stellt die beiden in einer späten Lebensphase dar."
+      }
+    ],
+    "portrait": {
+      "phase": "Beim gemeinsamen Aufbruch mit Judit",
+      "ref": "Judit 10,5–6"
+    }
+  },
+  {
+    "id": "tipnr-H5830G",
+    "name": "Esra",
+    "aliases": [
+      "Esdras",
+      "Ἔσδρας"
+    ],
+    "scenes": [
+      {
+        "key": "szene-atlas-esra-ahawa",
+        "title": "Esra ruft am Ahawa zum Fasten",
+        "reference": "Esra 8,21–23",
+        "description": "Bevor die Familien mit ihren Kindern und ihrem Besitz weiterziehen, ruft Esra am Ahawa zum Fasten auf. Gemeinsam bitten sie um einen guten Weg."
+      },
+      {
+        "key": "szene-atlas-esra-nehemia",
+        "title": "Esra und Nehemia sprechen zum Volk",
+        "reference": "Nehemia 8,9–10",
+        "description": "Die öffentliche Lesung bewegt die Zuhörenden so sehr, dass sie weinen. Esra, Nehemia und die Leviten erklären ihnen, dass der geheiligte Tag ein Anlass zur Freude ist."
+      }
+    ],
+    "portrait": {
+      "phase": "Beim Vorlesen am Wassertor",
+      "ref": "Nehemia 8,1–3"
+    }
+  },
+  {
+    "id": "tipnr-H5166H",
+    "name": "Nehemia",
+    "aliases": [
+      "Nehemias"
+    ],
+    "scenes": [
+      {
+        "key": "szene-atlas-nehemia-hof",
+        "title": "Nehemia bittet den König um Briefe",
+        "reference": "Nehemia 2,4–8",
+        "description": "Vor dem persischen König nennt Nehemia sein Anliegen für Jerusalem. Er bittet um Briefe für die Reise und um Holz, das er in der Stadt zum Bauen braucht."
+      },
+      {
+        "key": "szene-atlas-esra-nehemia",
+        "title": "Esra und Nehemia sprechen zum Volk",
+        "reference": "Nehemia 8,9–10",
+        "description": "Neben Esra und den Leviten spricht Nehemia zu den Menschen, die nach der Gesetzeslesung weinen. Zur Feier sollen sie essen und trinken und auch denen etwas schicken, die nichts vorbereitet haben."
+      }
+    ],
+    "portrait": {
+      "phase": "Als Mundschenk vor dem persischen König",
+      "ref": "Nehemia 2,1–8"
+    }
+  },
+  {
+    "id": "tipnr-H3124",
+    "name": "Jona",
+    "aliases": [
+      "Jonas"
+    ],
+    "scenes": [
+      {
+        "key": "szene-atlas-jona-schiff",
+        "title": "Der Schiffsführer weckt Jona",
+        "reference": "Jona 1,5–6",
+        "description": "Während oben auf dem Schiff die Seeleute gegen den Sturm ankämpfen, schläft Jona im Schiffsraum. Der Schiffsführer weckt ihn auf und fordert ihn auf, seinen Gott anzurufen."
+      },
+      {
+        "key": "motif-077",
+        "title": "Jonas schwindender Schatten",
+        "reference": "Jona 4,6–8",
+        "description": "Am Rand von Ninive sucht Jona unter einer Staude Schutz vor der Sonne. Als sie durch einen Wurm eingeht, setzt ihm die Hitze zu. Die Erzählung knüpft daran Gottes Frage nach Jonas Mitgefühl."
+      }
+    ],
+    "portrait": {
+      "phase": "Unter der verdorrenden Staude bei Ninive",
+      "ref": "Jona 4,6–8"
+    }
+  },
+  {
+    "id": "tipnr-G1665G",
+    "name": "Elisabeth",
+    "aliases": [],
+    "scenes": [
+      {
+        "key": "motif-086",
+        "title": "Maria und Elisabeth begrüßen sich",
+        "reference": "Lukas 1,39–45",
+        "description": "Elisabeth begrüßt ihre Verwandte Maria im Haus. Als sie Marias Gruß hört, spürt sie das Kind in ihrem Leib und spricht Maria ihren Segen zu."
+      },
+      {
+        "key": "szene-atlas-johannes-schreibtafel",
+        "title": "Der Name des Kindes",
+        "reference": "Lukas 1,57–64",
+        "description": "Elisabeth hält ihren Sohn im Arm und blickt zu ihrem Mann. Sie hat sich gegen den Namensvorschlag der Verwandten ausgesprochen. Auf dem Täfelchen bestätigt Zacharias den Namen Johannes."
+      }
+    ],
+    "portrait": {
+      "phase": "Bei Marias Besuch im judäischen Bergland",
+      "ref": "Lukas 1,39–45"
+    }
+  },
+  {
+    "id": "tipnr-G2197H",
+    "name": "Zacharias, Vater des Täufers",
+    "aliases": [
+      "Zacharias"
+    ],
+    "scenes": [
+      {
+        "key": "szene-atlas-zacharias-raeucheraltar",
+        "title": "Zacharias hört die Ankündigung",
+        "reference": "Lukas 1,8–20",
+        "description": "Zwischen Zacharias und dem Boten steigt Rauch vom Altar auf. Der Priester hat beim Räucherdienst erfahren, dass Elisabeth einen Sohn bekommen wird."
+      },
+      {
+        "key": "szene-atlas-johannes-schreibtafel",
+        "title": "Der Name des Kindes",
+        "reference": "Lukas 1,57–64",
+        "description": "Als die Verwandten nach dem Namen fragen, lässt sich Zacharias ein Täfelchen geben. Er schreibt darauf, dass sein Sohn Johannes heißt."
+      }
+    ],
+    "portrait": {
+      "phase": "Als Priester während seines Dienstes",
+      "ref": "Lukas 1,8–13"
+    }
+  },
+  {
+    "id": "tipnr-G2501G",
+    "name": "Josef, Mann Marias",
+    "aliases": [
+      "Josef",
+      "Joseph"
+    ],
+    "scenes": [
+      {
+        "key": "motif-087",
+        "title": "In Windeln gewickelt",
+        "reference": "Lukas 2,6–7",
+        "description": "Josef steht neben Maria an der Krippe und beugt sich zu dem gewickelten Jesuskind hinunter. Die Geburt hat die Familie auf ihrer Reise nach Betlehem geführt."
+      },
+      {
+        "key": "szene-atlas-hanna-kind",
+        "title": "Hanna spricht von dem Kind",
+        "reference": "Lukas 2,36–38",
+        "description": "Josef steht hinter Maria und dem gewickelten Kind. Die Eltern haben Jesus nach Jerusalem gebracht; bei ihrem Tempelbesuch begegnet ihnen die Prophetin Hanna."
+      }
+    ],
+    "portrait": {
+      "phase": "Als Vater auf der Reise mit dem Kind",
+      "ref": "Matthäus 2,13–15"
+    }
+  },
+  {
+    "id": "tipnr-G0451",
+    "name": "Hanna, die Prophetin",
+    "aliases": [
+      "Hanna",
+      "Anna"
+    ],
+    "scenes": [
+      {
+        "key": "szene-atlas-hanna-gebet",
+        "title": "Hanna betet im Tempel",
+        "reference": "Lukas 2,36–37",
+        "description": "Unter den Säulen des Tempels hebt Hanna im Gebet ihre Hände. Lukas erzählt, dass die hochbetagte Witwe Gott mit Fasten und Beten dient; die Illustration versetzt diese Gewohnheit ins erste Licht des Tages."
+      },
+      {
+        "key": "szene-atlas-hanna-kind",
+        "title": "Hanna spricht von dem Kind",
+        "reference": "Lukas 2,36–38",
+        "description": "Hanna legt eine Hand an die Brust und wendet sich von Maria und dem gewickelten Kind den Menschen im Tempel zu. Sie dankt Gott und spricht von Jesus zu denen, die auf die Erlösung Jerusalems warten."
+      }
+    ],
+    "portrait": {
+      "phase": "Als hochbetagte Prophetin im Tempel",
+      "ref": "Lukas 2,36–38"
+    }
+  },
+  {
+    "id": "tipnr-G3136",
+    "name": "Marta",
+    "aliases": [
+      "Martha"
+    ],
+    "scenes": [
+      {
+        "key": "szene-atlas-lazarus-heraustreten",
+        "title": "Lazarus kommt aus dem Grab",
+        "reference": "Johannes 11,38–44",
+        "description": "Marta hält neben dem Grabeingang die Hand an die Brust. Eben hat sie Jesus daran erinnert, dass ihr Bruder seit vier Tagen tot ist. Jetzt sieht sie Lazarus herauskommen."
+      },
+      {
+        "key": "szene-atlas-betanien-narde",
+        "title": "Ein Mahl und der Duft der Narde",
+        "reference": "Johannes 12,1–3",
+        "description": "Marta beugt sich von links mit einer Schale über den Tisch. Lazarus sitzt neben Jesus, während ihre Schwester Maria sich mit der Narde seinen Füßen zuwendet."
+      }
+    ],
+    "portrait": {
+      "phase": "Bei der Begegnung mit Jesus vor Betanien",
+      "ref": "Johannes 11,20–27"
+    }
+  },
+  {
+    "id": "tipnr-G3137J",
+    "name": "Maria von Betanien",
+    "aliases": [
+      "Maria"
+    ],
+    "scenes": [
+      {
+        "key": "motif-143",
+        "title": "Jesus weint mit den Trauernden",
+        "reference": "Johannes 11,32–36",
+        "description": "Maria verlässt das Haus der Trauernden und geht Jesus entgegen. Als er sie und ihre Begleiter weinen sieht, weint auch er um Lazarus."
+      },
+      {
+        "key": "szene-atlas-betanien-narde",
+        "title": "Ein Mahl und der Duft der Narde",
+        "reference": "Johannes 12,1–3",
+        "description": "Maria salbt Jesu Füße mit kostbarer Narde und trocknet sie mit ihrem Haar. Nach dem Johannesevangelium erfüllt der Duft das ganze Haus."
+      }
+    ],
+    "portrait": {
+      "phase": "Als Schwester des verstorbenen Lazarus",
+      "ref": "Johannes 11,28–35"
+    }
+  },
+  {
+    "id": "tipnr-G2976H",
+    "name": "Lazarus von Betanien",
+    "aliases": [
+      "Lazarus"
+    ],
+    "scenes": [
+      {
+        "key": "szene-atlas-lazarus-heraustreten",
+        "title": "Lazarus kommt aus dem Grab",
+        "reference": "Johannes 11,38–44",
+        "description": "Auf Jesu Ruf kommt Lazarus aus der Grabhöhle. Seine Hände und Füße sind noch umwickelt, sein Gesicht ist mit einem Tuch verhüllt. Jesus bittet die Umstehenden, ihn zu lösen."
+      },
+      {
+        "key": "szene-atlas-betanien-narde",
+        "title": "Ein Mahl und der Duft der Narde",
+        "reference": "Johannes 12,1–3",
+        "description": "Nach seiner Rückkehr ins Leben sitzt Lazarus mit Jesus beim Mahl. Seine Schwestern handeln auf unterschiedliche Weise: Marta übernimmt den Dienst, Maria salbt Jesus."
+      }
+    ],
+    "portrait": {
+      "phase": "Als Gast beim Mahl in Betanien",
+      "ref": "Johannes 12,1–2"
+    }
+  },
+  {
+    "id": "tipnr-G0406",
+    "name": "Andreas",
+    "aliases": [],
+    "scenes": [
+      {
+        "key": "szene-atlas-andreas-philippus",
+        "title": "Eine Bitte der Festbesucher",
+        "reference": "Johannes 12,20–22",
+        "description": "Andreas steht zwischen Philippus und Jesus, während die Festbesucher im Hintergrund warten. Auf ihre Bitte hin wenden sich die beiden Jünger gemeinsam an Jesus."
+      },
+      {
+        "key": "szene-atlas-andreas-simon",
+        "title": "Andreas bringt Simon zu Jesus",
+        "reference": "Johannes 1,40–42",
+        "description": "Nach seiner eigenen Begegnung mit Jesus sucht Andreas seinen Bruder Simon und führt ihn zu ihm. So wird Andreas in dieser Erzählung zum Vermittler."
+      }
+    ],
+    "portrait": {
+      "phase": "Als Fischer am See von Galiläa",
+      "ref": "Matthäus 4,18–20"
+    }
+  },
+  {
+    "id": "tipnr-G2385G",
+    "name": "Jakobus, Sohn des Zebedäus",
+    "aliases": [
+      "Jakobus",
+      "Jakobus der Ältere"
+    ],
+    "scenes": [
+      {
+        "key": "szene-atlas-zebedaeus-ruf",
+        "title": "Die Brüder verlassen das Boot",
+        "reference": "Markus 1,19–20",
+        "description": "Jakobus hält das Netz und blickt zu Jesus auf. Markus erzählt, dass die Brüder bei ihrem Vater die Netze ausbessern und auf Jesu Ruf mitgehen. Die Zeichnung rückt ihre Arbeit ans Ufer, das Boot liegt dahinter."
+      },
+      {
+        "key": "szene-atlas-brueder-plaetze",
+        "title": "Jakobus und Johannes äußern eine Bitte",
+        "reference": "Markus 10,35–40",
+        "description": "Jakobus tritt mit seinem Bruder an Jesus heran. Die beiden bitten darum, in seiner Herrlichkeit rechts und links von ihm sitzen zu dürfen. Jesus fragt sie, ob sie den Weg mit ihm teilen können."
+      }
+    ],
+    "portrait": {
+      "phase": "Bei der Arbeit im Boot des Vaters",
+      "ref": "Markus 1,19–20"
+    }
+  },
+  {
+    "id": "tipnr-G2491H",
+    "name": "Johannes, Sohn des Zebedäus",
+    "aliases": [
+      "Johannes"
+    ],
+    "scenes": [
+      {
+        "key": "szene-atlas-zebedaeus-ruf",
+        "title": "Die Brüder verlassen das Boot",
+        "reference": "Markus 1,19–20",
+        "description": "Johannes trägt einen blauen Überwurf und hält mit seinem Bruder das Netz. Beide wenden sich Jesus zu. Zebedäus und seine Leute bleiben bei der Arbeit am Boot."
+      },
+      {
+        "key": "szene-atlas-brueder-plaetze",
+        "title": "Jakobus und Johannes äußern eine Bitte",
+        "reference": "Markus 10,35–40",
+        "description": "Johannes steht zwischen Jakobus und Jesus und hört zu. Die Brüder wünschen sich Plätze zu Jesu Rechter und Linker. Jesus fragt sie nach dem Kelch, den er trinken wird."
+      }
+    ],
+    "portrait": {
+      "phase": "Bei der Berufung am See",
+      "ref": "Markus 1,19–20"
+    }
+  },
+  {
+    "id": "tipnr-G5376G",
+    "name": "Philippus, der Apostel",
+    "aliases": [
+      "Philippus aus Betsaida",
+      "Philippus"
+    ],
+    "scenes": [
+      {
+        "key": "szene-atlas-philippus-nathanael",
+        "title": "Philippus lädt Nathanael ein",
+        "reference": "Johannes 1,43–46",
+        "description": "Philippus hat Jesus kennengelernt und sucht Nathanael auf. Auf dessen Zweifel wegen der Herkunft aus Nazareth antwortet er mit der Einladung, selbst zu kommen und zu sehen."
+      },
+      {
+        "key": "szene-atlas-andreas-philippus",
+        "title": "Eine Bitte der Festbesucher",
+        "reference": "Johannes 12,20–22",
+        "description": "Griechische Festbesucher wenden sich an Philippus aus Betsaida. Er bespricht ihre Bitte mit Andreas; zusammen gehen sie damit zu Jesus."
+      }
+    ],
+    "portrait": {
+      "phase": "Bei seiner Begegnung mit Nathanael",
+      "ref": "Johannes 1,43–46"
+    }
+  },
+  {
+    "id": "tipnr-G3482",
+    "name": "Nathanael",
+    "aliases": [],
+    "scenes": [
+      {
+        "key": "szene-atlas-philippus-nathanael",
+        "title": "Philippus lädt Nathanael ein",
+        "reference": "Johannes 1,43–46",
+        "description": "Nathanael hört mit verschränkten Armen zu. Auf die Nachricht über Jesus fragt er, ob aus Nazareth etwas Gutes kommen könne. Philippus lädt ihn ein, sich selbst zu überzeugen."
+      },
+      {
+        "key": "szene-atlas-juenger-nachtfang",
+        "title": "Vor dem nächtlichen Fischfang",
+        "reference": "Johannes 21,1–3",
+        "description": "Nathanael aus Kana hält am rechten Bootsrand das zusammengenommene Netz. Zusammen mit Thomas, Petrus und den anderen schließt er sich der nächtlichen Ausfahrt an."
+      }
+    ],
+    "portrait": {
+      "phase": "Bei der Begegnung mit Jesus",
+      "ref": "Johannes 1,47–50"
+    }
+  },
+  {
+    "id": "tipnr-G2381",
+    "name": "Thomas",
+    "aliases": [
+      "Zwilling",
+      "Didymus"
+    ],
+    "scenes": [
+      {
+        "key": "szene-atlas-juenger-nachtfang",
+        "title": "Vor dem nächtlichen Fischfang",
+        "reference": "Johannes 21,1–3",
+        "description": "Am See von Tiberias gehört Thomas zu den Jüngern, die auf Simons Vorschlag zum Fischen aufbrechen. In dieser Nacht bleibt ihr Netz leer."
+      },
+      {
+        "key": "szene-atlas-thomas-begegnung",
+        "title": "Jesus spricht Thomas an",
+        "reference": "Johannes 20,26–29",
+        "description": "Thomas beugt sich zu den geöffneten Händen Jesu. Acht Tage nach der ersten Begegnung der Jünger ist er selbst dabei. Johannes erzählt von Jesu Einladung und von der Antwort des Thomas."
+      }
+    ],
+    "portrait": {
+      "phase": "Bei der Begegnung mit dem Auferstandenen",
+      "ref": "Johannes 20,26–29"
+    }
+  },
+  {
+    "id": "tipnr-G4252",
+    "name": "Priska",
+    "aliases": [
+      "Priscilla",
+      "Priszilla",
+      "Prisca"
+    ],
+    "scenes": [
+      {
+        "key": "motif-145",
+        "title": "Handwerk in Korinth",
+        "reference": "Apostelgeschichte 18,1–3",
+        "description": "Priska gehört mit Aquila zum Haushalt, der Paulus in Korinth aufnimmt. Hinter den beiden Männern am Gewebe ist sie bei der gemeinsamen Arbeit zu sehen."
+      },
+      {
+        "key": "szene-atlas-apollos-ephesus",
+        "title": "Ein Gespräch über den Weg Gottes",
+        "reference": "Apostelgeschichte 18,24–26",
+        "description": "Priska spricht mit geöffneter Hand zu Apollos, der ihr gegenübersitzt. Sie und Aquila haben ihn in Ephesus reden hören und erklären ihm den Weg Gottes genauer."
+      }
+    ],
+    "portrait": {
+      "phase": "Bei der Arbeit im Haus in Korinth",
+      "ref": "Apostelgeschichte 18,2–3"
+    }
+  },
+  {
+    "id": "tipnr-G0207",
+    "name": "Aquila",
+    "aliases": [],
+    "scenes": [
+      {
+        "key": "motif-145",
+        "title": "Handwerk in Korinth",
+        "reference": "Apostelgeschichte 18,1–3",
+        "description": "In Korinth findet Paulus Arbeit bei Aquila und Priska. Aquila und sein Gast bearbeiten gemeinsam das Gewebe, das sich zwischen den Händen der beiden spannt."
+      },
+      {
+        "key": "szene-atlas-apollos-ephesus",
+        "title": "Ein Gespräch über den Weg Gottes",
+        "reference": "Apostelgeschichte 18,24–26",
+        "description": "Aquila und Priska ergänzen im Gespräch, was Apollos bisher über den Weg Gottes weiß. Die Unterweisung folgt auf seinen öffentlichen Auftritt in Ephesus."
+      }
+    ],
+    "portrait": {
+      "phase": "Als Zeltmacher in Korinth",
+      "ref": "Apostelgeschichte 18,1–3"
+    }
+  },
+  {
+    "id": "tipnr-G0625",
+    "name": "Apollos",
+    "aliases": [],
+    "scenes": [
+      {
+        "key": "szene-atlas-apollos-ephesus",
+        "title": "Ein Gespräch über den Weg Gottes",
+        "reference": "Apostelgeschichte 18,24–26",
+        "description": "Apollos ist als kundiger Redner nach Ephesus gekommen. Er hört Priska und Aquila zu, die ihm den Weg Gottes genauer auslegen."
+      },
+      {
+        "key": "szene-atlas-apollos-achaia",
+        "title": "Apollos legt in Achaia die Schrift aus",
+        "reference": "Apostelgeschichte 18,27–28",
+        "description": "Eine geöffnete Schriftrolle liegt vor Apollos, während er mit seinen Hörern spricht. In Achaia legt er die Schriften öffentlich aus und begründet seine Überzeugung, dass Jesus der Christus sei."
+      }
+    ],
+    "portrait": {
+      "phase": "Als Redner in Ephesus",
+      "ref": "Apostelgeschichte 18,24–26"
+    }
+  },
+  {
+    "id": "tipnr-G3070",
+    "name": "Lydia",
+    "aliases": [],
+    "scenes": [
+      {
+        "key": "motif-010",
+        "title": "Lydia am Fluss",
+        "reference": "Apostelgeschichte 16,13–15",
+        "description": "Am Fluss vor Philippi sitzt Lydia unter den Frauen, die Paulus zuhören. Das purpurfarbene Gewebe im Bild erinnert an den Handel, mit dem sie ihren Lebensunterhalt verdient."
+      },
+      {
+        "key": "szene-atlas-lydia-haus",
+        "title": "Wieder im Haus der Lydia",
+        "reference": "Apostelgeschichte 16,40",
+        "description": "Lydia steht links neben Silas und Paulus, ihre Hand den Versammelten zugewandt. In ihrem Haus treffen die Reisenden nach der Entlassung aus dem Gefängnis noch einmal die Glaubenden."
+      }
+    ],
+    "portrait": {
+      "phase": "Beim Gebet am Fluss vor Philippi",
+      "ref": "Apostelgeschichte 16,13–15"
+    }
+  },
+  {
+    "id": "tipnr-G4609",
+    "name": "Silas",
+    "aliases": [
+      "Silvanus"
+    ],
+    "scenes": [
+      {
+        "key": "szene-atlas-lydia-haus",
+        "title": "Wieder im Haus der Lydia",
+        "reference": "Apostelgeschichte 16,40",
+        "description": "Silas kehrt mit Paulus nach dem Gefängnisaufenthalt zu Lydia zurück. Sie sprechen den dort Versammelten Mut zu und machen sich anschließend auf den Weg."
+      },
+      {
+        "key": "szene-atlas-timotheus-lystra",
+        "title": "Timotheus schließt sich der Reise an",
+        "reference": "Apostelgeschichte 16,1–4",
+        "description": "Silas ist mit Paulus aufgebrochen. In Lystra stößt der jüngere Timotheus zur Reisegruppe, die anschließend durch weitere Städte zieht."
+      }
+    ],
+    "portrait": {
+      "phase": "Als Reisegefährte in Philippi",
+      "ref": "Apostelgeschichte 16,25–32"
+    }
+  },
+  {
+    "id": "tipnr-G5095G",
+    "name": "Timotheus",
+    "aliases": [],
+    "scenes": [
+      {
+        "key": "motif-114",
+        "title": "Glaube über drei Generationen",
+        "reference": "2. Timotheus 1,5",
+        "description": "Drei Generationen sind im Gespräch verbunden. Das Bild greift die Erinnerung des Briefes an den Glauben von Lois, Eunike und Timotheus auf und zeigt Timotheus als Kind."
+      },
+      {
+        "key": "szene-atlas-timotheus-lystra",
+        "title": "Timotheus schließt sich der Reise an",
+        "reference": "Apostelgeschichte 16,1–4",
+        "description": "Timotheus zieht in der Mitte seinen Reisemantel über die Schulter. Paulus hat in Lystra Gutes über ihn gehört und wünscht ihn als Mitarbeiter. Mit Paulus und Silas macht er sich auf den Weg."
+      }
+    ],
+    "portrait": {
+      "phase": "Als jüngerer Mitarbeiter aus Lystra",
+      "ref": "Apostelgeschichte 16,1–3"
+    }
+  },
+  {
+    "id": "tipnr-G0921G",
+    "name": "Barnabas",
+    "aliases": [
+      "Joseph",
+      "Joses",
+      "Josef"
+    ],
+    "scenes": [
+      {
+        "key": "szene-atlas-salamis-helfer",
+        "title": "Johannes hilft in Salamis",
+        "reference": "Apostelgeschichte 13,4–5",
+        "description": "Nach der Überfahrt von Seleuzia verkündet Barnabas mit Saulus in den Synagogen von Salamis das Wort Gottes. Johannes begleitet die beiden als Helfer."
+      },
+      {
+        "key": "szene-atlas-barnabas-markus-schiff",
+        "title": "Barnabas reist mit Markus weiter",
+        "reference": "Apostelgeschichte 15,36–40",
+        "description": "Barnabas möchte Markus wieder mitnehmen. Nachdem er sich darüber mit Paulus entzweit hat, nimmt er Markus an Bord und fährt mit ihm nach Zypern."
+      }
+    ],
+    "portrait": {
+      "phase": "Als Begleiter auf der Reise nach Zypern",
+      "ref": "Apostelgeschichte 13,2–5"
+    }
+  },
+  {
+    "id": "tipnr-G3138",
+    "name": "Johannes Markus",
+    "aliases": [
+      "Johannes",
+      "Markus"
+    ],
+    "scenes": [
+      {
+        "key": "szene-atlas-salamis-helfer",
+        "title": "Johannes hilft in Salamis",
+        "reference": "Apostelgeschichte 13,4–5",
+        "description": "Zwischen den beiden Rednern kümmert sich Johannes um das Reisegepäck. Die Zeichnung veranschaulicht so seinen Dienst: Nach der Überfahrt hilft er Barnabas und Saulus in Salamis."
+      },
+      {
+        "key": "szene-atlas-barnabas-markus-schiff",
+        "title": "Barnabas reist mit Markus weiter",
+        "reference": "Apostelgeschichte 15,36–40",
+        "description": "Mit zusammengeschnürtem Gepäck betritt Markus die Planke zum Schiff. Barnabas nimmt ihn wieder mit, obwohl Paulus sich dagegen ausgesprochen hat. Ihr Ziel ist Zypern."
+      }
+    ],
+    "portrait": {
+      "phase": "Als Helfer auf der Reise mit Barnabas und Saulus",
+      "ref": "Apostelgeschichte 13,4–5"
+    }
+  },
+  {
+    "id": "tipnr-G2489",
+    "name": "Johanna",
+    "aliases": [],
+    "scenes": [
+      {
+        "key": "szene-atlas-johanna-galilaea",
+        "title": "Frauen unterstützen die Reise durch Galiläa",
+        "reference": "Lukas 8,1–3",
+        "description": "Johanna reicht Maria Magdalena Brot aus einem Korb, während Jesus im Hintergrund spricht. Das Verteilen von Proviant veranschaulicht, wie die Frauen die Reise aus ihren eigenen Mitteln unterstützen."
+      },
+      {
+        "key": "szene-atlas-johanna-zeugnis",
+        "title": "Die Frauen berichten den Aposteln",
+        "reference": "Lukas 24,8–11",
+        "description": "Johanna sitzt mit den anderen Frauen den Zuhörern gegenüber. Nach der Rückkehr vom Grab erzählen sie den Aposteln vom leeren Grab und den Worten der Boten."
+      }
+    ],
+    "portrait": {
+      "phase": "Als Unterstützerin auf der Reise durch Galiläa",
+      "ref": "Lukas 8,1–3"
+    }
+  },
+  {
+    "id": "sz-samaritanerin-am-jakobsbrunnen",
+    "name": "Samaritanerin am Jakobsbrunnen",
+    "aliases": [
+      "Frau am Jakobsbrunnen",
+      "Samariterin"
+    ],
+    "scenes": [
+      {
+        "key": "motif-090",
+        "title": "Das Gespräch am Brunnen",
+        "reference": "Johannes 4,7–14",
+        "description": "Die Frau aus Samarien ist mit ihrem Krug zum Jakobsbrunnen gekommen. Über ihre Schulter hinweg sieht man Jesus auf der anderen Seite der Brunnenkante: Aus seiner Bitte um Wasser entwickelt sich ihr Gespräch."
+      },
+      {
+        "key": "szene-atlas-sychar-einladung",
+        "title": "Die Frau erzählt in Sychar von Jesus",
+        "reference": "Johannes 4,28–30",
+        "description": "Mit leeren Händen spricht die Frau aus Samarien in der Stadt die Menschen an. Ihren Wasserkrug hat sie am Brunnen gelassen. Sie lädt die Leute ein, Jesus selbst kennenzulernen."
+      }
+    ],
+    "portrait": {
+      "phase": "Im Gespräch am Jakobsbrunnen",
+      "ref": "Johannes 4,7–15"
+    }
+  },
+  {
+    "id": "tipnr-G5000",
+    "name": "Tabita",
+    "aliases": [
+      "Dorkas",
+      "Tabea",
+      "Tabitha",
+      "Dorcas"
+    ],
+    "scenes": [
+      {
+        "key": "szene-atlas-tabita-naehen",
+        "title": "Tabita näht ein Gewand",
+        "reference": "Apostelgeschichte 9,36–39",
+        "description": "Tabita führt die Nadel durch den Saum, während eine andere Frau den Stoff hält. Das Bild greift die Erinnerung der Witwen von Joppe auf: Nach Tabitas Tod zeigen sie Petrus die Kleider, die sie genäht hat."
+      },
+      {
+        "key": "szene-atlas-tabita-aufstehen",
+        "title": "Petrus reicht Tabita die Hand",
+        "reference": "Apostelgeschichte 9,40–41",
+        "description": "Nachdem Petrus gebetet hat, öffnet Tabita die Augen und setzt sich auf. Er reicht ihr die Hand und zeigt sie der versammelten Gemeinde und den Witwen wieder lebend."
+      }
+    ],
+    "portrait": {
+      "phase": "Als Jüngerin und Näherin in Joppe",
+      "ref": "Apostelgeschichte 9,36–39"
+    }
+  },
+  {
+    "id": "tipnr-G2195",
+    "name": "Zachäus",
+    "aliases": [
+      "Zacchäus"
+    ],
+    "scenes": [
+      {
+        "key": "motif-089",
+        "title": "Zachäus im Baum",
+        "reference": "Lukas 19,2–6",
+        "description": "Zachäus ist auf einen Maulbeerfeigenbaum gestiegen, um über die Menge hinwegsehen zu können. Jesus blickt zu ihm hinauf und kündigt an, in seinem Haus einzukehren."
+      },
+      {
+        "key": "szene-atlas-zachaeus-entschluss",
+        "title": "Zachäus sagt Wiedergutmachung zu",
+        "reference": "Lukas 19,5–9",
+        "description": "Der klein gewachsene Zachäus steht am Tisch vor Jesus und hebt die offene Hand. Er verspricht, die Hälfte seines Besitzes den Armen zu geben und zu Unrecht Genommenes vierfach zu ersetzen."
+      }
+    ],
+    "portrait": {
+      "phase": "Als Gastgeber Jesu in Jericho",
+      "ref": "Lukas 19,5–8"
+    }
+  }
+]

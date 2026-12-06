@@ -1,0 +1,98 @@
+[
+  {
+    "a": "Künftige Schwiegersöhne Lots",
+    "kind": "künftiger Schwiegervater",
+    "b": "Lot",
+    "ref": "1. Mose 19,14"
+  },
+  {
+    "a": "Mutter Rebekkas",
+    "kind": "Tochter",
+    "b": "Rebekka",
+    "ref": "1. Mose 24,53–55"
+  },
+  {
+    "a": "Mutter Rebekkas",
+    "kind": "Sohn",
+    "b": "Laban",
+    "ref": "1. Mose 24,50–55"
+  },
+  {
+    "a": "Sisera erwartende Mutter",
+    "kind": "Sohn",
+    "b": "Sisera",
+    "ref": "Richter 5,28"
+  },
+  {
+    "a": "Vater der Nebenfrau des Leviten",
+    "kind": "Tochter",
+    "b": "Nebenfrau des Leviten",
+    "ref": "Richter 19,2–4"
+  },
+  {
+    "a": "Vater der Nebenfrau des Leviten",
+    "kind": "Schwiegersohn",
+    "b": "Levit und Reisender von Richter 19",
+    "ref": "Richter 19,4–5"
+  },
+  {
+    "a": "Ehemann der Frau aus Schunem",
+    "kind": "Ehefrau",
+    "b": "Frau aus Schunem",
+    "ref": "2. Könige 4,8–10"
+  },
+  {
+    "a": "Ehemann der Frau aus Schunem",
+    "kind": "Sohn",
+    "b": "Sohn der Frau aus Schunem",
+    "ref": "2. Könige 4,18–20"
+  },
+  {
+    "a": "Mauerbauende Töchter Schallums",
+    "kind": "Vater",
+    "b": "Sallum",
+    "ref": "Nehemia 3,12"
+  },
+  {
+    "a": "Mutter des Rufus im Römerbrief",
+    "kind": "Sohn",
+    "b": "Rufus",
+    "ref": "Römer 16,13"
+  },
+  {
+    "a": "Schwester des Nereus im Römerbrief",
+    "kind": "Bruder",
+    "b": "Nereus",
+    "ref": "Römer 16,15"
+  },
+  {
+    "a": "Griechischer Vater des Timotheus",
+    "kind": "Sohn",
+    "b": "Timotheus",
+    "ref": "Apostelgeschichte 16,1"
+  },
+  {
+    "a": "Bruder des Erbstreitenden",
+    "kind": "Bruder",
+    "b": "Bittsteller wegen eines Erbes",
+    "ref": "Lukas 12,13"
+  },
+  {
+    "a": "Die erwählte Frau im zweiten Johannesbrief",
+    "kind": "Kinder (möglicherweise Gemeindebild)",
+    "b": "Kinder der erwählten Frau im zweiten Johannesbrief",
+    "ref": "2. Johannes 1,1"
+  },
+  {
+    "a": "Die erwählte Frau im zweiten Johannesbrief",
+    "kind": "Schwester (möglicherweise Gemeindebild)",
+    "b": "Schwester der erwählten Frau im zweiten Johannesbrief",
+    "ref": "2. Johannes 1,13"
+  },
+  {
+    "a": "Schwester der erwählten Frau im zweiten Johannesbrief",
+    "kind": "Kinder (möglicherweise Gemeindebild)",
+    "b": "Kinder der erwählten Schwester im zweiten Johannesbrief",
+    "ref": "2. Johannes 1,13"
+  }
+]

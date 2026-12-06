@@ -5,8 +5,6 @@ import { useRouter } from "expo-router";
 import SkyBackground from "../../components/onboarding/SkyBackground";
 import { createThemedStyles, spacing } from "../../theme";
 
-// Bookend-Screen: zeigt den Mehrwert von Sperrbildschirm-Erinnerungen, bevor die
-// Benachrichtigungen eingerichtet werden. Noch keine echte Widget-Funktion – reine Vorschau.
 export default function LockscreenIntroScreen() {
   const styles = useStyles();
   const router = useRouter();
@@ -40,7 +38,9 @@ export default function LockscreenIntroScreen() {
       <View style={styles.content}>
         <Text style={styles.title}>Bringe deinen Glauben auf den Sperrbildschirm</Text>
         <Text style={styles.subtitle}>
-          Mit einem Sperrbildschirm-Widget hast du einen Vers oder eine Erinnerung immer im Blick.
+          {Platform.OS === "ios"
+            ? "Halte den Sperrbildschirm gedrückt und tippe auf „Anpassen“. Unter der Uhr kannst du das Widget „Vers des Tages“ hinzufügen."
+            : "Die heutige Lesung und ihre Bibelstelle findest du auf der Seite „Heute“."}
         </Text>
       </View>
 

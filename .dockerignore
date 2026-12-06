@@ -11,3 +11,12 @@ backend/test_*.py
 !src/
 !src/data/
 !src/data/bookNames.json
+!Sources/
+Sources/**
+!Sources/Theologische-Auslegung/
+Sources/Theologische-Auslegung/**
+!Sources/Theologische-Auslegung/Quellenregister.json
+!Sources/Bibelglossar.json
+!Sources/Charakterbibliothek/
+Sources/Charakterbibliothek/**
+!Sources/Charakterbibliothek/Personengleichsetzungen.json

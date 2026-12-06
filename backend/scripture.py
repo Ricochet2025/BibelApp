@@ -61,7 +61,7 @@ def ref_pattern(key):
 
 REFERENCE = re.compile(
     r"(?<!\w)(" + "|".join(ref_pattern(k) for k in sorted(ALIASES, key=len, reverse=True))
-    + r")\.?\s*(\d{1,3})(?:\s*[:,]\s*(\d{1,3}))?(?!\d)"
+    + r")\.?\s*(\d{1,3})(?:\s*[:,]\s*(\d{1,3})(?:\s*[-–—]\s*(\d{1,3}))?)?(?!\d)"
 )
 
 
@@ -73,12 +73,12 @@ class Citation(BaseModel):
     translation: Literal["Lutherbibel 1912"] = "Lutherbibel 1912"
 
 
-def find_witnesses(question, previous_question="", limit=10):
+def find_witnesses(question, previous_question="", limit=10, *, topic_refs=()):
     with closing(sqlite3.connect(f"{SCRIPTURE.as_uri()}?mode=ro&immutable=1", uri=True)) as db:
-        return find_in(db, question, previous_question, limit)
+        return find_in(db, question, previous_question, limit, topic_refs)
 
 
-def find_in(db, question, previous_question, limit):
+def find_in(db, question, previous_question, limit, topic_refs=()):
     rows = {}
     explicit = False
 
@@ -86,20 +86,20 @@ def find_in(db, question, previous_question, limit):
         if ref != EDITORIAL_HOLD and ref not in rows:
             rows[ref] = Citation(bookId=ref[0].lower(), chapter=ref[1], verse=ref[2], text=text)
 
-    def chapter_rows(book, chapter, verse=None):
+    def chapter_rows(book, chapter, verse=None, end=None):
         sql = "SELECT book_code, chapter, verse, text FROM verses WHERE book_code=? AND chapter=?"
         selection = [book, chapter]
         if verse is not None:
-            sql += " AND verse=?"
-            selection.append(verse)
+            sql += " AND verse BETWEEN ? AND ?"
+            selection.extend((verse, end if end is not None else verse))
         for code, c, v, text in db.execute(sql + " ORDER BY verse LIMIT ?", (*selection, limit)):
             add((code, c, v), text)
 
     question_folded = folded(question)
-    for book, chapter, verse in REFERENCE.findall(question_folded):
+    for book, chapter, verse, end in REFERENCE.findall(question_folded):
         explicit = True
         code = ALIASES[re.sub(r"[.\s]", "", book)]
-        chapter_rows(code, int(chapter), int(verse) if verse else None)
+        chapter_rows(code, int(chapter), int(verse) if verse else None, int(end) if end else None)
 
     if explicit:
         return list(rows.values())[:limit]
@@ -108,12 +108,14 @@ def find_in(db, question, previous_question, limit):
         return list(dict.fromkeys(t for t in re.findall(r"[^\W\d_]{3,}", value.lower())
                                   if folded(t) not in STOP_WORDS))[:12]
 
-    for term, references in THEMES.items():
+    references = list(topic_refs)
+    for term, refs in THEMES.items():
         if term in question_folded:
-            for ref in references:
-                code, loc = ref.split()
-                c, v = map(int, loc.split(":"))
-                chapter_rows(code, c, v)
+            references.extend(refs)
+    for ref in references:
+        code, loc = ref.split()
+        c, v = map(int, loc.split(":"))
+        chapter_rows(code, c, v)
 
     words = words_for(question)
     if not words and previous_question:

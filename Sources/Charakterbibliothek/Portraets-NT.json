@@ -1,0 +1,1125 @@
+[
+  {
+    "name": "Jesus von Nazareth",
+    "basisRef": "Matthäus 1,16",
+    "description": "Sohn Marias. Die Evangelien erzählen von seiner Verkündigung, Heilungen, Kreuzigung und Auferstehung.",
+    "aliases": [
+      "Jesus",
+      "Christus",
+      "Jesus Christus"
+    ],
+    "phases": [
+      {
+        "label": "Neugeborenes",
+        "ref": "Lukas 2,6–7",
+        "text": "Maria wickelt das Kind und legt es in eine Krippe.",
+        "look": "Kleiner Körper in überlappenden Leinenbahnen. Die spätere leicht gebogene Nasenlinie allenfalls andeuten.",
+        "presence": "Entspanntes Gewicht im Arm der Mutter, die Hand dicht am Gesicht.",
+        "reason": "Wicklung und Krippe sind Textmerkmale. Die kindlichen Proportionen haben Vorrang vor späterer Wiedererkennbarkeit."
+      },
+      {
+        "label": "Kleines Kind auf der Flucht",
+        "ref": "Matthäus 2,13–15",
+        "text": "Josef bringt Kind und Mutter in der Nacht nach Ägypten. Das genaue Alter bleibt offen.",
+        "look": "Das Gesicht etwas fülliger, derselbe Brauenansatz. Ein warmes Tragetuch fasst den Rücken.",
+        "presence": "Der Kopf ruht an einer Schulter, die Familie ist in Bewegung.",
+        "reason": "Ein getragenes Kind macht die nächtliche Reise lesbar. Die Altersgrenze aus Mt 2,16 bestimmt sein persönliches Alter nicht genau."
+      },
+      {
+        "label": "Mit zwölf Jahren",
+        "ref": "Lukas 2,41–49",
+        "text": "Er sitzt im Tempel unter den Lehrern, hört zu und stellt Fragen.",
+        "look": "Schmalere Wangen, kräftig werdende Brauen, noch bartlos. Einfacher ungesäumt wirkender Überwurf.",
+        "presence": "Wache Augen, Kopf zu einem Sprecher gedreht, Hände während des Zuhörens ruhig.",
+        "reason": "Das Alter ist beziffert. Erst das Zuhören, dann die Frage bestimmt die Haltung."
+      },
+      {
+        "label": "Öffentliches Wirken, etwa dreißig",
+        "ref": "Lukas 3,21–23; Lukas 4,16–20",
+        "text": "Lukas gibt beim Beginn ungefähr dreißig Jahre an. In Nazareth liest Jesus im Stehen und setzt sich.",
+        "look": "Dunkles leicht gewelltes Haar, kurzer Bart, geschwungener Nasenrücken. Naturfarbene Tunika, schlichter Mantel.",
+        "presence": "Die Augen gehen vom Text zur Gemeinde. Kurze und gut lesbare Gesten.",
+        "reason": "Die Gestaltung verortet einen jüdischen Mann aus Galiläa. Haarlänge, Bart und Gesichtsform sind künstlerische Festlegungen."
+      },
+      {
+        "label": "Passion, derselbe Erwachsene",
+        "ref": "Johannes 19,1–5; Johannes 19,23–25",
+        "text": "Dornenkrone und Purpurgewand gehören zur Verspottung. Später wird seine Kleidung verteilt.",
+        "look": "Dasselbe Gesicht, nun erschöpft. Das Gewand nur in der dafür belegten Szene zeigen.",
+        "presence": "Gesenkter Schwerpunkt, flacher Atem, keine triumphale Pose.",
+        "reason": "Gesicht und Körper bleiben dieselben. Kleidung und Haltung tragen den Szenenwechsel."
+      },
+      {
+        "label": "Auferstehungsberichte",
+        "ref": "Johannes 20,19–29; Johannes 21,9–13",
+        "text": "Er zeigt Hände und Seite. Am See verteilt er Brot und Fisch.",
+        "look": "Die vertrauten Linien des erwachsenen Gesichts und die im jeweiligen Bericht sichtbaren Wundmale bewahren.",
+        "presence": "Offene Handflächen und Zugewandtheit, am See die Hand beim Austeilen.",
+        "reason": "Die Erzählung setzt Wiedererkennen und Zweifel nebeneinander. Wunden oder Mahlhandlung tragen das jeweilige Bild."
+      }
+    ],
+    "relations": [
+      {
+        "kind": "Mutter",
+        "targetName": "Maria, Mutter Jesu",
+        "ref": "Matthäus 1,16"
+      },
+      {
+        "kind": "familiäre Vaterrolle",
+        "targetName": "Josef, Mann Marias",
+        "ref": "Lukas 2,48; Lukas 3,23"
+      },
+      {
+        "kind": "Im Text als Bruder bezeichnet",
+        "targetName": "tipnr-G2385I",
+        "ref": "Markus 6,3"
+      },
+      {
+        "kind": "Im Text als Bruder bezeichnet",
+        "targetName": "tipnr-G2500G",
+        "ref": "Markus 6,3"
+      },
+      {
+        "kind": "Im Text als Bruder bezeichnet",
+        "targetName": "tipnr-G2455I",
+        "ref": "Markus 6,3"
+      },
+      {
+        "kind": "Im Text als Bruder bezeichnet",
+        "targetName": "tipnr-G4613H",
+        "ref": "Markus 6,3"
+      }
+    ],
+    "artwork": []
+  },
+  {
+    "name": "Maria, Mutter Jesu",
+    "basisRef": "Matthäus 1,16",
+    "description": "Maria aus Nazareth empfängt die Botschaft der Geburt Jesu. Die Evangelien und die Apostelgeschichte zeigen sie in verschiedenen Abschnitten seines Lebens.",
+    "aliases": [
+      "Maria",
+      "Maria von Nazareth"
+    ],
+    "phases": [
+      {
+        "label": "Verlobung und Schwangerschaft",
+        "ref": "Lukas 1,26–38; Lukas 1,39–40",
+        "text": "Maria ist mit Josef verlobt. In Nazareth hört sie Gabriel zu, fragt nach und antwortet auf die Ankündigung. Anschließend macht sie sich auf den Weg zu Elisabeth.",
+        "look": "Beim Zuhören gibt das lose zurückgelegte Tuch die schmale Stirn und die breiteren unteren Wangen frei. Marias gerade Brauen und die kleine Einziehung der Oberlippe sind aus der Nähe sichtbar.",
+        "presence": "Im Gespräch mit Gabriel hebt sie den Blick und holt zum Fragen Atem. Der Weg zu Elisabeth beginnt in der folgenden Szene.",
+        "reason": "Frage und Antwort geben der gewählten Haltung ihren Anlass. Lukas überliefert weder genaue Gesichtsmaße noch ein Lebensalter."
+      },
+      {
+        "label": "Mutter eines Neugeborenen",
+        "ref": "Lukas 2,6–7; Lukas 2,19",
+        "text": "Sie wickelt ihren Sohn und bewahrt das Gehörte in ihrem Herzen.",
+        "look": "Dasselbe Gesicht, gelockerter Stoff am Hals. Hände gut sichtbar beim Wickeln.",
+        "presence": "Das Kind nah am Körper, der Blick prüft die Lage seines Kopfes.",
+        "reason": "Der Handgriff macht ihre konkrete Fürsorge sichtbar."
+      },
+      {
+        "label": "Mutter des Zwölfjährigen",
+        "ref": "Lukas 2,41–51",
+        "text": "Sie sucht Jesus und spricht ihn nach drei Tagen im Tempel an.",
+        "look": "Gleiche Brauen und Lippenlinie. Das Tuch sitzt nach der Reise weiter hinten.",
+        "presence": "Über die letzte Stufe vorgebeugt, ihrem Sohn zugewandt.",
+        "reason": "Zwölf Jahre Abstand zur Geburt liegen im Text. Die Spannung liegt zwischen Sorge und Erleichterung."
+      },
+      {
+        "label": "Mutter des erwachsenen Jesus",
+        "ref": "Johannes 2,1–5; Johannes 19,25–27; Apostelgeschichte 1,14",
+        "text": "Bei der Hochzeit bemerkt sie einen Mangel, am Kreuz steht sie bei Jesus, später betet sie mit der Gemeinde.",
+        "look": "Die schmale Stirn, das weite untere Gesicht und die Lippenlinie sind weiterhin erkennbar. Um den Mund liegen jetzt tiefere Falten. Der Mantel ist schlicht gefaltet.",
+        "presence": "In Kana diskret zu den Dienenden gewandt, am Kreuz in der Gruppe stehen.",
+        "reason": "Rund eine Generation ist vergangen. Das Maß der Alterung ist frei gestaltet."
+      }
+    ],
+    "relations": [
+      {
+        "kind": "Sohn",
+        "targetName": "Jesus von Nazareth",
+        "ref": "Matthäus 1,16"
+      },
+      {
+        "kind": "Ehemann",
+        "targetName": "Josef, Mann Marias",
+        "ref": "Matthäus 1,16"
+      },
+      {
+        "kind": "Verwandte, Grad offen",
+        "targetName": "Elisabeth",
+        "ref": "Lukas 1,36"
+      }
+    ],
+    "artwork": [],
+    "designNote": "Bei der Ankündigung in Nazareth (Lukas 1,26–38) entwerfen wir für Maria ein birnenförmiges Gesicht. Unter einer schmalen Stirn wird es zu den unteren Wangen hin weich und breit und endet in einem kleinen, gerundeten Kinn. Dunkle, gerade Brauen, ein flacher Nasenrücken und die mittig leicht eingezogene Oberlippe bleiben auch als ältere Mutter erkennbar. Ihr Lebensalter ist an dieser Stelle offen."
+  },
+  {
+    "name": "Josef, Mann Marias",
+    "basisRef": "Matthäus 1,16",
+    "description": "Marias Mann nimmt das Kind in seinen Haushalt auf und bringt seine Familie in Sicherheit.",
+    "aliases": [
+      "Joseph",
+      "Josef"
+    ],
+    "phases": [
+      {
+        "label": "Verlobter und Vater im Haushalt",
+        "ref": "Matthäus 1,18–25; Matthäus 2,13–14",
+        "text": "Josef nimmt Maria zu sich, gibt dem Kind den Namen und bricht nachts mit der Familie auf.",
+        "look": "Ein kürzerer Bart mit heller Stelle am Kinn als Entwurf, eng um die Schulter geschlagener Reisemantel.",
+        "presence": "Beim Aufbruch am Tragegurt ziehen, Blick zurück zur Familie.",
+        "reason": "Die Handlungen tragen die Szene. Für eine Darstellung als alter Mann liefert diese Stelle kein Alter."
+      },
+      {
+        "label": "Vater auf der Tempelreise",
+        "ref": "Lukas 2,41–50",
+        "text": "Er und Maria suchen den zwölfjährigen Jesus.",
+        "look": "Gleiches Kinn und leicht vertiefte Stirnlinien. Mantelsaum staubig.",
+        "presence": "In der Menge Höhe gewinnen, um nach dem Kind zu sehen.",
+        "reason": "Die Reise liegt zwölf Jahre nach der Geburt. Suche und Erschöpfung unterscheiden sie von der Flucht."
+      }
+    ],
+    "relations": [
+      {
+        "kind": "Ehefrau",
+        "targetName": "Maria, Mutter Jesu",
+        "ref": "Matthäus 1,16"
+      },
+      {
+        "kind": "Sohn im Haushalt",
+        "targetName": "Jesus von Nazareth",
+        "ref": "Lukas 2,48"
+      }
+    ],
+    "artwork": []
+  },
+  {
+    "name": "Johannes der Täufer",
+    "basisRef": "Lukas 1,63",
+    "description": "Sohn des Zacharias und der Elisabeth. Im Erwachsenenalter ruft er zur Umkehr und tauft am Jordan.",
+    "aliases": [
+      "Johannes"
+    ],
+    "phases": [
+      {
+        "label": "Vor der Geburt",
+        "ref": "Lukas 1,39–44",
+        "text": "Elisabeth beschreibt die Bewegung des Kindes im Mutterleib.",
+        "look": "Die Szene von außen zeigen, durch Elisabeths Hand auf ihrem Leib.",
+        "presence": "Die Bewegung wird in Elisabeths Reaktion sichtbar.",
+        "reason": "Der Text schildert ihre Wahrnehmung. Für ein vorgeburtliches Gesicht gibt es keine Grundlage."
+      },
+      {
+        "label": "Neugeborenes und achttägiges Kind",
+        "ref": "Lukas 1,57–66",
+        "text": "Am achten Tag geht es um seinen Namen. Sein Vater schreibt ihn auf eine Tafel.",
+        "look": "In weiche Stofflagen gewickelt, schmale Schläfen als spätere Gesichtskonstante.",
+        "presence": "Ruhig in vertrauten Armen, im Hintergrund die Schreibtafel.",
+        "reason": "Tafel und Familienszene machen das Kind ohne spätere Wüstenattribute identifizierbar."
+      },
+      {
+        "label": "Heranwachsend",
+        "ref": "Lukas 1,80",
+        "text": "Lukas fasst das Aufwachsen und die Zeit in der Wüste knapp zusammen.",
+        "look": "Schmaleres Gesicht als beim Säugling. Reisegewand und offene Sandalen als Entwurf.",
+        "presence": "Mit einem Fuß auf steinigem Grund den nächsten Tritt suchen.",
+        "reason": "Die Wüste ist genannt. Eine Lehrzeit oder ein genaues Jugendalter wird nicht behauptet."
+      },
+      {
+        "label": "Erwachsener Prediger und Gefangener",
+        "ref": "Markus 1,4–8; Matthäus 11,2–6",
+        "text": "Gewand aus Kamelhaar und lederner Gürtel. Später lässt er aus dem Gefängnis eine Frage überbringen.",
+        "look": "Schmale Schläfen, kräftige Brauen, rau fallendes Gewand. Den Gürtel klar vom Stoff absetzen.",
+        "presence": "Am Fluss breite Geste, in Haft zu den Boten geneigt.",
+        "reason": "Kleidung und wechselnder Handlungsspielraum sind belegt. Haartracht und Bart bleiben Entwurf."
+      }
+    ],
+    "relations": [
+      {
+        "kind": "Mutter",
+        "targetName": "Elisabeth",
+        "ref": "Lukas 1,57–60"
+      },
+      {
+        "kind": "Vater",
+        "targetName": "Zacharias, Vater des Täufers",
+        "ref": "Lukas 1,62–63"
+      }
+    ],
+    "artwork": []
+  },
+  {
+    "name": "Elisabeth",
+    "basisRef": "Lukas 1,5",
+    "description": "Verwandte Marias, Frau des Zacharias und Mutter Johannes des Täufers.",
+    "aliases": [],
+    "phases": [
+      {
+        "label": "Ältere Frau während der Schwangerschaft",
+        "ref": "Lukas 1,5–7; Lukas 1,39–45",
+        "text": "Das Ehepaar ist in fortgeschrittenem Alter. Elisabeth begrüßt Maria.",
+        "look": "Einzelne graue Strähnen am Haaransatz, rundes Kinn, lose gefasstes Obergewand.",
+        "presence": "Eine Hand auf dem Leib, mit der anderen die Ankommende begrüßen.",
+        "reason": "Das hohe Alter und die Schwangerschaft sind Textangaben. Farbe und Schnitt sind Entwurf."
+      },
+      {
+        "label": "Ältere Mutter bei der Namengebung",
+        "ref": "Lukas 1,57–63",
+        "text": "Sie widerspricht den Umstehenden und nennt den Namen Johannes.",
+        "look": "Gleiche Kinnlinie und graue Strähnen. Das Kind in der Armbeuge.",
+        "presence": "Aufrechter Kopf, ruhiger Blick trotz des Widerspruchs.",
+        "reason": "Zwischen den Szenen liegen Monate. Ihre Haltung zeigt die eigene Stimme im Familienkreis."
+      }
+    ],
+    "relations": [
+      {
+        "kind": "Ehemann",
+        "targetName": "Zacharias, Vater des Täufers",
+        "ref": "Lukas 1,5"
+      },
+      {
+        "kind": "Sohn",
+        "targetName": "Johannes der Täufer",
+        "ref": "Lukas 1,57–63"
+      },
+      {
+        "kind": "Verwandte, Grad offen",
+        "targetName": "Maria, Mutter Jesu",
+        "ref": "Lukas 1,36"
+      }
+    ],
+    "artwork": []
+  },
+  {
+    "name": "Zacharias, Vater des Täufers",
+    "basisRef": "Lukas 1,5",
+    "description": "Priester aus der Abteilung Abija und Vater Johannes des Täufers.",
+    "aliases": [
+      "Zacharias"
+    ],
+    "phases": [
+      {
+        "label": "Älterer Priester im Tempeldienst",
+        "ref": "Lukas 1,5–22",
+        "text": "Zacharias räuchert im Tempel und kann nach der Begegnung mit dem Engel nicht sprechen.",
+        "look": "Hohes Stirnfeld, grauer Bart, helles Dienstgewand.",
+        "presence": "Vor dem Altar innehalten, draußen mit den Händen antworten.",
+        "reason": "Dienst und Verstummen bestimmen Ort und Körpersprache."
+      },
+      {
+        "label": "Vater bei der Namengebung",
+        "ref": "Lukas 1,59–67",
+        "text": "Er bittet um eine Tafel, bestätigt den Namen und kann wieder sprechen.",
+        "look": "Gleicher Bart; schlichte häusliche Kleidung. Auf dem Schoß eine Schreibtafel.",
+        "presence": "Erst die kleine Bewegung der schreibenden Hand, dann den Blick zu den Menschen heben.",
+        "reason": "Der Text gibt zwei deutlich verschiedene Ausdrucksformen unmittelbar hintereinander."
+      }
+    ],
+    "relations": [
+      {
+        "kind": "Ehefrau",
+        "targetName": "Elisabeth",
+        "ref": "Lukas 1,5"
+      },
+      {
+        "kind": "Sohn",
+        "targetName": "Johannes der Täufer",
+        "ref": "Lukas 1,62–63"
+      }
+    ],
+    "artwork": []
+  },
+  {
+    "name": "Petrus",
+    "basisRef": "Matthäus 4,18",
+    "description": "Simon, auch Petrus oder Kephas. Der Fischer gehört zu Jesu engstem Jüngerkreis und tritt später als Sprecher in Jerusalem auf.",
+    "aliases": [
+      "Simon Petrus",
+      "Simon",
+      "Kephas"
+    ],
+    "phases": [
+      {
+        "label": "Fischer und Jünger",
+        "ref": "Matthäus 4,18–20; Markus 1,29–31",
+        "text": "Simon wirft mit seinem Bruder ein Netz aus. Zu seinem Haushalt gehört eine Schwiegermutter.",
+        "look": "Breites Jochbein, dichtes Haar, kräftige Hände. Kurze Ärmel für die Arbeit.",
+        "presence": "Der Oberkörper folgt beim Auswerfen dem Gewicht des Netzes.",
+        "reason": "Beruf und Bruder stehen im Text. Hände und Gesicht sind eine bildnerische Festlegung."
+      },
+      {
+        "label": "Erwachsener Zeuge und Sprecher",
+        "ref": "Lukas 22,54–62; Apostelgeschichte 2,14",
+        "text": "Im Hof bestreitet er seine Nähe zu Jesus. Zu Pfingsten tritt er vor die Menschen.",
+        "look": "Gleiche Jochbeine, das Haar im Hof vom Feuer seitlich beleuchtet, später schlichter Mantel.",
+        "presence": "Im Hof ausweichender Blick, in Jerusalem eine geöffnete Hand zur Menge.",
+        "reason": "Die entgegengesetzten Haltungen zeigen seine Entwicklung ohne künstlichen Alterssprung."
+      },
+      {
+        "label": "Spätes Leben in einer Ankündigung",
+        "ref": "Johannes 21,18–19",
+        "text": "Jesus spricht davon, was mit Petrus im Alter geschehen wird. Die Szene selbst zeigt ein Gespräch.",
+        "look": "Für eine ausdrücklich als Vorausblick markierte Illustration dasselbe breite Jochbein, ergrautes Haar, längere Gesichtslinien.",
+        "presence": "Im Vorausblick ausgestreckte Hände, im Gespräch hörend bei Jesus.",
+        "reason": "Johannes kündigt die spätere Lebensphase an. Der alte Petrus steht nicht leibhaftig im Gespräch am See."
+      }
+    ],
+    "relations": [
+      {
+        "kind": "Bruder",
+        "targetName": "Andreas",
+        "ref": "Matthäus 4,18"
+      },
+      {
+        "kind": "Schwiegermutter",
+        "targetName": "Schwiegermutter des Petrus",
+        "ref": "Markus 1,29–31"
+      }
+    ],
+    "artwork": []
+  },
+  {
+    "name": "Paulus",
+    "basisRef": "Apostelgeschichte 13,9",
+    "description": "Saulus, auch Paulus, verfolgt zunächst die Gemeinde. Später reist er als Verkündiger und schreibt Briefe.",
+    "aliases": [
+      "Saul",
+      "Saulus",
+      "Paul"
+    ],
+    "phases": [
+      {
+        "label": "Junger Mann in Jerusalem",
+        "ref": "Apostelgeschichte 7,58; Apostelgeschichte 8,1",
+        "text": "Die Zeugen legen ihre Kleider bei dem jungen Saulus ab.",
+        "look": "Langes Untergesicht, kleine Falte am rechten Mundwinkel als feste Zeichnung. Schlichter Mantel.",
+        "presence": "Bei den abgelegten Gewändern am Rand stehen, den Blick auf das Geschehen richten.",
+        "reason": "Der Text nennt ihn jung, ein genaues Alter oder ein offizieller Rang fehlen."
+      },
+      {
+        "label": "Verfolger und Berufener",
+        "ref": "Apostelgeschichte 9,1–9",
+        "text": "Auf dem Weg nach Damaskus fällt er zu Boden und wird danach an der Hand geführt.",
+        "look": "Gleiche Mundlinie, Staub auf Kleidung und Händen. Die Augen ohne monströse Verfremdung zeichnen.",
+        "presence": "Tastende Hand nach der des Begleiters ausstrecken.",
+        "reason": "Der Wechsel vom Anführer zum Geführten ist die szenische Grundlage."
+      },
+      {
+        "label": "Reisender und Briefschreiber",
+        "ref": "Apostelgeschichte 18,1–4; Apostelgeschichte 28,30–31",
+        "text": "Er arbeitet mit Aquila und Priszilla am selben Handwerk. Später empfängt er in Rom Menschen in seiner Wohnung.",
+        "look": "Dieselbe Mundfalte. Bei der Arbeit derbe Schürze als Entwurf, in der Wohnung ungegürteter Mantel.",
+        "presence": "Bei der Arbeit mit den Händen zugewandt, beim Erklären Blickkontakt suchen.",
+        "reason": "Das Handwerk und das Empfangen von Gästen sind textlich fassbar."
+      },
+      {
+        "label": "Älterer Gefangener im Brief",
+        "ref": "Philemon 1,9–10",
+        "text": "Der Brief bezeichnet ihn in der Lutherübersetzung als alt und als Gefangenen.",
+        "look": "Tiefere Falte am Mundwinkel, graue Schläfen und lockerer am Hals liegende Tunika.",
+        "presence": "Eine Hand ruht am Tisch, die andere öffnet sich beim Bitten.",
+        "reason": "Das Selbstbild des Briefs begründet die ältere Darstellung. Kahlkopf und Bartform sind nicht überliefert."
+      }
+    ],
+    "relations": [
+      {
+        "kind": "Schwester",
+        "targetName": "Schwester des Paulus",
+        "ref": "Apostelgeschichte 23,16"
+      },
+      {
+        "kind": "Neffe",
+        "targetName": "Neffe des Paulus",
+        "ref": "Apostelgeschichte 23,16"
+      }
+    ],
+    "artwork": []
+  },
+  {
+    "name": "Timotheus",
+    "basisRef": "Apostelgeschichte 16,1",
+    "description": "Mitarbeiter des Paulus. Im Familiengedächtnis der Pastoralbriefe spielen seine Mutter Eunike und seine Großmutter Lois eine wichtige Rolle.",
+    "aliases": [],
+    "phases": [
+      {
+        "label": "Kind beim Kennenlernen der Schriften",
+        "ref": "2. Timotheus 3,14–15; 2. Timotheus 1,5",
+        "text": "Der Brief spricht von der Vertrautheit mit den Schriften seit der Kindheit. Eunike und Lois werden im selben Brief genannt.",
+        "look": "Große dunkle Augen, links eine leicht höher ansetzende Braue; Kindertunika mit breitem Saum.",
+        "presence": "Mit den Augen einer lesenden Person folgen.",
+        "reason": "Die Kindheit ist Rückblick. Die genaue Ausgestaltung der Lernsituation ist eine szenische Entscheidung."
+      },
+      {
+        "label": "Jüngerer Mitarbeiter",
+        "ref": "Apostelgeschichte 16,1–3; 1. Timotheus 4,12",
+        "text": "Er schließt sich Paulus an. Der Brief an ihn thematisiert seine Jugend.",
+        "look": "Dieselbe asymmetrische Brauenlinie und ein einfacher Reisemantel über der erwachsenen Figur.",
+        "presence": "Beim Aufbruch den Riemen festhalten, im Gespräch den anderen ausreden lassen.",
+        "reason": "Reise und Ermahnung geben zwei glaubwürdige Haltungen. Eine Alterszahl bleibt offen."
+      }
+    ],
+    "relations": [
+      {
+        "kind": "Mutter",
+        "targetName": "Eunike",
+        "ref": "2. Timotheus 1,5"
+      },
+      {
+        "kind": "Großmutter",
+        "targetName": "Lois",
+        "ref": "2. Timotheus 1,5"
+      }
+    ],
+    "artwork": []
+  },
+  {
+    "name": "Maria Magdalena",
+    "basisRef": "Lukas 8,2",
+    "description": "Maria aus Magdala begleitet Jesus und trägt die Nachricht vom leeren Grab zu den Jüngern.",
+    "aliases": [
+      "Maria",
+      "Maria von Magdala"
+    ],
+    "phases": [
+      {
+        "label": "Unterwegs mit Jesus",
+        "ref": "Lukas 8,1–3",
+        "text": "Sie gehört zu den namentlich genannten Frauen im Gefolge Jesu.",
+        "look": "Kräftige Wangenknochen, dunkle Haarsträhne am Ohr, Mantel mit schmaler blauer Kante.",
+        "presence": "Beim Gehen den Saum heben, Blick den Mitreisenden zuwenden.",
+        "reason": "Die Reisegruppe begründet praktische Kleidung. Eine Identifizierung mit der ungenannten Frau in Lukas 7 wäre durch die Szene nicht gedeckt."
+      },
+      {
+        "label": "Am Grab und als Botin",
+        "ref": "Johannes 20,11–18",
+        "text": "Sie weint, hört ihren Namen und berichtet den Jüngern von ihrer Begegnung.",
+        "look": "Die gleiche Haarsträhne wird unter dem verrutschten Tuch sichtbar.",
+        "presence": "Zunächst vorgebeugt am Grab, dann Kopf und Oberkörper zur Stimme wenden.",
+        "reason": "Die Wendung im Text wird durch die Körperdrehung erkennbar. Ihr Alter wird nicht beziffert."
+      }
+    ],
+    "relations": [],
+    "artwork": []
+  },
+  {
+    "name": "Jakobus, Sohn des Zebedäus",
+    "basisRef": "Markus 1,19",
+    "description": "Fischer, Bruder des Johannes und einer der Zwölf. Die Apostelgeschichte erzählt von seiner Hinrichtung.",
+    "aliases": [
+      "Jakobus",
+      "Jakobus der Ältere"
+    ],
+    "phases": [
+      {
+        "label": "Bei der Berufung",
+        "ref": "Markus 1,19–20",
+        "text": "Jakobus und sein Bruder bessern Netze aus und verlassen das Boot des Vaters.",
+        "look": "Eckiges Kinn, eine tiefer sitzende Lidfalte, aufgerollter Ärmel.",
+        "presence": "Eine Hand hält die Netzmasche, der Kopf folgt dem Ruf.",
+        "reason": "Die Familie am Boot ist ein sicherer Bezug. Die Lidfalte kann als Familienähnlichkeit dienen."
+      },
+      {
+        "label": "In Jerusalem, später",
+        "ref": "Apostelgeschichte 12,1–2",
+        "text": "Herodes lässt Jakobus, den Bruder des Johannes, mit dem Schwert töten.",
+        "look": "Dasselbe eckige Kinn. Alltagsmantel statt Fischereigerät.",
+        "presence": "Tief stehender Blick, Füße fest am Boden.",
+        "reason": "Die späte Szene ist zeitlich getrennt; das Sterbealter bleibt offen."
+      }
+    ],
+    "relations": [
+      {
+        "kind": "Vater",
+        "targetName": "Zebedäus",
+        "ref": "Markus 1,19–20"
+      },
+      {
+        "kind": "Bruder",
+        "targetName": "Johannes, Sohn des Zebedäus",
+        "ref": "Markus 1,19"
+      }
+    ],
+    "artwork": []
+  },
+  {
+    "name": "Johannes, Sohn des Zebedäus",
+    "basisRef": "Markus 1,19",
+    "description": "Bruder des Jakobus. Er gehört zum Kreis der Zwölf und tritt in der Apostelgeschichte zusammen mit Petrus auf.",
+    "aliases": [
+      "Johannes"
+    ],
+    "phases": [
+      {
+        "label": "Fischer in Galiläa",
+        "ref": "Markus 1,19–20",
+        "text": "Er bessert mit Jakobus Netze aus.",
+        "look": "Weichere Kinnlinie als beim Bruder, dieselbe tief sitzende Lidfalte; dunkles kurz gebundenes Haar.",
+        "presence": "Die Masche noch zwischen den Fingern, das Gewicht schon zum Bootsrand verlagert.",
+        "reason": "Familienähnlichkeit und der Augenblick vor dem Aufbruch geben dem Bild Richtung."
+      },
+      {
+        "label": "Zeuge in Jerusalem",
+        "ref": "Apostelgeschichte 3,1–10; Apostelgeschichte 4,13",
+        "text": "Johannes geht mit Petrus zum Tempel. Beide fallen mit ihrem Freimut auf.",
+        "look": "Dieselbe Lidfalte, umgelegter Mantel ohne Arbeitsgurt.",
+        "presence": "Neben Petrus stehen, den Blick auf den Mann am Tor richten.",
+        "reason": "Die Namensnennung sichert diese Szene. Eine hochbetagte Figur auf Patmos verlangt eine eigene Entscheidung zur Identität des Sehers."
+      }
+    ],
+    "relations": [
+      {
+        "kind": "Vater",
+        "targetName": "Zebedäus",
+        "ref": "Markus 1,19–20"
+      },
+      {
+        "kind": "Bruder",
+        "targetName": "Jakobus, Sohn des Zebedäus",
+        "ref": "Markus 1,19"
+      }
+    ],
+    "artwork": []
+  },
+  {
+    "name": "Philippus, der Evangelist",
+    "basisRef": "Apostelgeschichte 21,8",
+    "description": "Einer der Sieben, Verkündiger in Samarien und Gastgeber des Paulus in Cäsarea.",
+    "aliases": [
+      "Philippus"
+    ],
+    "phases": [
+      {
+        "label": "Unterwegs mit dem äthiopischen Hofbeamten",
+        "ref": "Apostelgeschichte 8,26–38",
+        "text": "Philippus läuft an den Wagen heran, steigt auf und erklärt dem Reisenden die Schrift.",
+        "look": "Schmale Nase, dunkel getupfter Bart, hoch gegürtete Reisetunika.",
+        "presence": "Beim Laufen eine Hand zum Wagen heben, beim Lesen seitlich zum anderen sitzen.",
+        "reason": "Die Abfolge vom Weg zum gemeinsamen Lesen begründet Haltung und Gewand."
+      },
+      {
+        "label": "Später als Vater und Gastgeber",
+        "ref": "Apostelgeschichte 21,8–9",
+        "text": "In Cäsarea werden seine vier prophetisch redenden Töchter erwähnt.",
+        "look": "Gleiche schmale Nase, einzelne helle Haare im Bart. Hausmantel ohne Reisegepäck.",
+        "presence": "Die Besucher empfangen und im Bild Raum für die Töchter lassen.",
+        "reason": "Zwischen den Erzählungen liegt ein längerer Zeitraum; weder sein Alter noch das der Töchter wird beziffert."
+      }
+    ],
+    "relations": [
+      {
+        "kind": "Töchter",
+        "targetName": "Vier Töchter des Philippus",
+        "ref": "Apostelgeschichte 21,8–9"
+      }
+    ],
+    "artwork": []
+  },
+  {
+    "name": "Lazarus von Betanien",
+    "basisRef": "Johannes 11,1",
+    "description": "Bruder der Marta und der Maria von Betanien. Johannes erzählt von Krankheit, Tod und Rückkehr ins Leben.",
+    "aliases": [
+      "Lazarus"
+    ],
+    "phases": [
+      {
+        "label": "Krankheit und Grab",
+        "ref": "Johannes 11,1–3; Johannes 11,43–44",
+        "text": "Lazarus erkrankt. Beim Herauskommen sind Hände und Füße mit Binden umwickelt.",
+        "look": "Langes schmales Gesicht; die Binden am Grab an den im Text bezeichneten Stellen, das Gesicht zunächst verhüllt.",
+        "presence": "Kurze vorsichtige Schritte, seitlich Hände anderer, die die Binden lösen.",
+        "reason": "Das Lösen ist Teil der Erzählung; es ergibt eine andere Silhouette als die der späteren Tischszene."
+      },
+      {
+        "label": "Beim Mahl",
+        "ref": "Johannes 12,1–2",
+        "text": "Lazarus liegt mit Jesus zu Tisch.",
+        "look": "Dasselbe schmale Gesicht unbedeckt, einfacher Hausmantel.",
+        "presence": "Leicht auf einen Unterarm gestützt, an der Unterhaltung beteiligt.",
+        "reason": "Die Tischgemeinschaft zeigt das wiedergewonnene Alltagsleben. Ein Alterswechsel ist nicht belegt."
+      }
+    ],
+    "relations": [
+      {
+        "kind": "Schwester",
+        "targetName": "Marta",
+        "ref": "Johannes 11,1–3"
+      },
+      {
+        "kind": "Schwester",
+        "targetName": "Maria von Betanien",
+        "ref": "Johannes 11,1–3"
+      }
+    ],
+    "artwork": []
+  },
+  {
+    "name": "Maria von Betanien",
+    "basisRef": "Johannes 11,1",
+    "description": "Schwester der Marta und des Lazarus. Sie begegnet Jesus in ihrer Trauer und salbt später seine Füße.",
+    "aliases": [
+      "Maria"
+    ],
+    "phases": [
+      {
+        "label": "Trauer um den Bruder",
+        "ref": "Johannes 11,28–35",
+        "text": "Maria geht Jesus entgegen, fällt ihm zu Füßen und weint.",
+        "look": "Schmaler Nasensteg wie beim Bruder, lockeres Tuch am Nacken.",
+        "presence": "Tiefer Schwerpunkt, beide Hände am Boden.",
+        "reason": "Die Handlung und die gemeinschaftliche Trauer bestimmen das Bild."
+      },
+      {
+        "label": "Bei der Salbung",
+        "ref": "Johannes 12,1–3",
+        "text": "Maria salbt Jesu Füße mit Narde und trocknet sie mit ihrem Haar.",
+        "look": "Derselbe Nasensteg, nun gelöstes Haar; kleines Gefäß in Reichweite.",
+        "presence": "Beide Hände nah an den Füßen, auf die Handlung konzentriert.",
+        "reason": "Das gelöste Haar hat hier einen konkreten Grund. Maria Magdalena bleibt eine eigene Figur."
+      }
+    ],
+    "relations": [
+      {
+        "kind": "Bruder",
+        "targetName": "Lazarus von Betanien",
+        "ref": "Johannes 11,1–3"
+      },
+      {
+        "kind": "Schwester",
+        "targetName": "Marta",
+        "ref": "Johannes 11,1"
+      }
+    ],
+    "artwork": []
+  },
+  {
+    "name": "Marta",
+    "basisRef": "Johannes 11,5",
+    "description": "Schwester des Lazarus und der Maria. Sie sucht das Gespräch mit Jesus und übernimmt beim Mahl den Dienst.",
+    "aliases": [
+      "Martha"
+    ],
+    "phases": [
+      {
+        "label": "Begegnung in der Trauer",
+        "ref": "Johannes 11,20–27",
+        "text": "Marta geht Jesus entgegen und führt ein längeres Gespräch mit ihm.",
+        "look": "Markante gerade Nase, fester Lidstrich, Tuch eng am Scheitel.",
+        "presence": "Auf gleicher Blickhöhe wie ihr Gegenüber, Hände zunächst ruhig.",
+        "reason": "Das Gespräch trägt die Szene. Ihre Rolle als deren Wortführerin soll sichtbar sein."
+      },
+      {
+        "label": "Beim Mahl",
+        "ref": "Johannes 12,1–2",
+        "text": "Marta dient bei einem Mahl mit ihrem Bruder Lazarus.",
+        "look": "Dieselbe Nase, zum Arbeiten höher gefasste Ärmel.",
+        "presence": "Gericht abstellen und einem Gast aufmerksam zuhören.",
+        "reason": "Dienst ist eine Handlung dieser Szene und erschöpft ihre Persönlichkeit nicht."
+      }
+    ],
+    "relations": [
+      {
+        "kind": "Schwester",
+        "targetName": "Maria von Betanien",
+        "ref": "Johannes 11,1"
+      },
+      {
+        "kind": "Bruder",
+        "targetName": "Lazarus von Betanien",
+        "ref": "Johannes 11,1–5"
+      }
+    ],
+    "artwork": []
+  },
+  {
+    "name": "Hanna, die Prophetin",
+    "basisRef": "Lukas 2,36",
+    "description": "Prophetin aus dem Stamm Asser und Tochter Phanuels, die im Tempel von dem Kind spricht.",
+    "aliases": [
+      "Hanna",
+      "Anna"
+    ],
+    "phases": [
+      {
+        "label": "Frühere Ehe im Rückblick",
+        "ref": "Lukas 2,36–37",
+        "text": "Der Bericht sagt, dass sie nach ihrer Mädchenzeit sieben Jahre mit ihrem Mann gelebt hat.",
+        "look": "Jüngeres Gesicht mit breitem, weich auslaufendem Kinn, schlicht geflochtenes Haar.",
+        "presence": "In einer möglichen Rückblende aufrecht neben ihrem Mann stehen.",
+        "reason": "Die Ehe ist Rückblick. Die Darstellung dieses Moments ist eine freie Bildszene."
+      },
+      {
+        "label": "Hochbetagt im Tempel",
+        "ref": "Lukas 2,36–38",
+        "text": "Hanna ist hochbetagt, verwitwet und spricht zu denen, die auf Erlösung warten.",
+        "look": "Dieselbe Kinnform; feine Falten um den Mund, weiße Strähnen am Rand eines hellen Tuchs.",
+        "presence": "Den Kopf beim Sprechen heben, eine hörende Gruppe um sie herum.",
+        "reason": "Hohes Alter ist ausdrücklich belegt. Die Zahl 84 wird je nach Lesart auf Lebens- oder Witwenjahre bezogen."
+      }
+    ],
+    "relations": [
+      {
+        "kind": "Vater",
+        "targetName": "Phanuel",
+        "ref": "Lukas 2,36"
+      }
+    ],
+    "artwork": []
+  },
+  {
+    "name": "Nikodemus",
+    "basisRef": "Johannes 3,1",
+    "description": "Pharisäer und Mitglied der jüdischen Führung. In Johannes tritt er nachts, im Rat und bei Jesu Bestattung auf.",
+    "aliases": [],
+    "phases": [
+      {
+        "label": "Nächtlicher Besucher und Redner im Rat",
+        "ref": "Johannes 3,1–4; Johannes 7,50–52",
+        "text": "Er sucht Jesus nachts auf und pocht später auf Anhörung vor einem Urteil.",
+        "look": "Hohe Stirn, kleiner abgerundeter Bart, dicht gewebter Mantel mit geradem Fall.",
+        "presence": "Nachts näher zum Gesprächspartner rücken, im Rat aufgerichtet sprechen.",
+        "reason": "Nähe und Distanz unterscheiden die Situationen. Seine Frage nach einem alten Menschen nennt kein verlässliches persönliches Alter."
+      },
+      {
+        "label": "Bei der Bestattung",
+        "ref": "Johannes 19,38–40",
+        "text": "Nikodemus bringt Myrrhe und Aloe mit.",
+        "look": "Derselbe Mantel zurückgeschlagen, damit die Hände an die Last kommen.",
+        "presence": "Beim Ausbreiten des Leinens den Blick auf die gemeinsame Arbeit richten.",
+        "reason": "Die öffentliche, körperliche Fürsorge unterscheidet sich sichtbar von der ersten, nächtlichen Szene."
+      }
+    ],
+    "relations": [],
+    "artwork": []
+  },
+  {
+    "name": "Priska",
+    "basisRef": "Apostelgeschichte 18,2",
+    "description": "Auch Priszilla genannt. Zusammen mit Aquila arbeitet und lehrt sie in mehreren Städten.",
+    "aliases": [
+      "Priszilla",
+      "Priscilla",
+      "Prisca"
+    ],
+    "phases": [
+      {
+        "label": "Ankunft und Werkstatt in Korinth",
+        "ref": "Apostelgeschichte 18,2–3",
+        "text": "Das Ehepaar ist aus Italien gekommen und arbeitet wie Paulus als Zeltmacher.",
+        "look": "Kompakte Gesichtsform, zwei sichtbar befestigte Stofflagen, Halt gebende Arbeitsschürze.",
+        "presence": "Eine Kante mit Daumen und Zeigefinger führen, Blick zur Gesprächsgruppe.",
+        "reason": "Handwerk und Migration gehören zum Text. Der konkrete Arbeitsgriff ist Entwurf."
+      },
+      {
+        "label": "Lehrende und Gastgeberin",
+        "ref": "Apostelgeschichte 18,24–26; Römer 16,3–5",
+        "text": "Sie und Aquila unterweisen Apollos. Paulus grüßt sie und die Gemeinde in ihrem Haus.",
+        "look": "Dieselbe Gesichtsform, dunkle Einfassung am Mantelsaum bleibt als Erkennungsmerkmal.",
+        "presence": "Am Tisch einen Gedanken mit einem kleinen Handzeichen verdeutlichen.",
+        "reason": "Die aktive Rolle beider Personen bestimmt die Bildordnung. Eine Alterszahl ist unbekannt."
+      }
+    ],
+    "relations": [
+      {
+        "kind": "Ehemann",
+        "targetName": "Aquila",
+        "ref": "Apostelgeschichte 18,2"
+      }
+    ],
+    "artwork": []
+  },
+  {
+    "name": "Aquila",
+    "basisRef": "Apostelgeschichte 18,2",
+    "description": "Zeltmacher aus Pontus und Ehemann der Priska. Er begegnet Paulus in Korinth und unterweist mit Priska den Apollos.",
+    "aliases": [],
+    "phases": [
+      {
+        "label": "Zeltmacher in Korinth",
+        "ref": "Apostelgeschichte 18,1–4",
+        "text": "Nach der Ankunft aus Italien teilt er Handwerk und Arbeit mit Paulus.",
+        "look": "Schmale gerundete Schultern, eng geschnittener Bart, an der Werkbank zurückgelegtes Tuch.",
+        "presence": "Den Stoff unter leichter Spannung halten.",
+        "reason": "Die Werkstatt begründet Arbeitskleidung und Körperhaltung."
+      },
+      {
+        "label": "Unterweisung und Hausgemeinde",
+        "ref": "Apostelgeschichte 18,24–26; Römer 16,3–5",
+        "text": "Aquila und Priska erklären Apollos den Weg Gottes eingehender und beherbergen eine Gemeinde.",
+        "look": "Gleicher Bart, im Haus ein weich fallender Überwurf.",
+        "presence": "Den anderen am Tisch ansehen und anschließend mit den Händen Raum für ihre Antwort lassen.",
+        "reason": "Haus und Gespräch geben der späteren Szene eine andere Haltung."
+      }
+    ],
+    "relations": [
+      {
+        "kind": "Ehefrau",
+        "targetName": "Priska",
+        "ref": "Apostelgeschichte 18,2"
+      }
+    ],
+    "artwork": []
+  },
+  {
+    "name": "Barnabas",
+    "basisRef": "Apostelgeschichte 4,36",
+    "description": "Josef mit dem Beinamen Barnabas, Levit aus Zypern. Er unterstützt die Gemeinde und wird Reisegefährte des Paulus.",
+    "aliases": [
+      "Joses",
+      "Josef",
+      "Joseph"
+    ],
+    "phases": [
+      {
+        "label": "Unterstützer in Jerusalem",
+        "ref": "Apostelgeschichte 4,36–37",
+        "text": "Er verkauft einen Acker und bringt den Erlös zur Gemeinde.",
+        "look": "Gerade Nase, voller Unterbart, breiter gewebter Gürtel.",
+        "presence": "Die Hand mit der Gabe offen, ohne ins Zentrum zu drängen.",
+        "reason": "Das Übergeben prägt die Szene. Der Text beschreibt sein Gesicht nicht."
+      },
+      {
+        "label": "Reisender",
+        "ref": "Apostelgeschichte 13,2–4; Apostelgeschichte 15,36–39",
+        "text": "Er wird ausgesandt. Später bricht er mit Markus nach Zypern auf.",
+        "look": "Derselbe Bart, Mantel im Rücken gebündelt, kleine Reisetasche.",
+        "presence": "Am Ufer den Körper zum Boot und das Gesicht zum zurückbleibenden Gesprächspartner wenden.",
+        "reason": "Reise und Trennung erklären diese Richtung im Bild."
+      }
+    ],
+    "relations": [
+      {
+        "kind": "Verwandter des Markus, Übersetzungen variieren",
+        "targetName": "Markus",
+        "ref": "Kolosser 4,10"
+      }
+    ],
+    "artwork": []
+  },
+  {
+    "name": "Markus",
+    "basisRef": "Apostelgeschichte 12,12",
+    "description": "Johannes mit dem Beinamen Markus gehört zum Kreis um Barnabas und Paulus.",
+    "aliases": [
+      "Johannes Markus",
+      "Johannes"
+    ],
+    "phases": [
+      {
+        "label": "Im Jerusalemer Umfeld",
+        "ref": "Apostelgeschichte 12,12",
+        "text": "Das Haus seiner Mutter Maria wird als Treffpunkt der Gemeinde genannt.",
+        "look": "Schmaler Mund, kräftiger Brauenbogen, schlichter Schulterwurf als Figurenentwurf.",
+        "presence": "Für eine Illustration des Hauses seine Anwesenheit nur bei ausdrücklicher szenischer Entscheidung zeigen.",
+        "reason": "Der Vers bezeichnet ihn über seine Mutter. Er bezeugt nicht, dass er an diesem Abend im Raum war."
+      },
+      {
+        "label": "Auf Reisen",
+        "ref": "Apostelgeschichte 12,25; Apostelgeschichte 15,37–39",
+        "text": "Barnabas und Saulus nehmen ihn mit. Bei der späteren Trennung reist er mit Barnabas.",
+        "look": "Der gleiche Brauenbogen, jetzt geschnürtes Gepäck über dem Mantel.",
+        "presence": "Bei der Abreise in die Richtung des Reisegefährten blicken.",
+        "reason": "Die benannten Reisen bilden den belegten Unterschied der Szenen."
+      }
+    ],
+    "relations": [
+      {
+        "kind": "Mutter",
+        "targetName": "Maria, Mutter des Markus",
+        "ref": "Apostelgeschichte 12,12"
+      }
+    ],
+    "artwork": []
+  },
+  {
+    "name": "Zachäus",
+    "basisRef": "Lukas 19,2",
+    "description": "Oberzöllner in Jericho, der Jesus sehen möchte und ihn in sein Haus aufnimmt.",
+    "aliases": [
+      "Zacchäus"
+    ],
+    "phases": [
+      {
+        "label": "Erwachsener in Jericho",
+        "ref": "Lukas 19,1–10",
+        "text": "Er ist klein von Gestalt und reich. Um sehen zu können, steigt er auf einen Baum.",
+        "look": "Kompakter Körperbau im Verhältnis zur Menge; schmaler dunkler Mantelsaum als wiederkehrendes Detail.",
+        "presence": "Im Baum nach vorne lehnen. Im Haus aufgerichtet sprechen und selbst Platz machen.",
+        "reason": "Körpergröße und Klettern sind Textbefund. Sie begründen den Standort, keine Karikatur."
+      }
+    ],
+    "relations": [],
+    "artwork": []
+  },
+  {
+    "name": "Thomas",
+    "basisRef": "Johannes 20,24",
+    "description": "Jünger Jesu, mit dem Beinamen Zwilling. Johannes erzählt von seinem Zweifel und Bekenntnis.",
+    "aliases": [
+      "Didymus"
+    ],
+    "phases": [
+      {
+        "label": "Jünger auf dem Weg",
+        "ref": "Johannes 11,16",
+        "text": "Er spricht vor dem Aufbruch zu den übrigen Jüngern.",
+        "look": "Schmal geschnittene Wangen und tiefliegende Augen; Mantel an einer Schulter gefaltet.",
+        "presence": "Zu den Gefährten gewandt, schon einen Schritt auf dem Weg.",
+        "reason": "Die Entschlossenheit dieses Satzes ergänzt das Bild der späteren Fragen."
+      },
+      {
+        "label": "Nach Ostern",
+        "ref": "Johannes 20,24–29",
+        "text": "Jesus lädt ihn ein, die Wunden zu prüfen. Thomas antwortet mit einem Bekenntnis.",
+        "look": "Das gleiche Gesicht; im Innenraum die Hand vor dem Körper offen lassen.",
+        "presence": "Blick zwischen Hand und Gesicht Jesu führen.",
+        "reason": "Ein tatsächliches Berühren wird nicht ausdrücklich erzählt. Die offene Hand hält das Bild textnah."
+      }
+    ],
+    "relations": [],
+    "artwork": []
+  },
+  {
+    "name": "Judas Iskariot",
+    "basisRef": "Johannes 6,71",
+    "description": "Einer der Zwölf, der Jesus ausliefert. Die Evangelien erzählen unterschiedliche Teile seiner Geschichte.",
+    "aliases": [
+      "Judas"
+    ],
+    "phases": [
+      {
+        "label": "Im Kreis der Jünger und bei der Auslieferung",
+        "ref": "Johannes 12,4–6; Markus 14,43–46",
+        "text": "Johannes nennt den Geldbeutel. Markus schildert das vereinbarte Zeichen bei der Festnahme.",
+        "look": "Gerade Nase und breite Stirn; dieselbe Alltagskleidung wie die anderen Jünger. Ein kleiner Beutel nur in passender Szene.",
+        "presence": "Im Garten nah an Jesus herantreten, während die übrigen Figuren Abstand halten.",
+        "reason": "Der Gegensatz entsteht durch den persönlichen Abstand und die Handlung. Es gibt keinen textlichen Gesichtstyp für Verrat."
+      }
+    ],
+    "relations": [
+      {
+        "kind": "Vater",
+        "targetName": "Simon Iskariot",
+        "ref": "Johannes 6,71"
+      }
+    ],
+    "artwork": []
+  },
+  {
+    "name": "Johannes, Seher der Offenbarung",
+    "basisRef": "Offenbarung 1,9",
+    "description": "Erzähler der Offenbarung, der seine Situation auf Patmos schildert. Seine Gleichsetzung mit dem Sohn des Zebedäus ist eine Auslegung.",
+    "aliases": [
+      "Johannes"
+    ],
+    "phases": [
+      {
+        "label": "Auf Patmos, Alter offen",
+        "ref": "Offenbarung 1,9–12; Offenbarung 22,8",
+        "text": "Johannes nennt seinen Namen und wendet sich um, als er die Stimme hört.",
+        "look": "Schlichtes, windbewegtes Obergewand, schmales Stoffband am Handgelenk. Gesicht im Halbprofil.",
+        "presence": "Beim Hören den Körper erst halb umgedreht, später am Boden angesichts der Vision.",
+        "reason": "Patmos, Hören und Sehen sind belegt. Ein hohes Alter ist aus diesen Versen nicht ableitbar."
+      }
+    ],
+    "relations": [],
+    "artwork": []
+  },
+  {
+    "id": "tipnr-G0406",
+    "name": "Andreas",
+    "basisRef": "Johannes 1,40–42",
+    "description": "Andreas ist ein Fischer aus Betsaida und der Bruder des Simon Petrus. Er führt Simon zu Jesus. Bei der Speisung der Menge macht er auf einen Jungen mit Brot und Fischen aufmerksam.",
+    "phases": [
+      {
+        "label": "Der Bruder, der Simon holt",
+        "ref": "Johannes 1,40–42",
+        "text": "Nach der Begegnung mit Jesus sucht Andreas seinen Bruder Simon und bringt ihn zu ihm.",
+        "look": "Schlichtes Fischergewand und freier Blick zum Bruder.",
+        "presence": "Er wartet, bis Simon mit ihm kommt.",
+        "reason": "Die Bewegung zwischen zwei Menschen macht seine vermittelnde Rolle sichtbar."
+      },
+      {
+        "label": "Bei der hungernden Menge",
+        "ref": "Johannes 6,8–9",
+        "text": "Andreas weist auf einen Jungen mit fünf Gerstenbroten und zwei Fischen hin. Er fragt sich, wie das für so viele reichen soll.",
+        "look": "Das schlichte Gewand der ersten Begegnung wieder aufnehmen.",
+        "presence": "Er lässt dem Jungen Platz und spricht zu Jesus.",
+        "reason": "Anzahl und Art der Vorräte stehen im Text."
+      }
+    ]
+  },
+  {
+    "id": "tipnr-G5376G",
+    "name": "Philippus",
+    "basisRef": "Johannes 1,43–46",
+    "description": "Philippus aus Betsaida folgt Jesus und erzählt Nathanael von der Begegnung. Als später griechische Festbesucher Jesus sehen wollen, trägt Philippus ihre Bitte gemeinsam mit Andreas zu ihm.",
+    "phases": [
+      {
+        "label": "Einladung an Nathanael",
+        "ref": "Johannes 1,43–46",
+        "text": "Philippus begegnet Nathanael und lädt ihn ein, selbst zu Jesus zu kommen.",
+        "look": "Eine Hand liegt offen, die andere hält den Reisestoff.",
+        "presence": "Er dreht sich beim Sprechen schon in die Richtung, in die er aufbrechen möchte.",
+        "reason": "Seine Einladung gibt der Haltung ihre Richtung."
+      },
+      {
+        "label": "Eine Bitte in Jerusalem",
+        "ref": "Johannes 12,20–22",
+        "text": "Griechische Festbesucher wenden sich an Philippus. Er bespricht ihre Bitte mit Andreas, dann gehen beide zu Jesus.",
+        "look": "Dasselbe Gesicht in gewöhnlicher Reisekleidung.",
+        "presence": "Er hält inne, hört zu und sucht seinen Gefährten.",
+        "reason": "Die Szene lebt vom Weitergeben der Bitte zwischen mehreren Menschen."
+      }
+    ]
+  },
+  {
+    "id": "tipnr-G3482",
+    "name": "Nathanael",
+    "basisRef": "Johannes 1,45–49",
+    "description": "Nathanael aus Kana begegnet Jesus durch Philippus. Die Erwähnung des Feigenbaums bewegt ihn zu einem Bekenntnis. Später zählt das Johannesevangelium ihn zu den Jüngern am See von Tiberias.",
+    "phases": [
+      {
+        "label": "Jesus nennt den Feigenbaum",
+        "ref": "Johannes 1,45–49",
+        "text": "Nathanael folgt der Einladung des Philippus und fragt Jesus, woher dieser ihn kennt. Jesus erinnert ihn an den Feigenbaum.",
+        "look": "Ein schlichtes Gewand lässt die Bewegung der Brauen beim Nachfragen deutlich werden.",
+        "presence": "Das Gesicht wendet sich von Philippus zu Jesus.",
+        "reason": "Das Gespräch zeigt sich in Blickrichtung und Reaktion."
+      },
+      {
+        "label": "Am See von Tiberias",
+        "ref": "Johannes 21,1–4",
+        "text": "Nathanael aus Kana gehört zu der Gruppe, die mit Simon Petrus zum Fischen aufbricht und nach einer erfolglosen Nacht am Ufer Jesus begegnet.",
+        "look": "Über dem Gewand liegt ein einfacher Stoff gegen die Morgenkühle.",
+        "presence": "Er steht mit den Gefährten im Boot und blickt ans Ufer.",
+        "reason": "Die Jünger handeln hier gemeinsam. Eine besondere Aufgabe Nathanaels lässt der Text offen."
+      }
+    ]
+  },
+  {
+    "id": "tipnr-G5000",
+    "name": "Tabita",
+    "basisRef": "Apostelgeschichte 9,36–42",
+    "description": "Tabita, auf Griechisch Dorkas, ist eine Jüngerin in Joppe. Die Witwen zeigen Petrus die Kleider, die sie gefertigt hat. Nach ihrem Tod betet Petrus bei ihr und hilft ihr aufzustehen.",
+    "phases": [
+      {
+        "label": "Für die Menschen in Joppe",
+        "ref": "Apostelgeschichte 9,36–39",
+        "text": "Tabita hilft Bedürftigen. Nach ihrem Tod zeigen die Witwen Petrus Hemden und Gewänder, die sie zu Lebzeiten genäht hat.",
+        "look": "Ein schlichtes Gewebe zwischen den aufmerksamen Händen.",
+        "presence": "Sie prüft eine Naht aus der Nähe.",
+        "reason": "Die Arbeitsszene übersetzt den Rückblick der Witwen in ein Bild."
+      },
+      {
+        "label": "Petrus reicht ihr die Hand",
+        "ref": "Apostelgeschichte 9,40–42",
+        "text": "Nach dem Gebet und dem Ruf des Petrus öffnet Tabita die Augen und setzt sich auf. Petrus hilft ihr auf und ruft die anderen herein.",
+        "look": "Ein leichtes Tuch liegt an der Schulter. Die Augen wenden sich zum Gegenüber.",
+        "presence": "Sie nimmt die gereichte Hand an.",
+        "reason": "Augenöffnen, Aufsetzen und Aufstehen sind aufeinanderfolgende Bewegungen der Erzählung."
+      }
+    ]
+  }
+]

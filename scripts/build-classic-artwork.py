@@ -7,6 +7,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 MOTIFS = ROOT / "Themes/Classic/motive"
 OUTPUT = ROOT / "src/data/classicImageFiles.ts"
+CATALOG_OUTPUT = ROOT / "src/data/classicDisplayCatalog.json"
 
 
 def webp_size(path):
@@ -64,18 +65,42 @@ def render(require_all):
     return "\n".join([*lines, "};", ""])
 
 
+def display_catalog():
+    catalog = json.loads((ROOT / "bildkatalog.json").read_text())
+
+    def display_fields(image):
+        focus = image["display_hints"]["focus"]
+        return {**{k: image[k] for k in ("id", "title", "width", "height")},
+                "focus": {axis: focus[axis] for axis in ("x", "y")}}
+
+    originals = []
+    for image in catalog["images"]:
+        if image["theme_id"] != "classic" or image["status"] != "ready":
+            continue
+        passage = next((p for p in catalog["passages"] if p["id"] in image["passage_ids"]), None)
+        if passage is None:
+            continue
+        overlay = next((t["text"] for t in passage["texts"] if t["translation_id"] == "luther1912"), None)
+        if overlay:
+            originals.append({**display_fields(image), "bookId": passage["book_id"],
+                              "chapter": passage["start"]["chapter"], "verse": passage["start"]["verse"],
+                              "overlay": overlay})
+    standards = [display_fields(image) for image in catalog["standard_images"]]
+    return json.dumps({"originals": originals, "standards": standards}, ensure_ascii=False, indent=2) + "\n"
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true", help="Check the committed Metro imports")
     parser.add_argument("--require-all", action="store_true", help="Require a picture and tile for every motif")
     cli = parser.parse_args()
-    content = render(cli.require_all)
-    current = OUTPUT.read_text() if OUTPUT.exists() else None
-    if current != content:
+    for output, content in ((OUTPUT, render(cli.require_all)), (CATALOG_OUTPUT, display_catalog())):
+        if output.exists() and output.read_text() == content:
+            continue
         if cli.check:
-            raise SystemExit("Das App-Bildregister ist veraltet. Bitte build-classic-artwork.py ausführen.")
-        with tempfile.NamedTemporaryFile("w", dir=OUTPUT.parent, delete=False) as temporary:
+            raise SystemExit(f"{output.name} ist veraltet. Bitte build-classic-artwork.py ausführen.")
+        with tempfile.NamedTemporaryFile("w", dir=output.parent, delete=False) as temporary:
             temporary.write(content)
         staged = Path(temporary.name)
         staged.chmod(0o644)
-        staged.replace(OUTPUT)
+        staged.replace(output)

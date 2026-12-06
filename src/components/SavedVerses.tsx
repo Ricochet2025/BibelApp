@@ -4,6 +4,8 @@ import { FlatList, Pressable, StyleSheet, Text, View } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import { useLibrary } from "../context/LibraryContext";
 import { formatReference, passageText } from "../data/bible";
+import { passageMentions } from "../data/figureMentions";
+import { ScriptureNames } from "./ScriptureNames";
 import { useProfile } from "../lib/storage";
 import { classicTheme, createThemedStyles, readingFontSize, spacing } from "../theme";
 import type { Bookmark } from "../types/bible";
@@ -38,12 +40,24 @@ export function SavedVerses({ kind: initialKind }: { kind: Kind }) {
       </View>}
       renderItem={({ item }) => {
         const text = passageText(item);
-        return <Pressable accessibilityRole="link" disabled={!text} style={styles.item} onPress={() =>
+        const mentions = text ? passageMentions(item) : [];
+        // Only put visible names in the accessibility tree of a shortened quote.
+        // The reference still opens the entire saved passage.
+        let end = text?.length ?? 0;
+        if (text && end > 155) {
+          const boundary = text.lastIndexOf(" ", 155);
+          if (boundary > 0) end = mentions.find(([a, b]) => a < boundary && boundary < b)?.[0] ?? boundary;
+        }
+        const openVerse = !text ? undefined : () =>
           router.push({ pathname: "/reader", params: { bookId: item.bookId, chapter: item.chapter, verse: item.verse,
-            ...(item.endVerse && { endVerse: item.endVerse }) } })}>
-          <Text style={styles.ref}>{formatReference(item)} ›</Text>
-          <Text numberOfLines={3} style={[styles.body, { fontFamily: classicTheme.serif, fontSize, lineHeight: Math.ceil(fontSize * 1.45) }]}>{text ?? "Diese Stelle ist in der aktuellen Ausgabe nicht verfügbar."}</Text>
-        </Pressable>;
+            ...(item.endVerse && { endVerse: item.endVerse }) } });
+        return <View style={styles.item}>
+          <Text accessibilityRole="link" onPress={openVerse} style={styles.ref}>{formatReference(item)} ›</Text>
+          <Text onPress={openVerse} style={[styles.body, { fontFamily: classicTheme.serif, fontSize, lineHeight: Math.ceil(fontSize * 1.45) }]}>
+            {text ? <><ScriptureNames text={text.slice(0, end).trimEnd()} mentions={mentions} />{end < text.length && " …"}</>
+              : "Diese Stelle ist in der aktuellen Ausgabe nicht verfügbar."}
+          </Text>
+        </View>;
       }} />
   </SafeAreaView>;
 }

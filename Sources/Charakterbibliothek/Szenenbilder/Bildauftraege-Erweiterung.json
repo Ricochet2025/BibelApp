@@ -1,0 +1,911 @@
+{
+  "grundauftrag": "Create ONE horizontal 4:3 narrative illustration for a Bible atlas. Luminous restrained ink and watercolor on fine warm cotton paper; warm earth and slate-blue palette, naturalistic varied faces, credible ancient setting, readable uncluttered composition, human proportions, understated acting. Give the main actions room and keep all important people in frame. No modern items, writing, ornaments framing the picture, or halo. Use the attached individual head studies for facial continuity; show the correct life stage for the event, aging or de-aging the individuals appropriately.",
+  "reihenfolge": "people nennt die Gesichtsreferenzen in Auftragsreihenfolge. Alter und Szene folgen der angegebenen Bibelstelle.",
+  "szenen": [
+    {
+      "key": "szene-atlas-eden-weg",
+      "title": "Der Weg aus dem Garten",
+      "reference": "1. Mose 3,21–24",
+      "people": [
+        "tipnr-H0121G",
+        "tipnr-H2332"
+      ],
+      "prompt": "Eine frühe Landschaft ohne Bauten: Zwei vollständig in schlichte Gewänder gehüllte Erwachsene gehen aus der grünen Gartengrenze hinaus auf den raueren Boden. Adam links trägt die breiten Hände eng an der Brust. Eva rechts blickt mit gebogener Nasenlinie in den neuen Lebensraum. Ruhige Menschen auf gemeinsamer Wanderung."
+    },
+    {
+      "key": "szene-atlas-set-geburt",
+      "title": "Eva gibt Set seinen Namen",
+      "reference": "1. Mose 4,25",
+      "people": [
+        "tipnr-H2332",
+        "tipnr-H0121G"
+      ],
+      "prompt": "Genesis 4:25 with 5:3. A tender domestic scene many years after Adam and Eve left Eden. Both parents have previously raised sons who have already reached adulthood. Eve, at the right holding her newly born son Seth in simple swaddling, is a visibly mature mother in later adult life, with silver streaks in her dark hair, lines around her eyes and a calm strong mature face. Her exact age is unknown. Adam beside her is plainly aged compared with his youthful portrait: a deeper-lined broad forehead, much shorter receding salt-and-pepper curls, grey temples and age-marked hands. Genesis' genealogy gives Adam 130, in the literary setting of long primeval lives; show an older, vigorous father rather than a modern burdened centenarian. Two recognisable people in simple woven clothes at a sheltered camp, newborn tiny with absolutely infant proportions. No other children, no modern objects, no text. Attached references are the couple in their earlier life, Eve then Adam; make the passage of decades evident in both faces."
+    },
+    {
+      "key": "szene-atlas-brueder-arbeit",
+      "title": "Hirte und Ackerbauer",
+      "reference": "1. Mose 4,2",
+      "people": [
+        "tipnr-H1893",
+        "tipnr-H7014B"
+      ],
+      "prompt": "Eine bildnerische Gegenüberstellung zweier Berufe in derselben offenen Landschaft. Abel links, schlanker mit schmalem Kinn, hütet seine Schafe. Kain rechts, breiter im Gesicht und mit kurzem Hals, kniet am Saatboden. Beide arbeiten konzentriert in einfachen Gewändern, keiner bedroht den anderen."
+    },
+    {
+      "key": "szene-atlas-gaben-brueder",
+      "title": "Die Gaben der Brüder",
+      "reference": "1. Mose 4,3–5",
+      "people": [
+        "tipnr-H7014B",
+        "tipnr-H1893"
+      ],
+      "prompt": "An einem niedrigen flachen Stein bringt der kräftigere Ackerbauer Kain links sein Erntegut, der schmale Hirte Abel rechts seine Gabe aus der Herde. Man sieht Früchte, Schafe am Rand; ruhige einzelne Gaben, keine körperliche Gewalt oder Tierzerlegung. Die Verschiedenheit ihres Blicks erzählt den Moment."
+    },
+    {
+      "key": "szene-atlas-arche-eintritt",
+      "title": "Die Familie betritt die Arche",
+      "reference": "1. Mose 7,7",
+      "people": [
+        "tipnr-H5146",
+        "sz-frau-noahs"
+      ],
+      "prompt": "Genesis 7:7 — boarding the ark before the flood. Wide interior viewpoint looking from the dark cargo deck straight out through the one open door to bright cloudy dry land. ONLY TWO clearly visible people are already crossing INTO the dark timber chamber TOWARD the viewer: the older woman, Mrs Noah, and her elderly husband Noah. Show both full length with a leading foot planted inside by the viewer and their other foot still on the ramp. Their older grown sons and adult daughters-in-law wait OUTSIDE on the bright ramp behind them, seen at a distance and wearing clothes appropriate for adults. NO CHILDREN and no disembarkation. The family and daylight behind the two main faces make the direction into the ship legible. Worn wooden ship built of hand-hewn planks, no modern features. Face references: first Noah, second his wife."
+    },
+    {
+      "key": "szene-atlas-arche-austritt",
+      "title": "Wieder auf festem Boden",
+      "reference": "1. Mose 8,15–19",
+      "people": [
+        "tipnr-H5146",
+        "sz-frau-noahs"
+      ],
+      "prompt": "Außensicht bei kühlem klarem Tageslicht. Links setzt der alte Noah den Fuß von einem Holzsteg auf den feuchten Boden; rechts hält seine Frau mit dunklem Kopftuch inne und sieht über die freie Ebene. Hinter ihnen kommen Familienangehörige und Tiere aus dem Schiff. Ohne Regenbogen."
+    },
+    {
+      "key": "szene-atlas-sara-isaak",
+      "title": "Sara spricht über ihr Lachen",
+      "reference": "1. Mose 21,1–7",
+      "people": [
+        "tipnr-H8283",
+        "tipnr-H3327"
+      ],
+      "prompt": "Alte Sara sitzt im Eingang des Zeltes und hält ihren neugeborenen, eingewickelten Sohn Isaak im Arm. Ihr Gesicht ist vom leisen Lachen belebt, das Kind greift nach einem ihrer langen Finger. Der Vater ist außerhalb des Bildes; ungestellte Beobachtung, ganz nah."
+    },
+    {
+      "key": "szene-atlas-aufbruch-haran",
+      "title": "Aufbruch aus Haran",
+      "reference": "1. Mose 12,4–5",
+      "people": [
+        "tipnr-H8283",
+        "tipnr-H3876G",
+        "tipnr-H0085"
+      ],
+      "prompt": "Abram spricht links mit seinem erwachsenen Neffen Lot, dessen kurz gehaltene Schläfen sich von Abrams Kopftuch unterscheiden. Sarai, reife Frau mit wachen Mundwinkeln, schließt rechts den zweifach genähten Gurt um ein Reisebündel. Im Hintergrund setzt sich die kleine Karawane in Bewegung."
+    },
+    {
+      "key": "szene-atlas-machpela-brueder",
+      "title": "Isaak und Ismael in Machpela",
+      "reference": "1. Mose 25,8–10",
+      "people": [
+        "tipnr-H3327",
+        "tipnr-H3458G"
+      ],
+      "prompt": "Isaac and Ishmael bury their father Abraham at Machpelah. The only two visible people are unmistakably ELDERLY brothers: on the left Isaac, about 75 years old, long familiar face now aged, white-grey hair, receding temples, short white beard and age-marked neck; on the right Ishmael, about 89, the visibly older brother, snowy thinning hair, stooped shoulders, fine wrinkled cheeks and a silver temple curl. Both are elderly grandfathers in plain travel cloth. Quietly lean toward each other at the entrance of a low cave with its stone rim in the hills near Hebron. No younger men or other mourners, no corpse, text, headstones or modern details. Use the two attached YOUNG head studies solely for the underlying bone structure; transform each silhouette, skin, hair and stance to the respective old age. Natural restrained grief, medium-wide daylight composition."
+    },
+    {
+      "key": "szene-atlas-brueder-begegnung",
+      "title": "Esau umarmt Jakob",
+      "reference": "1. Mose 33,3–4",
+      "people": [
+        "tipnr-H6215G",
+        "tipnr-H3478"
+      ],
+      "prompt": "Esau and Jacob embrace at their reunion, Genesis 33:3–4. The men are twins reunited after Jacob worked for Laban for TWENTY YEARS. Draw TWO mature fathers well into middle age (use visual age around sixty), both with eye creases, greying hair and deepened cheeks from life outdoors. No young adult figures. First portrait (Esau) is a YOUNGER reference; age him to russet-grey hair and full red-and-silver beard. Esau approaches from the left to wrap his arms around second portrait (Jacob), also aged, thinner greying beard and more defined long cheeks on the right. Tender open-air scene after Jacob's bow, eyes wet, simple clothing, no weapons, bright landscape. Preserve their distinct underlying facial structures, natural anatomy."
+    },
+    {
+      "key": "szene-atlas-esau-vater",
+      "title": "Esau kommt zu seinem Vater",
+      "reference": "1. Mose 27,30–38",
+      "people": [
+        "tipnr-H6215G",
+        "tipnr-H3327"
+      ],
+      "prompt": "Älterer Isaak sitzt im Zelt im Halbschatten rechts, das lange Gesicht zur Stimme gewendet. Sein erwachsener Sohn Esau ist links vom Jagen heimgekehrt und hält eine einfache Speiseschale. Das erschrockene Gespräch um den Segen bleibt intim und ohne theatrale Gebärden."
+    },
+    {
+      "key": "szene-atlas-laban-begruessung",
+      "title": "Laban begrüßt seinen Neffen",
+      "reference": "1. Mose 29,12–14",
+      "people": [
+        "tipnr-H3837A",
+        "tipnr-H3478"
+      ],
+      "prompt": "Vor Labans Haus in Haran tritt der schon reife Laban links auf den jüngeren, reisemüden Jakob rechts zu und umfasst ihn begrüßend an den Schultern. Leicht abfallende breite Brauen bei Laban, feine asymmetrische bei Jakob. Weidetor im Morgenlicht."
+    },
+    {
+      "key": "szene-atlas-laban-vereinbarung",
+      "title": "Steine als Zeugen",
+      "reference": "1. Mose 31,44–52",
+      "people": [
+        "tipnr-H3478",
+        "tipnr-H3837A"
+      ],
+      "prompt": "Genesis 31:44–52, covenant at the heap of stones after Jacob's TWENTY YEARS with Laban. On the left Jacob, a mature father of a large family, visibly seasoned and around sixty in the painting; narrower lined cheeks, grey-streaked beard and hair, awake attentive eyes. On the right his father-in-law Laban, a visibly older man, more than a generation older than young Jacob, white thin hair, deep brow creases, posture bent slightly forward. The two older men speak across a standing stone and a low cairn they have built on the open hill, hands visibly indicating the boundary. No young men in foreground. The portraits illustrate their underlying bone structure; deliberately age both faces to the scene's later moment. Ancient everyday woven garments, soft natural daylight."
+    },
+    {
+      "key": "szene-atlas-ruben-feld",
+      "title": "Ruben bringt seiner Mutter Früchte",
+      "reference": "1. Mose 30,14",
+      "people": [
+        "tipnr-H7205",
+        "tipnr-H3812",
+        "tipnr-H7354"
+      ],
+      "prompt": "Zur Weizenernte bringt links der junge Ruben, mit Leas breiten Wangen und noch kindlichem Gesicht, kleine Feldfrüchte in den zusammengelegten Händen. Seine Mutter Lea in der Mitte beugt sich zu ihm. Rahel rechts bittet ihre Schwester um einen Teil davon. Familienmoment am Feldrand."
+    },
+    {
+      "key": "szene-atlas-ruben-zisterne",
+      "title": "Ruben erhebt Einspruch",
+      "reference": "1. Mose 37,19–24",
+      "people": [
+        "tipnr-H7205",
+        "tipnr-H3130G"
+      ],
+      "prompt": "Am trockenen Rand einer Zisterne im Hügelland wendet sich der junge erwachsene Ruben links mit einer offenen Hand an seine Brüder. Josef, als siebzehnjähriger schmächtiger Jugendlicher rechts mit farbigem Gewand, steht in einigem Abstand. Gezeigt wird der Widerspruch vor dem Geschehen an der Grube, ohne körperliche Gewalt."
+    },
+    {
+      "key": "szene-atlas-tamar-vaterhaus",
+      "title": "Tamar kehrt in ihr Elternhaus zurück",
+      "reference": "1. Mose 38,11",
+      "people": [
+        "tipnr-H8559G",
+        "tipnr-H3063G"
+      ],
+      "prompt": "Auf der Schwelle im Familiengehöft steht Tamar links in schlicht umgelegtem Witwenmantel und hört die Aufforderung ihres älteren Schwiegervaters Juda rechts. Er deutet mit leicht geöffneter Hand auf den Weg. Ein kleines Reisebündel, ernste Blicke, zurückhaltende räumliche Trennung."
+    },
+    {
+      "key": "szene-atlas-tamar-pfand",
+      "title": "Siegel, Schnur und Stab",
+      "reference": "1. Mose 38,16–18",
+      "people": [
+        "tipnr-H8559G",
+        "tipnr-H3063G"
+      ],
+      "prompt": "Bei Tageslicht am Weg übergibt der erwachsene Juda links sein kleines Siegel an einer Schnur und seinen Stab als Pfand. Die erwachsene Tamar rechts nimmt sie entgegen; das Tuch vor ihrem Gesicht belässt nur die Augen frei. Vollständig bekleidete Personen, die Übergabe der Gegenstände ist der einzige Vorgang."
+    },
+    {
+      "key": "szene-atlas-benjamin-tisch",
+      "title": "Benjamins Anteil am Tisch",
+      "reference": "1. Mose 43,31–34",
+      "people": [
+        "tipnr-H1144G",
+        "tipnr-H3130G"
+      ],
+      "prompt": "In einem schlichten ägyptischen Speiseraum sitzt Benjamin rechts neben seinen Brüdern und staunt über seine außergewöhnlich große Portion, andere kleinere Portionen sichtbar. Links, am getrennten Tisch, beobachtet sein älterer Bruder Josef als erwachsener Verwalter die Mahlzeit. Keine pharaonischen Kronen."
+    },
+    {
+      "key": "szene-atlas-juda-benjamin",
+      "title": "Juda tritt für Benjamin ein",
+      "reference": "1. Mose 44,30–34",
+      "people": [
+        "tipnr-H3063G",
+        "tipnr-H1144G",
+        "tipnr-H3130G"
+      ],
+      "prompt": "Links tritt der reife Juda mit offenem Blick vor den erwachsenen ägyptischen Verwalter Josef rechts. In der Mitte hinter Juda wartet der jüngere Benjamin unter seinen Brüdern; sein schmales Obergesicht und kurze Locken sind sichtbar. Das Angebot, an seiner Stelle zu bleiben, zeigt sich in Judas Schritt nach vorn."
+    },
+    {
+      "key": "szene-atlas-ephraim-haus",
+      "title": "Josefs Söhne in Ägypten",
+      "reference": "1. Mose 41,50–52",
+      "people": [
+        "tipnr-H0669G",
+        "tipnr-H4519G",
+        "tipnr-H3130G"
+      ],
+      "prompt": "Eine Familienszene zur Namengebung: Josef, erwachsener Verwalter in schlichtem hellem Leinen, hält in der Mitte den neugeborenen, gewickelten Ephraim. Der kleine erstgeborene Manasse steht auf einem niedrigen Schemel links und schaut auf das Neugeborene. Häuslicher Raum im Nildelta, vormittags."
+    },
+    {
+      "key": "szene-atlas-josefssoehne-segen",
+      "title": "Jakob kreuzt beim Segen die Hände",
+      "reference": "1. Mose 48,13–20",
+      "people": [
+        "tipnr-H3478",
+        "tipnr-H4519G",
+        "tipnr-H0669G",
+        "tipnr-H3130G"
+      ],
+      "prompt": "Genesis 48:13–20. Depict Jacob blessing his two grandsons by unmistakably CROSSING his forearms, making a visible X in front of his chest. This crossed gesture is the subject of the painting. Three people very close in frontal composition. Elderly Jacob seated at centre and slightly above; camera looks straight at Jacob's chest. In front of him kneel the two adolescent boys very close SIDE BY SIDE, tops of heads nearly touching, towards Jacob. On the VIEWER'S LEFT older Manasseh with very short straight dark hair; on the VIEWER'S RIGHT younger Ephraim with curls. Jacob's anatomical RIGHT upper arm starts on the VIEWER'S LEFT, forearm crosses to place its right palm on the curly head on the VIEWER'S RIGHT. His anatomical LEFT upper arm starts on the viewer's right and its forearm crosses underneath the right one to place its left palm on Manasseh at viewer's left. The two aged forearms form a single clear central X, both hands resting gently on heads, nobody extending an arm horizontally. Their father Joseph stands just behind them as a mature man over fifty with greying temples. Simple Egyptian domestic interior, respectfully dressed, no halo. Use four attached faces in order: Jacob to be aged into an elderly grandfather, Manasseh with straight fringe, Ephraim with short curls, Joseph to be aged to father of two grown sons. Make the crossed blessing physically natural."
+    },
+    {
+      "key": "szene-atlas-amme-nil",
+      "title": "Eine Amme für das Kind am Nil",
+      "reference": "2. Mose 2,7–9",
+      "people": [
+        "tipnr-H6547O",
+        "tipnr-H3115",
+        "tipnr-H4872",
+        "tipnr-H4813G"
+      ],
+      "prompt": "Am flachen Nilufer spricht links die erwachsene ägyptische Königstochter mit Seitenzöpfen zur Mutter Jochebed rechts, die den gewickelten Säugling Mose entgegennimmt. Zwischen ihnen steht die junge Schwester mit aufmerksamem Blick. Ihre spätere Identifizierung als Mirjam ist eine Zuordnung. Korb im Schilf. Unaufdringliche Kleider, alle Gesichter sichtbar."
+    },
+    {
+      "key": "szene-atlas-mose-adoption",
+      "title": "Der Junge kommt zur Königstochter",
+      "reference": "2. Mose 2,10",
+      "people": [
+        "tipnr-H6547O",
+        "tipnr-H3115",
+        "tipnr-H4872"
+      ],
+      "prompt": "In einem hellen ägyptischen Hof führt die Mutter Jochebed links ihren inzwischen herangewachsenen kleinen Sohn Mose an der Hand zur Königstochter rechts. Diese lässt sich auf seine Augenhöhe herab. Dreieck aus den Blicken der Frauen und des Kindes, zurückhaltende Gesten, keine Goldkrone."
+    },
+    {
+      "key": "szene-atlas-mirjam-aaron",
+      "title": "Drei Geschwister vor dem Zelt",
+      "reference": "4. Mose 12,1–5",
+      "people": [
+        "tipnr-H4813G",
+        "tipnr-H0175",
+        "tipnr-H4872"
+      ],
+      "prompt": "Mirjam links als ältere Prophetin, Aaron rechts als alter Mann mit breitem Kiefer, Mose dazwischen weiter hinten am Eingang des Versammlungszeltes. Nach ihren Worten über Moses Stellung warten sie auf die Antwort. Eine helle Wolke liegt an der Zeltöffnung, keine göttliche Figur."
+    },
+    {
+      "key": "szene-atlas-schifra-befehl",
+      "title": "Die Hebammen vor dem König",
+      "reference": "2. Mose 1,15–16",
+      "people": [
+        "tipnr-H8236",
+        "tipnr-H6326"
+      ],
+      "prompt": "In einem zurückhaltend gestalteten ägyptischen Audienzraum stehen die ältere Schifra links und die jüngere Pua rechts nebeneinander vor dem König im Hintergrund. Die Frauen tragen schlichte Berufskleider, der Fokus liegt auf ihren Gesichtern beim Hören des Auftrags. Kein Säugling, keine Gewalt."
+    },
+    {
+      "key": "szene-atlas-pua-kinder",
+      "title": "Die Hebammen lassen die Kinder leben",
+      "reference": "2. Mose 1,17",
+      "people": [
+        "tipnr-H8236",
+        "tipnr-H6326"
+      ],
+      "prompt": "In einem einfachen Haus legt Pua rechts den bereits gewickelten, gesunden Säugling in die Arme seiner vollständig bekleideten Mutter. Schifra links richtet eine gefaltete Decke. Der stille häusliche Moment macht deutlich, dass die Hebammen die Jungen am Leben lassen. Kein medizinischer Eingriff."
+    },
+    {
+      "key": "szene-atlas-aaron-mose",
+      "title": "Aaron begegnet Mose am Gottesberg",
+      "reference": "2. Mose 4,27–28",
+      "people": [
+        "tipnr-H0175",
+        "tipnr-H4872"
+      ],
+      "prompt": "Am Fuß des felsigen Bergs begrüßt der ergraute Aaron links seinen ebenfalls älteren Bruder Mose rechts mit einem Kuss an die Wange. Einfaches Reisegewand und Stab, keine priesterlichen Amtszeichen; die karge Umgebung lässt die Nähe der Brüder sichtbar werden."
+    },
+    {
+      "key": "szene-atlas-kaleb-josua",
+      "title": "Zwei Kundschafter sprechen zum Volk",
+      "reference": "4. Mose 14,6–9",
+      "people": [
+        "tipnr-H3612G",
+        "tipnr-H3091G"
+      ],
+      "prompt": "Genesis-to-Joshua character atlas. Numbers 14:6–9, the two scouts Joshua and Caleb speak to the congregation on their return. At the time of this mission Caleb is EXACTLY FORTY (Joshua 14:7), 45 years BEFORE the scene at age 85. Both men must look in their working prime, around forty, with firm skin, dark brown/black hair, no white beard and absolutely no elderly appearance. Picture one is a reference of Caleb AT 85, used only for the shape of the eyes, brow and nose: TRANSLATE INTO HIS MUCH YOUNGER, forty-year-old face with short dark curly hair. Picture two is Joshua, also de-age to a robust contemporary without grey. Caleb and Joshua stand together before a small assembly of the Israelite camp, outer garments torn at the chest in sorrow as the verse narrates, simply and modestly dressed in ordinary cloth. They urge trust, one explaining and one listening; no weapons or fighting. Show faces distinct and normal, hands naturally spaced, listeners can be seen partially from behind. Desert encampment under soft side light. No documents, no letters, no giant grapes."
+    },
+    {
+      "key": "szene-atlas-kaleb-gebirge",
+      "title": "Kaleb bittet um das Bergland",
+      "reference": "Josua 14,10–14",
+      "people": [
+        "tipnr-H3612G",
+        "tipnr-H3091G"
+      ],
+      "prompt": "Der fünfundachtzigjährige Kaleb steht links und weist auf die fernen Höhen von Hebron. Rechts hört der inzwischen ebenfalls alte Josua zu und hebt zum Segen die Hand. Schlichte Gewänder, niedriger Lagerhorizont, wache entschlossene Gesichter."
+    },
+    {
+      "key": "szene-atlas-debora-barak",
+      "title": "Barak bittet Debora mitzugehen",
+      "reference": "Richter 4,6–10",
+      "people": [
+        "tipnr-H1683H",
+        "tipnr-H1301"
+      ],
+      "prompt": "Beim Zelt am Weg spricht links die Richterin Debora mit länglichem Gesicht ruhig zu Barak rechts, der die offene Hand fragend anhebt. Er bittet sie mitzugehen, sie willigt ein. Im Abstand ein paar Wartende, keine Waffen im Vordergrund."
+    },
+    {
+      "key": "szene-atlas-debora-lied",
+      "title": "Debora und Barak singen",
+      "reference": "Richter 5,1–3",
+      "people": [
+        "tipnr-H1683H",
+        "tipnr-H1301"
+      ],
+      "prompt": "Nach der Rückkehr stehen Barak links und Debora rechts in einem offenen Kreis in Israel. Beide stimmen das Lied an; Deboras sicherer Stimme antwortet Barak. Natürliches Tageslicht, keine erfundenen Instrumente, hörende Gemeinde im Hintergrund."
+    },
+    {
+      "key": "szene-atlas-jael-milch",
+      "title": "Jaël bietet Sisera Milch an",
+      "reference": "Richter 4,18–19",
+      "people": [
+        "tipnr-H3278"
+      ],
+      "prompt": "Am Eingang ihres Zeltes beugt sich die erwachsene Jaël mit schmalem Gesicht zu dem erschöpften Flüchtling Sisera. Er hat um Wasser gebeten, sie reicht ihm Milch aus einem schlichten Schlauch. Zurückhaltende stoffliche Details im Halbschatten, keine Waffenhandlung."
+    },
+    {
+      "key": "szene-atlas-jael-barak",
+      "title": "Jaël geht Barak entgegen",
+      "reference": "Richter 4,22",
+      "people": [
+        "tipnr-H3278",
+        "tipnr-H1301"
+      ],
+      "prompt": "Die Keniterin Jaël tritt links aus ihrem Zelt und ruft rechts den ankommenden Barak zu sich. Seine geraden Schultern und hoch sitzenden Wangenknochen sind klar erkennbar. Sie weist auf den Eingang; ausschließlich die Begegnung draußen zeigen, das Zeltinnere bleibt verdeckt."
+    },
+    {
+      "key": "szene-atlas-lot-ebene",
+      "title": "Lot wählt die Jordanebene",
+      "reference": "1. Mose 13,8–12",
+      "people": [
+        "tipnr-H3876G",
+        "tipnr-H0085"
+      ],
+      "prompt": "Der erwachsene Lot steht links mit Blick auf die bewässerte offene Jordanebene, die Hand lose an einem Strick. Rechts lässt der ältere Abram ihm die Wahl des Weidelands. Die beiden Männer blicken von einer trockenen Höhe auf verschiedene Teile der Landschaft."
+    },
+    {
+      "key": "szene-atlas-hanna-eli",
+      "title": "Eli hört Hanna an",
+      "reference": "1. Samuel 1,12–17",
+      "people": [
+        "tipnr-H2584",
+        "tipnr-H5941"
+      ],
+      "prompt": "Inside the ancient Shiloh sanctuary threshold, Hannah the adult woman stands toward the left, gently moving her lips after weeping, one open hand at her chest. Eli, an older broad-mouthed priest, sits at the right doorpost and leans forward to listen to her explanation, a concerned expression. No child is present yet. Simple timber, undyed woven fabric; quiet respectful conversation."
+    },
+    {
+      "key": "szene-atlas-samuel-gebracht",
+      "title": "Hanna bringt Samuel nach Schilo",
+      "reference": "1. Samuel 1,24–28",
+      "people": [
+        "tipnr-H2584",
+        "tipnr-H5941",
+        "tipnr-H8050G"
+      ],
+      "prompt": "In daylight at Shiloh, centre young Samuel recently weaned, small child about three, standing in a plain little tunic. His mother Hannah stands beside him at left, one hand steadying his shoulder while speaking to Eli, the older grey-bearded priest facing them from the right. Tender introduction, no modern architecture; depict the early-childhood age, younger than Samuel's portrait at his calling."
+    },
+    {
+      "key": "szene-atlas-saul-festtafel",
+      "title": "Der leere Platz an Sauls Tafel",
+      "reference": "1. Samuel 20,24–29",
+      "people": [
+        "tipnr-H7586G",
+        "tipnr-H3083H"
+      ],
+      "prompt": "In the plain royal hall of Israel at the new-moon feast, King Saul, tall and older at left, turns from his small bowl to question his adult son Jonathan at right, a slim young man with narrow chin. Between their sightlines an unmistakably empty usual dining place for David. Jonathan is answering his father. David is absent. Simple low table, clay bowls and bread."
+    },
+    {
+      "key": "szene-atlas-jonatan-mantel",
+      "title": "Jonatan gibt David seinen Mantel",
+      "reference": "1. Samuel 18,1–4",
+      "people": [
+        "tipnr-H3083H",
+        "tipnr-H1732"
+      ],
+      "prompt": "In an early Israelite court courtyard, Jonathan on the left, young adult son of Saul, hands his folded outer mantle to David at right, a younger shepherd with curls and simpler dress. Both fully clothed; focus their mutual look and the two pairs of hands exchanging the mantling cloth. Soft daylight. No fighting or modern fashions."
+    },
+    {
+      "key": "szene-atlas-michal-fenster",
+      "title": "Michal hilft David durch das Fenster",
+      "reference": "1. Samuel 19,11–12",
+      "people": [
+        "tipnr-H4324G",
+        "tipnr-H1732"
+      ],
+      "prompt": "Night in a modest ancient city dwelling. Michal, young adult daughter of Saul inside, supports her husband David as he lowers himself through a low opening in the wall and begins to climb down outside. Her upper body and his recognizable face are visible in a side-on view, discreet lamplight, believable anatomy, taut hands. No guards in the room."
+    },
+    {
+      "key": "szene-atlas-michal-festzug",
+      "title": "Michal sieht den Einzug der Lade",
+      "reference": "2. Samuel 6,14–16",
+      "people": [
+        "tipnr-H4324G",
+        "tipnr-H1732"
+      ],
+      "prompt": "Foreground profile of Michal as a mature adult looking through a window from the shade with a serious expression. Her sightline down into a sunlit lane where King David, now mature, wearing a fully covering simple linen garment, dances before the wooden ark carried in procession. Coherent clear foreground and background, ancient Jerusalem."
+    },
+    {
+      "key": "szene-atlas-abigail-weg",
+      "title": "Abigail begegnet David auf dem Weg",
+      "reference": "1. Samuel 25,18–24",
+      "people": [
+        "tipnr-H0026G",
+        "tipnr-H1732"
+      ],
+      "prompt": "At a bend in a rocky Judean track, Abigail at left has dismounted and inclines her head as she earnestly addresses David at right, a young adult with curly hair and beard, stopped in his tracks. Donkeys with bread and provisions behind her. Quiet negotiation, relaxed hands, no drawn weapons."
+    },
+    {
+      "key": "szene-atlas-abigail-aufbruch",
+      "title": "Abigail macht sich auf den Weg zu David",
+      "reference": "1. Samuel 25,39–42",
+      "people": [
+        "tipnr-H0026G"
+      ],
+      "prompt": "Morning in the courtyard of a Judean estate. Abigail is now a widow. Wearing a different simple travelling wrap, she takes a donkey's lead to depart with her attendants and David's messengers. Show her deliberate forward step and determined look. In the background a few women prepare to follow; David himself is not present."
+    },
+    {
+      "key": "szene-atlas-batseba-nathan",
+      "title": "Nathan kommt zu Batsebas Audienz",
+      "reference": "1. Könige 1,22–24",
+      "people": [
+        "tipnr-H1339",
+        "tipnr-H5416H",
+        "tipnr-H1732"
+      ],
+      "prompt": "Quiet private audience in an early Judean royal chamber. Old King David reclines on a raised bed with blankets, his now silver curls and recognizable eyes distinct. Batseba, mature adult mother, stands beside the bed, interrupted mid-sentence as Nathan, a middle-aged-to-older male prophet in a travelling mantle, enters and bows near the door. Uncluttered; exactly these three principal figures."
+    },
+    {
+      "key": "szene-atlas-batseba-salomo",
+      "title": "Salomo empfängt seine Mutter",
+      "reference": "1. Könige 2,19–20",
+      "people": [
+        "tipnr-H1339",
+        "tipnr-H8010"
+      ],
+      "prompt": "Adult King Solomon is rising to greet his older mother Batseba. An attendant has placed a plain honor seat on his right beside his own seat in early Jerusalem. She faces him calmly with her straight eyebrows and graying temples. Intimate family courtesy within a royal audience, two principal figures, no elaborate European thrones or crowns."
+    },
+    {
+      "key": "szene-atlas-nathan-schaf",
+      "title": "Nathan erzählt vom einzigen Lamm",
+      "reference": "2. Samuel 12,1–7",
+      "people": [
+        "tipnr-H5416H",
+        "tipnr-H1732"
+      ],
+      "prompt": "Genesis-to-Kings Bible atlas, 2 Samuel 12:1–7. The prophet Nathan tells a parable to KING DAVID. Two sharply distinct roles, do NOT swap the faces: FIRST face reference is NATHAN. Position Nathan on the viewer's LEFT, STANDING, visibly SPEAKING with mouth slightly open, his hand outward as he recounts the poor man's lamb. Nathan is a mature, broad-faced man with short chestnut full beard and short dark curls, modest shoulder cloth, ordinary sandals, no crown. SECOND face reference is DAVID in his YOUTH. Age that second face considerably: now an adult king and father with recognisable curl patterns, beard and decades of experience, on the viewer's RIGHT, SEATED on a small wooden royal seat, wearing finely edged royal cloth and a restrained metal diadem. David is silent, listens to the prophet, hands resting on the arms of the chair. Two figures only, whole bodies and their postures unmistakably legible within an understated ancient Judean palace. A private moment of direct speech, no animals physically present, no text or visual metaphor. Preserve left/right staging and do not give Nathan the royal seat."
+    },
+    {
+      "key": "szene-atlas-saba-fragen",
+      "title": "Die Königin von Saba stellt ihre Fragen",
+      "reference": "1. Könige 10,1–5",
+      "people": [
+        "tipnr-H4436G",
+        "tipnr-H8010"
+      ],
+      "prompt": "During a mutual audience in early Iron Age Jerusalem the mature South Arabian queen of Sheba faces adult Solomon in an open courtyard. The queen in a folded narrow headband counts a point of her difficult questions on her fingertips. Solomon with straight brows and curly dark hair leans forward to answer. Equal eye level, a few quiet witnesses, no medieval dress."
+    },
+    {
+      "key": "szene-atlas-saba-gaben",
+      "title": "Gaben für Salomo",
+      "reference": "1. Könige 10,9–13",
+      "people": [
+        "tipnr-H4436G",
+        "tipnr-H8010"
+      ],
+      "prompt": "At the close of her visit in Jerusalem, queen of Sheba in travel attire stands near baskets of fragrant resins and a small chest of gold and stones. She gestures to the goods her attendants have laid down; adult King Solomon opposite acknowledges the gift. Warm outdoor light, sense of departure, composition distinct from their seated discussion."
+    },
+    {
+      "key": "szene-atlas-elisa-pflug",
+      "title": "Elia wirft seinen Mantel über Elisa",
+      "reference": "1. Könige 19,19–21",
+      "people": [
+        "tipnr-H0477",
+        "tipnr-H0452G"
+      ],
+      "prompt": "On ploughed ground near an ox team, the working adult Elisha in plain linen turns from a wooden plough as older Elijah, distinct face and rough mantle, stands at his side and lays his own outer cloak onto Elisha's shoulders. At least one ox partly visible. Daylight, humble working field, two men with distinct hairlines."
+    },
+    {
+      "key": "szene-atlas-naaman-elisa",
+      "title": "Naaman kehrt zu Elisa zurück",
+      "reference": "2. Könige 5,14–16",
+      "people": [
+        "tipnr-H5283I",
+        "tipnr-H0477"
+      ],
+      "prompt": "After washing in the Jordan, Naaman stands in unarmoured but well-made Aramean travelling clothes before Elisha's simple doorway. Naaman extends a gift of folded cloth, the now established older prophet Elisa with receding hairline gently refuses, open palm. A single attendant and pack animal may stand far behind. Honest, plain gestures."
+    },
+    {
+      "key": "szene-atlas-jeremia-toepfer",
+      "title": "Jeremia schaut dem Töpfer zu",
+      "reference": "Jeremia 18,1–6",
+      "people": [
+        "tipnr-H3414L"
+      ],
+      "prompt": "Wide view into a modest ancient Judah pottery workshop: Jeremiah in travel mantle stands clearly visible in profile on left, looking down; a distinctly different seated potter on right uses both hands to reshape a sagging wet clay pot on his wheel. Show both recognizable people and a single centered pottery wheel. No written lettering."
+    },
+    {
+      "key": "szene-atlas-jeremia-kauf",
+      "title": "Jeremia unterzeichnet den Kaufvertrag",
+      "reference": "Jeremia 32,8–12",
+      "people": [
+        "tipnr-H3414L"
+      ],
+      "prompt": "In a plain courtyard of guard in Jerusalem, older Jeremiah with a distinctive lower eyelid fold sits by a low table to write the deed for Hanamel's field. A small weighing balance, silver pieces and rolled parchment; two adult witnesses watch, one holding the folded duplicate. Focus Jeremiah's writing hand and face. No legible writing."
+    },
+    {
+      "key": "szene-atlas-daniel-speisen",
+      "title": "Daniel spricht über die Speisen am Hof",
+      "reference": "Daniel 1,8–9",
+      "people": [
+        "tipnr-H1840G"
+      ],
+      "prompt": "Teenage Judaean Daniel in the Babylonian court academy stands by trays of food and respectfully asks an adult court official to excuse him from the royal provisions. His face is intent with high narrow nose, his hands politely open. The richly provisioned table lies clearly to one side. No lions, no crowns."
+    },
+    {
+      "key": "szene-atlas-mordechai-trauer",
+      "title": "Mordechai klagt öffentlich in Susa",
+      "reference": "Ester 4,1–3",
+      "people": [
+        "tipnr-H4782H"
+      ],
+      "prompt": "A narrow street outside the Persian royal gate at Susa. Mordecai, a middle-aged Jewish man with a narrow head and prominent brow crease, wearing coarse sackcloth and ashes, cries out with one open hand lifted. Two nearby people pause to hear. Materially simple and deeply human, no writing or placards."
+    },
+    {
+      "key": "szene-atlas-mordechai-ring",
+      "title": "Der Siegelring für Mordechai",
+      "reference": "Ester 8,1–2",
+      "people": [
+        "tipnr-H4782H",
+        "tipnr-H0635"
+      ],
+      "prompt": "At the Persian royal court, the king hands a small signet ring directly to Mordecai who has been brought before him. Queen Esther, with the supplied youthful face now an assured queen, is plainly visible slightly to one side, watching her kinsman. Achaemenid court architecture, three clear people, careful natural hands."
+    },
+    {
+      "key": "szene-atlas-judit-proviant",
+      "title": "Judit und ihre Vertraute packen den Proviant",
+      "reference": "Judit 10,4–6 · Menge",
+      "people": [
+        "zus-judit",
+        "zus-judits-hausverwalterin"
+      ],
+      "prompt": "Two adult women in a modest ancient courtyard. On left Judith newly dressed in fine garments gives a wrapped provision bundle and a flask to her trusted household steward at right, distinctive broad cheeks. The steward adjusts the strap for the load. A little bread and figs; decisive preparations before leaving Bethulia, no men or combat."
+    },
+    {
+      "key": "szene-atlas-judit-freilassung",
+      "title": "Judit schenkt ihrer Vertrauten die Freiheit",
+      "reference": "Judit 16,22–23 · Menge",
+      "people": [
+        "zus-judit",
+        "zus-judits-hausverwalterin"
+      ],
+      "prompt": "Many years later in a sunlit courtyard at Bethulia. Judith, depicted as an elderly woman in her later life with silver hair and long narrow face, speaks to her trusted former household steward, now also older with broad cheeks. They face one another without the provision bag, and the steward meets her gaze. Express the grant of freedom through conversation as equals; no chains or invented legal document."
+    },
+    {
+      "key": "szene-atlas-tobias-sara",
+      "title": "Sara und Tobias beten miteinander",
+      "reference": "Tobit 8,4–8 · Menge",
+      "people": [
+        "zus-sara-tochter-raguels",
+        "zus-tobias"
+      ],
+      "prompt": "In a modest quiet chamber in Ecbatana, young married adults Tobias and Sara have risen to pray, fully clothed. Both stand side by side in warm lamplight, open palms in a quiet shared gesture. Show Sara with braided hair loop, her husband with broader cheeks and loose dark curls, no one else in the room."
+    },
+    {
+      "key": "szene-atlas-tobit-sara",
+      "title": "Tobit begrüßt Sara am Tor von Ninive",
+      "reference": "Tobit 11,15–16 · Menge",
+      "people": [
+        "zus-tobit",
+        "zus-sara-tochter-raguels"
+      ],
+      "prompt": "In daylight at the ancient gate of Nineveh, older Tobit, his sight restored, walks toward his new daughter-in-law Sara, the younger woman from Ecbatana, and spreads his hands to welcome her. Her braided loop and his broad cheeks visible in profile. A few bystanders distant, quiet genuine happiness, no modern gate."
+    },
+    {
+      "key": "szene-atlas-tobit-raphael",
+      "title": "Raphael nennt seinen Namen",
+      "reference": "Tobit 12,11–16 · Menge",
+      "people": [
+        "zus-raphael",
+        "zus-tobit",
+        "zus-tobias"
+      ],
+      "prompt": "An ordinary ancient Nineveh interior. Raphael the wiry young traveller stands and calmly reveals his identity as an angel, still recognizably the same human-looking companion in his simple mantle; no wings. Older Tobit and younger Tobias start to bow together in astonishment in front of him. Three clearly distinguishable ages and faces, modest side light."
+    },
+    {
+      "key": "szene-atlas-anna-ziegenbock",
+      "title": "Anna bringt ihren Lohn nach Hause",
+      "reference": "Tobit 2,11–14 · Menge",
+      "people": [
+        "zus-anna-frau-tobits",
+        "zus-tobit"
+      ],
+      "prompt": "At their Nineveh home, older Anna with woven work cloth at her shoulder leads a small kid goat by the door. Older Tobit, who is blind at this point, sits and turns toward its bleating, questioning her. Anna explains it was given as extra pay for her weaving. Focus two people and young animal, no caricature."
+    },
+    {
+      "key": "szene-atlas-esra-nehemia",
+      "title": "Esra und Nehemia sprechen zum Volk",
+      "reference": "Nehemia 8,9–10",
+      "people": [
+        "tipnr-H5830G",
+        "tipnr-H5166H"
+      ],
+      "prompt": "In the square by the Water Gate at Jerusalem, older Ezra with a cropped jutting chin beard gathers his scroll and turns to the listening crowd. Beside him Nehemiah, mature civic governor with strong nostrils, raises one open hand in encouragement; people in the foreground wipe tears and listen. Both men clearly visible and distinct, no signposts."
+    },
+    {
+      "key": "szene-atlas-esra-ahawa",
+      "title": "Esra ruft am Ahawa zum Fasten",
+      "reference": "Esra 8,21–23",
+      "people": [
+        "tipnr-H5830G"
+      ],
+      "prompt": "By a quiet stream on the road from Babylon, Ezra the scribe among travelling families, packed bags and children. He bows his head and calls the assembled group to fasting and prayer before the long journey. Older adult with straight nose, short forward-pointing chin beard; no Jerusalem walls or temple."
+    },
+    {
+      "key": "szene-atlas-nehemia-hof",
+      "title": "Nehemia bittet den König um Briefe",
+      "reference": "Nehemia 2,4–8",
+      "people": [
+        "tipnr-H5166H"
+      ],
+      "prompt": "In the Persian court at Susa, Nehemiah the cupbearer faces the king in a quiet side audience and requests letters for his journey to Judah and timber for rebuilding. A cup on the table and a court scribe holding a blank rolled letter; Nehemiah's head tipped and attentive, plain Persian-period hall."
+    },
+    {
+      "key": "szene-atlas-jona-schiff",
+      "title": "Der Schiffsführer weckt Jona",
+      "reference": "Jona 1,5–6",
+      "people": [
+        "tipnr-H3124"
+      ],
+      "prompt": "In the dim wooden interior of an ancient Mediterranean merchant vessel during a storm, the captain bends to wake a traveller wrapped in a cloak. Jonah, with short jaw and a protruding lower lip, opens his eyes and props himself on one hand. Hanging rope and one swinging lamp convey the sea and motion; sober, compassionate."
+    },
+    {
+      "key": "szene-atlas-zacharias-raeucheraltar",
+      "title": "Zacharias hört die Ankündigung",
+      "reference": "Lukas 1,8–20",
+      "people": [
+        "tipnr-G2197H"
+      ],
+      "prompt": "Jerusalem temple sanctuary in the first century. The elderly priest Zacharias stands left of the small golden incense altar, glancing up in astonishment at Gabriel appearing on its right, depicted as a quiet adult messenger in a light garment. Curl of incense smoke, subdued lamplight, no baby, no onlookers, no text."
+    },
+    {
+      "key": "szene-atlas-johannes-schreibtafel",
+      "title": "Der Name des Kindes",
+      "reference": "Lukas 1,57–64",
+      "people": [
+        "tipnr-G1665G",
+        "tipnr-G2197H",
+        "tipnr-G2491G"
+      ],
+      "prompt": "A domestic room in the Judean hill country. At left Elisabeth, now an older mother, holds her fully swaddled newborn John, whose features and size are those of a real infant. To the right elderly Zacharias indicates the small wax writing tablet on his knee with a stylus; its written face turned away. The older parents look at one another. Quiet wonder."
+    },
+    {
+      "key": "szene-atlas-hanna-gebet",
+      "title": "Hanna betet im Tempel",
+      "reference": "Lukas 2,36–37",
+      "people": [
+        "tipnr-G0451"
+      ],
+      "prompt": "Hanna, a very elderly Jewish prophet, standing alone in the portico of the Jerusalem temple near dawn, hands quietly held out in prayer. Cool early light falls over her weathered face and broad chin, bare stone and simple pale wrap. No baby or family, no modern Western church symbols."
+    },
+    {
+      "key": "szene-atlas-hanna-kind",
+      "title": "Hanna spricht von dem Kind",
+      "reference": "Lukas 2,36–38",
+      "people": [
+        "tipnr-G0451",
+        "tipnr-G2501G",
+        "tipnr-G3137G",
+        "tipnr-G2424G"
+      ],
+      "prompt": "A modest first-century Jewish family in a Jerusalem temple court. Grey-haired aged prophet Hanna in the foreground at left turns from young Mary holding a completely swaddled newborn Jesus in the middle to address a few visitors beyond the frame. Adult Joseph stands by Mary at right; no crown, halos or European religious imagery. Different generations, clear warm encounter."
+    },
+    {
+      "key": "szene-atlas-lazarus-heraustreten",
+      "title": "Lazarus kommt aus dem Grab",
+      "reference": "Johannes 11,38–44",
+      "people": [
+        "tipnr-G2976H",
+        "tipnr-G3136",
+        "tipnr-G2424G"
+      ],
+      "prompt": "At a rock-cut tomb just outside Bethany. In the center the adult Lazarus steps out alive, his wrists and feet loosely bound in strips, face still veiled with a thin linen cloth as in John; never grotesque or frightening. Jesus to the left turns to the people and signals to unwind the cloth. His adult sister Martha at the right watches with intense attention, straight nose and neat head covering. Daylight; reserved astonishment."
+    },
+    {
+      "key": "szene-atlas-betanien-narde",
+      "title": "Ein Mahl und der Duft der Narde",
+      "reference": "Johannes 12,1–3",
+      "people": [
+        "tipnr-G2976H",
+        "tipnr-G3136",
+        "tipnr-G3137J",
+        "tipnr-G2424G"
+      ],
+      "prompt": "Intimate supper at a low table in Bethany. In foreground at right adult Mary of Bethany bends low to anoint the feet of seated Jesus with fragrant nard, loose hair by his feet and small oil jar in her hand. Her sister Martha stands to the left serving a bowl of food. Their adult brother Lazarus sits beside Jesus at the table, alive and unwrapped. Four distinct adults, quiet gestures; a single scene."
+    },
+    {
+      "key": "szene-atlas-zebedaeus-ruf",
+      "title": "Die Brüder verlassen das Boot",
+      "reference": "Markus 1,19–20",
+      "people": [
+        "tipnr-G2385G",
+        "tipnr-G2491H",
+        "tipnr-G2424G"
+      ],
+      "prompt": "A small working boat drawn close to the shore on Lake Galilee. Two adult brothers are repairing a fishing net. James son of Zebedee is in left foreground with a squared chin; John at center has a softer chin and tied-back dark hair. At right on the bank Jesus calls them. The older Zebedee remains seated farther back in the boat with hired helpers. No huge crowd."
+    },
+    {
+      "key": "szene-atlas-brueder-plaetze",
+      "title": "Jakobus und Johannes äußern eine Bitte",
+      "reference": "Markus 10,35–40",
+      "people": [
+        "tipnr-G2385G",
+        "tipnr-G2491H",
+        "tipnr-G2424G"
+      ],
+      "prompt": "On a dusty road, adult brothers James and John facing Jesus at conversational distance. Left, square-chinned James speaks first; center the attentive John with tied-back hair and softer chin stays beside him; right, Jesus responds with a steady look. No thrones, chairs, imagined heavenly scene or literal cup; capture the discussion itself."
+    },
+    {
+      "key": "szene-atlas-philippus-nathanael",
+      "title": "Philippus lädt Nathanael ein",
+      "reference": "Johannes 1,43–46",
+      "people": [
+        "tipnr-G5376G",
+        "tipnr-G3482"
+      ],
+      "prompt": "On an ordinary Galilean village path near a courtyard wall, curly-haired Philip of Bethsaida is on the left turned toward Nathanael on the right, with higher temples and rounded full beard. Philip invites his skeptical friend with one open hand; Nathanael raises one brow. Just these two adults, no visible Jesus. Natural encounter."
+    },
+    {
+      "key": "szene-atlas-andreas-philippus",
+      "title": "Eine Bitte der Festbesucher",
+      "reference": "Johannes 12,20–22",
+      "people": [
+        "tipnr-G0406",
+        "tipnr-G5376G",
+        "tipnr-G2424G"
+      ],
+      "prompt": "Three distinct adults in a simple outdoor Jerusalem festival courtyard. Philip with short dense curls at left, Andrew with fuller cheeks and softer brows near the center, relay a request to Jesus at right; Greek-speaking festival visitors wait at respectful distance beyond the two in soft focus. No text or stereotyped foreign costume."
+    },
+    {
+      "key": "szene-atlas-andreas-simon",
+      "title": "Andreas bringt Simon zu Jesus",
+      "reference": "Johannes 1,40–42",
+      "people": [
+        "tipnr-G0406",
+        "tipnr-G4074G",
+        "tipnr-G2424G"
+      ],
+      "prompt": "A quiet meeting on a first-century Judean path: Andrew at left, adult fisherman with round cheekbones and soft brows, introduces his brother Simon Peter at center to Jesus at right. Jesus looks closely at Simon. Three distinct adults, worn travelers’ clothes, bodies angled toward the introduction, early soft light."
+    },
+    {
+      "key": "szene-atlas-juenger-nachtfang",
+      "title": "Vor dem nächtlichen Fischfang",
+      "reference": "Johannes 21,1–3",
+      "people": [
+        "tipnr-G2381",
+        "tipnr-G3482",
+        "tipnr-G4074G"
+      ],
+      "prompt": "Three clearly identifiable adults embark in a low wooden fishing boat by Lake Tiberias at dusk, before the catch. Simon Peter at left is stepping into the boat, slender-cheeked Thomas at center steadies it with his hand, high-templed full-bearded Nathanael from Cana at right holds a coil of net. The rest of the crew is outside the tight framing. No catch, no Jesus on the shore, no campfire."
+    },
+    {
+      "key": "szene-atlas-thomas-begegnung",
+      "title": "Jesus spricht Thomas an",
+      "reference": "Johannes 20,26–29",
+      "people": [
+        "tipnr-G2381",
+        "tipnr-G2424G"
+      ],
+      "prompt": "Inside a modest closed room, Thomas at left listening closely and looking at the open palms of Jesus standing at right. Jesus gently holds his hands out; depict the quiet invitation, no contact, no visible open injury or blood. Two disciples farther in the background. Warm side light, restrained expression of recognition."
+    },
+    {
+      "key": "szene-atlas-apollos-ephesus",
+      "title": "Ein Gespräch über den Weg Gottes",
+      "reference": "Apostelgeschichte 18,24–26",
+      "people": [
+        "tipnr-G4252",
+        "tipnr-G0207",
+        "tipnr-G0625"
+      ],
+      "prompt": "A quiet corner of a modest home in Ephesus. Priska, a compact-faced adult woman with firmly pinned braid, at left opens the conversation. Aquila, short neatly trimmed beard and rounded shoulders, is seated beside her in the middle. At right Apollos from Alexandria with a fuller rounded beard listens, leaning slightly forward. Three equal adult interlocutors, no lectern, no modern books, no visible inscriptions."
+    },
+    {
+      "key": "szene-atlas-apollos-achaia",
+      "title": "Apollos legt in Achaia die Schrift aus",
+      "reference": "Apostelgeschichte 18,27–28",
+      "people": [
+        "tipnr-G0625"
+      ],
+      "prompt": "A public conversation in ancient Greek Achaia. In the center Apollos, the Alexandrian Jewish speaker, points gently toward a rolled scroll partly open on a low stand. A handful of adult listeners stand at his sides, engaged and respectful, one poses a question. No legible writing, no Christian church furnishings; restrained daylight."
+    },
+    {
+      "key": "szene-atlas-lydia-haus",
+      "title": "Wieder im Haus der Lydia",
+      "reference": "Apostelgeschichte 16,40",
+      "people": [
+        "tipnr-G3070",
+        "tipnr-G4609",
+        "tipnr-G3972G"
+      ],
+      "prompt": "Domestic courtyard in Philippi after the release from prison. Adult merchant Lydia at left with softly pointed chin and muted purple edging on her clothing opens her home; broad-cheeked short-bearded Silas and Paul of Tarsus at center and right speak encouragingly to two gathered people in the background. No bars, no rich purple robes. Ordinary host, warm daylight."
+    },
+    {
+      "key": "szene-atlas-timotheus-lystra",
+      "title": "Timotheus schließt sich der Reise an",
+      "reference": "Apostelgeschichte 16,1–4",
+      "people": [
+        "tipnr-G5095G",
+        "tipnr-G4609",
+        "tipnr-G3972G"
+      ],
+      "prompt": "At the edge of Lystra in daylight. Timothy as a young adult with large eyes and a slightly higher left eyebrow, not a child, is adjusting a modest travelling cloak; Paul at his left and his travelling companion Silas at right wait together on the road. Three unarmed travellers, quiet bustle of leaving the town. No discipleship ceremony or clasped wrists."
+    },
+    {
+      "key": "szene-atlas-salamis-helfer",
+      "title": "Johannes hilft in Salamis",
+      "reference": "Apostelgeschichte 13,4–5",
+      "people": [
+        "tipnr-G0921G",
+        "tipnr-G3138",
+        "tipnr-G3972G"
+      ],
+      "prompt": "In Salamis on Cyprus outside a modest first-century synagogue. Barnabas at left, full lower beard and straight nose, and Paul at right speak to local listeners. The younger adult John Mark with strong eyebrows and a narrow mouth stands centrally near them, helping with their travel things. Compose a single moment of ministry; preserve the three distinct faces."
+    },
+    {
+      "key": "szene-atlas-barnabas-markus-schiff",
+      "title": "Barnabas reist mit Markus weiter",
+      "reference": "Apostelgeschichte 15,36–40",
+      "people": [
+        "tipnr-G0921G",
+        "tipnr-G3138"
+      ],
+      "prompt": "A small merchant sailing vessel at the Syrian coast, ready for Cyprus. Barnabas at left near the rail and the younger John Mark at right carrying his own luggage board the vessel together. A blurred sailor beyond them; Paul and Silas are already on a different route and absent from the ship. Unhurried, clear leave-taking."
+    },
+    {
+      "key": "szene-atlas-johanna-galilaea",
+      "title": "Frauen unterstützen die Reise durch Galiläa",
+      "reference": "Lukas 8,1–3",
+      "people": [
+        "tipnr-G2489",
+        "tipnr-G3137I",
+        "tipnr-G2424G"
+      ],
+      "prompt": "Along a Galilean village road the traveling group prepares to move on. Foreground Johanna, long straight face with a neat narrow head covering, distributes provisions from a basket. Mary Magdalene beside her helps pack a simple cloth bag; Jesus visible standing farther away speaking with local listeners. The distribution is an artistic rendering of the women supporting the journey from their own means; no coins falling, no crowd of mourners."
+    },
+    {
+      "key": "szene-atlas-johanna-zeugnis",
+      "title": "Die Frauen berichten den Aposteln",
+      "reference": "Lukas 24,8–11",
+      "people": [
+        "tipnr-G2489",
+        "tipnr-G3137I"
+      ],
+      "prompt": "Quiet room in Jerusalem that morning. Johanna at left with a narrow head covering and Mary Magdalene beside her speak after returning from the tomb, a third woman beside them and a small cluster of male and female listeners opposite. Show earnest speech and questioning looks; no angel, no physical tomb, no risen Jesus in this indoor moment."
+    },
+    {
+      "key": "szene-atlas-sychar-einladung",
+      "title": "Die Frau erzählt in Sychar von Jesus",
+      "reference": "Johannes 4,28–30",
+      "people": [
+        "sz-samaritanerin-am-jakobsbrunnen"
+      ],
+      "prompt": "In the streets of ancient Sychar, the Samaritan woman in her loose ochre wrap stands in foreground and addresses two neighbours, one already looking toward the way out of town. She left her water jar behind at the well so there is no jar in her hand. A lively, unforced invitation, no actual Jesus in this village scene."
+    },
+    {
+      "key": "szene-atlas-tabita-naehen",
+      "title": "Tabita näht ein Gewand",
+      "reference": "Apostelgeschichte 9,36–39",
+      "people": [
+        "tipnr-G5000"
+      ],
+      "prompt": "Tabitha alive and working in a domestic room in Joppa before her illness. In foreground adult Tabitha with a few silver strands sews the hem of a simple woven tunic by hand while another adult woman with a different face holds one end across her lap. Everyday care and skilled work in clear afternoon light. No deathbed. Simple ancient sewing needle, no modern machines."
+    },
+    {
+      "key": "szene-atlas-tabita-aufstehen",
+      "title": "Petrus reicht Tabita die Hand",
+      "reference": "Apostelgeschichte 9,40–41",
+      "people": [
+        "tipnr-G5000",
+        "tipnr-G4074G"
+      ],
+      "prompt": "An upper room in Joppa. Tabitha is alive, seated upright and alert on a low bed with plain coverings. Simon Peter at her left offers his hand to help her stand. Two women visible at the doorway as he calls the community back. Quiet natural light, no dramatic miracle effects or unhealthy appearance."
+    },
+    {
+      "key": "szene-atlas-zachaeus-entschluss",
+      "title": "Zachäus sagt Wiedergutmachung zu",
+      "reference": "Lukas 19,5–9",
+      "people": [
+        "tipnr-G2195",
+        "tipnr-G2424G"
+      ],
+      "prompt": "Inside an ordinary, comfortable house in Jericho. Short-statured adult Zacchaeus stands near a low table to address Jesus, offering an open hand in a serious, voluntary promise. Jesus opposite listens, a couple of guests watch attentively. No tree, no heaps of money, no transaction being completed; the scene is his promise."
+    }
+  ]
+}

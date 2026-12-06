@@ -1,0 +1,22 @@
+# Figuren-ID | Weitere deutschsprachige Suchnamen
+sz-gott-als-stimme-und-gegenwart|Gott
+sz-geist-gottes|Heiliger Geist
+sz-satan-der-widersacher|Satan;Teufel;Widersacher
+sz-serafim-im-tempelgesicht|Seraphim;Serafim
+sz-sterndeuter-aus-dem-osten|Weise aus dem Morgenland;Weise aus dem Osten;Magier;Heilige Drei Könige (Bildtradition)
+sz-hirten-bei-bethlehem|Hirten von Betlehem;Hirten auf dem Feld
+sz-samariter-aus-dem-gleichnis|Barmherziger Samariter
+sz-jungerer-sohn-im-gleichnis|Verlorener Sohn
+sz-kind-mit-broten-und-fischen|Junge mit fünf Broten und zwei Fischen;Knabe mit Gerstenbroten
+sz-samaritanerin-am-jakobsbrunnen|Frau am Jakobsbrunnen;Samariterin
+sz-frau-mit-blutungen|Blutflüssige Frau
+sz-ascherabild-in-jerusalem|Aschera
+sz-kemosch|Kamos;Chemosh
+sz-zeus-in-lystra|Zeus;Jupiter
+sz-hermes-in-lystra|Hermes;Merkurius
+sz-astarte-von-sidon|Astarte;Asthoreth;Aschtoret
+sz-tammus|Thammus
+sz-artemis-von-ephesus-als-verehrte-gottheit|Artemis;Diana
+sz-vierte-gestalt-im-feuerofen|Vierter Mann im Feuerofen
+tipnr-G3137I|Maria aus Magdala
+tipnr-H3927|Lemuel

@@ -55,6 +55,24 @@ Die Datenbank ist im internen Compose-Netz erreichbar und behält ihren Zähler 
 
 Für den Chat speichert der Server ausschließlich den Verbrauchszähler. Bei gesondert aktivierter Profilsynchronisierung und eingereichtem Feedback entstehen die unten beschriebenen Datensätze. Der Chat verwendet Sitzungsverlauf aus der App, schaltet HTTP-Caching aus, unterdrückt Zugriffsprotokolle im dokumentierten Startbefehl und setzt `store=false` bei OpenAI. Die Aufbewahrung für Missbrauchskontrollen beim Anbieter hängt von den Einstellungen des OpenAI-Projekts ab. [OpenAI-Datenkontrollen](https://developers.openai.com/api/docs/guides/your-data)
 
+## Bibelglossar
+
+Für Begriffe wie Bund, Gnade, Sabbat und Reich Gottes lädt der Server eigene deutsche Erläuterungen aus dem [Bibelglossar](../Sources/Bibelglossar.json). Jeder Eintrag enthält einen Begriff, Suchformen und Beispielverse aus der Lutherbibel 1912. Bei einer passenden Frage gelangen bis zu drei Erklärungen in den bestehenden Modellaufruf. Der Chat zeigt die vom Modell ausgewählten und vom Server geprüften Bibelverse an. Eine ausdrücklich genannte Fundstelle hat Vorrang vor den Beispielversen. Das Glossar ist auch ohne aktivierte Studiennotizen verfügbar.
+
+## Theologischer Kontext
+
+Der Bibelchat nutzt denselben OpenAI-Zugang, dasselbe Modell und einen Modellaufruf pro beantworteter Anfrage. Der Client aktiviert den Studienkontext mit `includeCommentary: true`, sobald er Quellenhinweise anzeigen kann. Ohne diese Option bleibt die Suche auf die bisherigen Bibelbelege ausgerichtet. Für die eigentliche Frage gilt die bestehende Zustimmung. Die Auswahl einer persönlichen Gesprächsperspektive hat eine eigene Freigabe.
+
+Beispiel für den JSON-Body von `POST /chat`:
+
+```json
+{"question":"Wie wird Apg 8,14–19 gedeutet?","consent":true,"includeCommentary":true}
+```
+
+Der Server löst Versbereiche innerhalb eines Kapitels bis zur bestehenden Obergrenze von zehn Versen auf. Zur Beispielstelle stehen die unterschiedlichen Auslegungen von Stevanus und Mitautoren sowie Nel als Kontext bereit. Das Modell erhält die deutsche Notiz, ihre Einordnung, die Autorenschaft und eine Kennung. `citations` enthält die verifizierten Bibelverse. `commentarySources` enthält ausschließlich Nachweise für Studien, deren Kennung das Modell aus der aktuellen Auswahl als verwendet gemeldet hat. Eine nicht angebotene Kennung führt zu HTTP 502. Bei reinen Bibelantworten und bei fehlender Evidenz ist die Quellenliste leer.
+
+`GET /chat/sources` liefert die öffentlichen Quellenangaben für die geplante Seite **Quellen & Lizenzen**. Dieser Abruf benötigt weder Chatfreigabe noch Modellzugang und verbraucht kein Chatkontingent. Katalog und Antwortnachweise verwenden dieselben Felder: `id`, `authors`, `title`, `year`, `publication`, `location`, `doi`, `sourceUrl`, `license`, `licenseUrl`, `attribution` und `adaptation`. Die DOI und die Werkseite führen zur externen Veröffentlichung. Das Backend lädt allein das [interne Quellenregister](../Sources/Theologische-Auslegung/Quellenregister.json). Die PDFs werden für den Betrieb nicht benötigt.
+
 ## Profil, Widerruf und Feedback
 
 Die App speichert die Einstellungen zunächst auf dem Gerät. Erst bei Aktivierung des Profilabgleichs erzeugt sie mit dem UUID-v4-Generator von Expo eine zufällige Geräteberechtigung. Der Server verwendet deren SHA-256-Hash als pseudonyme Kennung. `GET`, `PATCH` und `DELETE /profile` erfordern diese Berechtigung als Bearer-Token. Eine Freigabe übermittelt Anrede, Herkunftsangabe, gewählte Ziele und Schriften, Textgröße, Kalender für den Tagesvers, Theme und Bibelausgabe. Traditionen erfordern zusätzlich eine eigene Einwilligung. Ältere lokale Angaben wie Glaubensphase bleiben auf dem Gerät.
@@ -77,3 +95,7 @@ node --test scripts/test-profile-storage.cjs
 ```
 
 Die lokalen Vertragstests verwenden einen simulierten HTTPS-Transport für das echte OpenAI-SDK und vergleichen jeden der 31.102 Datenbankverse mit der VPL-Quelle. Mit `BIBLE_TEST_POSTGRES` als Verbindungsadresse einer Testdatenbank werden das atomare Kontingent sowie Profilabgrenzung, Wiederholung, Widerruf und Feedback in eigenen, kurzlebigen PostgreSQL-Schemata geprüft. Die App-Prüfung deckt gleichzeitige lokale Änderungen, Altdaten, getrennte Freigaben und ausstehende Vorgänge nach Neustart ab.
+
+### Personen im Bibelchat
+
+Für Fragen zu den zusammengeführten Figuren verwendet der Chat dieselbe redaktionelle Quelle wie die Dossiers. Er wählt die Einträge anhand der genannten Namen und Bibelstellen aus und erhält Namensformen, Begründung und Quellen. Der Versnachweis für die Antwort kommt aus der lokalen Bibeldatenbank. So kann der Chat zum Beispiel zwischen Bebai als Vater Sacharjas und der Sippe Bebai unterscheiden. [Personenzuordnungen](../Sources/Charakterbibliothek/Personengleichsetzungen.json) · [Fachliche Begründungen](../Sources/Charakterbibliothek/Quellen-Personenregister.md)

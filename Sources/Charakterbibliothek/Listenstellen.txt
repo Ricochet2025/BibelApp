@@ -1,0 +1,57 @@
+# Buchkennung | Kapitel | erster Vers | letzter Vers | Zusammenhang für spärlich belegte Figuren
+gen|36|15|19|Die Liste nennt {n} im Zusammenhang mit den Sippenhäuptern unter den Nachkommen Esaus.
+gen|36|40|43|{n} erscheint in der Übersicht der edomitischen Fürsten und ihrer Sippen.
+num|1|5|16|{n} steht in der Liste der Männer und ihrer Familien, die für die Musterung der Stämme genannt werden.
+num|13|4|16|Die Stelle gehört zur Liste der Kundschafter und ihrer Väter; darin fällt der Name {n}.
+num|34|17|29|{n} wird im Zusammenhang mit den für die Landverteilung benannten Männern aufgeführt.
+jos|17|1|6|{n} steht in der Familienüberlieferung, mit der die Verteilung des Erbes im Gebiet Manasses begründet wird.
+1sa|30|26|31|Der Name {n} steht im Zusammenhang mit der Verteilung der von David zurückgebrachten Beute.
+2sa|23|24|39|{n} wird im Verzeichnis von Davids Kämpfern genannt. Auch die Väter und Herkunftsorte einzelner Männer erscheinen in dieser Liste.
+1ki|4|1|6|{n} wird in der Aufstellung der Personen an Salomos Hof genannt.
+1ki|4|7|19|Der Name {n} steht in der Beschreibung der regionalen Versorgung des salomonischen Hofes.
+1ch|4|1|43|{n} erscheint in der Überlieferung zu den Familien und Siedlungen von Juda und Simeon.
+1ch|5|1|26|{n} wird im Bericht über die ostjordanischen Stämme genannt.
+1ch|6|1|81|{n} steht in der Überlieferung zu den levitischen Familien, Aufgaben oder Wohnorten.
+1ch|7|1|40|{n} erscheint im Verzeichnis der Familien mehrerer israelitischer Stämme.
+1ch|8|1|40|Die Chronik nennt {n} in der Überlieferung zum Stamm Benjamin.
+1ch|9|1|34|{n} kommt in der Übersicht der nach ihren Familien und Aufgaben genannten Einwohner vor.
+1ch|11|10|47|{n} erscheint im Zusammenhang mit Davids Gefolgsleuten. Das Verzeichnis nennt auch ihre Herkunft und Familien.
+1ch|12|1|40|Die Chronik nennt {n} in ihrer Darstellung der Menschen, die zu David stoßen.
+1ch|15|1|29|{n} wird im Zusammenhang mit Davids Vorbereitungen und dem Einzug der Bundeslade erwähnt.
+1ch|23|1|32|{n} steht in dem Verzeichnis, das levitische Familien und Aufgaben ordnet.
+1ch|24|1|31|{n} erscheint in der Gliederung der Familien und Dienste am Heiligtum.
+1ch|25|1|31|Der Name {n} gehört zum Verzeichnis der für die Musik eingesetzten Familien und Abteilungen.
+1ch|26|1|32|{n} wird bei der Ordnung von Torwache, Vorräten oder weiteren Zuständigkeiten genannt.
+1ch|27|1|34|{n} erscheint in der Übersicht über Personen in Davids militärischer und ziviler Verwaltung.
+2ch|17|7|9|{n} wird bei der Sendung von Amtsträgern, Leviten und Priestern zur Unterweisung in den Städten Judas genannt.
+2ch|17|14|19|{n} steht in der Übersicht über das Aufgebot unter Joschafat.
+2ch|29|12|19|{n} erscheint im Zusammenhang mit der Reinigung und Wiederherstellung des Tempels unter Hiskija.
+2ch|31|11|19|Die Chronik nennt {n} im Zusammenhang mit der Annahme und Verteilung der Gaben unter Hiskija.
+2ch|34|8|14|{n} erscheint im Bericht über die Arbeiten am Tempel unter Josia.
+2ch|35|7|16|Der Name {n} fällt im Bericht über die Gaben und Dienste für Josias Passafest.
+ezr|2|1|70|In der Liste der Rückkehrenden bezeichnet {n} eine Person oder die über sie benannte Familie. Die Nennung der Nachkommen belegt keine persönliche Teilnahme ihres Namensgebers an der Reise.
+ezr|4|7|17|{n} wird im Zusammenhang mit einem Schreiben an den persischen Hof über den Wiederaufbau in Jerusalem genannt.
+ezr|8|1|14|{n} steht im Verzeichnis der Familien, die beim Aufbruch mit Esra genannt werden. Es unterscheidet Vorfahren und mitreisende Personen.
+ezr|8|15|20|{n} erscheint im Zusammenhang mit der Suche nach Leviten und weiteren Helfern für die Reise.
+ezr|10|15|44|Die Namensnennung von {n} gehört zur Erzählung über die Untersuchung der Ehen in der zurückgekehrten Gemeinschaft.
+neh|3|1|32|{n} steht in der Aufstellung der Menschen und Familien, denen ein Abschnitt am Wiederaufbau der Jerusalemer Stadtmauer zugeordnet wird.
+neh|7|6|73|{n} erscheint in der Liste der aus dem Exil zurückgekehrten Familien. Der Name eines Stammvaters kann für seine Nachkommen stehen.
+neh|8|4|4|{n} wird bei den Menschen genannt, die während der Gesetzeslesung neben Esra stehen.
+neh|8|7|9|{n} erscheint im Zusammenhang mit der öffentlichen Lesung und Erklärung des Gesetzes.
+neh|9|4|5|{n} wird unter den Namen der Leviten bei der Bußversammlung genannt.
+neh|10|1|27|Der Name {n} steht im Verzeichnis der Personen und Häuser, die mit der bekräftigten Verpflichtung der Gemeinde verbunden sind.
+neh|11|1|36|{n} erscheint im Verzeichnis der in Jerusalem und in den übrigen Orten ansässigen Familien und ihrer Aufgaben.
+neh|12|1|26|{n} steht in einer der Aufstellungen über Priester, Leviten und Familienoberhäupter.
+neh|12|27|47|{n} wird im Zusammenhang mit der Feier zur Einweihung der Stadtmauer genannt.
+est|1|10|15|{n} wird am persischen Hof im Bericht über das Fest und den Konflikt mit Waschti genannt.
+jer|39|1|18|{n} erscheint im Bericht über die Einnahme Jerusalems und die Behandlung der Bewohner und Gefangenen.
+act|6|5|6|{n} steht im Bericht über die Auswahl der Sieben in der Jerusalemer Gemeinde.
+act|13|1|2|{n} wird im Kreis der Propheten und Lehrer der Gemeinde in Antiochia genannt.
+act|20|4|4|{n} ist unter den namentlich aufgeführten Reisebegleitern des Paulus.
+rom|16|1|16|Paulus nennt {n} im Grußabschnitt an Menschen und Hausgemeinschaften in Rom.
+rom|16|21|23|{n} erscheint bei den Grüßen aus dem Umfeld des Briefschreibers.
+1co|16|15|19|{n} wird im Briefschluss im Zusammenhang mit Kontakten und Diensten zwischen den Gemeinden genannt.
+php|4|2|3|{n} erscheint in einem persönlichen Aufruf des Paulus in seinem Brief an die Gemeinde in Philippi.
+col|4|7|18|{n} gehört zu den namentlich erwähnten Menschen in den Mitteilungen und Grüßen am Ende des Kolosserbriefs.
+2ti|4|9|22|{n} wird in den persönlichen Nachrichten und Grüßen am Schluss des zweiten Timotheusbriefs genannt.
+tit|3|12|15|{n} wird in den persönlichen Reise- und Unterstützungsnachrichten am Ende des Titusbriefs genannt.

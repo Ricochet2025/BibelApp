@@ -95,3 +95,29 @@ test("Jeder lokale Tag hat offline eine Lesung, auch am Schalttag und bei Zeitum
   assert.notEqual(reading(2024, 2, 29, "none"), reading(2024, 3, 1, "none"));
   assert.throws(() => todayPlan(new Date(NaN)), RangeError);
 });
+
+test("Das Sperrbildschirm-Widget zeigt die Lesung der App und verlinkt den vollständigen Abschnitt", () => {
+  const { makeWidgetCalendar } = require("../widgets/daily-verse/build-calendar.cjs");
+  const { passageText, formatReference } = load(path.join(__dirname, "../src/data/bible.ts"));
+  const script = makeWidgetCalendar(path.resolve(__dirname, ".."), "bibelapp-test");
+  const verseForDay = require("node:vm").runInNewContext(script + "\nverseForDay");
+  for (const calendar of ["western", "orthodox", "none"]) {
+    const day = new Date(2026, 0, 1, 12);
+    while (day.getFullYear() < 2030) {
+      const reading = todayPlan(day, calendar).reading;
+      const ref = { bookId: reading.bookId, chapter: reading.chapter, verse: reading.firstVerse,
+        endVerse: reading.lastVerse };
+      const widget = verseForDay(day.getFullYear(), day.getMonth() + 1, day.getDate(), calendar);
+      assert.equal(widget.text, passageText(ref));
+      assert.equal(widget.ref, formatReference(ref));
+      const link = new URL(widget.url);
+      assert.equal(link.protocol, "bibelapp-test:");
+      assert.equal(link.pathname, "/reader");
+      assert.deepEqual(Object.fromEntries(link.searchParams), {
+        bookId: ref.bookId, chapter: String(ref.chapter), verse: String(ref.verse),
+        ...(ref.endVerse > ref.verse && { endVerse: String(ref.endVerse) }),
+      });
+      day.setDate(day.getDate() + 1);
+    }
+  }
+});

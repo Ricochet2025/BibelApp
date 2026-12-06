@@ -1,8 +1,22 @@
 # Produktplanung der Bibel-App
 
-Stand: 1. Dezember 2026. Einstieg in das Repository und die Arbeit auf dem Mac: [MAC-HANDOVER.md](MAC-HANDOVER.md).
+Stand 6. Dezember 2026. [Einstieg in das Repository und die Arbeit auf dem Mac](MAC-HANDOVER.md)
+
+## Bibel lesen
+
+**Namenslinks zu Figurendossiers (umgesetzt).** In allen vier Bibelausgaben öffnet ein Tipp auf einen unterstrichenen Namen das zugehörige Dossier. „Zurück“ führt wieder zur vorherigen Leseposition. Die Zuordnung gilt für die konkrete Nennung in der jeweiligen Ausgabe. Bei offener Identität bleibt die Nennung gewöhnlicher Text. 59.639 Namenslinks erschließen 3.475 Dossiers. Die 3.865 öffentlichen Dossiers erläutern Personen, belegte Lebensstationen, Beziehungen und Bildszenen. 100 Figuren haben bereits ein eigenes Porträt. Gestaltungsbegründungen und Bildaufträge zu den 795 Figuren der Bildplanung stehen in der internen Charakterbibliothek. [Lesefassung und Bildredaktion](Sources/Charakterbibliothek/README.md#was-das-öffentliche-dossier-erzählt) · [Beispiele für Namenslinks](Sources/Charakterbibliothek/README.md#namenslinks-im-bibeltext)
+
+**Buch auf einen Blick.** Die Kapitelauswahl öffnet einen redaktionellen Überblick zur gewählten Ausgabe. Die vier Ausgaben enthalten zusammen 267 Bucheinträge zu 84 verschiedenen Büchern. Bei abweichendem Umfang oder Aufbau erläutert der Überblick die jeweilige Fassung. Alle Texte sind offline verfügbar. [Buchüberblicke und Textgrundlagen](Sources/Buchueberblicke.md)
+
+## To-do für den Bibel-Chat
+
+- [ ] **Idee · Aus dem Bibelleser eine Frage zur Stelle stellen.** Beim Übergang in den Chat die gewählte Ausgabe und die markierten Verse übergeben. Das Backend kann den umgebenden Abschnitt, belegte Personenangaben, Parallelstellen und je nach Frage Sachwissen, Übersetzungsvergleiche oder Auslegungsnotizen ergänzen. Als ersten Fall Rut 2,2–3 mit der Frage erproben, warum Rut Ähren sammelt. 3. Mose 19,9–10 erklärt den Brauch. Die verwendeten Belege sollen aus der Antwort erreichbar sein.
 
 ## Screenshot-Teilen
+
+Auf „Heute“ öffnet „Teilen“ die Bildfreigabe. Das PNG zeigt das aktuelle Motiv mit dem gerade sichtbaren Text, der Fundstelle und der Ausgabe. Bei mehrseitigen Lesungen kann jede Seite einzeln geteilt werden.
+
+Für das Teilen über die Screenshot-Tasten des Geräts ist folgender Ablauf geplant.
 
 1. Auf einem Bildschirm wie dem Vers, dem Bibelleser oder dem Wochentext macht die Person einen Screenshot. Sobald die App das Systemereignis empfängt, erstellt sie ein Bild aus der sichtbaren App-Ansicht und öffnet das native Teilen-Menü. Vorschau, Ziel und Senden bleiben unter Kontrolle der Person.
 2. Auf der Versansicht enthält das Bild den sichtbaren Vers mit Fundstelle, Motiv und der gerade verwendeten Darstellung. Bei einer angezeigten Textauswahl bleibt diese erhalten. Eine bereits geöffnete Teilen-Ansicht bleibt bei weiteren Screenshots bestehen. Die Originalaufnahme kann über die Screenshot-Vorschau des Geräts oder seine Galerie geteilt werden.
@@ -135,7 +149,7 @@ Ein Bibelzitat in der Antwort führt zur genauen Stelle in der genannten Ausgabe
 
 ## Inhalte und Gestaltung von „Heute“
 
-Beim Öffnen steht die im örtlichen Tageskalender vorgesehene Lesung im Mittelpunkt. Jeder Eintrag kommt aus dem redaktionellen Katalog. Versgruppen bleiben beim Anzeigen, Speichern und Teilen zusammen. Per Wischen sind weitere Impulse erreichbar. Beim Antippen der Fundstelle öffnet sich die Lesung im Kapitel. [Kalender und Folgen](Sources/Heute-Kalender.md) · [Begründungen je Buch](Sources/Heute-Lesungen.md) Für den späteren Ausbau sind ein Widget mit einem Vers je Kalendertag und ein separat zuschaltbarer Wochenbeitrag geplant.
+Beim Öffnen steht die im örtlichen Tageskalender vorgesehene Lesung im Mittelpunkt. Jeder Eintrag kommt aus dem redaktionellen Katalog. Versgruppen bleiben beim Anzeigen und Speichern zusammen. Per Wischen sind weitere Impulse erreichbar. Beim Antippen der Fundstelle öffnet sich die Lesung im Kapitel. [Kalender und Folgen](Sources/Heute-Kalender.md) · [Begründungen je Buch](Sources/Heute-Lesungen.md) Das iOS-Sperrbildschirm-Widget öffnet dieselbe Tageslesung im Leser. Ein separat zuschaltbarer Wochenbeitrag ist geplant.
 
 | Inhalt | Darstellung auf „Heute“ |
 | --- | --- |
@@ -194,7 +208,7 @@ Philipps Expo-Projekt war die Grundlage für Build 2. Die lokale Testversion ist
 | Bereich | Umsetzungsvorschlag |
 | --- | --- |
 | Lesen und Bibelstudium | `expo-sqlite` für die vorhandene Bibeldatenbank und die lokale Volltextsuche mit FTS5 prüfen. Persönliche Notizen, Markierungen und Lesezeichen bleiben lokal. [Expo SQLite](https://docs.expo.dev/versions/latest/sdk/sqlite/) |
-| Widgets | Für Startbildschirm und unterstützte Sperrbildschirme zunächst `expo-widgets` einsetzen. Unter iOS lassen sich künftige Tagesverse vorausplanen. Unter Android aktualisiert die Expo-Schnittstelle den gerade angezeigten Inhalt. Wo eine Plattform zusätzliche Funktionen braucht, ergänzen wir Swift mit WidgetKit und SwiftUI für iOS oder Kotlin mit Jetpack Glance für Android. [Expo Widgets](https://docs.expo.dev/versions/latest/sdk/widgets/) · [Apple WidgetKit](https://developer.apple.com/documentation/widgetkit/developing-a-widgetkit-strategy) · [Android Glance](https://developer.android.com/develop/ui/compose/glance) |
+| Widgets | Das iOS-Sperrbildschirm-Widget „Vers des Tages“ ist mit WidgetKit und SwiftUI umgesetzt. Es verwendet den lokalen Lesekalender. Startbildschirm und Android sind für den späteren Ausbau vorgesehen. [Einrichtung und Kalenderlogik](Sources/Sperrbildschirm-Widget.md) |
 | Mitteilungen | `expo-notifications` kann lokale Gebetserinnerungen und Push-Mitteilungen für „Woche im Licht“ abdecken. [Expo Notifications](https://docs.expo.dev/versions/latest/sdk/notifications/) |
 | Backend und Speicherung | Eine API in einem Serverprozess, der länger laufende Sprachverbindungen bedienen kann. PostgreSQL speichert interne App-Profile, Lichtpunkte-Buchungen, Einladungsprämien, Store-Ereignisse und Wochenbeiträge. Supabase ist eine Option für verwaltetes PostgreSQL und Dateispeicher. [Datenbank](https://supabase.com/docs/guides/database/overview) · [Dateispeicher](https://supabase.com/docs/guides/storage) |
 | Bibel-Chat und Vorlesen | Das Backend sucht die relevanten Bibelstellen und übergibt sie mit Ausgabe, Fundstelle und Gesprächskontext an die Responses API. Die Text-to-Speech-API übernimmt das Vorlesen mit den vorgesehenen Regiehinweisen. Beide Chatmodi verwenden dieselben serverseitigen Regeln, dieselbe Quellensuche und einen gemeinsamen Gesprächskontext. [Responses API](https://developers.openai.com/api/docs/guides/text) · [Text-to-Speech](https://developers.openai.com/api/docs/guides/text-to-speech) |

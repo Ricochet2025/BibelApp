@@ -1,0 +1,1072 @@
+[
+  {
+    "id": "tipnr-H8352",
+    "name": "Set",
+    "basisRef": "1. Mose 5,6–8",
+    "description": "Set erhält als gezeichnetes Erkennungsmerkmal eine breite Stirn und einen ruhigen Blick. Die Genealogie nennt mehrere Kinder.",
+    "phases": [
+      {
+        "label": "Als Sohn geboren",
+        "ref": "1. Mose 5,3",
+        "text": "Adam bekommt einen Sohn und nennt ihn Set.",
+        "look": "Eine breite Stirn über noch runden Wangen. Der Kopf ruht in der Armbeuge.",
+        "presence": "Der Blick sucht die Nähe der tragenden Person.",
+        "reason": "Der Eintrag bezeugt die Abstammung. Die Haltung als Neugeborenes ist ein Bildvorschlag."
+      },
+      {
+        "label": "Vater mit 105 Jahren",
+        "ref": "1. Mose 5,6",
+        "text": "Set ist 105 Jahre alt, als er Enosch zeugt.",
+        "look": "Die Stirn über tief liegenden Augen wiederholen. Die Hand stützt den Hinterkopf des Kindes.",
+        "presence": "Set neigt sich zu seinem Sohn.",
+        "reason": "Diese Alterszahl gehört zur Geburt des ausdrücklich genannten Sohnes."
+      },
+      {
+        "label": "Gesamtalter von 912 Jahren",
+        "ref": "1. Mose 5,7–8",
+        "text": "Set lebt danach weitere 807 Jahre und hat Söhne und Töchter. Sein Gesamtalter beim Tod wird mit 912 Jahren angegeben.",
+        "look": "Auf der breiten Stirn sammeln sich quer verlaufende Falten. Schläfen und Haaransatz werden lichter.",
+        "presence": "Im Kreis der Familie sitzt er leicht vorgebeugt.",
+        "reason": "Die Erzählung gibt ein Todesalter an. Das Bild kann ihn vor dem Ende seines Lebens zeigen, ohne eine Sterbeszene auszumalen."
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "tipnr-H0583",
+    "name": "Enosch",
+    "basisRef": "1. Mose 5,9–11",
+    "description": "Enosch verbindet Set mit Kenan. Für sein Bild bleibt eine sanfte Rundung der Nase über die Altersstufen erhalten.",
+    "phases": [
+      {
+        "label": "Als Sohn geboren",
+        "ref": "1. Mose 5,6",
+        "text": "Set zeugt Enosch.",
+        "look": "Die kleine Nase nur im Seitenlicht absetzen. Ein einfacher Wickel lässt die Wange frei.",
+        "presence": "Den Kopf leicht zur Stimme von nebenan gedreht.",
+        "reason": "Der Eintrag bezeugt die Abstammung. Die Haltung als Neugeborenes ist ein Bildvorschlag."
+      },
+      {
+        "label": "Vater mit 90 Jahren",
+        "ref": "1. Mose 5,9",
+        "text": "Enosch ist 90 Jahre alt, als er Kenan zeugt.",
+        "look": "Die sanfte Nasenrundung ist im Profil deutlicher. Die andere Hand hält den Stoff am Kind.",
+        "presence": "Er sucht das Gesicht seines Sohnes.",
+        "reason": "Diese Alterszahl gehört zur Geburt des ausdrücklich genannten Sohnes."
+      },
+      {
+        "label": "Gesamtalter von 905 Jahren",
+        "ref": "1. Mose 5,10–11",
+        "text": "Enosch lebt danach weitere 815 Jahre und hat Söhne und Töchter. Sein Gesamtalter beim Tod wird mit 905 Jahren angegeben.",
+        "look": "Unter der vertrauten Nasenkontur liegt jetzt ein schmaler Mund. Das Haar am Nacken ist fein.",
+        "presence": "Er hört zu, während die jüngeren Familienmitglieder vor ihm sprechen.",
+        "reason": "Die Erzählung gibt ein Todesalter an. Das Bild kann ihn vor dem Ende seines Lebens zeigen, ohne eine Sterbeszene auszumalen."
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "tipnr-H7018",
+    "name": "Kenan",
+    "basisRef": "1. Mose 5,12–14",
+    "description": "Kenans Gesicht lässt sich über einen hohen Bogen der linken Braue wiedererkennen.",
+    "phases": [
+      {
+        "label": "Als Sohn geboren",
+        "ref": "1. Mose 5,9",
+        "text": "Enosch zeugt Kenan.",
+        "look": "Eine weiche Stirnlinie, darunter erst ein Ansatz des späteren Brauenbogens.",
+        "presence": "Eine Faust liegt nahe dem Mund.",
+        "reason": "Der Eintrag bezeugt die Abstammung. Die Haltung als Neugeborenes ist ein Bildvorschlag."
+      },
+      {
+        "label": "Vater mit 70 Jahren",
+        "ref": "1. Mose 5,12",
+        "text": "Kenan ist 70 Jahre alt, als er Mahalaleel zeugt.",
+        "look": "Den stärkeren linken Brauenbogen im Dreiviertelprofil über dem Kind sichtbar lassen.",
+        "presence": "Der Unterarm trägt das Gewicht des Sohnes.",
+        "reason": "Diese Alterszahl gehört zur Geburt des ausdrücklich genannten Sohnes."
+      },
+      {
+        "label": "Gesamtalter von 910 Jahren",
+        "ref": "1. Mose 5,13–14",
+        "text": "Kenan lebt danach weitere 840 Jahre und hat Söhne und Töchter. Sein Gesamtalter beim Tod wird mit 910 Jahren angegeben.",
+        "look": "Eine silbrige Braue bleibt höher als die andere. Das Kinn sinkt etwas zur Brust.",
+        "presence": "Sein Blick hebt sich aus sitzender Haltung zu einem Gegenüber.",
+        "reason": "Die Erzählung gibt ein Todesalter an. Das Bild kann ihn vor dem Ende seines Lebens zeigen, ohne eine Sterbeszene auszumalen."
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "tipnr-H4111G",
+    "name": "Mahalaleel",
+    "basisRef": "1. Mose 5,15–17",
+    "description": "Für Mahalaleel, den Sohn Kenans, dient ein langes Oval des Gesichts als wiederkehrende zeichnerische Form.",
+    "phases": [
+      {
+        "label": "Als Sohn geboren",
+        "ref": "1. Mose 5,12",
+        "text": "Kenan zeugt Mahalaleel.",
+        "look": "Ein schmales Köpfchen im gefalteten Tuch. Die Wangen behalten ihre kindliche Fülle.",
+        "presence": "Eine geöffnete Handfläche liegt am Tuchrand.",
+        "reason": "Der Eintrag bezeugt die Abstammung. Die Haltung als Neugeborenes ist ein Bildvorschlag."
+      },
+      {
+        "label": "Vater mit 65 Jahren",
+        "ref": "1. Mose 5,15",
+        "text": "Mahalaleel ist 65 Jahre alt, als er Jared zeugt.",
+        "look": "Das lange Gesichtsoval in leichter Untersicht. Der Mundwinkel hebt sich beim Blick zum Kind.",
+        "presence": "Beide Ellbogen bleiben dicht am Oberkörper.",
+        "reason": "Diese Alterszahl gehört zur Geburt des ausdrücklich genannten Sohnes."
+      },
+      {
+        "label": "Gesamtalter von 895 Jahren",
+        "ref": "1. Mose 5,16–17",
+        "text": "Mahalaleel lebt danach weitere 830 Jahre und hat Söhne und Töchter. Sein Gesamtalter beim Tod wird mit 895 Jahren angegeben.",
+        "look": "Das längliche Gesicht erscheint schmaler, um die Lippen liegen feine Falten.",
+        "presence": "Mahalaleel wendet sich in einer kleinen Familiengruppe einem jüngeren Menschen zu.",
+        "reason": "Die Erzählung gibt ein Todesalter an. Das Bild kann ihn vor dem Ende seines Lebens zeigen, ohne eine Sterbeszene auszumalen."
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "tipnr-H3382G",
+    "name": "Jared",
+    "basisRef": "1. Mose 5,18–20",
+    "description": "Jared ist der Vater des Henoch aus Sets Linie. Für seine Bildfolge lassen sich eine gerade Nase und tief sitzende Augen verwenden.",
+    "phases": [
+      {
+        "label": "Als Sohn geboren",
+        "ref": "1. Mose 5,15",
+        "text": "Mahalaleel zeugt Jared.",
+        "look": "Eine einfache Wicklung legt das kleine Gesicht im Profil frei.",
+        "presence": "Das Kind schläft, den Kopf zur tragenden Hand gedreht.",
+        "reason": "Der Eintrag bezeugt die Abstammung. Die Haltung als Neugeborenes ist ein Bildvorschlag."
+      },
+      {
+        "label": "Vater mit 162 Jahren",
+        "ref": "1. Mose 5,18",
+        "text": "Jared ist 162 Jahre alt, als er Henoch zeugt.",
+        "look": "Die gerade Nase und tiefen Augen werden bei seitlichem Licht sichtbar.",
+        "presence": "Jared hält seinen Sohn so, dass sich ihre Profile gegenüberstehen.",
+        "reason": "Diese Alterszahl gehört zur Geburt des ausdrücklich genannten Sohnes."
+      },
+      {
+        "label": "Gesamtalter von 962 Jahren",
+        "ref": "1. Mose 5,19–20",
+        "text": "Jared lebt danach weitere 800 Jahre und hat Söhne und Töchter. Sein Gesamtalter beim Tod wird mit 962 Jahren angegeben.",
+        "look": "Die gerade Nasenlinie bleibt, tiefe Schatten unter den Augen zeichnen das hohe Alter.",
+        "presence": "Er sitzt aufrecht, die Hände entspannt übereinander.",
+        "reason": "Die Erzählung gibt ein Todesalter an. Das Bild kann ihn vor dem Ende seines Lebens zeigen, ohne eine Sterbeszene auszumalen."
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "tipnr-H2585H",
+    "name": "Henoch",
+    "basisRef": "1. Mose 5,18–24",
+    "description": "Henoch ist hier Jareds Sohn. Die Gestaltung kann seine durchgängige Bewegung aufnehmen, vom getragenen Kind bis zur Gestalt, die dem Blick entschwindet.",
+    "phases": [
+      {
+        "label": "Sohn Jareds",
+        "ref": "1. Mose 5,18",
+        "text": "Jared zeugt Henoch.",
+        "look": "Der Kopf eines gewickelten Kindes liegt an einer Schulter, eine kleine Hand fasst in den Stoff.",
+        "presence": "Die Bewegung kommt zunächst von der Person, die ihn trägt.",
+        "reason": "Dieser Vers verortet ihn in Sets Linie. Kains gleichnamiger Sohn hat eine eigene Identität."
+      },
+      {
+        "label": "Mit 65 Vater des Methusalah",
+        "ref": "1. Mose 5,21–22",
+        "text": "Henoch zeugt mit 65 Jahren Methusalah. Danach führt er 300 Jahre lang ein Leben mit Gott und bekommt weitere Kinder.",
+        "look": "Schmale Schultern, fein gebogene Brauen und eine bewegliche, offene Hand als Gestaltungselemente.",
+        "presence": "Beim Zuwenden zum Sohn macht er einen kurzen Schritt.",
+        "reason": "Die 300 Jahre bezeichnen die folgende Lebensspanne. Seine Neigung zu Gott lässt sich in der wiederkehrenden Haltung andeuten."
+      },
+      {
+        "label": "Mit 365 Jahren hinweggenommen",
+        "ref": "1. Mose 5,23–24",
+        "text": "Die Erzählung gibt sein Gesamtalter mit 365 Jahren an. Gott nimmt ihn hinweg, und er wird nicht mehr gesehen.",
+        "look": "Das bekannte Profil und die Schulterlinie können am Rand der Darstellung aus dem Blick geraten.",
+        "presence": "Der letzte sichtbare Schritt führt aus dem Bildraum.",
+        "reason": "Die Quelle spricht von Gottes Wegnahme. Dafür bleibt das abschließende Bild ohne Totenbett."
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "tipnr-H4968",
+    "name": "Methusalah",
+    "basisRef": "1. Mose 5,25–27",
+    "description": "Methusalah erscheint als Sohn Henochs und Vater des Lamech. Durchgehendes Bildmerkmal sind große, fein gegliederte Hände.",
+    "phases": [
+      {
+        "label": "Als Sohn geboren",
+        "ref": "1. Mose 5,21",
+        "text": "Henoch zeugt Methusalah.",
+        "look": "Lange, noch weiche Finger lösen sich aus der Wicklung.",
+        "presence": "Der Kopf ist ganz von einer Hand gestützt.",
+        "reason": "Der Eintrag bezeugt die Abstammung. Die Haltung als Neugeborenes ist ein Bildvorschlag."
+      },
+      {
+        "label": "Vater mit 187 Jahren",
+        "ref": "1. Mose 5,25",
+        "text": "Methusalah ist 187 Jahre alt, als er Lamech zeugt.",
+        "look": "Die gegliederten Finger des Vaters heben sich vom Stoff um das Kind ab.",
+        "presence": "Er stützt den Jungen ruhig auf beiden Armen.",
+        "reason": "Diese Alterszahl gehört zur Geburt des ausdrücklich genannten Sohnes."
+      },
+      {
+        "label": "Gesamtalter von 969 Jahren",
+        "ref": "1. Mose 5,26–27",
+        "text": "Methusalah lebt danach weitere 782 Jahre und hat Söhne und Töchter. Sein Gesamtalter beim Tod wird mit 969 Jahren angegeben.",
+        "look": "Gut sichtbare Knöchel und feine Sehnen auf dem Handrücken. Das Haar bleibt in lockeren Strähnen am Hinterkopf.",
+        "presence": "Die Hand ruht mit ihrem eigenen Gewicht auf dem Knie.",
+        "reason": "Die Erzählung gibt ein Todesalter an. Das Bild kann ihn vor dem Ende seines Lebens zeigen, ohne eine Sterbeszene auszumalen."
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "tipnr-H3929H",
+    "name": "Lamech",
+    "basisRef": "1. Mose 5,25–31",
+    "description": "Dieser Lamech gehört zu Sets Linie und nennt seinen Sohn Noah. Die Worte über schwere Arbeit geben seinen Bildphasen eine Verbindung über die Hände.",
+    "phases": [
+      {
+        "label": "Sohn des Methusalah",
+        "ref": "1. Mose 5,25",
+        "text": "Methusalah zeugt Lamech.",
+        "look": "Zwei kleine Hände liegen noch ineinander am Kinn.",
+        "presence": "Schlafend, in den Armen eines Erwachsenen.",
+        "reason": "Der genealogische Eintrag unterscheidet den Sohn Methusalahs von dem gleichnamigen Nachkommen Kains."
+      },
+      {
+        "label": "Mit 182 Jahren bei Noahs Namengebung",
+        "ref": "1. Mose 5,28–29",
+        "text": "Lamech gibt seinem Sohn den Namen Noah und spricht seine Hoffnung auf Trost bei der mühevollen Arbeit aus.",
+        "look": "Die Hände im Entwurf kräftig und rau zeichnen. Eine stützt das Kind, die andere öffnet sich beim Sprechen.",
+        "presence": "Der Blick wechselt vom Kind zu den Zuhörenden.",
+        "reason": "Namengebung und Rede geben eine konkrete Handlung für das Bild vor."
+      },
+      {
+        "label": "Mit 777 Jahren am Ende seines Lebens",
+        "ref": "1. Mose 5,30–31",
+        "text": "Nach Noahs Geburt lebt Lamech 595 Jahre, zeugt weitere Kinder und stirbt im Alter von 777 Jahren.",
+        "look": "Dieselben Hände jetzt mit starken Knöcheln und lockerer Haut, das Haar lichter.",
+        "presence": "Er lässt die Hände ruhen, deren Arbeit er bei der Namengebung erwähnte.",
+        "reason": "Der Vers nennt sowohl die restlichen Jahre als auch das Gesamtalter."
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "tipnr-H8035",
+    "name": "Sem",
+    "basisRef": "1. Mose 11,10–11",
+    "description": "Sem wird als Sohn Noahs, als Bruder Japhets und als Vater des Arphachsad erzählt. Eine breite, flach auslaufende Schulter kann seine unterschiedlichen Bilder zusammenhalten.",
+    "phases": [
+      {
+        "label": "Mit Japhet bei Noah",
+        "ref": "1. Mose 9,23",
+        "text": "Sem und Japhet legen sich ein Kleid über die Schultern, gehen rückwärts und decken ihren Vater zu.",
+        "look": "Das über beide Schultern gelegte Tuch teilt das Bild. Sem erhält eine breite Schulterlinie.",
+        "presence": "Die Brüder wenden die Gesichter ab.",
+        "reason": "Der Text beschreibt ihre Bewegung genau. Ihr Lebensalter in dieser Szene bleibt offen."
+      },
+      {
+        "label": "Zwei Jahre nach der Flut, mit 100 Jahren",
+        "ref": "1. Mose 11,10",
+        "text": "Sem ist 100 Jahre alt, als er zwei Jahre nach der Flut Arphachsad zeugt.",
+        "look": "Die zuvor tragende Schulter dient nun als Halt für das Kind.",
+        "presence": "Sem wandelt seine rückwärts abgewandte Haltung in eine direkte Zuwendung zum Sohn.",
+        "reason": "Die Stelle verbindet Alter, Verwandtschaft und zeitlichen Abstand zur Flut ausdrücklich."
+      },
+      {
+        "label": "Weitere 500 Lebensjahre",
+        "ref": "1. Mose 11,11",
+        "text": "Nach der Geburt des Arphachsad lebt Sem weitere 500 Jahre und zeugt Söhne und Töchter.",
+        "look": "Die vertraute Schulter sinkt etwas ab. Ein grauer Saum am Haaransatz kann das spätere Alter zeigen.",
+        "presence": "Unter den späteren Generationen bleibt er als ruhiges Gegenüber erkennbar.",
+        "reason": "Die Summe der beiden Zahlen ergäbe 600. Der Vers erzählt weder seine Todesumstände noch eine Abschiedshandlung."
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "tipnr-H0775",
+    "name": "Arphachsad",
+    "basisRef": "1. Mose 11,12–13",
+    "description": "Arphachsad ist der Sohn Sems. Seine Bildfolge kann den leicht vorgeneigten Kopf aus dem ersten Familienbild wieder aufnehmen.",
+    "phases": [
+      {
+        "label": "Mit 35 Jahren Vater von Salah",
+        "ref": "1. Mose 11,12",
+        "text": "Arphachsad ist 35 Jahre alt, als er Salah zeugt.",
+        "look": "Seitlicher Scheitel und eine sanft nach vorn geneigte Stirn. Eine Hand fasst vorsichtig unter den Rücken des Kindes.",
+        "presence": "Der Vater beugt sich zu Salah hinab.",
+        "reason": "Die Genealogie nennt das Alter bei der Geburt dieses Kindes ausdrücklich."
+      },
+      {
+        "label": "Weitere 403 Lebensjahre",
+        "ref": "1. Mose 11,13",
+        "text": "Arphachsad lebt anschließend 403 Jahre und zeugt weitere Söhne und Töchter.",
+        "look": "Den Scheitel als hellere Linie erhalten. Die Haarfülle und die Spannung der Wangen nehmen ab.",
+        "presence": "Arphachsad beugt sich nun leicht zu einer erwachsenen Tochter oder einem Sohn.",
+        "reason": "Die Zahl bezeichnet die verbleibende Zeit. Ein eigenes Sterbebild ist in diesem Vers nicht überliefert."
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "tipnr-H7974",
+    "name": "Salah",
+    "basisRef": "1. Mose 11,14–15",
+    "description": "Salah aus der Linie Sems ist Ebers Vater. Ein kleines Grübchen am Kinn kann ihn von den Nachbargestalten unterscheiden.",
+    "phases": [
+      {
+        "label": "Mit 30 Jahren Vater von Eber",
+        "ref": "1. Mose 11,14",
+        "text": "Salah ist 30 Jahre alt, als er Eber zeugt.",
+        "look": "Ein knappes Bartband lässt das Grübchen am Kinn sichtbar. Der Blick liegt dicht über dem Gesicht des Sohnes.",
+        "presence": "Der Oberkörper folgt der Armbeuge zum Kind hin.",
+        "reason": "Die Genealogie nennt das Alter bei der Geburt dieses Kindes ausdrücklich."
+      },
+      {
+        "label": "Weitere 403 Lebensjahre",
+        "ref": "1. Mose 11,15",
+        "text": "Salah lebt anschließend 403 Jahre und zeugt weitere Söhne und Töchter.",
+        "look": "Ein heller, lichter Bart gibt das vertraute Kinn frei. Die Hände ruhen auf dem Stoff des Gewands.",
+        "presence": "Das Gesicht bleibt zu einem Menschen auf Augenhöhe gewandt.",
+        "reason": "Die Zahl bezeichnet die verbleibende Zeit. Ein eigenes Sterbebild ist in diesem Vers nicht überliefert."
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "tipnr-H5677G",
+    "name": "Eber",
+    "basisRef": "1. Mose 11,16–17",
+    "description": "Eber hat neben Peleg einen zweiten namentlich genannten Sohn, Joktan (1. Mose 10,25). Das Bild kann deshalb zwei Blickrichtungen zulassen.",
+    "phases": [
+      {
+        "label": "Mit 34 Jahren Vater von Peleg",
+        "ref": "1. Mose 11,16",
+        "text": "Eber ist 34 Jahre alt, als er Peleg zeugt.",
+        "look": "Breite Wangenknochen und eine kurze Oberlippe. Das Kind liegt seitlich auf dem Unterarm.",
+        "presence": "Den Blick vom Sohn zu einem zweiten Familienmitglied heben.",
+        "reason": "Die Genealogie nennt das Alter bei der Geburt dieses Kindes ausdrücklich."
+      },
+      {
+        "label": "Weitere 430 Lebensjahre",
+        "ref": "1. Mose 11,17",
+        "text": "Eber lebt anschließend 430 Jahre und zeugt weitere Söhne und Töchter.",
+        "look": "Die breite Wangenlinie bleibt auch im schmaler gewordenen Gesicht lesbar.",
+        "presence": "Eber sitzt seitlich, um beide Teile der Familie im Blick zu halten.",
+        "reason": "Die Zahl bezeichnet die verbleibende Zeit. Ein eigenes Sterbebild ist in diesem Vers nicht überliefert."
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "tipnr-H6389",
+    "name": "Peleg",
+    "basisRef": "1. Mose 11,18–19",
+    "description": "Peleg, der Bruder Joktans, steht in der genealogischen Linie zu Regu. Sein Name wird zuvor mit der Teilung der Erde verbunden (1. Mose 10,25).",
+    "phases": [
+      {
+        "label": "Mit 30 Jahren Vater von Regu",
+        "ref": "1. Mose 11,18",
+        "text": "Peleg ist 30 Jahre alt, als er Regu zeugt.",
+        "look": "Ein spitz zulaufendes Kinn, von einem schmalen Bart eingefasst. Das kleine Tuch um den Sohn bleibt schlicht.",
+        "presence": "Die Fußstellung ist leicht geöffnet, die Arme ruhen dicht vor der Brust.",
+        "reason": "Die Genealogie nennt das Alter bei der Geburt dieses Kindes ausdrücklich."
+      },
+      {
+        "label": "Weitere 209 Lebensjahre",
+        "ref": "1. Mose 11,19",
+        "text": "Peleg lebt anschließend 209 Jahre und zeugt weitere Söhne und Töchter.",
+        "look": "Das schmale Kinn erscheint unter einem längeren hellen Bart erneut. Der Rücken ist leicht gerundet.",
+        "presence": "Mit einer kleinen Kopfbewegung wendet er sich einer Stimme zu.",
+        "reason": "Die Zahl bezeichnet die verbleibende Zeit. Ein eigenes Sterbebild ist in diesem Vers nicht überliefert."
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "tipnr-H7466",
+    "name": "Regu",
+    "basisRef": "1. Mose 11,20–21",
+    "description": "Regu ist der Sohn Pelegs und Vater Serugs. Eine einzelne geschwungene Stirnlocke kann seine beiden Bilder verbinden.",
+    "phases": [
+      {
+        "label": "Mit 32 Jahren Vater von Serug",
+        "ref": "1. Mose 11,20",
+        "text": "Regu ist 32 Jahre alt, als er Serug zeugt.",
+        "look": "Die Stirnlocke liegt über einem sonst offenen Gesicht. Das Kind wird von unten mit beiden Unterarmen gehalten.",
+        "presence": "Der Körper hält kurz inne, während das Kind sein Gewicht verlagert.",
+        "reason": "Die Genealogie nennt das Alter bei der Geburt dieses Kindes ausdrücklich."
+      },
+      {
+        "label": "Weitere 207 Lebensjahre",
+        "ref": "1. Mose 11,21",
+        "text": "Regu lebt anschließend 207 Jahre und zeugt weitere Söhne und Töchter.",
+        "look": "Die frühere Locke erscheint als einzelne helle Strähne in einer sonst hohen Stirn.",
+        "presence": "Ein wacher Blick folgt der Bewegung anderer im Bild.",
+        "reason": "Die Zahl bezeichnet die verbleibende Zeit. Ein eigenes Sterbebild ist in diesem Vers nicht überliefert."
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "tipnr-H8286",
+    "name": "Serug",
+    "basisRef": "1. Mose 11,22–23",
+    "description": "Serug ist der Vater des älteren Nahor in Abrams Vorfahrenreihe. Für seine kleine Bildfolge eignet sich eine lange, gerade Linie vom Nasenrücken zum Stirnansatz.",
+    "phases": [
+      {
+        "label": "Mit 30 Jahren Vater von Nahor",
+        "ref": "1. Mose 11,22",
+        "text": "Serug ist 30 Jahre alt, als er Nahor zeugt.",
+        "look": "Die gerade Profillinie ist deutlich zu sehen. Die Hände halten den Stoff um Nahor zusammen.",
+        "presence": "Serug sieht auf den Sohn in seiner Armbeuge.",
+        "reason": "Die Genealogie nennt das Alter bei der Geburt dieses Kindes ausdrücklich."
+      },
+      {
+        "label": "Weitere 200 Lebensjahre",
+        "ref": "1. Mose 11,23",
+        "text": "Serug lebt anschließend 200 Jahre und zeugt weitere Söhne und Töchter.",
+        "look": "Die gleiche Linie im schmaleren Gesicht, die Augen tiefer unter der Stirn.",
+        "presence": "Er steht seitlich zwischen sitzenden Angehörigen, eine Hand am eigenen Gewandsaum.",
+        "reason": "Die Zahl bezeichnet die verbleibende Zeit. Ein eigenes Sterbebild ist in diesem Vers nicht überliefert."
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "tipnr-H5152G",
+    "name": "Nahor",
+    "basisRef": "1. Mose 11,24–25",
+    "description": "Dieser Nahor ist der Sohn Serugs und Vater Tharahs. Der gleichnamige Bruder Abrams gehört der Generation seiner Enkel an.",
+    "phases": [
+      {
+        "label": "Mit 29 Jahren Vater von Tharah",
+        "ref": "1. Mose 11,24",
+        "text": "Nahor ist 29 Jahre alt, als er Tharah zeugt.",
+        "look": "Vollere Wangen und ein schmaler, heller Kragen um den Hals des jungen Erwachsenen.",
+        "presence": "Der Vater wendet die rechte Schulter ein wenig zum Kind.",
+        "reason": "Die Genealogie nennt das Alter bei der Geburt dieses Kindes ausdrücklich."
+      },
+      {
+        "label": "Weitere 119 Lebensjahre",
+        "ref": "1. Mose 11,25",
+        "text": "Nahor lebt anschließend 119 Jahre und zeugt weitere Söhne und Töchter.",
+        "look": "Der gewohnte Schulterwinkel bleibt. Die Wangen wirken schmaler, die Augenlider schwerer.",
+        "presence": "Den Blick aus der sitzenden Haltung zu den Nachkommen heben.",
+        "reason": "Die Zahl bezeichnet die verbleibende Zeit. Ein eigenes Sterbebild ist in diesem Vers nicht überliefert."
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "tipnr-H8646G",
+    "name": "Tharah",
+    "basisRef": "1. Mose 11,24–32",
+    "description": "Tharah, Abrams Vater, wird vom Sohn Nahors zum Vater einer wandernden Familie. Die Ausrichtung seines Blicks kann diese Bewegung über die Bilder zusammenhalten.",
+    "phases": [
+      {
+        "label": "Sohn des älteren Nahor",
+        "ref": "1. Mose 11,24",
+        "text": "Nahor zeugt Tharah mit 29 Jahren.",
+        "look": "Ein gerade über den Arm reichender Kinderkörper und ein runder Kopf im Tuch.",
+        "presence": "Der Blick ist noch nah auf die Person gerichtet, die ihn trägt.",
+        "reason": "Die 29 Jahre gehören Nahor. Tharah erscheint hier als geborenes Kind."
+      },
+      {
+        "label": "Mit 70 Jahren setzt die Reihe seiner Söhne ein",
+        "ref": "1. Mose 11,26–27",
+        "text": "Tharah ist 70, als die Genealogie Abram, Nahor und Haran als seine Söhne aufführt.",
+        "look": "Ein Erwachsener mit weit auseinanderstehenden Augen. Die Söhne können in einzelnen anschließenden Bildfeldern erscheinen.",
+        "presence": "Er steht als Bezugsperson am Beginn der drei Familienlinien.",
+        "reason": "Die Aufzählung datiert die drei Geburten nicht getrennt. Das Bild sollte auch keine gleichzeitige Geburt voraussetzen."
+      },
+      {
+        "label": "Unterwegs mit drei Generationen",
+        "ref": "1. Mose 11,28–31",
+        "text": "Nach Harans Tod führt Tharah seinen Sohn Abram, seine Schwiegertochter Sarai und seinen Enkel Lot aus Ur. Die Familie bleibt in Haran.",
+        "look": "Ein Reisemantel über den Schultern, eine Hand am zusammengebundenen Gepäck.",
+        "presence": "Am Anfang des Weges blickt er über die Gruppe nach vorn.",
+        "reason": "Die Beteiligten und der Ortswechsel sind überliefert. Zahlen für dieses Reisealter fehlen."
+      },
+      {
+        "label": "Mit 205 Jahren in Haran",
+        "ref": "1. Mose 11,32",
+        "text": "Tharah stirbt mit 205 Jahren in Haran.",
+        "look": "Die Augen stehen im schmaler gewordenen Gesicht noch immer weit auseinander. Der Reisemantel liegt neben ihm.",
+        "presence": "Eine ruhige, am Ort angekommene Gestalt.",
+        "reason": "Anders als bei den vorangehenden Generationen nennt dieser Vers Sterbeort und Alter ausdrücklich."
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "tipnr-H7346",
+    "name": "Rehabeam",
+    "basisRef": "1. Könige 14,21",
+    "description": "Rehabeam ist bereits 41, als er Salomo auf dem Thron folgt. Er kann unter den jüngeren Ratgebern als deren erwachsener Altersgenosse erkennbar bleiben.",
+    "phases": [
+      {
+        "label": "Mit 41 Jahren König von Juda",
+        "ref": "1. Könige 14,21",
+        "text": "Rehabeam kommt mit 41 Jahren auf den Thron. Der Text nennt eine Regierungsdauer von 17 Jahren.",
+        "look": "Ein erwachsenes Gesicht mit kräftigem Unterkiefer und kurzen Falten neben dem Mund.",
+        "presence": "Den Körper zwischen den Ältesten und den Männern seiner eigenen Generation drehen.",
+        "reason": "Beide Zeitangaben stehen in der Regierungsnotiz. Sie unterscheiden das Alter am Anfang von der Dauer der Herrschaft."
+      },
+      {
+        "label": "Im fünften Regierungsjahr",
+        "ref": "1. Könige 14,25–28",
+        "text": "Nach dem Verlust der goldenen Schilde lässt Rehabeam für die Palastwache Schilde aus Bronze machen.",
+        "look": "Der Umriss des Königs spiegelt sich matt im neuen Schild. Der Unterkiefer bleibt sein Erkennungsmerkmal.",
+        "presence": "Er tritt an den wartenden Wachen vorbei.",
+        "reason": "Die Quelle datiert den Einfall ins fünfte Regierungsjahr. Die Farbe des Metalls macht den Verlust sichtbar."
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "tipnr-H3092I",
+    "name": "Josaphat",
+    "basisRef": "2. Chronik 20,31",
+    "description": "Josaphat wird in der Chronik beim Aussenden von Lehrenden und im Gebet vor der versammelten Gemeinde gezeigt.",
+    "phases": [
+      {
+        "label": "Mit 35 Jahren König von Juda",
+        "ref": "2. Chronik 20,31",
+        "text": "Josaphat kommt mit 35 Jahren auf den Thron. Der Text nennt eine Regierungsdauer von 25 Jahren.",
+        "look": "Ein schmales Gesicht und eine etwas vorgestreckte Stirn. Der Mantel ist an einer Schulter gefasst.",
+        "presence": "Er steht aufrecht und lässt anderen neben sich Platz.",
+        "reason": "Beide Zeitangaben stehen in der Regierungsnotiz. Sie unterscheiden das Alter am Anfang von der Dauer der Herrschaft."
+      },
+      {
+        "label": "Im dritten Regierungsjahr",
+        "ref": "2. Chronik 17,7–9",
+        "text": "Josaphat sendet Fürsten, Leviten und Priester zum Lehren in die Städte Judas. Sie führen das Gesetzbuch mit.",
+        "look": "Die Gruppe trägt das Buch. Josaphats auf Schulterhöhe gefasster Mantel hält ihn unter ihnen erkennbar.",
+        "presence": "Eine offene Hand entlässt die Aufbrechenden.",
+        "reason": "Hier wird eine Regierungsphase ausdrücklich gezählt. Das Buch gehört in die Hände der Lehrenden."
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "tipnr-H3088G",
+    "name": "Joram",
+    "basisRef": "2. Könige 8,16–17",
+    "description": "Joram von Juda ist Josaphats Sohn. Der gleichnamige König Israels wird im selben Vers als Sohn Ahabs bezeichnet.",
+    "phases": [
+      {
+        "label": "Mit 32 Jahren König von Juda",
+        "ref": "2. Könige 8,16–17",
+        "text": "Joram kommt mit 32 Jahren auf den Thron. Der Text nennt eine Regierungsdauer von acht Jahren.",
+        "look": "Ein breiter Nacken und ein eng am Hals gefasster Mantel.",
+        "presence": "Joram nimmt vor seinem Hof eine feste, geschlossene Stellung ein.",
+        "reason": "Beide Zeitangaben stehen in der Regierungsnotiz. Sie unterscheiden das Alter am Anfang von der Dauer der Herrschaft."
+      },
+      {
+        "label": "Zwei Jahre schwer krank",
+        "ref": "2. Chronik 21,18–20",
+        "text": "Die Chronik erzählt von einer langen Erkrankung. Nach zwei Jahren stirbt Joram unter Schmerzen.",
+        "look": "Der früher eng geschlossene Mantel liegt locker. Die vertraute Nackenlinie bleibt sichtbar.",
+        "presence": "Joram stützt den Oberkörper ab, eine Hand hält den Bauch.",
+        "reason": "Die Zeitangabe betrifft die Dauer der Krankheit. Die Bildgestaltung kann die Belastung ohne drastische Details vermitteln."
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "tipnr-H0274H",
+    "name": "Ahasja",
+    "basisRef": "2. Könige 8,25–26",
+    "description": "Ahasja ist hier der Sohn Jorams von Juda und Ataljas. In der App geben Könige und Chronik für den Beginn seiner Herrschaft 22 Jahre an.",
+    "phases": [
+      {
+        "label": "Mit 22 Jahren König von Juda",
+        "ref": "2. Könige 8,25–26",
+        "text": "Ahasja kommt mit 22 Jahren auf den Thron. Der Text nennt eine Regierungsdauer von einem Jahr.",
+        "look": "Fast glatte Wangen, kräftige Brauen, ein schmaler Reif im kurzen Haar.",
+        "presence": "Mit leicht zum Hof gewandter Schulter steht er als junger Erwachsener vor der Gruppe.",
+        "reason": "Beide Zeitangaben stehen in der Regierungsnotiz. Sie unterscheiden das Alter am Anfang von der Dauer der Herrschaft."
+      },
+      {
+        "label": "Beim verwundeten König Israels",
+        "ref": "2. Könige 8,28–29",
+        "text": "Nach dem gemeinsamen Feldzug besucht Ahasja den verwundeten Joram in Jesreel.",
+        "look": "Staub am äußeren Saum des Reisemantels. Dieselben jungen Gesichtszüge im Seitenlicht.",
+        "presence": "Er neigt sich dem Verwundeten zu.",
+        "reason": "Innerhalb der kurzen Herrschaft trägt der Szenenwechsel die Veränderung des Bildes. Verwundet ist hier Joram von Israel."
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "tipnr-H0558G",
+    "name": "Amazja",
+    "basisRef": "2. Chronik 25,1",
+    "description": "Amazja ist der Sohn des Königs Joas von Juda. Erzählt werden sowohl sein Regierungsbeginn als auch seine Flucht nach Lachis.",
+    "phases": [
+      {
+        "label": "Mit 25 Jahren König von Juda",
+        "ref": "2. Chronik 25,1",
+        "text": "Amazja kommt mit 25 Jahren auf den Thron. Der Text nennt eine Regierungsdauer von 29 Jahren.",
+        "look": "Eine niedrige Stirn und ein markant auslaufendes Kinn.",
+        "presence": "Die Füße stehen fest, die Arme hält er nah am Körper.",
+        "reason": "Beide Zeitangaben stehen in der Regierungsnotiz. Sie unterscheiden das Alter am Anfang von der Dauer der Herrschaft."
+      },
+      {
+        "label": "In der späteren Regierungszeit auf der Flucht",
+        "ref": "2. Chronik 25,25–27",
+        "text": "Amazja lebt nach dem Tod des israelitischen Königs Joas noch 15 Jahre. Gegner verfolgen ihn nach Lachis und töten ihn dort.",
+        "look": "Das vertraute Kinn trägt einen ungleichmäßig ergrauten Bart. Der Königsmantel ist zum Gehen gerafft.",
+        "presence": "Er dreht den Kopf auf dem Weg zurück nach Jerusalem.",
+        "reason": "Die 15 Jahre sind ein Abstand zum Tod eines anderen Königs. Die Flucht gehört zu Amazjas eigener späterer Geschichte."
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "tipnr-H5818G",
+    "name": "Usija",
+    "basisRef": "2. Chronik 26,1–3",
+    "description": "Usija, in den Königsbüchern auch Asarja genannt, beginnt als Jugendlicher zu regieren. Am Lebensende führt sein Sohn Jotham die Geschäfte.",
+    "phases": [
+      {
+        "label": "Mit 16 Jahren König von Juda",
+        "ref": "2. Chronik 26,1–3",
+        "text": "Usija kommt mit 16 Jahren auf den Thron. Der Text nennt eine Regierungsdauer von 52 Jahren.",
+        "look": "Eine noch schmale Schulterlinie, volles Haar, ein kräftiger Brauenbogen.",
+        "presence": "Der junge König steht von Erwachsenen umgeben, den Blick auf Augenhöhe eines älteren Gegenübers.",
+        "reason": "Beide Zeitangaben stehen in der Regierungsnotiz. Sie unterscheiden das Alter am Anfang von der Dauer der Herrschaft."
+      },
+      {
+        "label": "Später im Tempel",
+        "ref": "2. Chronik 26,16–20",
+        "text": "Mit dem Räuchergefäß in der Hand gerät Usija mit Priestern aneinander. Der Text beschreibt eine Hautveränderung an der Stirn.",
+        "look": "Das Gefäß bleibt in der Hand. Oberhalb der wiedererkennbaren Braue ist eine begrenzte Hautstelle sichtbar.",
+        "presence": "Er zieht den Kopf zurück und wendet sich zum Ausgang.",
+        "reason": "Die Stirn wird im Bericht ausdrücklich genannt. Die historische Krankheitsbezeichnung erlaubt keine genaue moderne Diagnose."
+      },
+      {
+        "label": "Im eigenen Haus bis zum Tod",
+        "ref": "2. Chronik 26,21–23",
+        "text": "Usija lebt abgesondert. Sein Sohn Jotham verwaltet das Königshaus und spricht Recht.",
+        "look": "Das Gesicht des nun älteren Königs erscheint in der Öffnung eines Hauses. Der Sohn übernimmt den Platz im öffentlichen Raum.",
+        "presence": "Usija blickt nach draußen, ohne die Amtshandlung auszuführen.",
+        "reason": "Eigener Wohnort und abgegebene Verantwortung kennzeichnen den späten Abschnitt. Ein genaues Sterbealter ist nicht überliefert."
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "tipnr-H3147H",
+    "name": "Jotham",
+    "basisRef": "2. Chronik 27,1–3",
+    "description": "Jothams Geschichte beginnt mit öffentlicher Verantwortung zu Lebzeiten seines Vaters Usija. Sie setzt sich mit seinem eigenen Königtum fort.",
+    "phases": [
+      {
+        "label": "Verwalter zu Lebzeiten des Vaters",
+        "ref": "2. Chronik 26,21–23",
+        "text": "Während Usija abgesondert wohnt, führt Jotham das Königshaus und richtet das Volk.",
+        "look": "Ein jüngerer Mann unter den Vorsprechenden. Ein Tuch am Gürtel lässt seine Arme beim Zuhören frei.",
+        "presence": "Jotham beugt sich zu einer Person, die ihm ihr Anliegen schildert.",
+        "reason": "Der Text unterscheidet die Amtsgeschäfte vor der Thronfolge von seiner späteren eigenen Herrschaft."
+      },
+      {
+        "label": "Mit 25 Jahren König",
+        "ref": "2. Chronik 27,1–4",
+        "text": "Jotham wird mit 25 Jahren König und regiert 16 Jahre. Zu den Arbeiten seiner Herrschaft zählt das obere Tor am Haus Gottes.",
+        "look": "Derselbe aufmerksame Blick vor der hohen Toröffnung, die Schläfen jetzt frei unter dem Kopftuch.",
+        "presence": "Er schaut entlang der Mauerflucht nach oben.",
+        "reason": "Die Altersangabe gehört zum Herrschaftsantritt. Die Bauarbeiten veranschaulichen die folgende Amtszeit."
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "tipnr-H0271G",
+    "name": "Ahas",
+    "basisRef": "2. Könige 16,1–2",
+    "description": "Ahas folgt seinem Vater Jotham. Eine später berichtete Reise nach Damaskus verbindet ihn mit einem konkret beschriebenen Altar.",
+    "phases": [
+      {
+        "label": "Mit 20 Jahren König von Juda",
+        "ref": "2. Könige 16,1–2",
+        "text": "Ahas kommt mit 20 Jahren auf den Thron. Der Text nennt eine Regierungsdauer von 16 Jahren.",
+        "look": "Ein glattes, längliches Kinn, kurz gelocktes Haar an den Schläfen.",
+        "presence": "Er hält den Kopf hoch und beobachtet sein Gegenüber.",
+        "reason": "Beide Zeitangaben stehen in der Regierungsnotiz. Sie unterscheiden das Alter am Anfang von der Dauer der Herrschaft."
+      },
+      {
+        "label": "Auf der Reise nach Damaskus",
+        "ref": "2. Könige 16,10–12",
+        "text": "Ahas sieht in Damaskus einen Altar und lässt dem Priester Uria dessen Aussehen und Bauform übermitteln.",
+        "look": "Den Blick des Königs eng entlang der Altarkante führen. Eine Schriftrolle beim Boten veranschaulicht die Übermittlung.",
+        "presence": "Eine ausmessende Handbewegung markiert die Form, die weitergegeben wird.",
+        "reason": "Der Altar ist in dieser Episode belegt. Ein genaues Alter für die Reise wird nicht genannt."
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "tipnr-H4519H",
+    "name": "Manasse",
+    "basisRef": "2. Chronik 33,1",
+    "description": "Manasse ist hier der Sohn Hiskijas und König von Juda. Die Kindergestalt bei der Thronbesteigung und der spätere Gefangene gehören zu derselben Person.",
+    "phases": [
+      {
+        "label": "Mit 12 Jahren König von Juda",
+        "ref": "2. Chronik 33,1",
+        "text": "Manasse kommt mit 12 Jahren auf den Thron. Der Text nennt eine Regierungsdauer von 55 Jahren.",
+        "look": "Zwölfjähriger mit noch runden Wangen und schmalen Händen. Der Mantelsaum reicht weit über die kleinen Schritte.",
+        "presence": "Der Blick wandert zwischen den erwachsenen Mitgliedern des Hofes.",
+        "reason": "Beide Zeitangaben stehen in der Regierungsnotiz. Sie unterscheiden das Alter am Anfang von der Dauer der Herrschaft."
+      },
+      {
+        "label": "In Gefangenschaft und nach der Rückkehr",
+        "ref": "2. Chronik 33,11–16",
+        "text": "Die Chronik erzählt von Fesseln und Gebet in Babel. Nach der Rückkehr lässt Manasse fremde Kultbilder entfernen und richtet den Altar wieder her.",
+        "look": "Die kindliche Wangenform lässt sich unter einem erwachsenen Bart wieder aufnehmen. In der Gefangenschaft bleiben die gefesselten Hände sichtbar.",
+        "presence": "Beim Bitten neigt er den Kopf. Nach der Rückkehr kann dieselbe Handbewegung zum Wiederaufbau weisen.",
+        "reason": "Belegt sind der Wechsel der Lebensumstände und die Rückkehr. Für diese Szenen nennt die Chronik kein Lebensalter."
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "tipnr-H0526H",
+    "name": "Amon",
+    "basisRef": "2. Könige 21,19",
+    "description": "Amon ist Manasses Sohn und Josias Vater. Die Berichte begrenzen seine Herrschaft auf zwei Jahre.",
+    "phases": [
+      {
+        "label": "Mit 22 Jahren König von Juda",
+        "ref": "2. Könige 21,19",
+        "text": "Amon kommt mit 22 Jahren auf den Thron. Der Text nennt eine Regierungsdauer von zwei Jahren.",
+        "look": "Kräftige Wangen, ein schmaler Bartansatz und eine kantig gefaltete Mantelbahn.",
+        "presence": "Der junge König steht mit vorgestelltem Fuß.",
+        "reason": "Beide Zeitangaben stehen in der Regierungsnotiz. Sie unterscheiden das Alter am Anfang von der Dauer der Herrschaft."
+      },
+      {
+        "label": "Im eigenen Haus",
+        "ref": "2. Könige 21,23–24",
+        "text": "Bedienstete verschwören sich gegen Amon und töten ihn im Haus. Danach wird sein Sohn Josia zum König gemacht.",
+        "look": "Die vertraute Mantelfalte gibt einem angeschnittenen Profil im Eingang seine Kontur.",
+        "presence": "Amon dreht sich zu den Personen, die den Raum betreten.",
+        "reason": "Die kurze Herrschaft lässt das Gesicht des jungen Erwachsenen erkennbar. Der Text benennt den Todesort."
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "tipnr-H3059H",
+    "name": "Joahas",
+    "basisRef": "2. Könige 23,30–31",
+    "description": "Joahas von Juda wird nach dem Tod Josias vom Volk zum König gemacht. Seine Geschichte führt schon nach kurzer Herrschaft nach Ägypten.",
+    "phases": [
+      {
+        "label": "Mit 23 Jahren König von Juda",
+        "ref": "2. Könige 23,30–31",
+        "text": "Joahas kommt mit 23 Jahren auf den Thron. Der Text nennt eine Regierungsdauer von drei Monaten.",
+        "look": "Ein weicher Bart am Kinn, offener Haaransatz und ein schmaler Salbölstreifen als Detail der Einsetzung.",
+        "presence": "Er steht im engen Kreis der Menschen, die ihn salben.",
+        "reason": "Beide Zeitangaben stehen in der Regierungsnotiz. Sie unterscheiden das Alter am Anfang von der Dauer der Herrschaft."
+      },
+      {
+        "label": "Nach der Absetzung auf dem Weg nach Ägypten",
+        "ref": "2. Könige 23,33–34",
+        "text": "Necho hält Joahas in Ribla fest und bringt ihn nach Ägypten. Dort stirbt Joahas.",
+        "look": "Die Gesichtszüge bleiben jung im Bild der Abführung. Der Königsreif kann beim neu eingesetzten Bruder zurückbleiben.",
+        "presence": "Er wendet den Blick vom Hof weg in die Richtung des Weges.",
+        "reason": "Sein Alter bei der Thronbesteigung ist beziffert. Wie lange er nach der Wegführung lebt, bleibt offen."
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "tipnr-H3079G",
+    "name": "Jojakim",
+    "basisRef": "2. Könige 23,34–36",
+    "description": "Jojakim erhält mit der Einsetzung durch Necho seinen neuen Namen. Zuvor hieß er Eljakim.",
+    "phases": [
+      {
+        "label": "Mit 25 Jahren König von Juda",
+        "ref": "2. Könige 23,34–36",
+        "text": "Jojakim kommt mit 25 Jahren auf den Thron. Der Text nennt eine Regierungsdauer von elf Jahren.",
+        "look": "Eine breite Oberlippe, gerade Augenbrauen, ein knapp geschlossener Überwurf.",
+        "presence": "Er steht dem ägyptischen Herrscher bei der Einsetzung gegenüber.",
+        "reason": "Beide Zeitangaben stehen in der Regierungsnotiz. Sie unterscheiden das Alter am Anfang von der Dauer der Herrschaft."
+      },
+      {
+        "label": "Im fünften Regierungsjahr im Winterhaus",
+        "ref": "Jeremia 36,9–23",
+        "text": "Jojakim sitzt beim Feuer, während Judi vorliest. Die gelesenen Teile der Schriftrolle werden zerschnitten und verbrannt.",
+        "look": "Feuerlicht betont die geraden Augenbrauen. Die Rolle bleibt in der Nähe des Lesenden, das Messer im Blickfeld.",
+        "presence": "Am Feuer sitzen, das Gesicht auf den jeweils vorgelesenen Abschnitt gerichtet.",
+        "reason": "Monat, Regierungsjahr und Winterraum gehören zur Szene. Der Text bestimmt damit diesen Abschnitt seiner Amtszeit."
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "tipnr-H3078",
+    "name": "Jojachin",
+    "basisRef": "2. Könige 24,8",
+    "description": "Jojachin wird als abgesetzter König noch Jahrzehnte später gezeigt. Für seinen Herrschaftsantritt gibt die App zwei verschiedene Altersangaben wieder.",
+    "phases": [
+      {
+        "label": "Bei der Thronbesteigung nach den Königsbüchern",
+        "ref": "2. Könige 24,8–12",
+        "text": "Nach dem Königsbuch ist Jojachin 18 Jahre alt und regiert drei Monate. Die Stadt wird belagert, er tritt mit seiner Mutter und seinem Gefolge vor den babylonischen König.",
+        "look": "Als jungen Mann mit schmaler Nase zeichnen. Die Mutter bleibt deutlich neben ihm erkennbar.",
+        "presence": "Aus der Stadt kommend geht er der Gruppe einen Schritt voraus.",
+        "reason": "Die Königsbücher geben ausdrücklich 18 Jahre an. Diese Darstellung folgt dieser Überlieferung."
+      },
+      {
+        "label": "Bei derselben Thronbesteigung nach der Chronik",
+        "ref": "2. Chronik 36,9–10",
+        "text": "Die Lutherfassung der App gibt an dieser Stelle acht Jahre und eine Herrschaft von drei Monaten und zehn Tagen an.",
+        "look": "Für diese Variante ein Kind mit derselben schmalen Nase und noch rundlichen Wangen zeigen.",
+        "presence": "Im Kreis der Erwachsenen wirkt seine Figur deutlich kleiner.",
+        "reason": "Dies ist eine alternative Textangabe zum selben Ereignis. Sie bezeichnet keine frühere zusätzliche Regierung."
+      },
+      {
+        "label": "Im 37. Jahr nach der Wegführung",
+        "ref": "2. Könige 25,27–30",
+        "text": "Der babylonische König lässt Jojachin aus dem Kerker holen. Er erhält neue Kleidung und einen Platz an der königlichen Tafel.",
+        "look": "Die schmale Nase bleibt sichtbar. An den Schläfen ist das Haar lichter, das Gewand wird sichtbar gewechselt.",
+        "presence": "Beim Annehmen des neuen Sitzplatzes hebt Jojachin den Blick.",
+        "reason": "Die 37 Jahre zählen hier seit der Wegführung. Die Quelle nennt für diese Freilassung kein Lebensalter."
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "tipnr-H6667H",
+    "name": "Zedekia",
+    "basisRef": "2. Könige 24,17–18",
+    "description": "Zedekia hieß zuvor Mattanja. Der babylonische König gibt ihm seinen neuen Namen, als er ihn anstelle Jojachins einsetzt.",
+    "phases": [
+      {
+        "label": "Mit 21 Jahren König von Juda",
+        "ref": "2. Könige 24,17–18",
+        "text": "Zedekia kommt mit 21 Jahren auf den Thron. Der Text nennt eine Regierungsdauer von elf Jahren.",
+        "look": "Junger Erwachsener mit einer leicht asymmetrischen Brauenlinie und kurzem Bart.",
+        "presence": "Bei der Namensänderung bleibt der Blick auf sein Gegenüber gerichtet.",
+        "reason": "Beide Zeitangaben stehen in der Regierungsnotiz. Sie unterscheiden das Alter am Anfang von der Dauer der Herrschaft."
+      },
+      {
+        "label": "Am Ende der Belagerung",
+        "ref": "2. Könige 25,1–7",
+        "text": "Jerusalem ist bis ins elfte Regierungsjahr belagert. Zedekia flieht, wird gefasst, in Ribla geblendet und nach Babel gebracht.",
+        "look": "Staubiger Mantel auf der Flucht. Ein späteres Bild kann ihn mit verbundenen Augen an der Hand eines Begleiters zeigen.",
+        "presence": "Zu Beginn eilt er selbst voran. Beim Abführen ertastet er den nächsten Schritt.",
+        "reason": "Die Erzählung unterscheidet zwei Zeitpunkte. Sie endet hier mit der Wegführung und nennt kein Todesalter."
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "tipnr-H0378",
+    "name": "Is-Boseth",
+    "basisRef": "2. Samuel 2,8–10",
+    "description": "Is-Boseth ist ein Sohn Sauls. Abner bringt ihn nach Mahanaim und macht ihn zum König über Israel. Das Haus Juda hält währenddessen zu David.",
+    "phases": [
+      {
+        "label": "Mit 40 Jahren König über Israel",
+        "ref": "2. Samuel 2,8–10",
+        "text": "Is-Boseth kommt mit 40 Jahren auf den Thron. Der Text nennt eine Regierungsdauer von zwei Jahren.",
+        "look": "Ein erwachsener Mann mit kräftigen, geraden Fingern und einer einzelnen Falte zwischen den Brauen.",
+        "presence": "Neben Abner bleibt sein Oberkörper etwas zurückgesetzt.",
+        "reason": "Beide Zeitangaben stehen in der Regierungsnotiz. Sie unterscheiden das Alter am Anfang von der Dauer der Herrschaft."
+      },
+      {
+        "label": "Nach der Nachricht von Abners Tod",
+        "ref": "2. Samuel 4,1",
+        "text": "Als Is-Boseth vom Tod Abners hört, lassen seine Hände nach.",
+        "look": "An den wiedererkennbaren langen Fingern löst sich der Griff um die Lehne.",
+        "presence": "Die Schultern sinken, im Blick bleibt die Unruhe.",
+        "reason": "Die Erzählung benennt eine Gebärde geradezu wörtlich. Der geringe Zeitabstand braucht keine starke Veränderung im Gesicht."
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "tipnr-H0609G",
+    "name": "Asa",
+    "basisRef": "2. Chronik 16,12–13",
+    "description": "Bei Asa datiert die Chronik Szenen nach Jahren seiner Herrschaft. Zwischen der Versammlung im 15. Jahr und der schweren Fußkrankheit im 39. liegen mehr als zwei Jahrzehnte.",
+    "phases": [
+      {
+        "label": "Im 15. Regierungsjahr",
+        "ref": "2. Chronik 15,10–12",
+        "text": "Im 15. Jahr der Königsherrschaft versammelt sich die Gemeinschaft in Jerusalem und schließt einen Bund.",
+        "look": "Eine hohe Stirn und deutlich auseinanderliegende Augen geben Asa im Gruppenbild ein Gesicht.",
+        "presence": "Er steht innerhalb der versammelten Menschen.",
+        "reason": "Die Datierung belegt einen früheren Abschnitt seiner Regierungszeit. Sein Geburtsjahr ist hier nicht angegeben."
+      },
+      {
+        "label": "Krankheit im 39. Regierungsjahr",
+        "ref": "2. Chronik 16,12–13",
+        "text": "Die Chronik erzählt von einer schweren Erkrankung an den Füßen. Im 41. Regierungsjahr stirbt Asa.",
+        "look": "Das vertraute Gesicht ist älter geworden. Die Füße können auf einem niedrigen Schemel ruhen, Ärzte befinden sich in seiner Nähe.",
+        "presence": "Im Sitzen verlagert Asa sein Gewicht und sieht zu einem der Ärzte auf.",
+        "reason": "Fußbeschwerden und die Konsultation von Ärzten sind ausdrücklich genannt. Die Zahl 41 datiert seine Herrschaft, nicht sein Lebensalter."
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "tipnr-H3612G",
+    "name": "Kaleb",
+    "basisRef": "Josua 14,6–13",
+    "description": "Kaleb, der Sohn Jefunnes, erinnert sich selbst an eine Aufgabe vor 45 Jahren. Seine beharrliche Körperhaltung lässt sich im Vierzigjährigen und im Fünfundachtzigjährigen wiedererkennen.",
+    "phases": [
+      {
+        "label": "Mit 40 als Kundschafter",
+        "ref": "Josua 14,6–8",
+        "text": "Kaleb erinnert sich an die Aussendung durch Mose. Er war damals 40 Jahre alt und gab nach eigener Überzeugung Bericht.",
+        "look": "Ein hoch angesetzter Brauenbogen, kurze Reisebekleidung und die Spuren des Weges an den Füßen.",
+        "presence": "Das Gewicht liegt im Gespräch gleichmäßig auf beiden Beinen.",
+        "reason": "Kaleb nennt im Rückblick sein eigenes Alter. Die Körperhaltung kann seine klare Stellungnahme tragen."
+      },
+      {
+        "label": "Mit 85 bittet er um das Bergland",
+        "ref": "Josua 14,10–13",
+        "text": "Kaleb nennt sein heutiges Alter mit 85 Jahren. Er beschreibt sich als ebenso kräftig wie früher und bittet Josua um das Bergland.",
+        "look": "Der gleiche Brauenbogen über helleren Brauen. Im Gesicht tiefere Linien, im Stand erkennbar noch Kraft.",
+        "presence": "Er deutet beim Sprechen nach oben zum Gebirge.",
+        "reason": "Das hohe Alter und die erhaltene Kraft stammen aus seiner eigenen Rede. Der Abstand von 45 Jahren verbindet die beiden Ansichten."
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "tipnr-H1271G",
+    "name": "Barsillai",
+    "basisRef": "2. Samuel 19,31–39",
+    "description": "Barsillai aus Gilead sorgt für David in Mahanaim und begleitet ihn später an den Jordan. Seine Rede über die eigenen Sinne ist ein seltener persönlicher Altersbericht.",
+    "phases": [
+      {
+        "label": "Als Gastgeber in Mahanaim",
+        "ref": "2. Samuel 17,27–29",
+        "text": "Barsillai bringt zusammen mit zwei weiteren Männern Lebensmittel, Gefäße und Bettzeug für David und die erschöpften Menschen.",
+        "look": "Ein würdevoller älterer Mann, eine Hand an einem der bereitgestellten Gefäße. Ein markanter Nasenrücken hilft beim Wiedererkennen.",
+        "presence": "Er richtet die Aufmerksamkeit auf diejenigen, die versorgt werden.",
+        "reason": "Das spätere Gespräch erinnert an diese Hilfe. Der Bericht weist die einzelnen Gaben keinen bestimmten Gebern zu."
+      },
+      {
+        "label": "Mit 80 am Jordan",
+        "ref": "2. Samuel 19,31–39",
+        "text": "Barsillai nennt sich 80 Jahre alt. Er schildert abnehmenden Geschmack und Gehör, lehnt Davids Einladung an den Hof ab und kehrt nach dem Abschied zurück.",
+        "look": "Über dem vertrauten Nasenrücken leicht zusammengezogene Brauen. Eine Hand wandert beim Zuhören ans Ohr.",
+        "presence": "Er begleitet David ein Stück und wendet sich dann dem Heimweg zu.",
+        "reason": "Seine eigene Rede erlaubt konkrete Zeichen des Alters und zugleich eine selbstbestimmte Abschiedsgeste."
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "tipnr-H3077H",
+    "name": "Jojada",
+    "basisRef": "2. Chronik 24,12–16",
+    "description": "Der Priester Jojada trägt zur Einsetzung und später zur Tempelreparatur unter Joas bei. Die Chronik gibt sein Sterbealter mit 130 an.",
+    "phases": [
+      {
+        "label": "Priester bei der Einsetzung des Joas",
+        "ref": "2. Könige 11,9–12",
+        "text": "Jojada organisiert die Leibwache und führt den Königssohn zur Einsetzung hervor.",
+        "look": "Große Hände über einem kleinen Kronreif und ein gefaltetes Priestergewand.",
+        "presence": "Die Haltung unter der erhobenen Krone ist vorsichtig und konzentriert.",
+        "reason": "Belegt ist Jojadas Rolle. Die sieben Jahre des Königssohns dürfen nicht auf den Priester übertragen werden."
+      },
+      {
+        "label": "Mit dem erwachsenen König beim Tempelbau",
+        "ref": "2. Chronik 24,12–14",
+        "text": "Joas und Jojada übergeben Mittel an die Verantwortlichen für die Arbeit am Tempel.",
+        "look": "Die früher über dem Kind erhobenen Hände geben nun Geld an die Werkmeister weiter.",
+        "presence": "Priester und König stehen nebeneinander und sehen zu den Handwerkern.",
+        "reason": "Die Beziehung aus den Tagen der Einsetzung hat sich verändert. Beide handeln hier gemeinsam im Amt."
+      },
+      {
+        "label": "Mit 130 Jahren am Lebensende",
+        "ref": "2. Chronik 24,15–16",
+        "text": "Jojada stirbt mit 130 Jahren und wird in der Stadt Davids bei den Königen begraben.",
+        "look": "Die vertrauten großen Hände auf dem ruhenden Gewand. Der Faltenwurf kann den Blick zur Grablege führen.",
+        "presence": "Im abschließenden Bild bringen andere ihren Respekt durch den Ort der Bestattung zum Ausdruck.",
+        "reason": "Sterbealter und besondere Beisetzung werden ausdrücklich benannt."
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "tipnr-G3127",
+    "name": "Manahen",
+    "basisRef": "Apostelgeschichte 13,1",
+    "description": "Manahen wird in Antiochia unter Propheten und Lehrern genannt. Die Apostelgeschichte erinnert außerdem an seine gemeinsame Erziehung mit Herodes dem Vierfürsten.",
+    "phases": [
+      {
+        "label": "Mit Herodes erzogen",
+        "ref": "Apostelgeschichte 13,1",
+        "text": "Lukas führt Manahen als jemanden ein, der mit Herodes dem Vierfürsten erzogen wurde.",
+        "look": "Zwei junge Menschen, bewusst ohne genau festgelegte Alterszahl. Manahen kann durch einen hohen Haaransatz und weit auseinanderstehende Augen erkennbar sein.",
+        "presence": "Eine gemeinsame Blickrichtung veranschaulicht ihre frühere Nähe.",
+        "reason": "Die Lutherfassung nennt die gemeinsame Erziehung. Einzelheiten zur Familie, zu Unterricht und Alter bleiben offen."
+      },
+      {
+        "label": "Unter den Lehrenden in Antiochia",
+        "ref": "Apostelgeschichte 13,1–3",
+        "text": "Manahen wird in der Gruppe der Propheten und Lehrer der Gemeinde von Antiochia namentlich aufgeführt. Die Gruppe dient, fastet und betet.",
+        "look": "Den hohen Haaransatz und die Augenstellung in das Gesicht des Erwachsenen übernehmen. Er trägt ein schlichtes Gewand.",
+        "presence": "Er steht unter mehreren Menschen mit im Gebet ruhenden Händen.",
+        "reason": "Die Überleitung von der gemeinsamen Erziehung zum Erwachsenen belegt zwei biografische Horizonte. Der Text weist Manahen keine einzelne Rede zu."
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "tipnr-G2264H",
+    "name": "Herodes",
+    "basisRef": "Lukas 3,1",
+    "description": "Herodes Antipas ist hier der Vierfürst von Galiläa. Die Apostelgeschichte bewahrt eine Erinnerung an seine Erziehung zusammen mit Manahen.",
+    "phases": [
+      {
+        "label": "Während der gemeinsamen Erziehung mit Manahen",
+        "ref": "Apostelgeschichte 13,1",
+        "text": "Bei Manahens Vorstellung wird die frühere Erziehung mit dem späteren Vierfürsten Herodes erwähnt.",
+        "look": "Den jungen Herodes neben Manahen mit kurzem Haar und einer geraden, dicht über den Augen liegenden Brauenlinie zeichnen.",
+        "presence": "Die Köpfe der beiden wenden sich in dieselbe Richtung.",
+        "reason": "Nur der Rückblick auf ihre Erziehung ist belegt. Ein höfisches Zeremoniell oder eine bestimmte Unterrichtsszene ist dafür entbehrlich."
+      },
+      {
+        "label": "Als erwachsener Vierfürst",
+        "ref": "Lukas 3,1",
+        "text": "Lukas zählt Herodes im 15. Regierungsjahr des Tiberius als Vierfürsten von Galiläa auf.",
+        "look": "Die enge Brauenlinie bleibt, das Gesicht gewinnt erwachsene Proportionen. Ein gefasster Mantel kennzeichnet die öffentliche Stellung.",
+        "presence": "Er nimmt den Platz des amtierenden Herrschers ein.",
+        "reason": "Das fünfzehnte Jahr benennt die Regierungszeit des Kaisers Tiberius. Herodes erhält in dieser Stelle kein beziffertes Lebensalter."
+      },
+      {
+        "label": "Bei der Befragung Jesu in Jerusalem",
+        "ref": "Lukas 23,7–11",
+        "text": "Herodes freut sich auf eine Begegnung, stellt Jesus viele Fragen und erhält keine Antwort. Schließlich sendet er ihn an Pilatus zurück.",
+        "look": "Unter den bekannten geraden Brauen suchen die Augen das Gesicht des schweigenden Gegenübers.",
+        "presence": "Herodes lehnt sich zunächst erwartungsvoll nach vorn.",
+        "reason": "Gefühlslage und Ablauf haben hier eine konkrete erzählerische Grundlage. Der Text setzt keinen neuen Alterswert an."
+      }
+    ],
+    "relations": []
+  }
+]

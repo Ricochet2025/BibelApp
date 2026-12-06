@@ -1,0 +1,97 @@
+# Namentliche Figuren und ausdrücklich bezeichnete Rollen der Ergänzungsbücher.
+# Ausgabe, Vers der vorliegenden Textfassung, genaue Zeichenfolge, Ziel je Vorkommen in Leserichtung.
+septuaginta	1es.4.29	Ἀπάμην	zus-apame
+septuaginta	1es.4.29	Βαρτάκου	zus-bartakos
+septuaginta	1es.5.11	Υἱοὶ Φαὰθ Μωὰβ	zus-esd-5-11-g1
+septuaginta	1es.5.11	υἱοὺς Ἰησοῦ	zus-esd-5-11-g2
+septuaginta	1es.5.11	Ἰωὰβ	zus-esd-5-11-g3
+septuaginta	1es.5.20	Οἱ Χαδιασαὶ καὶ Ἁμμίδιοι	zus-esd-5-20-g1
+septuaginta	1es.5.20	οι ἐκ Κιραμᾶς καὶ Γαββῆς	zus-esd-5-20-g2
+septuaginta	1es.5.26	Καδοήλου	zus-esd-5-26-g2
+septuaginta	1es.5.26	Βάννου	zus-esd-5-26-g3
+septuaginta	1es.5.26	Σουδίου	zus-esd-5-26-g4
+septuaginta	1es.5.28	Ἀτητὰ	zus-esd-5-28-g5
+septuaginta	1es.5.37	Δαλὰν	zus-esd-5-37-dalan
+septuaginta	1es.5.37	Βαενὰν	zus-esd-5-37-baenan
+septuaginta	1es.5.38	Ἰαδδοὺ	zus-jaddus-mann-der-augia
+septuaginta	1es.5.38	Αὐγίαν	zus-augia-frau-des-jaddus
+septuaginta	1es.5.38	Φαηζελδαίου	zus-phaezeldai-vater-der-augia
+septuaginta	1es.5.40	Ἀτθαρίας	zus-esd-5-40-attharias
+septuaginta	1es.9.49	Ἀτθαράτης	zus-der-tirschata-in-der-lesung-esras
+septuaginta	1es.8.38	υἱῶν Ἀστὰθ	zus-esd-8-38-familie-astath
+septuaginta	1es.9.28	υἱῶν Ζαμὼθ	zus-esd-9-28-familie-zamoth
+septuaginta	1es.9.30	υἱῶν Μανὶ	zus-esd-9-30-familie-mani
+septuaginta	1es.9.31	υἱῶν Ἀδδὶ	zus-esd-9-31-familie-addi
+septuaginta	1es.9.32	υἱῶν Ἀνὰν	zus-esd-9-32-familie-anan
+septuaginta	1es.9.33	υἱῶν Ἀσὸμ	zus-esd-9-33-familie-asom
+septuaginta	1es.9.34	υἱῶν Ἐζωρὰ	zus-esd-9-34-familie-ezora
+septuaginta	1es.9.35	υἱῶν Ἐθμὰ	zus-esd-9-35-familie-ethma
+septuaginta	job.42.17c	Βοσόῤῥας	zus-bosorra-mutter-hiobs-im-griechischen-nachwort
+septuaginta	job.42.17c	Ἐννών	zus-ennon-sohn-hiobs-im-griechischen-nachwort
+menge	jdt.8.1	Josephs	zus-joseph-aus-judits-ahnenreihe
+menge	jdt.8.1	Oziels	zus-oziel-aus-judits-ahnenreihe
+menge	jdt.8.1	Elkias	zus-elkias-aus-judits-ahnenreihe
+menge	jdt.8.1	des Elias	zus-elias-aus-judits-ahnenreihe
+menge	jdt.8.1	Helkias	zus-helkias-aus-judits-ahnenreihe
+menge	jdt.8.1	Gedeons	zus-gedeon-aus-judits-ahnenreihe
+menge	jdt.8.1	Salamiels	zus-salamiel-aus-judits-ahnenreihe
+menge	jdt.8.1	Ananias	zus-ananias-aus-judits-ahnenreihe
+menge	jdt.8.1	Ahitobs	zus-ahitob-aus-judits-ahnenreihe
+menge	jdt.8.1	Eliabs	zus-eliab-aus-judits-ahnenreihe
+menge	jdt.8.1	Nathanaels	zus-nathanael-aus-judits-ahnenreihe
+septuaginta	jdt.8.1	Ἰωσὴφ	zus-joseph-aus-judits-ahnenreihe
+septuaginta	jdt.8.1	Ὀζιὴλ	zus-oziel-aus-judits-ahnenreihe
+septuaginta	jdt.8.1	Ἑλκία	zus-elkias-aus-judits-ahnenreihe
+septuaginta	jdt.8.1	Ἠλιοὺ	zus-elias-aus-judits-ahnenreihe
+septuaginta	jdt.8.1	Χελκίου	zus-helkias-aus-judits-ahnenreihe
+septuaginta	jdt.8.1	Ἐλιὰβ	zus-eliab-aus-judits-ahnenreihe
+septuaginta	jdt.8.1	Ναθαναὴλ	zus-nathanael-aus-judits-ahnenreihe
+septuaginta	jdt.8.1	Σαλαμιὴλ	zus-salamiel-aus-judits-ahnenreihe
+vulgata	jdt.8.1	Joseph	zus-joseph-aus-judits-ahnenreihe
+vulgata	jdt.8.1	Gedeon	zus-gedeon-aus-judits-ahnenreihe
+vulgata	jdt.8.1	Achitob	zus-ahitob-aus-judits-ahnenreihe
+vulgata	bar.1.7	Salom	zus-salom-aus-jojakims-priesterlinie
+vulgata	bar.1.7	Joakim	zus-jojakim-priester-im-baruchbuch
+vulgata	bar.1.7	Helciæ	zus-hilkia-vater-des-priesters-jojakim
+menge	bar.1.7	Saloms	zus-salom-aus-jojakims-priesterlinie
+menge	bar.1.7	Jojakim	zus-jojakim-priester-im-baruchbuch
+menge	bar.1.7	Hilkias	zus-hilkia-vater-des-priesters-jojakim
+septuaginta	bar.1.7	Σαλὼμ	zus-salom-aus-jojakims-priesterlinie
+septuaginta	bar.1.7	Ἰωακεὶμ	zus-jojakim-priester-im-baruchbuch
+septuaginta	bar.1.7	Χελκίου	zus-hilkia-vater-des-priesters-jojakim
+septuaginta	esg.10.3l	Πτολεμαίου	zus-ptolemaus-im-kolophon-des-esterbuchs,zus-ptolemaus-vater-des-lysimachus
+septuaginta	esg.10.3l	Κλεοπάτρας	zus-kleopatra-im-kolophon-des-esterbuchs
+septuaginta	esg.10.3l	Δοσίθεος	zus-dositheus-uberbringer-des-purimbriefs
+septuaginta	esg.10.3l	Πτολεμαῖος	zus-ptolemaus-sohn-des-dositheus
+septuaginta	esg.10.3l	Λυσίμαχον	zus-lysimachus-ubersetzer-des-purimbriefs
+vulgata	est.11.1	Ptolemæo	zus-ptolemaus-im-kolophon-des-esterbuchs
+vulgata	est.11.1	Cleopatra	zus-kleopatra-im-kolophon-des-esterbuchs
+vulgata	est.11.1	Dosithæus	zus-dositheus-uberbringer-des-purimbriefs
+vulgata	est.11.1	Ptolemæus	zus-ptolemaus-sohn-des-dositheus
+vulgata	est.11.1	Lysimachum	zus-lysimachus-ubersetzer-des-purimbriefs
+vulgata	est.11.1	Ptolemæi	zus-ptolemaus-vater-des-lysimachus
+menge	addest.7.10	Ptolemäus	zus-ptolemaus-im-kolophon-des-esterbuchs,zus-ptolemaus-sohn-des-dositheus,zus-ptolemaus-vater-des-lysimachus
+menge	addest.7.10	Kleopatra	zus-kleopatra-im-kolophon-des-esterbuchs
+menge	addest.7.10	Dositheus	zus-dositheus-uberbringer-des-purimbriefs
+menge	addest.7.10	Lysimachus	zus-lysimachus-ubersetzer-des-purimbriefs
+vulgata	sir.1.1	Ptolemæi Evergetis	zus-euergetes-im-sirachprolog
+vulgata	sir.1.1	Jesus	zus-jesus-sohn-sirachs
+septuaginta	sir.1.1e	Εὐεργέτου	zus-euergetes-im-sirachprolog
+septuaginta	sir.1.1a	Ἰησοῦς	zus-jesus-sohn-sirachs
+# Parallelen der beiden Esdrasbücher. In Esra 8,11 stehen Sippenahnherr und Vater nebeneinander.
+menge	ezr.8.11	Bebais	tipnr-H0893G,tipnr-H0893H
+vulgata	ezr.8.11	Bebai	tipnr-H0893G,tipnr-H0893H
+septuaginta	ezr.8.11	Βαβὶ	tipnr-H0893G,tipnr-H0893H
+septuaginta	1es.8.37	Βαβὶ	tipnr-H0893G
+vulgata	ezr.8.8	Zebedia	tipnr-H2069N
+septuaginta	ezr.8.8	Ζαβαδίας	tipnr-H2069N
+vulgata	ezr.10.2	Sechenias	tipnr-H7935L
+septuaginta	ezr.10.2	Σεχενίας	tipnr-H7935L
+septuaginta	ezr.10.2	Ἰεὴλ	tipnr-H3171O
+menge	neh.3.29	Sechanjas	-
+# Das „Haus Jesua“ nennt keinen Vater, der eine Zuordnung entscheiden könnte.
+menge	ezr.2.36	Jesua	-
+menge	neh.7.39	Jesua	-
+vulgata	ezr.2.36	Josue	-
+vulgata	neh.7.39	Josue	-
+septuaginta	ezr.2.36	Ἰησοῖ	-

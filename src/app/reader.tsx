@@ -5,6 +5,8 @@ import { SafeAreaView } from "react-native-safe-area-context";
 import { ClassicIcon } from "../components/ClassicIcon";
 import { ChapterIllustrations } from "../components/ChapterIllustrations";
 import { BookTileGrid } from "../components/BookTileGrid";
+import { ScriptureNames } from "../components/ScriptureNames";
+import { verseMentions } from "../data/figureMentions";
 import { useLibrary } from "../context/LibraryContext";
 import { books, formatReference, getBook, getChapter, passageText } from "../data/bible";
 import { editionBooks } from "../data/readingEditions";
@@ -122,17 +124,22 @@ function ChapterReader({ location }: { location: PassageRef }) {
       <Text style={styles.edition}>Lutherbibel 1912</Text>
       <Text accessibilityRole="header" style={styles.heading}>{book.id === "psa" ? "Psalm" : book.name} {number}</Text>
       <ChapterIllustrations edition="luther" bookId={book.id} bookName={book.name} chapter={number} />
-      {chapter.verses.map((verse) => <Pressable key={verse.verse} accessibilityRole="button"
-        accessibilityLabel={"Vers " + verse.verse + ". " + verse.text}
-        aria-pressed={ref.verse <= verse.verse && verse.verse <= lastSelected}
-        accessibilityState={{ selected: ref.verse <= verse.verse && verse.verse <= lastSelected }}
-        onLayout={({ nativeEvent }) => { offsets.current[verse.verse] = nativeEvent.layout.y; if (verse.verse === layoutAnchor.current) anchorScroll(); }}
-        onPress={() => { setSelection({ bookId, chapter: number, verse: verse.verse }); remember(verse.verse); }}
-        style={[styles.verse, ref.verse <= verse.verse && verse.verse <= lastSelected && styles.selected]}>
-        <Text style={[styles.body, { fontSize: textSize, lineHeight: Math.round(textSize * 1.55) }]}>
-          <Text style={styles.number}>{verse.verse}{'  '}</Text>{verse.text}
-        </Text>
-      </Pressable>)}
+      {chapter.verses.map((verse) => {
+        const selected = ref.verse <= verse.verse && verse.verse <= lastSelected;
+        const select = () => { setSelection({ bookId, chapter: number, verse: verse.verse }); remember(verse.verse); };
+        return <View key={verse.verse}
+          onLayout={({ nativeEvent }) => {
+            offsets.current[verse.verse] = nativeEvent.layout.y;
+            if (verse.verse === layoutAnchor.current) anchorScroll();
+          }}>
+          <Text onPress={select} accessibilityLabel={"Vers " + verse.verse + ". " + verse.text}
+            accessibilityRole="button" aria-pressed={selected} accessibilityState={{ selected }}
+            style={[styles.verse, styles.body, selected && styles.selected, { fontSize: textSize, lineHeight: Math.round(textSize * 1.55) }]}>
+            <Text style={styles.number}>{verse.verse}{'  '}</Text>
+            <ScriptureNames text={verse.text} mentions={verseMentions({ bookId, chapter: number, verse: verse.verse })} />
+          </Text>
+        </View>;
+      })}
       <View style={styles.bar}>{prev && <Button title="‹ Voriges Kapitel" onPress={() => openChapter(prev[0], prev[1])} />}
         {next && <Button title="Nächstes Kapitel ›" onPress={() => openChapter(next[0], next[1])} />}</View>
     </ScrollView>

@@ -2,6 +2,7 @@ import { apiUrl } from "../../lib/api";
 import { useProfile } from "../../lib/storage";
 import { traditionOptions } from "../../data/profileOptions";
 import { Choice } from "../../components/onboarding/ClassicStep";
+import { PassageNames } from "../../components/ScriptureNames";
 import { router } from "expo-router";
 import { useEffect, useRef, useState, type ComponentRef } from "react";
 import { ActivityIndicator, KeyboardAvoidingView, Linking, Platform, Pressable, ScrollView, StyleSheet, Text, TextInput, View } from "react-native";
@@ -105,11 +106,15 @@ export default function Chat() {
         {turns.map((turn, i) => <View key={i} style={[styles.turn, turn.role === "user" && styles.question]}>
           <Text style={styles.label}>{turn.role === "user" ? "Du" : "Bibelbegleitung · KI"}</Text>
           <Text selectable style={styles.body}>{turn.text}</Text>
-          {turn.citations?.map((ref) => <Pressable accessibilityRole="link" key={formatReference(ref)} style={styles.citation}
-            onPress={() => router.push({ pathname: "/reader", params: ref })}>
-            <Text style={styles.link}>{formatReference(ref)} ›</Text>
-            <Text style={[styles.quote, { fontSize: verseSize, lineHeight: Math.round(verseSize * 1.5) }]}>{getVerse(ref)?.text}</Text>
-          </Pressable>)}
+          {turn.citations?.map((ref) => {
+            const openVerse = () => router.push({ pathname: "/reader", params: ref });
+            return <View key={formatReference(ref)} style={styles.citation}>
+              <Text accessibilityRole="link" onPress={openVerse} style={styles.link}>{formatReference(ref)} ›</Text>
+              <Text onPress={openVerse} style={[styles.quote, { fontSize: verseSize, lineHeight: Math.round(verseSize * 1.5) }]}>
+                <PassageNames reference={ref} />
+              </Text>
+            </View>;
+          })}
         </View>)}
         {pending && <View accessibilityLiveRegion="polite" style={styles.wait}><ActivityIndicator color={colors.primary} /><Text style={styles.label}>Antwort wird vorbereitet …</Text></View>}
         {!!error && <Text accessibilityRole="alert" style={styles.error}>{error}</Text>}

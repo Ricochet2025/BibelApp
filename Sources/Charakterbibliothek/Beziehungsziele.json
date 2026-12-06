@@ -1,0 +1,172 @@
+[
+  {
+    "a": "tipnr-H1840G",
+    "name": "Susanna",
+    "b": "zus-susanna"
+  },
+  {
+    "a": "tipnr-H5941",
+    "name": "Hofni",
+    "b": "tipnr-H2652"
+  },
+  {
+    "a": "tipnr-H5941",
+    "name": "Pinhas",
+    "b": "tipnr-H6372H"
+  },
+  {
+    "a": "tipnr-H0477",
+    "name": "Schafat",
+    "b": "tipnr-H8202H"
+  },
+  {
+    "a": "tipnr-H0477",
+    "name": "Elia",
+    "b": "tipnr-H0452G"
+  },
+  {
+    "a": "tipnr-H0669G",
+    "name": "Asenat",
+    "b": "tipnr-H0621"
+  },
+  {
+    "a": "tipnr-H2265",
+    "name": "Daniel",
+    "b": "tipnr-H1840G"
+  },
+  {
+    "a": "tipnr-H2396G",
+    "name": "Jesaja",
+    "b": "tipnr-H3470A"
+  },
+  {
+    "a": "tipnr-H2468",
+    "name": "Schallum",
+    "b": "tipnr-H7967H"
+  },
+  {
+    "a": "tipnr-H3470A",
+    "name": "Schear-Jaschub",
+    "b": "tipnr-H7610"
+  },
+  {
+    "a": "tipnr-H3414L",
+    "name": "Hilkija",
+    "b": "tipnr-H2518M"
+  },
+  {
+    "a": "tipnr-H0348",
+    "name": "Etbaal",
+    "b": "tipnr-H0856"
+  },
+  {
+    "a": "tipnr-G2455H",
+    "name": "Simon Iskariot",
+    "b": "tipnr-G4613L"
+  },
+  {
+    "a": "tipnr-H4519G",
+    "name": "Asenat",
+    "b": "tipnr-H0621"
+  },
+  {
+    "a": "tipnr-H5146",
+    "name": "Jafet",
+    "b": "tipnr-H3315"
+  },
+  {
+    "a": "tipnr-H8123",
+    "name": "Manoach",
+    "b": "tipnr-H4495"
+  },
+  {
+    "a": "tipnr-H7586G",
+    "name": "Kisch",
+    "b": "tipnr-H7027G"
+  },
+  {
+    "a": "tipnr-H7586G",
+    "name": "Michal",
+    "b": "tipnr-H4324G"
+  },
+  {
+    "a": "tipnr-H6855",
+    "name": "Gerschom",
+    "b": "tipnr-H1647G"
+  },
+  {
+    "a": "sz-frau-potifars",
+    "name": "Potifar",
+    "b": "tipnr-H6318"
+  },
+  {
+    "a": "sz-tochter-jiftachs",
+    "name": "Jiftach",
+    "b": "tipnr-H3316H"
+  },
+  {
+    "a": "sz-mutter-simsons",
+    "name": "Manoach",
+    "b": "tipnr-H4495"
+  },
+  {
+    "a": "sz-frau-des-pinhas-und-mutter-ikabods",
+    "name": "Pinhas",
+    "b": "tipnr-H6372H"
+  },
+  {
+    "a": "sz-frau-jerobeams",
+    "name": "Abija",
+    "b": "tipnr-H0029H"
+  },
+  {
+    "a": "zus-joakim-susannas-mann",
+    "name": "Susanna",
+    "b": "zus-susanna"
+  },
+  {
+    "a": "zus-hilkia-susannas-vater",
+    "name": "Susanna",
+    "b": "zus-susanna"
+  },
+  {
+    "a": "zus-mutter-susannas",
+    "name": "Susanna",
+    "b": "zus-susanna"
+  },
+  {
+    "a": "zus-erster-altester-gegen-susanna",
+    "name": "Susanna",
+    "b": "zus-susanna"
+  },
+  {
+    "a": "zus-zweiter-altester-gegen-susanna",
+    "name": "Susanna",
+    "b": "zus-susanna"
+  },
+  {
+    "a": "zus-dienerinnen-susannas",
+    "name": "Susanna",
+    "b": "zus-susanna"
+  },
+  {
+    "a": "zus-die-lowen-bei-daniel",
+    "name": "Daniel",
+    "b": "tipnr-H1840G"
+  },
+  {
+    "a": "zus-antiochus-iv-epiphanes",
+    "name": "Lysias",
+    "b": "zus-lysias"
+  },
+  {
+    "a": "zus-dositheus-hauptmann-des-judas",
+    "name": "Sosipater",
+    "b": "zus-sosipater"
+  },
+  {
+    "a": "zus-der-tirschata-in-der-lesung-esras",
+    "name": "Esra",
+    "b": "tipnr-H5830G"
+  }
+]

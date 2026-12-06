@@ -1,4 +1,4 @@
-import catalog from "../../bildkatalog.json";
+import catalog from "./classicDisplayCatalog.json";
 import bookMotifCatalog from "../../Themes/Classic/motive/buchmotive.json";
 import references from "../../Themes/Classic/motive/stellen.json";
 import oldTestamentReadings from "../../Themes/Classic/motive/lesungsmotive-at.json";
@@ -65,17 +65,15 @@ const originals: Record<string, ImageFile["source"]> = {
   img_000005: require("../../Themes/Classic/bilder/img_000005_v002.png"),
 };
 
-export const classicPassages = catalog.images.flatMap((image) => {
-  const passage = catalog.passages.find((p) => image.passage_ids.includes(p.id));
-  const book = passage && getBook(passage.book_id);
-  const overlay = passage?.texts.find((text) => text.translation_id === "luther1912")?.text;
-  if (!book || !passage || !overlay || image.theme_id !== "classic" || image.status !== "ready") return [];
-  const ref = { bookId: book.id, ...passage.start };
+export const classicPassages = catalog.originals.flatMap((image) => {
+  const book = getBook(image.bookId);
+  if (!book) return [];
+  const ref = { bookId: book.id, chapter: image.chapter, verse: image.verse };
   // Only release the archived illustration if its catalog wording actually appears at this coordinate.
-  if (!getVerse(ref)?.text.includes(overlay) || !originals[image.id]) return [];
+  if (!getVerse(ref)?.text.includes(image.overlay) || !originals[image.id]) return [];
   return [{
-    id: image.id, ref, overlay, source: originals[image.id], title: image.title,
-    width: image.width, height: image.height, focus: image.display_hints.focus,
+    id: image.id, ref, overlay: image.overlay, source: originals[image.id], title: image.title,
+    width: image.width, height: image.height, focus: image.focus,
   }];
 });
 
@@ -110,10 +108,10 @@ const standardSources: Record<string, ImageFile["source"]> = {
   wasser: require("../../Themes/Classic/standardbilder/wasser.jpg"),
 };
 const standards = new Map<string, Artwork>();
-for (const image of catalog.standard_images) {
+for (const image of catalog.standards) {
   const id = image.id.slice("classic-standard-".length);
   if (standardSources[id]) standards.set(id, { id, title: image.title, source: standardSources[id],
-    width: image.width, height: image.height, focus: image.display_hints.focus });
+    width: image.width, height: image.height, focus: image.focus });
 }
 
 // Preserve all four previously assigned backgrounds. Redistribute only the retired slot.
@@ -151,6 +149,16 @@ export function bookThumbnail(bookId: string): Artwork {
   const full = bookBackground(bookId);
   const thumbnail = classicImageFiles[full.id]?.thumbnail;
   return thumbnail ? { ...full, ...thumbnail, focus: thumbnailFocus(full.id, full) } : full;
+}
+
+export function chapterGallery(edition: EditionId, bookId: string, chapter?: number) {
+  const book = bookBackground(bookId);
+  const passages = chapter === undefined ? [] : [...chapterArtwork(edition, bookId, chapter)];
+  const figures: { image: Artwork; isBook: boolean; passage?: PassageIllustration }[] = passages
+    .sort((a, b) => a.start - b.start)
+    .map(passage => ({ image: passage, isBook: passage.id === book.id, passage }));
+  if (!figures.some(figure => figure.isBook)) figures.push({ image: book, isBook: true });
+  return figures;
 }
 
 export function artworkForReading(ref: VerseRef, endVerse: number, edition: EditionId = "luther"): Artwork {

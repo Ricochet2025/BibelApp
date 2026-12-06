@@ -1,0 +1,588 @@
+{
+  "tipnr-H7327": {
+    "file": "Rut.png",
+    "phase": "Nach dem Tod ihres Mannes, beim Aufbruch mit Noomi",
+    "ref": "Rut 1,14–17",
+    "comparison": "Vergleichstafel.png"
+  },
+  "tipnr-H0635": {
+    "file": "Ester.png",
+    "phase": "Vor der ersten Audienz beim König",
+    "ref": "Ester 2,12–17",
+    "comparison": "Vergleichstafel.png"
+  },
+  "tipnr-H7259": {
+    "file": "Rebekka.png",
+    "phase": "Bei der Begegnung am Brunnen",
+    "ref": "1. Mose 24,15–20",
+    "comparison": "Vergleichstafel.png"
+  },
+  "tipnr-H3812": {
+    "file": "Lea.png",
+    "phase": "Als ältere Tochter Labans",
+    "ref": "1. Mose 29,16–17",
+    "comparison": "Vergleichstafel.png"
+  },
+  "tipnr-H7354": {
+    "file": "Rahel.png",
+    "phase": "Als Hirtin am Brunnen",
+    "ref": "1. Mose 29,6–12",
+    "comparison": "Vergleichstafel.png"
+  },
+  "tipnr-G3137G": {
+    "file": "Maria.png",
+    "phase": "Bei der Ankündigung in Nazareth",
+    "ref": "Lukas 1,26–38",
+    "comparison": "Vergleichstafel.png"
+  },
+  "tipnr-G2424G": {
+    "file": "Jesus.jpg",
+    "phase": "Am Beginn seines öffentlichen Wirkens",
+    "ref": "Lukas 3,21–23"
+  },
+  "tipnr-H4872": {
+    "file": "Mose.jpg",
+    "phase": "Als Hirte am Dornbusch",
+    "ref": "2. Mose 3,1–6"
+  },
+  "tipnr-H1732": {
+    "file": "David.jpg",
+    "phase": "Als junger Musiker bei Saul",
+    "ref": "1. Samuel 16,21–23"
+  },
+  "tipnr-H3130G": {
+    "file": "Josef.jpg",
+    "phase": "Bei der Verwaltung der Ernte in Ägypten",
+    "ref": "1. Mose 41,42–49"
+  },
+  "tipnr-G4074G": {
+    "file": "Petrus.jpg",
+    "phase": "Als Fischer am See",
+    "ref": "Matthäus 4,18–20"
+  },
+  "tipnr-G3972G": {
+    "file": "Paulus.jpg",
+    "phase": "Als Handwerker und Verkündiger in Korinth",
+    "ref": "Apostelgeschichte 18,1–4"
+  },
+  "tipnr-H5281": {
+    "file": "Noomi.jpg",
+    "phase": "Bei der Rückkehr nach Bethlehem",
+    "ref": "Rut 1,19–21"
+  },
+  "tipnr-H0085": {
+    "file": "Abraham.jpg",
+    "phase": "Bei der Verheißung unter dem Sternenhimmel",
+    "ref": "1. Mose 15,2–6"
+  },
+  "tipnr-H1904": {
+    "file": "Hagar.jpg",
+    "phase": "An der Wasserquelle auf dem Weg nach Schur",
+    "ref": "1. Mose 16,6–11"
+  },
+  "tipnr-G3137I": {
+    "file": "Maria-Magdalena.jpg",
+    "phase": "Am Grab, als sie ihren Namen hört",
+    "ref": "Johannes 20,14–18"
+  },
+  "tipnr-G2491G": {
+    "file": "Johannes-der-Taeufer.jpg",
+    "phase": "Als Prediger am Jordan",
+    "ref": "Markus 1,4–8"
+  },
+  "tipnr-H1162G": {
+    "file": "Boas.jpg",
+    "phase": "Bei der Begegnung auf dem Feld",
+    "ref": "Rut 2,4–12"
+  },
+  "tipnr-H8050G": {
+    "file": "Samuel.jpg",
+    "phase": "Als Junge beim nächtlichen Ruf in Schilo",
+    "ref": "1. Samuel 3,3–10"
+  },
+  "tipnr-H0452G": {
+    "file": "Elia.jpg",
+    "phase": "Am Eingang der Höhle am Horeb",
+    "ref": "1. Könige 19,11–13"
+  },
+  "tipnr-H0121G": {
+    "file": "Adam.jpg",
+    "phase": "Außerhalb des Gartens",
+    "ref": "1. Mose 3,21–24",
+    "comparison": "Vergleich-Familien.jpg"
+  },
+  "tipnr-H2332": {
+    "file": "Eva.jpg",
+    "phase": "Mutterschaft nach dem Verlust",
+    "ref": "1. Mose 4,25",
+    "comparison": "Vergleich-Frauen.jpg"
+  },
+  "tipnr-H7014B": {
+    "file": "Kain.jpg",
+    "phase": "Ackerbauer und Bruder",
+    "ref": "1. Mose 4,2–7",
+    "comparison": "Vergleich-Familien.jpg"
+  },
+  "tipnr-H1893": {
+    "file": "Abel.jpg",
+    "phase": "Hirte und Opfernder",
+    "ref": "1. Mose 4,2–5",
+    "comparison": "Vergleich-Familien.jpg"
+  },
+  "tipnr-H5146": {
+    "file": "Noah.jpg",
+    "phase": "Bau und Vorbereitung",
+    "ref": "1. Mose 6,13–22",
+    "comparison": "Vergleich-Weitere.jpg"
+  },
+  "sz-frau-noahs": {
+    "file": "Frau-Noahs.jpg",
+    "phase": "Beim Eintritt in die Arche",
+    "ref": "1. Mose 7,7",
+    "comparison": "Vergleich-Frauen.jpg"
+  },
+  "tipnr-H8283": {
+    "file": "Sara.jpg",
+    "phase": "Gelächter an der Zeltöffnung",
+    "ref": "1. Mose 18,9–15",
+    "comparison": "Vergleich-Frauen.jpg"
+  },
+  "tipnr-H3327": {
+    "file": "Isaak.jpg",
+    "phase": "Begegnung mit Rebekka",
+    "ref": "1. Mose 24,63–67",
+    "comparison": "Vergleich-Familien.jpg"
+  },
+  "tipnr-H3458G": {
+    "file": "Ismael.jpg",
+    "phase": "Bogenschütze in Paran",
+    "ref": "1. Mose 21,20–21",
+    "comparison": "Vergleich-Familien.jpg"
+  },
+  "tipnr-H3478": {
+    "file": "Jakob.jpg",
+    "phase": "Allein auf dem Weg",
+    "ref": "1. Mose 28,10–17",
+    "comparison": "Vergleich-Familien.jpg"
+  },
+  "tipnr-H6215G": {
+    "file": "Esau.jpg",
+    "phase": "Als erwachsener Jäger im Haus seines Vaters",
+    "ref": "1. Mose 25,27–28",
+    "comparison": "Vergleich-Familien.jpg"
+  },
+  "tipnr-H3837A": {
+    "file": "Laban.jpg",
+    "phase": "Abschied an der Grenze",
+    "ref": "1. Mose 31,44–49",
+    "comparison": "Vergleich-Weitere.jpg"
+  },
+  "tipnr-H3063G": {
+    "file": "Juda.jpg",
+    "phase": "Für Benjamin eintreten",
+    "ref": "1. Mose 44,30–34",
+    "comparison": "Vergleich-Familien.jpg"
+  },
+  "tipnr-H7205": {
+    "file": "Ruben.jpg",
+    "phase": "Ältester bei der Grube",
+    "ref": "1. Mose 37,21–22",
+    "comparison": "Vergleich-Familien.jpg"
+  },
+  "tipnr-H1144G": {
+    "file": "Benjamin.jpg",
+    "phase": "Begegnung in Ägypten",
+    "ref": "1. Mose 43,29–31",
+    "comparison": "Vergleich-Familien.jpg"
+  },
+  "tipnr-H0669G": {
+    "file": "Ephraim.jpg",
+    "phase": "Der jüngere beim Segen",
+    "ref": "1. Mose 48,13–20",
+    "comparison": "Vergleich-Familien.jpg"
+  },
+  "tipnr-H4519G": {
+    "file": "Manasse-Sohn-Josefs.jpg",
+    "phase": "Unter der linken Hand",
+    "ref": "1. Mose 48,13–19",
+    "comparison": "Vergleich-Familien.jpg"
+  },
+  "tipnr-H4813G": {
+    "file": "Mirjam.jpg",
+    "phase": "Prophetin nach dem Durchzug",
+    "ref": "2. Mose 15,20–21",
+    "comparison": "Vergleich-Frauen.jpg"
+  },
+  "tipnr-H0175": {
+    "file": "Aaron.jpg",
+    "phase": "Sprecher an Moses Seite",
+    "ref": "2. Mose 4,14–16",
+    "comparison": "Vergleich-Weitere.jpg"
+  },
+  "tipnr-H3115": {
+    "file": "Jochebed.jpg",
+    "phase": "Mutter baut den Korb",
+    "ref": "2. Mose 2,2–4",
+    "comparison": "Vergleich-Frauen.jpg"
+  },
+  "tipnr-H6547O": {
+    "file": "Tochter-des-Pharao.jpg",
+    "phase": "Bei der Entdeckung des Kindes im Schilf",
+    "ref": "2. Mose 2,5–6",
+    "comparison": "Vergleich-Frauen.jpg"
+  },
+  "tipnr-H8236": {
+    "file": "Schifra.jpg",
+    "phase": "Hebamme vor dem König",
+    "ref": "2. Mose 1,15–17",
+    "comparison": "Vergleich-Frauen.jpg"
+  },
+  "tipnr-H6326": {
+    "file": "Pua.jpg",
+    "phase": "Antwort der beiden Hebammen",
+    "ref": "2. Mose 1,17–21",
+    "comparison": "Vergleich-Frauen.jpg"
+  },
+  "tipnr-H3091G": {
+    "file": "Josua-Sohn-Nuns.jpg",
+    "phase": "Führung nach Mose",
+    "ref": "Josua 1,1–9",
+    "comparison": "Vergleich-Weitere.jpg"
+  },
+  "tipnr-H3612G": {
+    "file": "Kaleb.jpg",
+    "phase": "Mit 85 bittet er um das Bergland",
+    "ref": "Josua 14,10–13",
+    "comparison": "Vergleich-Weitere.jpg"
+  },
+  "tipnr-H1683H": {
+    "file": "Debora-Richterin.jpg",
+    "phase": "Gericht unter der Palme",
+    "ref": "Richter 4,4–5",
+    "comparison": "Vergleich-Frauen.jpg"
+  },
+  "tipnr-H1301": {
+    "file": "Barak.jpg",
+    "phase": "Befehl und Rückfrage",
+    "ref": "Richter 4,6–10",
+    "comparison": "Vergleich-Weitere.jpg"
+  },
+  "tipnr-H3278": {
+    "file": "Jael.jpg",
+    "phase": "Am Eingang des Zeltes",
+    "ref": "Richter 4,17–20",
+    "comparison": "Vergleich-Frauen.jpg"
+  },
+  "tipnr-H3876G": {
+    "file": "Lot.jpg",
+    "phase": "Entscheidung über das Weideland",
+    "ref": "1. Mose 13,8–12",
+    "comparison": "Vergleich-Weitere.jpg"
+  },
+  "tipnr-H8559G": {
+    "file": "Tamar-Schwiegertochter-Judas.jpg",
+    "phase": "Witwe im Elternhaus",
+    "ref": "1. Mose 38,11",
+    "comparison": "Vergleich-Frauen.jpg"
+  },
+  "tipnr-H2584": {
+    "file": "Hanna.jpg",
+    "phase": "Beim Gebet in Schilo",
+    "ref": "1. Samuel 1,9–16",
+    "comparison": "Vergleich-Frauen.jpg"
+  },
+  "tipnr-H5941": {
+    "file": "Eli.jpg",
+    "phase": "Am Eingang des Heiligtums von Schilo",
+    "ref": "1. Samuel 1,9–17",
+    "comparison": "Vergleich-Weitere.jpg"
+  },
+  "tipnr-H7586G": {
+    "file": "Saul.jpg",
+    "phase": "Als König mit David als Musiker",
+    "ref": "1. Samuel 16,21–23",
+    "comparison": "Vergleich-Weitere.jpg"
+  },
+  "tipnr-H3083H": {
+    "file": "Jonatan.jpg",
+    "phase": "Bei der Freundschaftsgabe an David",
+    "ref": "1. Samuel 18,1–4",
+    "comparison": "Vergleich-Familien.jpg"
+  },
+  "tipnr-H4324G": {
+    "file": "Michal.jpg",
+    "phase": "In der Nacht, in der David flieht",
+    "ref": "1. Samuel 19,11–12",
+    "comparison": "Vergleich-Frauen.jpg"
+  },
+  "tipnr-H0026G": {
+    "file": "Abigail.jpg",
+    "phase": "Auf dem Weg zu David",
+    "ref": "1. Samuel 25,18–24",
+    "comparison": "Vergleich-Frauen.jpg"
+  },
+  "tipnr-H1339": {
+    "file": "Batseba.jpg",
+    "phase": "Als Königsmutter beim Empfang durch Salomo",
+    "ref": "1. Könige 2,19–20",
+    "comparison": "Vergleich-Frauen.jpg"
+  },
+  "tipnr-H5416H": {
+    "file": "Nathan-Prophet.jpg",
+    "phase": "Während seiner Erzählung vor David",
+    "ref": "2. Samuel 12,1–7",
+    "comparison": "Vergleich-Weitere.jpg"
+  },
+  "tipnr-H8010": {
+    "file": "Salomo.jpg",
+    "phase": "Als junger König in Gibeon",
+    "ref": "1. Könige 3,5–12",
+    "comparison": "Vergleich-Familien.jpg"
+  },
+  "tipnr-H4436G": {
+    "file": "Koenigin-von-Saba.jpg",
+    "phase": "Als Besucherin am Hof in Jerusalem",
+    "ref": "1. Könige 10,1–5",
+    "comparison": "Vergleich-Frauen.jpg"
+  },
+  "tipnr-H0477": {
+    "file": "Elisa.jpg",
+    "phase": "Beim Pflügen vor seiner Berufung",
+    "ref": "1. Könige 19,19–21",
+    "comparison": "Vergleich-Weitere.jpg"
+  },
+  "tipnr-H5283I": {
+    "file": "Naaman.jpg",
+    "phase": "Auf der Reise zum Propheten in Israel",
+    "ref": "2. Könige 5,4–9",
+    "comparison": "Vergleich-Weitere.jpg"
+  },
+  "tipnr-H3414L": {
+    "file": "Jeremia.jpg",
+    "phase": "Als Beobachter in der Werkstatt des Töpfers",
+    "ref": "Jeremia 18,1–6",
+    "comparison": "Vergleich-Weitere.jpg"
+  },
+  "tipnr-H1840G": {
+    "file": "Daniel.jpg",
+    "phase": "Als junger Judäer in der Ausbildung in Babylon",
+    "ref": "Daniel 1,3–8",
+    "comparison": "Vergleich-Weitere.jpg"
+  },
+  "tipnr-H4782H": {
+    "file": "Mordechai.jpg",
+    "phase": "Als wachsamer Angehöriger am Königstor",
+    "ref": "Ester 2,19–23",
+    "comparison": "Vergleich-Weitere.jpg"
+  },
+  "zus-judit": {
+    "file": "Judit.jpg",
+    "phase": "In ihrer Dachhütte in Betylua",
+    "ref": "Judit 8,5–6",
+    "comparison": "Vergleich-Frauen.jpg"
+  },
+  "zus-tobias": {
+    "file": "Tobias.jpg",
+    "phase": "Beim Aufbruch aus Ninive",
+    "ref": "Tobit 5,16–17",
+    "comparison": "Vergleich-Familien.jpg"
+  },
+  "zus-tobit": {
+    "file": "Tobit.jpg",
+    "phase": "Als erblindeter Vater in Ninive",
+    "ref": "Tobit 2,9–10",
+    "comparison": "Vergleich-Weitere.jpg"
+  },
+  "zus-sara-tochter-raguels": {
+    "file": "Sara-Tochter-Raguels.jpg",
+    "phase": "Beim Gebet in Ekbatana",
+    "ref": "Tobit 3,10–11",
+    "comparison": "Vergleich-Frauen.jpg"
+  },
+  "zus-raphael": {
+    "file": "Raphael.jpg",
+    "phase": "Als Reisebegleiter unter dem Namen Asarja",
+    "ref": "Tobit 5,12",
+    "comparison": "Vergleich-Familien.jpg"
+  },
+  "zus-anna-frau-tobits": {
+    "file": "Anna-Frau-Tobits.jpg",
+    "phase": "Als Textilarbeiterin in Ninive",
+    "ref": "Tobit 2,11–12",
+    "comparison": "Vergleich-Frauen.jpg"
+  },
+  "zus-judits-hausverwalterin": {
+    "file": "Judits-Hausverwalterin.jpg",
+    "phase": "Beim gemeinsamen Aufbruch mit Judit",
+    "ref": "Judit 10,5–6",
+    "comparison": "Vergleich-Frauen.jpg"
+  },
+  "tipnr-H5830G": {
+    "file": "Esra.jpg",
+    "phase": "Beim Vorlesen am Wassertor",
+    "ref": "Nehemia 8,1–3",
+    "comparison": "Vergleich-Weitere.jpg"
+  },
+  "tipnr-H5166H": {
+    "file": "Nehemia.jpg",
+    "phase": "Als Mundschenk vor dem persischen König",
+    "ref": "Nehemia 2,1–8",
+    "comparison": "Vergleich-Weitere.jpg"
+  },
+  "tipnr-H3124": {
+    "file": "Jona.jpg",
+    "phase": "Unter der verdorrenden Staude bei Ninive",
+    "ref": "Jona 4,6–8",
+    "comparison": "Vergleich-Weitere.jpg"
+  },
+  "tipnr-G1665G": {
+    "file": "Elisabeth.jpg",
+    "phase": "Bei Marias Besuch im judäischen Bergland",
+    "ref": "Lukas 1,39–45",
+    "comparison": "Vergleich-Frauen.jpg"
+  },
+  "tipnr-G2197H": {
+    "file": "Zacharias.jpg",
+    "phase": "Als Priester während seines Dienstes",
+    "ref": "Lukas 1,8–13",
+    "comparison": "Vergleich-Weitere.jpg"
+  },
+  "tipnr-G2501G": {
+    "file": "Josef-von-Nazareth.jpg",
+    "phase": "Als Vater auf der Reise mit dem Kind",
+    "ref": "Matthäus 2,13–15",
+    "comparison": "Vergleich-Familien.jpg"
+  },
+  "tipnr-G0451": {
+    "file": "Hanna-Prophetin.jpg",
+    "phase": "Als hochbetagte Prophetin im Tempel",
+    "ref": "Lukas 2,36–38",
+    "comparison": "Vergleich-Frauen.jpg"
+  },
+  "tipnr-G3136": {
+    "file": "Marta.jpg",
+    "phase": "Bei der Begegnung mit Jesus vor Betanien",
+    "ref": "Johannes 11,20–27",
+    "comparison": "Vergleich-Frauen.jpg"
+  },
+  "tipnr-G3137J": {
+    "file": "Maria-von-Betanien.jpg",
+    "phase": "Als Schwester des verstorbenen Lazarus",
+    "ref": "Johannes 11,28–35",
+    "comparison": "Vergleich-Frauen.jpg"
+  },
+  "tipnr-G2976H": {
+    "file": "Lazarus-von-Betanien.jpg",
+    "phase": "Als Gast beim Mahl in Betanien",
+    "ref": "Johannes 12,1–2",
+    "comparison": "Vergleich-Familien.jpg"
+  },
+  "tipnr-G0406": {
+    "file": "Andreas.jpg",
+    "phase": "Als Fischer am See von Galiläa",
+    "ref": "Matthäus 4,18–20",
+    "comparison": "Vergleich-Familien.jpg"
+  },
+  "tipnr-G2385G": {
+    "file": "Jakobus-Zebedaeus.jpg",
+    "phase": "Bei der Arbeit im Boot des Vaters",
+    "ref": "Markus 1,19–20",
+    "comparison": "Vergleich-Familien.jpg"
+  },
+  "tipnr-G2491H": {
+    "file": "Johannes-Zebedaeus.jpg",
+    "phase": "Bei der Berufung am See",
+    "ref": "Markus 1,19–20",
+    "comparison": "Vergleich-Familien.jpg"
+  },
+  "tipnr-G5376G": {
+    "file": "Philippus-Apostel.jpg",
+    "phase": "Bei seiner Begegnung mit Nathanael",
+    "ref": "Johannes 1,43–46",
+    "comparison": "Vergleich-Familien.jpg"
+  },
+  "tipnr-G3482": {
+    "file": "Nathanael.jpg",
+    "phase": "Bei der Begegnung mit Jesus",
+    "ref": "Johannes 1,47–50",
+    "comparison": "Vergleich-Familien.jpg"
+  },
+  "tipnr-G2381": {
+    "file": "Thomas.jpg",
+    "phase": "Bei der Begegnung mit dem Auferstandenen",
+    "ref": "Johannes 20,26–29",
+    "comparison": "Vergleich-Familien.jpg"
+  },
+  "tipnr-G4252": {
+    "file": "Priska.jpg",
+    "phase": "Bei der Arbeit im Haus in Korinth",
+    "ref": "Apostelgeschichte 18,2–3",
+    "comparison": "Vergleich-Frauen.jpg"
+  },
+  "tipnr-G0207": {
+    "file": "Aquila.jpg",
+    "phase": "Als Zeltmacher in Korinth",
+    "ref": "Apostelgeschichte 18,1–3",
+    "comparison": "Vergleich-Weitere.jpg"
+  },
+  "tipnr-G0625": {
+    "file": "Apollos.jpg",
+    "phase": "Als Redner in Ephesus",
+    "ref": "Apostelgeschichte 18,24–26",
+    "comparison": "Vergleich-Weitere.jpg"
+  },
+  "tipnr-G3070": {
+    "file": "Lydia.jpg",
+    "phase": "Beim Gebet am Fluss vor Philippi",
+    "ref": "Apostelgeschichte 16,13–15",
+    "comparison": "Vergleich-Frauen.jpg"
+  },
+  "tipnr-G4609": {
+    "file": "Silas.jpg",
+    "phase": "Als Reisegefährte in Philippi",
+    "ref": "Apostelgeschichte 16,25–32",
+    "comparison": "Vergleich-Weitere.jpg"
+  },
+  "tipnr-G5095G": {
+    "file": "Timotheus.jpg",
+    "phase": "Als jüngerer Mitarbeiter aus Lystra",
+    "ref": "Apostelgeschichte 16,1–3",
+    "comparison": "Vergleich-Familien.jpg"
+  },
+  "tipnr-G0921G": {
+    "file": "Barnabas.jpg",
+    "phase": "Als Begleiter auf der Reise nach Zypern",
+    "ref": "Apostelgeschichte 13,2–5",
+    "comparison": "Vergleich-Weitere.jpg"
+  },
+  "tipnr-G3138": {
+    "file": "Johannes-Markus.jpg",
+    "phase": "Als Helfer auf der Reise mit Barnabas und Saulus",
+    "ref": "Apostelgeschichte 13,4–5",
+    "comparison": "Vergleich-Familien.jpg"
+  },
+  "tipnr-G2489": {
+    "file": "Johanna.jpg",
+    "phase": "Als Unterstützerin auf der Reise durch Galiläa",
+    "ref": "Lukas 8,1–3",
+    "comparison": "Vergleich-Frauen.jpg"
+  },
+  "sz-samaritanerin-am-jakobsbrunnen": {
+    "file": "Samaritanerin-am-Brunnen.jpg",
+    "phase": "Im Gespräch am Jakobsbrunnen",
+    "ref": "Johannes 4,7–15",
+    "comparison": "Vergleich-Frauen.jpg"
+  },
+  "tipnr-G5000": {
+    "file": "Tabita.jpg",
+    "phase": "Als Jüngerin und Näherin in Joppe",
+    "ref": "Apostelgeschichte 9,36–39",
+    "comparison": "Vergleich-Frauen.jpg"
+  },
+  "tipnr-G2195": {
+    "file": "Zachaeus.jpg",
+    "phase": "Als Gastgeber Jesu in Jericho",
+    "ref": "Lukas 19,5–8",
+    "comparison": "Vergleich-Weitere.jpg"
+  }
+}

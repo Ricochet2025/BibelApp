@@ -1,5 +1,13 @@
 # Auf dem Mac weiterarbeiten
 
+## 6. Dezember 2026 · Build 13
+
+„Bibel-App Test“ 1.0.0 (13) ist auf Saschas iPhone 16 Pro installiert. Xcode hat die Buildnummer auf dem Gerät bestätigt und die App geöffnet.
+
+„Heute“ teilt die sichtbare Versseite mit Motiv, Wortlaut und Fundstelle als PNG. Das iOS-Sperrbildschirm-Widget öffnet die vollständige Tageslesung. „Buch auf einen Blick“ enthält deutsche Offline-Texte für alle 267 Bucheinträge der vier Ausgaben. [Widget einrichten](Sources/Sperrbildschirm-Widget.md) · [Buchüberblicke](Sources/Buchueberblicke.md)
+
+Nach neun belegten Zusammenführungen sind 3.865 Figurendossiers durchsuchbar. Die alten Links funktionieren weiterhin. Der Bibelchat verwendet für diese Personen dieselben Quellen und unterscheidet mögliche Namensgleichheit von einer durch die Textstelle belegten Zuordnung. [Quellen des Personenregisters](Sources/Charakterbibliothek/Quellen-Personenregister.md)
+
 ## 2. Dezember 2026 · Build 6
 
 Auf Saschas iPhone 16 Pro ist „Bibel-App Test“ 1.0.0 (6) installiert. Xcode hat die Buildnummer auf dem Gerät bestätigt. Beim anschließenden Startversuch war das iPhone gesperrt. Der Gerätebuild verwendet die bisherige lokale Testkennung. Das signierte Installationspaket liegt neben dem Repository unter `iPhone-Build/Bibel-App-1.0.0-6.app`.

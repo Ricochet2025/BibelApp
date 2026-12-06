@@ -1,0 +1,3701 @@
+[
+  {
+    "name": "Adam",
+    "basisRef": "1. Mose 5,1–5",
+    "description": "Die Schöpfungserzählung beschreibt Adam als den Menschen, den Gott aus Erde formt und in den Garten Eden setzt. Nach dem Abschied aus dem Garten bestellt er den Acker und wird mit Eva Vater von Kain, Abel und Set.",
+    "designNote": "Für Adam sind die Hände das wiederkehrende Merkmal: zuerst offen über der Erde, später beim Bestellen des Ackers. Haut- und Haarfarbe sind gestalterisch frei.",
+    "phases": [
+      {
+        "label": "Der Mensch im Garten",
+        "ref": "1. Mose 2,7–8",
+        "text": "Gott formt den Menschen aus Erde und setzt ihn in den Garten.",
+        "look": "Breite Fingerkuppen, eine breite Stirn und erdige Schatten verbinden Mensch und Boden.",
+        "presence": "Der erste Atemzug richtet den Oberkörper auf.",
+        "reason": "Die Erzählung beginnt mit der Erschaffung. Eine menschliche Kindheit wird nicht erzählt."
+      },
+      {
+        "label": "Außerhalb des Gartens",
+        "ref": "1. Mose 3,21–24",
+        "text": "Gott bekleidet den Menschen und seine Frau. Adam soll den Boden außerhalb des Gartens bebauen.",
+        "look": "Ein Fellgewand, dieselben Hände jetzt um einen Erdklumpen geschlossen.",
+        "presence": "Ein letzter Blick zurück über die Schulter.",
+        "reason": "Der Ortswechsel hat eine körperlich sichtbare Folge für seinen Alltag."
+      },
+      {
+        "label": "Vater in langer Generationenfolge",
+        "ref": "1. Mose 5,3–5",
+        "text": "Adam zeugt Set und weitere Kinder. Der Abschnitt schließt mit seinem Tod.",
+        "look": "Die Stirn verbreitert sich optisch durch schütteres Haar. Enkelhände liegen neben seinen großen Händen.",
+        "presence": "Ruhig inmitten mehrerer Generationen.",
+        "reason": "Das genealogische Ende erlaubt ein Altersbild ohne frei erfundene Einzelereignisse."
+      }
+    ],
+    "relations": [
+      {
+        "kind": "Ehemann von",
+        "targetName": "Eva",
+        "ref": "1. Mose 3,20–21"
+      },
+      {
+        "kind": "Vater von",
+        "targetName": "Set",
+        "ref": "1. Mose 5,3"
+      }
+    ]
+  },
+  {
+    "name": "Eva",
+    "basisRef": "1. Mose 3,20",
+    "description": "Eva lebt mit Adam im Garten Eden und nimmt im Gespräch mit der Schlange von der verbotenen Frucht. Nach dem Verlust Abels bringt sie Set zur Welt und deutet seine Geburt als Gottes Gabe.",
+    "designNote": "Eine leicht gebogene Nasenlinie und ein offen prüfender Blick machen Eva auch ohne Gartenkulisse kenntlich.",
+    "phases": [
+      {
+        "label": "Begegnung im Garten",
+        "ref": "1. Mose 2,21–25",
+        "text": "Die Frau wird aus der Seite des Menschen gebildet und ihm gegenübergestellt.",
+        "look": "Das Gesicht auf gleicher Höhe wie das Gegenüber, Haare locker um die Schläfen gelegt.",
+        "presence": "Sie steht eigenständig und zugewandt.",
+        "reason": "Die Begegnung eröffnet ihre Geschichte, ohne Kindheitsdarstellung."
+      },
+      {
+        "label": "Gespräch und Entscheidung",
+        "ref": "1. Mose 3,1–7",
+        "text": "Die Frau spricht mit der Schlange, betrachtet die Frucht und gibt ihrem Mann davon.",
+        "look": "Die Augen folgen der Frucht. Ihre offene Hand bleibt deutlich sichtbar.",
+        "presence": "Zunächst prüfend, dann handelnd.",
+        "reason": "Der Text erzählt Wahrnehmung und Entscheidung. Die Fruchtart bleibt offen."
+      },
+      {
+        "label": "Mutterschaft nach dem Verlust",
+        "ref": "1. Mose 4,25",
+        "text": "Eva deutet Sets Geburt nach Abels Tod.",
+        "look": "Dasselbe Profil im Seitenlicht, mit Spuren von Müdigkeit unter den Augen.",
+        "presence": "Sie hält das Kind nah am Körper und spricht seinen Namen.",
+        "reason": "Der neue Name verbindet Geburt und Erinnerung an den verlorenen Sohn."
+      }
+    ],
+    "relations": [
+      {
+        "kind": "Ehefrau von",
+        "targetName": "Adam",
+        "ref": "1. Mose 3,20–21"
+      },
+      {
+        "kind": "Mutter von",
+        "targetName": "Kain",
+        "ref": "1. Mose 4,1"
+      },
+      {
+        "kind": "Mutter von",
+        "targetName": "Abel",
+        "ref": "1. Mose 4,2"
+      }
+    ]
+  },
+  {
+    "name": "Kain",
+    "basisRef": "1. Mose 4,1–2",
+    "description": "Kain, der älteste Sohn Evas, bestellt den Acker. Als Gott Abels Opfer ansieht, tötet Kain seinen Bruder und muss das Land verlassen, auf dem er gearbeitet hat.",
+    "designNote": "Evas älterer Sohn und Ackerbauer. Für das Design eignen sich ein kurzer Hals und eine auffällig breite Daumenwurzel.",
+    "phases": [
+      {
+        "label": "Ackerbauer und Bruder",
+        "ref": "1. Mose 4,2–7",
+        "text": "Kain bringt Ertrag des Ackers. Sein Blick senkt sich nach der unterschiedlichen Aufnahme der Gaben.",
+        "look": "Staub in den Falten der Hände, gesenkter Kopf.",
+        "presence": "Gekränkt, in sich gekehrt.",
+        "reason": "Gaben und Haltung bringen den Konflikt ins Bild."
+      },
+      {
+        "label": "Fortgang nach der Tat",
+        "ref": "1. Mose 4,13–17",
+        "text": "Kain fürchtet um sein Leben, erhält Schutz und zieht fort.",
+        "look": "Dieselbe kräftige Hand beim Packen. Das unspezifizierte Zeichen bleibt außerhalb des Bildausschnitts.",
+        "presence": "Er horcht über die Schulter.",
+        "reason": "Der Text erklärt den Schutz, lässt das Aussehen des Zeichens aber offen."
+      }
+    ],
+    "relations": [
+      {
+        "kind": "Bruder von",
+        "targetName": "Abel",
+        "ref": "1. Mose 4,8–9"
+      },
+      {
+        "kind": "Mutter",
+        "targetName": "Eva",
+        "ref": "1. Mose 4,1"
+      }
+    ]
+  },
+  {
+    "name": "Abel",
+    "basisRef": "1. Mose 4,2",
+    "description": "Abel ist ein Sohn Adams und Evas und hütet Schafe. Er bringt Gott von den Erstlingen seiner Herde ein Opfer und wird von seinem Bruder Kain auf dem Feld getötet.",
+    "designNote": "Das schmale Kinn und eng am Körper geführte Arme unterscheiden den Hirten im Entwurf von seinem Bruder.",
+    "phases": [
+      {
+        "label": "Hirte und Opfernder",
+        "ref": "1. Mose 4,2–5",
+        "text": "Abel hütet Schafe und bringt von den Erstlingen seiner Herde.",
+        "look": "Eine kurze Wolldecke am Unterarm rahmt die schmalen Hände.",
+        "presence": "Er achtet auf die Tiere.",
+        "reason": "Der kurze Bericht trägt eine Arbeitsszene. Weitere Lebensalter sind offen."
+      }
+    ],
+    "relations": [
+      {
+        "kind": "Bruder von",
+        "targetName": "Kain",
+        "ref": "1. Mose 4,8–9"
+      }
+    ]
+  },
+  {
+    "name": "Noah",
+    "basisRef": "1. Mose 6,9–10",
+    "description": "Noah baut auf Gottes Geheiß die Arche, in der seine Familie und die Tiere die Flut überleben. Auf trockenem Land baut er einen Altar, und Gott schließt einen Bund mit ihm und allen Lebewesen.",
+    "designNote": "Als Familienvater erhält Noah breite Backenknochen und kräftige, kantige Hände, die Maße und Abstände prüfen.",
+    "phases": [
+      {
+        "label": "Bau und Vorbereitung",
+        "ref": "1. Mose 6,13–22",
+        "text": "Noah erhält Anweisung zur Arche und führt sie aus.",
+        "look": "Ein Maßholz unter dem Arm und helle Holzspäne in der Kleidung.",
+        "presence": "Mit beiden Händen richtet er ein Bauteil aus.",
+        "reason": "Maße und Bauauftrag machen eine konkrete Arbeitsszene möglich."
+      },
+      {
+        "label": "Land nach der Flut",
+        "ref": "1. Mose 8,13–20",
+        "text": "Noah sieht die trocknende Erde, verlässt mit den Seinen die Arche und baut einen Altar.",
+        "look": "Geöffneter Mantel und dieselbe breite Gesichtsform, nun im Außenlicht.",
+        "presence": "Er tastet mit einem Fuß nach Boden.",
+        "reason": "Ein räumlicher und familiärer Neubeginn."
+      },
+      {
+        "label": "Spätes Leben als Weinbauer",
+        "ref": "1. Mose 9,20–24",
+        "text": "Auf den Weinbau folgt die Episode in Noahs Zelt.",
+        "look": "Weinreben statt Baugerät. Die Decke der Söhne begrenzt den Bildausschnitt.",
+        "presence": "Verletzlich im Familienkreis.",
+        "reason": "Seine Rolle nach der Flut unterscheidet sich vom Archebau."
+      }
+    ],
+    "aliases": [
+      "Noa"
+    ],
+    "artwork": [
+      24
+    ],
+    "relations": [
+      {
+        "kind": "Vater von",
+        "targetName": "Sem",
+        "ref": "1. Mose 6,10"
+      },
+      {
+        "kind": "Vater von",
+        "targetName": "Ham",
+        "ref": "1. Mose 6,10"
+      },
+      {
+        "kind": "Vater von",
+        "targetName": "Jafet",
+        "ref": "1. Mose 6,10"
+      }
+    ]
+  },
+  {
+    "name": "Abraham",
+    "basisRef": "1. Mose 17,5",
+    "description": "Abraham zieht mit Sara aus Haran fort, nachdem Gott ihm Land und Nachkommen zugesagt hat. Er wird Vater Ismaels und Isaaks und erhält als Zeichen des Bundes seinen neuen Namen.",
+    "designNote": "Markante, fast waagerechte Brauen, ein schmaler Nasenrücken und ein zur Seite geneigter Kopf bleiben durch den Namenswechsel erhalten.",
+    "phases": [
+      {
+        "label": "Aufbruch als Abram",
+        "ref": "1. Mose 12,4–5",
+        "text": "Abram verlässt Haran mit Sarai und Lot. Der Text nennt 75 Jahre.",
+        "look": "Ergrautes Schläfenhaar, ein zusammengerolltes Zelttuch unter dem Arm.",
+        "presence": "Er dreht sich beim Aufbruch noch einmal zu den Mitreisenden.",
+        "reason": "Bereits der erste datierte Aufbruch gehört ins fortgeschrittene Erwachsenenleben."
+      },
+      {
+        "label": "Zusage unter dem Sternenhimmel",
+        "ref": "1. Mose 15,2–6",
+        "text": "Kinderlos spricht Abram seine Sorge aus und wird unter den Himmel geführt.",
+        "look": "Dunkle Zeltkante unter dem seitlich beleuchteten Gesicht.",
+        "presence": "Sein Blick wandert von der leeren Hand zu den Sternen.",
+        "reason": "So bleibt der Augenblick vor der Geburt der Söhne erkennbar."
+      },
+      {
+        "label": "Neuer Name im hohen Alter",
+        "ref": "1. Mose 17,1–6",
+        "text": "Der 99-jährige Abram erhält den Namen Abraham und die Verheißung vieler Nachkommen.",
+        "look": "Klarere Stirnfalten, derselbe Nasenrücken und tiefer am Brustbein gebundener Mantel.",
+        "presence": "Vor der Anrede liegt er auf dem Angesicht.",
+        "reason": "Der Namenswechsel ist eine im Text datierte Zäsur."
+      },
+      {
+        "label": "Vater und Abschied",
+        "ref": "1. Mose 25,7–10",
+        "text": "Abraham stirbt im hohen Alter. Isaak und Ismael begraben ihn bei Sara.",
+        "look": "In der Abschiedsszene führen die beiden Söhne den Blick zum Grab.",
+        "presence": "Abrahams Anwesenheit wird durch die Trauergemeinschaft getragen.",
+        "reason": "Die Erzählung endet mit beiden Söhnen und dem Familiengrab."
+      }
+    ],
+    "aliases": [
+      "Abram"
+    ],
+    "artwork": [
+      40,
+      121
+    ],
+    "relations": [
+      {
+        "kind": "Ehemann von",
+        "targetName": "Sara",
+        "ref": "1. Mose 17,15–16"
+      },
+      {
+        "kind": "Vater von",
+        "targetName": "Ismael",
+        "ref": "1. Mose 16,15–16"
+      },
+      {
+        "kind": "Vater von",
+        "targetName": "Isaak",
+        "ref": "1. Mose 21,3"
+      }
+    ]
+  },
+  {
+    "name": "Sara",
+    "basisRef": "1. Mose 17,15–16",
+    "description": "Sara zieht mit Abraham nach Kanaan und lacht, als ihr im hohen Alter ein Sohn angekündigt wird. Nach Isaaks Geburt spricht sie selbst davon, dass Gott ihr ein Lachen bereitet habe.",
+    "designNote": "Eine leicht gewölbte Oberlippe, wache Mundwinkel und langgliedrige Hände verbinden Sarai und Sara.",
+    "phases": [
+      {
+        "label": "Unterwegs als Sarai",
+        "ref": "1. Mose 12,4–5",
+        "text": "Sarai verlässt mit Abram Haran.",
+        "look": "Zwei verschiedenfarbige Nähte am Reisegurt als frei gewähltes Merkmal.",
+        "presence": "Sie verstaut selbst die letzte Rolle im Gepäck.",
+        "reason": "Hier trägt sie noch ihren früheren Namen."
+      },
+      {
+        "label": "Gelächter an der Zeltöffnung",
+        "ref": "1. Mose 18,9–15",
+        "text": "Die als alt bezeichnete Sara hört die Ankündigung und lacht für sich.",
+        "look": "Graues Haar am Scheitel, der Zeltsaum halb vor dem Mund.",
+        "presence": "Verhaltenes Lachen geht in Erschrecken über.",
+        "reason": "Die ausdrücklich erzählte Altersphase und der wechselnde Gesichtsausdruck tragen die Szene."
+      },
+      {
+        "label": "Mutter Isaaks",
+        "ref": "1. Mose 21,1–7",
+        "text": "Sara gebiert Isaak und spricht über Lachen und Stillen in ihrem Alter.",
+        "look": "Graues Haar und Hände bleiben von der Zeltszene her vertraut. Einen Finger umschließt das Kind.",
+        "presence": "Ihr Blick gilt zuerst dem Kind und dann den anderen.",
+        "reason": "Das frühere Lachen erhält einen neuen Klang."
+      }
+    ],
+    "aliases": [
+      "Sarai",
+      "Sarah"
+    ],
+    "relations": [
+      {
+        "kind": "Ehefrau von",
+        "targetName": "Abraham",
+        "ref": "1. Mose 17,15–16"
+      },
+      {
+        "kind": "Mutter von",
+        "targetName": "Isaak",
+        "ref": "1. Mose 21,1–3"
+      }
+    ]
+  },
+  {
+    "name": "Hagar",
+    "basisRef": "1. Mose 16,1",
+    "description": "Hagar, Saras ägyptische Magd, flieht während ihrer Schwangerschaft und begegnet in der Wüste einem Boten Gottes. Als sie später mit Ismael fortgeschickt wird, findet sie Wasser und zieht ihren Sohn in der Wüste auf.",
+    "designNote": "Ägyptische Magd Sarais und Mutter Ismaels. Eine asymmetrische Haarteilung und ein eng am Ellbogen gefasstes Tuch dienen als individuelle Entwurfsmerkmale.",
+    "phases": [
+      {
+        "label": "Schwanger am Wasser",
+        "ref": "1. Mose 16,6–11",
+        "text": "Auf der Flucht trifft Hagar an einer Wasserquelle einen Boten und hört den Namen ihres künftigen Sohnes.",
+        "look": "Eine Hand umfasst die andere am Handgelenk. Am Boden zeichnet sich die Quelle ab.",
+        "presence": "Sie hält an und hört zu.",
+        "reason": "Dies ist die erste Wüstenszene, vor der Geburt."
+      },
+      {
+        "label": "Mutter auf dem Weg nach Beerscheba",
+        "ref": "1. Mose 21,14–20",
+        "text": "Das Wasser geht aus. Hagar entfernt sich vom Knaben, sieht später den Brunnen und gibt ihm zu trinken.",
+        "look": "Ein leerer Schlauch und die weite Strecke zwischen ihr und dem Kind bestimmen das Bild.",
+        "presence": "Aus abgewandtem Sitzen wird entschlossenes Handeln.",
+        "reason": "Hier ist Ismael bereits geboren. Es handelt sich um eine zweite Erzählung."
+      }
+    ],
+    "aliases": [
+      "Agar"
+    ],
+    "artwork": [
+      41
+    ],
+    "relations": [
+      {
+        "kind": "Mutter von",
+        "targetName": "Ismael",
+        "ref": "1. Mose 16,15–16"
+      }
+    ]
+  },
+  {
+    "name": "Ismael",
+    "basisRef": "1. Mose 16,15–16",
+    "description": "Ismael ist der Sohn Hagars und Abrahams. Nach dem Abschied vom Haushalt seines Vaters wächst er in der Wüste auf, wird Bogenschütze und lebt in Paran.",
+    "designNote": "Sohn Hagars und Abrahams. Als wiederkehrendes Merkmal eignet sich eine einzelne widerspenstige Haarsträhne an der Schläfe.",
+    "phases": [
+      {
+        "label": "Geburt und Name",
+        "ref": "1. Mose 16,15–16",
+        "text": "Hagar gebiert Abram einen Sohn, dem er den Namen Ismael gibt.",
+        "look": "Kindliche Proportionen und feiner Haaransatz, ohne Schmuck oder Attribute des erwachsenen Jägers.",
+        "presence": "Der Säugling liegt im Schutz der Erwachsenen.",
+        "reason": "Geburt und spätere Wüstenepisode dürfen verschiedene Entwicklungsstände zeigen."
+      },
+      {
+        "label": "Knabe in der Wüste",
+        "ref": "1. Mose 21,15–20",
+        "text": "Wasser fehlt. Seine Stimme wird gehört, und Hagar gibt ihm zu trinken.",
+        "look": "Niedriger Standort beim Strauch, ausgetrocknete Lippen, das Wassergefäß im Vordergrund.",
+        "presence": "Erschöpft, auf Zuwendung angewiesen.",
+        "reason": "Die Szene benennt ihn als Knaben, ohne hier ein Alter anzugeben."
+      },
+      {
+        "label": "Bogenschütze in Paran",
+        "ref": "1. Mose 21,20–21",
+        "text": "Ismael wächst heran, wird Bogenschütze und wohnt in der Wüste Paran.",
+        "look": "Nun hebt die Hand selbst den Bogen an. Das Haarmerkmal bleibt.",
+        "presence": "Er prüft den Horizont mit seitlich gedrehtem Oberkörper.",
+        "reason": "Der Text nennt Tätigkeit und Wohnort des Herangewachsenen."
+      }
+    ],
+    "aliases": [
+      "Ismail"
+    ],
+    "relations": [
+      {
+        "kind": "Mutter",
+        "targetName": "Hagar",
+        "ref": "1. Mose 16,15–16"
+      },
+      {
+        "kind": "Vater",
+        "targetName": "Abraham",
+        "ref": "1. Mose 16,15–16"
+      },
+      {
+        "kind": "Halbbruder von",
+        "targetName": "Isaak",
+        "ref": "1. Mose 25,9"
+      }
+    ]
+  },
+  {
+    "name": "Isaak",
+    "basisRef": "1. Mose 21,3",
+    "description": "Isaak ist der Sohn Saras und Abrahams und heiratet Rebekka. Im Alter will er seinem älteren Sohn Esau den Segen geben, doch Jakob tritt an dessen Stelle.",
+    "designNote": "Für Isaak ein langes Gesicht mit weicher Kinnspitze. Von den abgetasteten Materialien Holz, Stein und Fell lässt sich sein Leben erzählen.",
+    "phases": [
+      {
+        "label": "Säugling im Zelt",
+        "ref": "1. Mose 21,1–8",
+        "text": "Die Geburt und später das Fest der Entwöhnung bilden zwei erste Lebensmarken.",
+        "look": "Feines Haar, runde Wangen und die längliche Kinnlinie nur angedeutet.",
+        "presence": "Er wendet den Kopf zu Sara.",
+        "reason": "Der Text zeigt zunächst ein kleines Kind."
+      },
+      {
+        "label": "Sohn auf dem Weg nach Morija",
+        "ref": "1. Mose 22,5–8",
+        "text": "Isaak trägt das Holz und fragt nach dem Opfertier.",
+        "look": "Ein Stoffpolster trennt Schulter und Holz. Sein Blick sucht das Gesicht des Vaters.",
+        "presence": "Er geht selbständig und stellt eine konkrete Frage.",
+        "reason": "Er ist hier älter als bei der Entwöhnung. Eine genaue Altersangabe fehlt."
+      },
+      {
+        "label": "Begegnung mit Rebekka",
+        "ref": "1. Mose 24,63–67",
+        "text": "Isaak begegnet Rebekka, nimmt sie zur Frau und findet Trost nach dem Tod seiner Mutter.",
+        "look": "Die lange Gesichtsform tritt deutlicher hervor, das Feld bildet einen offenen Bildraum.",
+        "presence": "Er wendet sich den Ankommenden zu.",
+        "reason": "Die Erzählung führt ihn in die Rolle des Ehemanns."
+      },
+      {
+        "label": "Alternder Vater beim Segen",
+        "ref": "1. Mose 27,21–27",
+        "text": "Isaak tastet Jakobs Hände ab, hört die Stimme und riecht an der Kleidung.",
+        "look": "Die Finger suchen sorgfältig nach den Armen. Die Augen orientieren sich kaum an der Handbewegung.",
+        "presence": "Er wartet auf die Sinneseindrücke vor dem Segen.",
+        "reason": "Die Schilderung erschließt die Szene über Tasten, Hören und Riechen."
+      }
+    ],
+    "aliases": [
+      "Isaac"
+    ],
+    "artwork": [
+      121
+    ],
+    "relations": [
+      {
+        "kind": "Mutter",
+        "targetName": "Sara",
+        "ref": "1. Mose 21,1–3"
+      },
+      {
+        "kind": "Vater",
+        "targetName": "Abraham",
+        "ref": "1. Mose 21,3"
+      },
+      {
+        "kind": "Ehemann von",
+        "targetName": "Rebekka",
+        "ref": "1. Mose 24,67"
+      }
+    ]
+  },
+  {
+    "name": "Rebekka",
+    "basisRef": "1. Mose 24,15–16",
+    "description": "Rebekka tränkt am Brunnen den Reisenden aus Abrahams Haus und dessen Kamele und entscheidet sich, mit ihm zu Isaak zu ziehen. Später verhilft sie ihrem Sohn Jakob zu dem Segen, den Isaak Esau geben will.",
+    "designNote": "Für Rebekka wählen wir ein eher kompaktes Gesicht mit sanft gerundeten Kieferwinkeln. Die Brauen verlaufen in Ruhe annähernd waagerecht. Am Brunnen hebt sie den Blick vom Krug und wendet sich dem Reisenden zu.",
+    "phases": [
+      {
+        "label": "Junge Frau am Brunnen",
+        "ref": "1. Mose 24,15–20",
+        "text": "Sie steigt mit dem Krug zur Quelle hinab und schöpft auch für die Kamele.",
+        "look": "Das leicht gedrehte Gesicht lässt die Rundung des Kiefers erkennen. Der Krug liegt eng an der Hüfte, der Ärmel ist vom Schöpfen nass.",
+        "presence": "Sie hält beim Schöpfen kurz inne und schaut den Reisenden an, bevor sie sich den Kamelen zuwendet.",
+        "reason": "Das mehrmalige Wasserschöpfen und Rebekkas Angebot an den Reisenden sind erzählt. Die Gesichtsform ist eine freie Gestaltung, die auch in einer ruhigen Ansicht erkennbar bleibt."
+      },
+      {
+        "label": "Eigene Reiseentscheidung",
+        "ref": "1. Mose 24,57–61",
+        "text": "Gefragt, ob sie mitreisen will, stimmt Rebekka zu und bricht auf.",
+        "look": "Als sie den Kopf zur Antwort hebt, bleibt die ruhige Brauenlinie zu sehen. Neben ihr liegt das Bündel für die Reise bereit.",
+        "presence": "Sie antwortet aus der Gruppe heraus.",
+        "reason": "Der Entschluss erscheint im Text in ihrer eigenen Rede."
+      },
+      {
+        "label": "Mutter der erwachsenen Söhne",
+        "ref": "1. Mose 27,5–17",
+        "text": "Rebekka hört Isaaks Auftrag an Esau und bereitet mit Jakob die Täuschung vor.",
+        "look": "Der sanfte Kieferbogen und der Verlauf der Brauen lassen die jüngere Rebekka wiedererkennen. Neben dem Mund zeichnen sich feine Linien ab, während ihre Hände die Felle anlegen.",
+        "presence": "Rasch in der Vorbereitung, ihre Augen auf Jakob gerichtet.",
+        "reason": "Der Familienkonflikt verändert ihre Rolle, ohne dass ihr Alter genannt wird."
+      }
+    ],
+    "aliases": [
+      "Rebecca"
+    ],
+    "relations": [
+      {
+        "kind": "Ehefrau von",
+        "targetName": "Isaak",
+        "ref": "1. Mose 24,67"
+      },
+      {
+        "kind": "Mutter von",
+        "targetName": "Esau",
+        "ref": "1. Mose 25,24–26"
+      },
+      {
+        "kind": "Mutter von",
+        "targetName": "Jakob",
+        "ref": "1. Mose 25,24–26"
+      },
+      {
+        "kind": "Schwester von",
+        "targetName": "Laban",
+        "ref": "1. Mose 24,29"
+      }
+    ]
+  },
+  {
+    "name": "Esau",
+    "basisRef": "1. Mose 25,25",
+    "description": "Esau, der ältere Zwillingsbruder Jakobs, ist Jäger und verkauft sein Erstgeburtsrecht für ein Essen. Nach dem Streit um den väterlichen Segen begegnet er Jakob viele Jahre später wieder und umarmt ihn.",
+    "designNote": "Bei der Geburt rötlich und stark behaart beschrieben. Dicke Unterarme dienen als Wiedererkennungsmerkmal. Behaarung wird nie als moralisches Urteil eingesetzt.",
+    "phases": [
+      {
+        "label": "Erstgeborener Zwilling",
+        "ref": "1. Mose 25,24–26",
+        "text": "Esau wird vor Jakob geboren. Seine Haut wird als rötlich und sein Körper als behaart geschildert.",
+        "look": "Zartes rötliches Haar im seitlich einfallenden Licht.",
+        "presence": "Er liegt dicht bei seinem Zwilling.",
+        "reason": "Die Schilderung gibt ausnahmsweise ein Merkmal direkt bei der Geburt."
+      },
+      {
+        "label": "Jäger und älterer Sohn",
+        "ref": "1. Mose 27,30–38",
+        "text": "Esau bringt das Wildgericht und erfährt vom Segen über seinen Bruder.",
+        "look": "Dieselben kräftigen Unterarme, eine Schale noch in den Händen.",
+        "presence": "Vom erwartungsvollen Eintreten zum lauten Aufschrei.",
+        "reason": "Der Text gibt dem Übersehenen eine hörbare Reaktion."
+      },
+      {
+        "label": "Begegnung mit Jakob",
+        "ref": "1. Mose 33,3–4",
+        "text": "Esau läuft Jakob entgegen, umarmt und küsst ihn. Beide weinen.",
+        "look": "Leere Arme öffnen sich weit, Kleidung des Reisenden.",
+        "presence": "Die schnelle Bewegung geht in eine lange Berührung über.",
+        "reason": "Die Umarmung erzählt eine andere Form seiner Kraft."
+      }
+    ],
+    "aliases": [
+      "Edom"
+    ],
+    "relations": [
+      {
+        "kind": "Zwillingsbruder von",
+        "targetName": "Jakob",
+        "ref": "1. Mose 25,24–26"
+      },
+      {
+        "kind": "Vater",
+        "targetName": "Isaak",
+        "ref": "1. Mose 25,25–26"
+      },
+      {
+        "kind": "Mutter",
+        "targetName": "Rebekka",
+        "ref": "1. Mose 25,28"
+      }
+    ]
+  },
+  {
+    "name": "Jakob",
+    "basisRef": "1. Mose 25,26",
+    "description": "Jakob, Sohn Isaaks und Rebekkas, verlässt nach dem Streit mit Esau sein Elternhaus und gründet bei Laban eine Familie. Er erhält nach einem nächtlichen Ringen den Namen Israel und zieht im Alter zu seinem Sohn Josef nach Ägypten.",
+    "designNote": "Ein schmales Gesicht und ungleich hoch stehende Brauen bleiben erkennbar. Vom Kampf am Jabbok an verändert sich sein Gang.",
+    "phases": [
+      {
+        "label": "Zweiter Zwilling",
+        "ref": "1. Mose 25,24–27",
+        "text": "Jakob hält bei der Geburt Esaus Ferse. Später wird er als Mann bei den Zelten beschrieben.",
+        "look": "Eine kleine Hand schließt sich um die Ferse des Bruders.",
+        "presence": "Die beiden Kinder bilden eine gemeinsame Silhouette.",
+        "reason": "Die Geburtsgeste ist konkreter als ein erfundenes Kinderporträt."
+      },
+      {
+        "label": "Allein auf dem Weg",
+        "ref": "1. Mose 28,10–17",
+        "text": "Jakob übernachtet unterwegs mit einem Stein im Kopfbereich und träumt.",
+        "look": "Reisemantel, seitlich ruhender Kopf und ein Stein als fester Bildanker.",
+        "presence": "Im Schlaf ungeschützt, beim Erwachen aufgerichtet.",
+        "reason": "Die Reise nach Haran trennt diesen Abschnitt von seiner Zeit im Elternhaus."
+      },
+      {
+        "label": "Der neue Name",
+        "ref": "1. Mose 32,25–32",
+        "text": "Nach dem nächtlichen Ringen erhält Jakob den Namen Israel. Seine Hüfte ist betroffen.",
+        "look": "Anspannung um das Hüftgelenk statt einer beliebigen sichtbaren Wunde.",
+        "presence": "Sein Gewicht wandert auf die andere Seite.",
+        "reason": "Der körperliche Einschnitt macht spätere Bewegungen wiedererkennbar."
+      },
+      {
+        "label": "Alter Vater in Ägypten",
+        "ref": "1. Mose 48,8–15",
+        "text": "Seine Augen sind schwach. Jakob zieht Josefs Söhne an sich und kreuzt beim Segen die Hände.",
+        "look": "Gefurchte Hände, die Kinnlinie wie beim jungen Reisenden.",
+        "presence": "Er lässt die Kinder nahe genug herantreten, um sie zu berühren.",
+        "reason": "Die Geste schließt den Bogen vom Festhalten bei der Geburt zu einem bewusst gegebenen Segen."
+      }
+    ],
+    "aliases": [
+      "Israel"
+    ],
+    "artwork": [
+      42
+    ],
+    "relations": [
+      {
+        "kind": "Zwillingsbruder von",
+        "targetName": "Esau",
+        "ref": "1. Mose 25,24–26"
+      },
+      {
+        "kind": "Ehemann von",
+        "targetName": "Lea",
+        "ref": "1. Mose 29,23–28"
+      },
+      {
+        "kind": "Ehemann von",
+        "targetName": "Rahel",
+        "ref": "1. Mose 29,28–30"
+      },
+      {
+        "kind": "Vater von",
+        "targetName": "Josef",
+        "ref": "1. Mose 37,2–3"
+      }
+    ]
+  },
+  {
+    "name": "Lea",
+    "basisRef": "1. Mose 29,16–17",
+    "description": "Lea ist Labans ältere Tochter und wird vor ihrer Schwester Rahel mit Jakob verheiratet. Bei der Namengebung ihrer ersten Söhne spricht sie von ihrem Wunsch nach Jakobs Liebe und bei Juda von ihrem Dank an Gott.",
+    "designNote": "Für Lea wählen wir ein breites, rundes Gesicht. Die Fülle der Wangen sitzt tief und geht weich in das kurze, runde Kinn über. Entspannte Oberlider bilden eine ruhige Linie. Am Nasenansatz hat Lea eine leichte Ähnlichkeit mit ihrer Schwester Rahel. Die Augenbeschreibung in 1. Mose 29,17 wird unterschiedlich verstanden. Die Lidlinie ist eine zeichnerische Entscheidung.",
+    "phases": [
+      {
+        "label": "Ältere Tochter Labans",
+        "ref": "1. Mose 29,16–23",
+        "text": "Lea wird neben ihrer jüngeren Schwester vorgestellt und von Laban zu Jakob gebracht.",
+        "look": "Bei ihrer Vorstellung als ältere Schwester (1. Mose 29,16–17) fällt zuerst der weiche Bogen von den vollen Wangen zum kurzen Kinn auf. Das zurückgenommene Haar gibt die Gesichtsränder frei.",
+        "presence": "Sie steht im Bild in Reichweite ihrer Schwester.",
+        "reason": "Die erste Familienkonstellation geht ihrer Rolle als Mutter voraus."
+      },
+      {
+        "label": "Mutter und Namengeberin",
+        "ref": "1. Mose 29,31–35",
+        "text": "Bei den Geburten spricht Lea über Zurücksetzung, Hoffnung und schließlich Lob.",
+        "look": "Die tiefe Wangenfülle und die ruhigen Oberlider bleiben beim Blick auf das Kind sichtbar. Der leicht geöffnete Mund hält den Augenblick der Namengebung fest.",
+        "presence": "Sie gibt den Kindern Namen und deutet ihr eigenes Erleben.",
+        "reason": "Ihre direkten Reden verhindern, dass sie allein als Rivalin erscheint."
+      }
+    ],
+    "aliases": [
+      "Leah"
+    ],
+    "relations": [
+      {
+        "kind": "Schwester von",
+        "targetName": "Rahel",
+        "ref": "1. Mose 29,16–17"
+      },
+      {
+        "kind": "Ehefrau von",
+        "targetName": "Jakob",
+        "ref": "1. Mose 29,23–28"
+      },
+      {
+        "kind": "Mutter von",
+        "targetName": "Juda",
+        "ref": "1. Mose 29,35"
+      }
+    ]
+  },
+  {
+    "name": "Rahel",
+    "basisRef": "1. Mose 29,6–9",
+    "description": "Rahel hütet die Herde ihres Vaters Laban, als sie Jakob am Brunnen begegnet. Sie wird Mutter Josefs und stirbt unterwegs bei der Geburt Benjamins.",
+    "designNote": "Rahels Gesicht hat im Entwurf ein etwas längeres Oval als Leas. Die Wangen sind weich gerundet, Stirn und Nasenrücken gehen sanft ineinander über. Am Nasenansatz kann eine kleine Ähnlichkeit mit ihrer Schwester anklingen. In der Studie am Brunnen rahmen feine Locken das Gesicht. Im Seitenblick hebt sich ein Mundwinkel leicht. Das sind freie Details für diese Szene.",
+    "phases": [
+      {
+        "label": "Hirtin am Brunnen",
+        "ref": "1. Mose 29,6–12",
+        "text": "Rahel kommt mit den Schafen ihres Vaters. Jakob begegnet ihr an der Tränke.",
+        "look": "Im Halbprofil am Brunnen sind die weiche Wangenkontur und der sanfte Übergang von der Stirn zur Nase zu sehen. Ein gebundener Gürtel lässt das Gewand bei der Arbeit frei.",
+        "presence": "Ihr Körper weist zur Herde, der Kopf zum Gespräch.",
+        "reason": "Die Szene nennt Rahel als Hirtin bei den Schafen ihres Vaters. Das Halbprofil macht den entworfenen Gesichtsverlauf sichtbar."
+      },
+      {
+        "label": "Mutter Josefs",
+        "ref": "1. Mose 30,22–24",
+        "text": "Nach langer Kinderlosigkeit bringt sie Josef zur Welt und erklärt seinen Namen.",
+        "look": "Eine lose Strähne fällt Rahel über die Schläfe, als sie sich Josef zuneigt. In der geneigten Ansicht bleibt das längere Gesichtsoval erkennbar.",
+        "presence": "Sie spricht, während sie den Säugling ansieht.",
+        "reason": "Der Name bündelt ihre erlebte Scham und ihre Hoffnung."
+      },
+      {
+        "label": "Benjamins Geburt unterwegs",
+        "ref": "1. Mose 35,16–20",
+        "text": "Nahe Efrata stirbt Rahel bei der Geburt. Der Vater gibt dem Kind den Namen Benjamin.",
+        "look": "Die Hebamme bleibt neben Rahel im Bild. Beim Blick zu ihrem Kind ist Rahels Gesicht im Halbprofil zu sehen. Das Licht fällt über ihre Wange.",
+        "presence": "Rahels Aufmerksamkeit gilt dem Kind.",
+        "reason": "Die Erzählung setzt Reise, Geburt, Namengebung und Tod eng nebeneinander."
+      }
+    ],
+    "aliases": [
+      "Rachel"
+    ],
+    "relations": [
+      {
+        "kind": "Schwester von",
+        "targetName": "Lea",
+        "ref": "1. Mose 29,16–17"
+      },
+      {
+        "kind": "Ehefrau von",
+        "targetName": "Jakob",
+        "ref": "1. Mose 29,28–30"
+      },
+      {
+        "kind": "Mutter von",
+        "targetName": "Josef",
+        "ref": "1. Mose 30,22–24"
+      },
+      {
+        "kind": "Mutter von",
+        "targetName": "Benjamin",
+        "ref": "1. Mose 35,16–18"
+      }
+    ]
+  },
+  {
+    "name": "Josef",
+    "basisRef": "1. Mose 37,2–3",
+    "description": "Josef, Sohn Jakobs und Rahels, wird nach Ägypten verkauft und kommt dort aus dem Gefängnis an den Hof des Pharao. Als seine Brüder während der Hungersnot um Getreide bitten, erkennt er sie wieder und sorgt für den Umzug der Familie.",
+    "designNote": "Josef, der Sohn Jakobs, erhält im Entwurf fein geschwungene Brauen und ein schmales Kinn wie sein Vater. Kleidung und Haartracht verändern sich mit seiner Stellung.",
+    "phases": [
+      {
+        "label": "Siebzehnjähriger im Familienverband",
+        "ref": "1. Mose 37,2–4",
+        "text": "Josef ist siebzehn, hütet mit den Brüdern und erhält vom Vater einen besonderen Rock.",
+        "look": "Noch schmale Schultern. Das auffällige Gewand macht ihn in der Gruppe sichtbar.",
+        "presence": "Er richtet sich bei der Übergabe zu seinem Vater aus.",
+        "reason": "Jugendalter und Bevorzugung sind ausdrücklich belegt."
+      },
+      {
+        "label": "Gefangener mit Verantwortung",
+        "ref": "1. Mose 39,20–23",
+        "text": "Im Gefängnis erhält Josef vom Aufseher Aufgaben für die anderen Gefangenen.",
+        "look": "Einfaches Gewand, wiedererkennbare Brauen. Der besondere Rock gehört in die frühere Szene.",
+        "presence": "Er behält Mitgefangene und Abläufe im Blick.",
+        "reason": "Ort und Einfluss haben sich zugleich geändert."
+      },
+      {
+        "label": "Dreißigjähriger im Amt",
+        "ref": "1. Mose 41,42–49",
+        "text": "Josef ist dreißig beim Eintritt in den Dienst des Pharao. Siegelring, feines Leinen und Halskette kennzeichnen die Einsetzung.",
+        "look": "Die Form des Gesichts bleibt, Hals und Hände werden durch die Amtszeichen gerahmt.",
+        "presence": "Er überblickt bei der Einlagerung die Getreidemengen.",
+        "reason": "Konkrete Insignien und das ausdrücklich genannte Alter tragen den Sprung ins Erwachsenenleben."
+      },
+      {
+        "label": "Bruder beim Wiedererkennen",
+        "ref": "1. Mose 45,1–5",
+        "text": "Josef lässt andere hinausgehen, weint und gibt sich seinen Brüdern zu erkennen.",
+        "look": "Das Leinen des Amtsträgers bleibt sichtbar. Offenes Gesicht mit feuchten Wangen.",
+        "presence": "Er bittet die Brüder näher zu kommen.",
+        "reason": "Die Machtstellung bleibt bestehen, doch die Körpersprache wird familiär."
+      },
+      {
+        "label": "Alter und Vermächtnis",
+        "ref": "1. Mose 50,22–26",
+        "text": "Josef erlebt Nachkommen, lässt die Brüder wegen seiner Gebeine schwören und stirbt mit 110 Jahren.",
+        "look": "Silbrige Schläfen, der Hals weniger geschmückt. Die jüngeren Hände umrahmen seine.",
+        "presence": "Er spricht zu den Bleibenden.",
+        "reason": "Das ausdrücklich erzählte hohe Alter setzt einen eigenständigen Schlusspunkt."
+      }
+    ],
+    "aliases": [
+      "Joseph"
+    ],
+    "artwork": [
+      43,
+      122
+    ],
+    "relations": [
+      {
+        "kind": "Vater",
+        "targetName": "Jakob",
+        "ref": "1. Mose 37,2–3"
+      },
+      {
+        "kind": "Mutter",
+        "targetName": "Rahel",
+        "ref": "1. Mose 30,22–24"
+      },
+      {
+        "kind": "Bruder von",
+        "targetName": "Benjamin",
+        "ref": "1. Mose 35,24"
+      },
+      {
+        "kind": "Vater von",
+        "targetName": "Ephraim",
+        "ref": "1. Mose 41,50–52"
+      },
+      {
+        "kind": "Vater von",
+        "targetName": "Manasse",
+        "ref": "1. Mose 41,50–52"
+      }
+    ]
+  },
+  {
+    "name": "Benjamin",
+    "basisRef": "1. Mose 35,18",
+    "description": "Benjamin ist der jüngste Sohn Jakobs und Rahels, die bei seiner Geburt stirbt. In Ägypten lässt Josef einen silbernen Becher in Benjamins Getreidesack legen und stellt seine Brüder damit vor die Frage, ob sie den Jüngsten zurücklassen.",
+    "designNote": "Der jüngste Sohn Jakobs erhält Rahels Stirnprofil. Ein sichtbarer Größenunterschied zu Josef gehört ins Geburtsbild, nicht automatisch in jede spätere Szene.",
+    "phases": [
+      {
+        "label": "Kind zweier Namen",
+        "ref": "1. Mose 35,16–18",
+        "text": "Rahel gibt dem Neugeborenen im Sterben einen Namen. Sein Vater nennt ihn Benjamin.",
+        "look": "Eingerollte Hände und eine schmale Stirn unter dem Geburtstuch.",
+        "presence": "Die Erwachsenen neigen sich von zwei Seiten zu ihm.",
+        "reason": "Das Kind steht im Mittelpunkt einer Abschieds- und einer Namensszene."
+      },
+      {
+        "label": "Begegnung in Ägypten",
+        "ref": "1. Mose 43,29–31",
+        "text": "Josef sieht den Sohn seiner Mutter, spricht ihn an und zieht sich zum Weinen zurück.",
+        "look": "Eigenständige Gestalt mit derselben Stirnlinie und einfacher Reisekleidung.",
+        "presence": "Er wartet vor dem ägyptischen Amtsträger.",
+        "reason": "Die Begegnung zeigt den jüngeren Bruder viele Jahre nach seiner Geburt."
+      }
+    ],
+    "aliases": [
+      "Ben-Jamin",
+      "Ben-Oni"
+    ],
+    "relations": [
+      {
+        "kind": "Mutter",
+        "targetName": "Rahel",
+        "ref": "1. Mose 35,16–18"
+      },
+      {
+        "kind": "Bruder von",
+        "targetName": "Josef",
+        "ref": "1. Mose 35,24"
+      }
+    ]
+  },
+  {
+    "name": "Juda",
+    "basisRef": "1. Mose 29,35",
+    "description": "Juda schlägt seinen Brüdern vor, Josef zu verkaufen. Als später Benjamin in Ägypten zurückgehalten werden soll, bietet Juda sich selbst als Knecht an, damit sein Bruder zum Vater zurückkehren kann.",
+    "designNote": "Als wiederkehrendes Merkmal trägt er ein kantiges Untergesicht. Ein Siegel an einer Schnur gehört in die Tamar-Episode.",
+    "phases": [
+      {
+        "label": "Verantwortung für Josefs Verkauf",
+        "ref": "1. Mose 37,26–28",
+        "text": "Juda schlägt den Brüdern vor, Josef zu verkaufen.",
+        "look": "Die Hand zeigt den Weg der Händler. Das Kinn ist vorgeschoben.",
+        "presence": "Er argumentiert inmitten der Gruppe.",
+        "reason": "Seine Stimme beeinflusst die Entscheidung."
+      },
+      {
+        "label": "Die Pfänder wiedererkennen",
+        "ref": "1. Mose 38,25–26",
+        "text": "Juda erkennt seine Gegenstände und erklärt Tamar für gerechter als sich selbst.",
+        "look": "Siegel, Schnur und Stab stehen zwischen den Figuren.",
+        "presence": "Sein Blick senkt sich auf die Gegenstände.",
+        "reason": "Sein eigenes Eingeständnis ist der Wendepunkt."
+      },
+      {
+        "label": "Für Benjamin eintreten",
+        "ref": "1. Mose 44,30–34",
+        "text": "Juda bietet an, statt Benjamin in Knechtschaft zu bleiben.",
+        "look": "Offene Hand vor der eigenen Brust, das bekannte Kinn jetzt zurückgenommen.",
+        "presence": "Ruhig vor dem mächtigen Gegenüber.",
+        "reason": "Anders als beim Verkauf setzt er seine eigene Freiheit ein."
+      }
+    ],
+    "aliases": [
+      "Judah"
+    ],
+    "relations": [
+      {
+        "kind": "Mutter",
+        "targetName": "Lea",
+        "ref": "1. Mose 29,35"
+      },
+      {
+        "kind": "Vater von",
+        "targetName": "Perez",
+        "ref": "1. Mose 38,27–30"
+      }
+    ]
+  },
+  {
+    "name": "Tamar",
+    "basisRef": "1. Mose 38,6",
+    "description": "Tamar, Judas Schwiegertochter, bleibt nach dem Tod zweier Ehemänner als Witwe zurück. Als Juda sie wegen ihrer Schwangerschaft verurteilen will, weist sie mit seinem Siegel, seiner Schnur und seinem Stab nach, dass er selbst der Vater ihrer Kinder ist.",
+    "designNote": "Schwiegertochter Judas. Für diese Tamar dienen eine feine Nasenspitze und markante Fingergelenke als Merkmale. Die Tochter Davids ist eine andere Figur.",
+    "phases": [
+      {
+        "label": "Witwe im Elternhaus",
+        "ref": "1. Mose 38,11",
+        "text": "Juda schickt Tamar als Witwe in das Haus ihres Vaters.",
+        "look": "Ein flach um die Schultern gelegtes Witwengewand rahmt das Gesicht.",
+        "presence": "Sie hält am Eingang inne.",
+        "reason": "Die Anweisung erklärt ihre unsichere Stellung im Haus der Familie."
+      },
+      {
+        "label": "Pfänder und Anerkennung",
+        "ref": "1. Mose 38,24–26",
+        "text": "Als sie angeklagt wird, sendet sie Judas Pfänder. Juda erkennt sie an.",
+        "look": "Ihre Finger halten die Schnur des Siegels, der Schleier der früheren Begegnung ist abgelegt.",
+        "presence": "Sie bestimmt, wann die Beweisstücke sichtbar werden.",
+        "reason": "Die Objekte machen ihren Rechtsanspruch innerhalb dieser Erzählung verständlich."
+      }
+    ],
+    "relations": [
+      {
+        "kind": "Schwiegervater",
+        "targetName": "Juda",
+        "ref": "1. Mose 38,6"
+      },
+      {
+        "kind": "Mutter von",
+        "targetName": "Perez",
+        "ref": "1. Mose 38,27–30"
+      }
+    ]
+  },
+  {
+    "name": "Mose",
+    "basisRef": "2. Mose 2,10",
+    "description": "Mose wächst als hebräisches Kind im Haus der Tochter des Pharao auf und wird in Midian von Gott berufen. Gemeinsam mit Aaron fordert er die Freilassung Israels, führt das Volk durch die Wüste und empfängt am Sinai die Gebote.",
+    "designNote": "Eine hohe Stirn und lange Finger begleiten den Wandel vom kleinen Kind zum Vermittler. Stab, Tafeln und Schleier gehören jeweils in bestimmte Szenen.",
+    "phases": [
+      {
+        "label": "Säugling im Korb",
+        "ref": "2. Mose 2,2–10",
+        "text": "Seine Mutter verbirgt das Kind drei Monate. Die Tochter des Pharao findet den weinenden Knaben und nimmt ihn später als Sohn an.",
+        "look": "Die kleine Hand greift an das Tuch im Korb, das Gesicht ist noch rund.",
+        "presence": "Schutzbedürftig zwischen Wasser, Schwester und den handelnden Frauen.",
+        "reason": "Das Säuglingsalter ist ausdrücklich belegt."
+      },
+      {
+        "label": "Erwachsener auf der Flucht",
+        "ref": "2. Mose 2,11–17",
+        "text": "Als Mose groß geworden ist, erschlägt er einen Ägypter, flieht und hilft am Brunnen den Töchtern des Priesters von Midian.",
+        "look": "Einfacher Wegmantel, aufgewühlter Staub und die hochgezogene Schulter eines Reisenden.",
+        "presence": "Zuerst verstohlen blickend, am Brunnen rasch eingreifend.",
+        "reason": "Der Erzähler markiert seine erwachsene Lebensphase vor dem Familienleben in Midian."
+      },
+      {
+        "label": "Hirte am Dornbusch",
+        "ref": "2. Mose 3,1–6",
+        "text": "Beim Hüten von Jitros Herde hört Mose den Ruf. Er soll die Schuhe ausziehen und verhüllt sein Gesicht.",
+        "look": "Staubige Sandalen am Boden, lange Finger vor der Stirn.",
+        "presence": "Die Schritte kommen zum Stillstand.",
+        "reason": "Eine konkrete Berufung verändert seinen bisherigen Arbeitsalltag."
+      },
+      {
+        "label": "Vor dem Pharao",
+        "ref": "2. Mose 7,6–10",
+        "text": "Mose ist achtzig und Aaron dreiundachtzig, als sie zum Pharao sprechen. Aaron wirft seinen Stab nieder.",
+        "look": "Beide zeigen gealterte Züge. Aarons Hand führt in dieser Szene den Stab.",
+        "presence": "Mose und Aaron bilden ein Paar gegenüber dem Thron.",
+        "reason": "Die Altersangabe ist ausdrücklich an diesen Auftrag gebunden."
+      },
+      {
+        "label": "Mit den Tafeln",
+        "ref": "2. Mose 34,29–35",
+        "text": "Mose steigt mit den Tafeln herab. Sein Angesicht glänzt, und beim Umgang mit dem Volk gebraucht er eine Decke.",
+        "look": "Helles reflektiertes Licht auf Stirn und Wangen, eine lose Stoffbahn in der Hand.",
+        "presence": "Er ruft die Zurückweichenden zu sich.",
+        "reason": "Text und Handlungsfolge geben die besonderen Bildzeichen vor."
+      },
+      {
+        "label": "Letzter Blick vom Berg",
+        "ref": "5. Mose 34,1–7",
+        "text": "Mose sieht das Land und stirbt mit hundertzwanzig. Sein Auge ist nach dem Bericht nicht trübe geworden.",
+        "look": "Sehr altes Gesicht mit klarem, weit gerichteten Blick.",
+        "presence": "Er steht dem Horizont zugewandt.",
+        "reason": "Die ungewöhnliche Beschreibung schützt diese letzte Phase vor einem unpassenden Bild von Blindheit."
+      }
+    ],
+    "aliases": [
+      "Moses"
+    ],
+    "artwork": [
+      2,
+      44
+    ],
+    "relations": [
+      {
+        "kind": "Mutter",
+        "targetName": "Jochebed",
+        "ref": "4. Mose 26,59"
+      },
+      {
+        "kind": "Vater",
+        "targetName": "Amram",
+        "ref": "4. Mose 26,59"
+      },
+      {
+        "kind": "Bruder von",
+        "targetName": "Aaron",
+        "ref": "2. Mose 7,7"
+      },
+      {
+        "kind": "Bruder von",
+        "targetName": "Mirjam",
+        "ref": "4. Mose 26,59"
+      },
+      {
+        "kind": "Ehemann von",
+        "targetName": "Zippora",
+        "ref": "2. Mose 2,21"
+      }
+    ]
+  },
+  {
+    "name": "Jochebed",
+    "basisRef": "4. Mose 26,59",
+    "description": "Jochebed ist die Mutter Aarons, Mirjams und Moses. Sie verbirgt Mose als Säugling und legt ihn in einen abgedichteten Korb am Nil, wo ihn die Tochter des Pharao findet und seiner Mutter zur Pflege anvertraut.",
+    "designNote": "Die namentlich in der Familienliste genannte Mutter erhält gerade Brauen und eine kräftige Handfläche. Ihre Handarbeit bildet den Schwerpunkt des Exodusbildes.",
+    "phases": [
+      {
+        "label": "Mutter baut den Korb",
+        "ref": "2. Mose 2,2–4",
+        "text": "Die in dieser Szene namenlose Mutter bestreicht einen Kasten mit Erdharz und Pech und setzt ihn ins Schilf.",
+        "look": "Dunkle Spuren an den Fingerspitzen, einige Fasern kleben am Korbrand.",
+        "presence": "Sie prüft die Unterseite mit der Hand, bevor sie das Kind hineinlegt.",
+        "reason": "Die Verbindung zur namentlichen Familienliste ist die Grundlage für Jochebeds Zuordnung."
+      },
+      {
+        "label": "Amme des eigenen Kindes",
+        "ref": "2. Mose 2,7–10",
+        "text": "Die Schwester holt die Mutter des Kindes. Die Tochter des Pharao bezahlt sie für seine Pflege.",
+        "look": "Die gleichen Hände tragen den Knaben nun vor den Augen anderer.",
+        "presence": "Beherrschte Nähe bei der Übergabe.",
+        "reason": "Die zweite Begegnung zeigt einen zeitlich begrenzten Aufschub der Trennung."
+      }
+    ],
+    "aliases": [
+      "Jochebet"
+    ],
+    "artwork": [
+      2
+    ],
+    "relations": [
+      {
+        "kind": "Mutter von",
+        "targetName": "Mose",
+        "ref": "4. Mose 26,59"
+      },
+      {
+        "kind": "Mutter von",
+        "targetName": "Aaron",
+        "ref": "4. Mose 26,59"
+      },
+      {
+        "kind": "Mutter von",
+        "targetName": "Mirjam",
+        "ref": "4. Mose 26,59"
+      },
+      {
+        "kind": "Ehemann",
+        "targetName": "Amram",
+        "ref": "4. Mose 26,59"
+      }
+    ]
+  },
+  {
+    "name": "Mirjam",
+    "basisRef": "4. Mose 26,59",
+    "description": "Mirjam, die Schwester Aarons und Moses, führt nach dem Durchzug durch das Meer die Frauen mit der Handpauke im Gesang an. Später stellt sie mit Aaron Moses besondere Stellung infrage und bleibt während ihrer Krankheit sieben Tage außerhalb des Lagers.",
+    "designNote": "Der Prophetin dienen ein kräftiger Brauenbogen und ein kantiges Kinn als Referenz. Die Handpauke gehört zur Liedszene.",
+    "phases": [
+      {
+        "label": "Die Schwester am Ufer: Zuordnung",
+        "ref": "2. Mose 2,4–8",
+        "text": "Eine Schwester des Kindes wartet am Ufer und bietet an, eine Amme zu holen. Ihr Name steht hier nicht. Die Darstellung als junge Mirjam verbindet diese Szene mit der späteren Familienliste.",
+        "look": "Das Kinn lässt eine Verwandtschaft mit dem späteren Porträt anklingen. Keine Pauke.",
+        "presence": "Sie beobachtet aus Abstand und tritt dann vor.",
+        "reason": "Die Funktion der Schwester ist sicher, die Identifikation in dieser Szene eine erzählerische Zuordnung."
+      },
+      {
+        "label": "Prophetin nach dem Durchzug",
+        "ref": "2. Mose 15,20–21",
+        "text": "Mirjam nimmt die Pauke, die Frauen folgen ihr mit Pauken und Reigen, und sie stimmt das Lied an.",
+        "look": "Die eine Hand stützt den Rahmen, die andere schlägt auf das Fell.",
+        "presence": "Ihr Blick gibt den nächsten Einsatz an die Gruppe weiter.",
+        "reason": "Die ältere Schwester handelt hier unter eigenem Namen und in eigener Leitungsrolle."
+      },
+      {
+        "label": "Krankheit und Rückkehr ins Lager",
+        "ref": "4. Mose 12,10–15",
+        "text": "Nach dem Streit wird Mirjam krank. Während ihres siebentägigen Ausschlusses zieht das Volk nicht weiter.",
+        "look": "Großer Bildabstand zwischen Zelt und Lager. Das Gesicht behält seine persönliche Form.",
+        "presence": "Die Wartenden am Lager verweisen auf ihre Zugehörigkeit.",
+        "reason": "Die zeitlich begrenzte Absonderung ist keine lebenslange körperliche Eigenschaft."
+      }
+    ],
+    "aliases": [
+      "Miriam"
+    ],
+    "artwork": [
+      45
+    ],
+    "relations": [
+      {
+        "kind": "Schwester von",
+        "targetName": "Mose",
+        "ref": "4. Mose 26,59"
+      },
+      {
+        "kind": "Schwester von",
+        "targetName": "Aaron",
+        "ref": "2. Mose 15,20"
+      }
+    ]
+  },
+  {
+    "name": "Aaron",
+    "basisRef": "2. Mose 4,14",
+    "description": "Aaron spricht an der Seite seines Bruders Mose vor dem Pharao und dient Israel als Hohepriester. Vor seinem Tod gehen seine priesterlichen Gewänder auf seinen Sohn Eleasar über.",
+    "designNote": "Moses Bruder erhält eine breitere Kieferpartie und ein lebhaftes, der Rede zugewandtes Gesicht. Priesterliche Kleidung erst ab ihrer Einführung zeigen.",
+    "phases": [
+      {
+        "label": "Sprecher an Moses Seite",
+        "ref": "2. Mose 4,14–16",
+        "text": "Aaron wird als einer benannt, der reden kann. Er soll Moses Mund gegenüber dem Volk sein.",
+        "look": "Freier Hals und ungehinderte Hände ohne hohenpriesterliches Brustschild.",
+        "presence": "Er wendet sich erst Mose und dann den Hörenden zu.",
+        "reason": "Sein erster Auftrag hat mit Sprechen zu tun."
+      },
+      {
+        "label": "Priester in Amtskleidung",
+        "ref": "3. Mose 8,6–9",
+        "text": "Mose bekleidet Aaron mit Leibrock, Gürtel, Obergewand, Ephod, Brustschild und Kopfbund.",
+        "look": "Die im Text genannten Schichten sitzen am Körper. Brustschild und Stirnzeichen sind deutlich getrennt.",
+        "presence": "Aufrechter Empfänger der Investitur.",
+        "reason": "Die Ausstattung beginnt hier als Handlung und lässt sich so vom früheren Sprecherbild unterscheiden."
+      },
+      {
+        "label": "Amtsübergabe",
+        "ref": "4. Mose 20,25–29",
+        "text": "Mose legt Aarons Kleider seinem Sohn Eleasar an. Aaron stirbt auf dem Berg.",
+        "look": "Das vertraute Gesicht ist nun ohne Kopfbund sichtbar. Die Gewänder wandern ins Bild des Sohnes.",
+        "presence": "Ruhige Übergabe im kleinen Kreis.",
+        "reason": "Das Amt und sein Träger werden im letzten Bild auseinander sichtbar."
+      }
+    ],
+    "aliases": [
+      "Aharon"
+    ],
+    "artwork": [
+      47
+    ],
+    "relations": [
+      {
+        "kind": "Bruder von",
+        "targetName": "Mose",
+        "ref": "2. Mose 4,14"
+      },
+      {
+        "kind": "Bruder von",
+        "targetName": "Mirjam",
+        "ref": "2. Mose 15,20"
+      },
+      {
+        "kind": "Vater von",
+        "targetName": "Eleasar",
+        "ref": "2. Mose 6,23"
+      }
+    ]
+  },
+  {
+    "name": "Zippora",
+    "basisRef": "2. Mose 2,21",
+    "description": "Zippora, eine Tochter des Priesters von Midian, heiratet Mose und wird Mutter Gerschoms und Eliesers. Auf der Reise nach Ägypten nimmt sie in einer rätselhaften Begegnung selbst die Beschneidung ihres Sohnes vor.",
+    "designNote": "Eine markante Oberliderfalte und ein eng am Kopf gebundenes Reisetuch unterscheiden sie im Entwurf von Mirjam und Jochebed.",
+    "phases": [
+      {
+        "label": "Familie in Midian",
+        "ref": "2. Mose 2,18–22",
+        "text": "Im Haushalt ihres Vaters heiratet Zippora Mose und bringt Gerschom zur Welt.",
+        "look": "Ein kleines Kind auf der Hüfte, der Kopf den anderen zugewandt.",
+        "presence": "Sie steht im Kreis einer Familie, in die Mose als Fremder eintritt.",
+        "reason": "Ihre Familienrolle ist vor dem Rückweg nach Ägypten belegt."
+      },
+      {
+        "label": "Handelnde in der Reiseepisode",
+        "ref": "2. Mose 4,24–26",
+        "text": "An einer Herberge beschneidet sie mit einem scharfen Stein ihren Sohn. Der knappe Bericht lässt Einzelheiten der Bedrohung offen.",
+        "look": "Steinwerkzeug und entschlossene Hände. Die Handlung wird durch Blickachsen angedeutet.",
+        "presence": "Sofortiges eigenes Eingreifen.",
+        "reason": "Die Episode verlangt eine andere, entschiedene Präsenz als das Familienbild."
+      }
+    ],
+    "aliases": [
+      "Sippora"
+    ],
+    "relations": [
+      {
+        "kind": "Ehemann",
+        "targetName": "Mose",
+        "ref": "2. Mose 2,21"
+      },
+      {
+        "kind": "Mutter von",
+        "targetName": "Gerschom",
+        "ref": "2. Mose 2,21–22"
+      }
+    ]
+  },
+  {
+    "name": "Josua",
+    "basisRef": "4. Mose 13,16",
+    "description": "Josua, der Sohn Nuns, dient Mose und erkundet mit Kaleb und weiteren Männern das verheißene Land. Nach Moses Tod führt er Israel über den Jordan und erinnert das Volk am Ende seines Lebens an den Bund mit Gott.",
+    "designNote": "Dichter Haaransatz und eine deutlich ausgeprägte Nasenwurzel. Mit dem Wechsel vom Mitarbeiter zum Verantwortlichen verändert sich vor allem sein Standpunkt zur Gruppe.",
+    "phases": [
+      {
+        "label": "Junger Diener",
+        "ref": "2. Mose 33,11",
+        "text": "Josua, der Sohn Nuns, dient Mose und bleibt beim Zelt.",
+        "look": "Leichte Reisebekleidung und eine noch glatte Stirn.",
+        "presence": "Er wartet am Eingang, während Mose zum Lager zurückkehrt.",
+        "reason": "Der Vers bezeichnet ihn ausdrücklich als jung."
+      },
+      {
+        "label": "Führung nach Mose",
+        "ref": "Josua 1,1–9",
+        "text": "Nach Moses Tod erhält Josua den Auftrag zum Übergang über den Jordan.",
+        "look": "Gleiche Nasenwurzel, wettergegerbte Schläfen und der Fluss vor ihm.",
+        "presence": "Er hört auf den Auftrag, bevor er ihn weitergibt.",
+        "reason": "Der Übergang ist durch den Tod des Vorgängers datiert."
+      },
+      {
+        "label": "Alter Abschied",
+        "ref": "Josua 23,1–6",
+        "text": "Der alt gewordene Josua ruft die Verantwortlichen Israels zusammen und erinnert sie an das Erlebte.",
+        "look": "Weiße Schläfen und schmaler gewordene Schultern, ohne Verlust des vertrauten Profils.",
+        "presence": "Er spricht in die Versammlung statt eine Marschkolonne anzuführen.",
+        "reason": "Der Text kennzeichnet das hohe Alter ausdrücklich."
+      }
+    ],
+    "aliases": [
+      "Hosea, Sohn Nuns",
+      "Joschua"
+    ],
+    "artwork": [
+      49
+    ],
+    "relations": [
+      {
+        "kind": "Vater",
+        "targetName": "Nun",
+        "ref": "4. Mose 13,16"
+      }
+    ]
+  },
+  {
+    "name": "Debora",
+    "basisRef": "Richter 4,4–5",
+    "description": "Debora ist Prophetin und Richterin in Israel und spricht unter ihrer Palme Recht. Sie ruft Barak zum Kampf gegen Siseras Heer und begleitet ihn, als er sie darum bittet.",
+    "designNote": "Für die Richterin und Prophetin eignen sich ein längliches Gesicht und kräftige, ruhig aufliegende Unterarme. Eine Krone ist für ihr Amt nicht belegt.",
+    "phases": [
+      {
+        "label": "Gericht unter der Palme",
+        "ref": "Richter 4,4–5",
+        "text": "Debora spricht Recht unter der Palme. Menschen kommen zu ihr.",
+        "look": "Ein heller Palmblattschatten kreuzt ihre Arme. Die Ankommenden haben Platz auf beiden Seiten.",
+        "presence": "Sie hört nacheinander zu und antwortet.",
+        "reason": "Ort und Art ihrer Autorität sind im Text konkret."
+      },
+      {
+        "label": "Mit Barak unterwegs",
+        "ref": "Richter 4,8–10",
+        "text": "Barak will nur gehen, wenn Debora mitgeht. Sie sagt zu und zieht mit.",
+        "look": "Die gleichen Unterarme liegen nun frei neben einem gegürteten Reisegewand.",
+        "presence": "Sie geht neben Barak.",
+        "reason": "Die Ortsveränderung und ihre Entscheidung machen eine zweite Darstellung sinnvoll."
+      }
+    ],
+    "aliases": [
+      "Deborah"
+    ],
+    "artwork": [
+      126
+    ]
+  },
+  {
+    "name": "Gideon",
+    "basisRef": "Richter 6,11–15",
+    "description": "Gideon drischt aus Furcht vor den Midianitern heimlich Getreide, als ihn ein Bote Gottes beruft. Mit einer kleinen Schar zieht er gegen das feindliche Lager und kehrt als Anführer Israels zurück.",
+    "designNote": "Schmaler Schädel und eine lange, leicht vorgestreckte Nase. Seine Hände prüfen Material und Zeichen, ehe er andere führt.",
+    "phases": [
+      {
+        "label": "Heimliches Dreschen",
+        "ref": "Richter 6,11–15",
+        "text": "Gideon drischt Weizen in der Kelter, um ihn vor Midian zu schützen, und hört dort den Auftrag.",
+        "look": "Strohstaub im Haar, gebückte Arbeitshaltung an der Begrenzung der Kelter.",
+        "presence": "Er blickt aus geschützter Tiefe auf.",
+        "reason": "Die erste Szene erklärt seine Vorsicht."
+      },
+      {
+        "label": "Führer vor dem Aufbruch",
+        "ref": "Richter 6,36–40",
+        "text": "Gideon erbittet am Vlies nacheinander gegensätzliche Zeichen.",
+        "look": "Seine langen Finger drücken Wasser aus dem Wollvlies. Beim zweiten Bild liegt Tau auf dem umliegenden Boden.",
+        "presence": "Er kontrolliert das Ergebnis bei Tagesanbruch.",
+        "reason": "Die zwei Versuche dürfen visuell nicht verwechselt werden."
+      }
+    ],
+    "aliases": [
+      "Jerubbaal"
+    ],
+    "artwork": [
+      50
+    ]
+  },
+  {
+    "name": "Simson",
+    "basisRef": "Richter 13,24–25",
+    "description": "Simson, der Sohn Manoachs, kämpft mit außergewöhnlicher Kraft gegen die Philister. Nachdem er Delila das Geheimnis seines ungeschorenen Haars anvertraut hat, wird er gefangen und bringt zuletzt das Gebäude über sich und den versammelten Philistern zum Einsturz.",
+    "designNote": "Sein Haar ist ein wiederkehrendes erzählerisches Zeichen. Körperkraft soll auch über Last und Bewegung sichtbar werden, statt allein über übergroße Muskeln.",
+    "phases": [
+      {
+        "label": "Kind und Heranwachsen",
+        "ref": "Richter 13,24–25",
+        "text": "Die Mutter gibt dem Kind den Namen Simson. Er wächst auf, und Gottes Geist beginnt ihn anzutreiben.",
+        "look": "Schmale Kinderschultern und ungeschnitten wachsendes Haar.",
+        "presence": "Das Kind bewegt sich frei zwischen den Erwachsenen.",
+        "reason": "Der Text setzt einen ausdrücklichen Übergang vom Kind zum Heranwachsenden."
+      },
+      {
+        "label": "Geheimnis des Haares",
+        "ref": "Richter 16,16–20",
+        "text": "Simson erklärt Delila die Bedeutung seines ungeschorenen Hauptes. Im Schlaf wird sein Haar abgeschnitten.",
+        "look": "Lange Haarpartien vor dem Schlaf und der gezielt veränderte Haaransatz danach.",
+        "presence": "Aus angespannter Rede wird hilfloser Schlaf.",
+        "reason": "Die Veränderung betrifft ein benanntes Merkmal und markiert die Wende."
+      },
+      {
+        "label": "Blinder Gefangener",
+        "ref": "Richter 16,21–22",
+        "text": "Die Philister blenden ihn und lassen ihn in Fesseln mahlen. Sein Haar beginnt wieder zu wachsen.",
+        "look": "Kurzer Nachwuchs am Kopf, eine Hand an der Mühle, die andere sucht Orientierung.",
+        "presence": "Ertastete statt visuell geführte Bewegung.",
+        "reason": "Blindheit und neues Haar gehören zu seiner letzten Lebensphase."
+      }
+    ],
+    "aliases": [
+      "Samson"
+    ],
+    "relations": [
+      {
+        "kind": "Vater",
+        "targetName": "Manoach",
+        "ref": "Richter 13,2–3"
+      }
+    ]
+  },
+  {
+    "name": "Rut",
+    "basisRef": "Rut 1,4",
+    "description": "Rut ist eine Moabiterin, die nach dem Tod ihres Mannes mit ihrer Schwiegermutter Noomi nach Bethlehem zieht. Bei der Ährenlese begegnet sie Boas und wird durch ihren gemeinsamen Sohn Obed zur Urgroßmutter Davids.",
+    "designNote": "Für Rut als erwachsene Witwe wählen wir ein längliches, klar geschnittenes Gesicht. Kräftige, tief sitzende Brauen gehen in eine lange, gerade Nasenlinie über. In der Dreiviertelansicht zeichnet sich der Kinnwinkel deutlich ab. Motiv 169 gibt das dunkle Haar und das Profil vor. Die neue Studie zeigt diese Kontur bei gleichmäßigem Licht.",
+    "phases": [
+      {
+        "label": "Verwitwete Schwiegertochter",
+        "ref": "Rut 1,14–17",
+        "text": "Rut hält an Noomi fest und entscheidet sich, mit ihr zu gehen.",
+        "look": "Der Blick zu Noomi lässt die lange Nasenlinie und den Kinnwinkel im Profil hervortreten. Für die Textszene kann Rut den erdroten Reiseumhang aus Motiv 169 tragen.",
+        "presence": "Die beiden Frauen halten einander an den Händen und begegnen sich auf Augenhöhe.",
+        "reason": "Rut 1,14–17 erzählt ihre Entscheidung für Noomi. Das Porträt greift den Augenblick des Zuhörens auf. Proportionen und Brauen sind zeichnerische Festlegungen."
+      },
+      {
+        "label": "Ährenleserin in Bethlehem",
+        "ref": "Rut 2,2–7",
+        "text": "Rut bittet, hinter den Schnittern lesen zu dürfen, und arbeitet seit dem Morgen.",
+        "look": "Dieselben Brauen unter dem Tuch. Staub an Unterarmen und Saum, die Hand dicht bei den Halmen.",
+        "presence": "Tiefer Schwerpunkt bei der Arbeit, gelegentlicher Blick zur Erntekolonne.",
+        "reason": "Der neue Ort und die praktische Sorge für den Lebensunterhalt verändern ihre Haltung."
+      },
+      {
+        "label": "Gespräch auf der Tenne",
+        "ref": "Rut 3,8–11",
+        "text": "Auf Boas’ Frage nennt sich Rut und bittet ihn, seinen Mantel über sie zu breiten, weil er ein Löser ist.",
+        "look": "Kontur des bekannten Gesichts im seitlichen Nachtlicht. Die Hände beider sind erkennbar.",
+        "presence": "Aufrechte, klare Zuwendung im Gespräch.",
+        "reason": "Die Bitte wird von Rut selbst formuliert. Motiv 185 zeigt den Dialog."
+      },
+      {
+        "label": "Mutter Obeds",
+        "ref": "Rut 4,13–17",
+        "text": "Rut heiratet Boas und gebiert einen Sohn. Noomi nimmt das Kind zu sich.",
+        "look": "Beim Blick auf Obed bleiben der klare Kinnwinkel und die tiefen Brauen sichtbar. Die Hände von Rut und Noomi rahmen den Säugling.",
+        "presence": "Sie ist Teil eines erweiterten Frauen- und Familienkreises.",
+        "reason": "Die Geburt schafft eine neue Rolle, kein ausdrücklich späteres Lebensalter."
+      }
+    ],
+    "aliases": [
+      "Ruth"
+    ],
+    "artwork": [
+      169,
+      3,
+      185
+    ],
+    "relations": [
+      {
+        "kind": "Schwiegermutter",
+        "targetName": "Noomi",
+        "ref": "Rut 1,14–16"
+      },
+      {
+        "kind": "Ehemann",
+        "targetName": "Boas",
+        "ref": "Rut 4,13"
+      },
+      {
+        "kind": "Mutter von",
+        "targetName": "Obed",
+        "ref": "Rut 4,13–17"
+      }
+    ]
+  },
+  {
+    "name": "Noomi",
+    "basisRef": "Rut 1,2",
+    "description": "Noomi verliert in Moab ihren Mann und ihre beiden Söhne und kehrt mit ihrer Schwiegertochter Rut nach Bethlehem zurück. Dort berät sie Rut bei der Begegnung mit Boas und nimmt später deren Sohn Obed auf ihren Schoß.",
+    "designNote": "Motiv 169 gibt das schmale Gesicht, die grauen Schläfen und die feinen Falten vor. Ihr braunes Tuch unterscheidet sie vom erdroten Gewand Ruts.",
+    "phases": [
+      {
+        "label": "Mutter in der Fremde",
+        "ref": "Rut 1,1–5",
+        "text": "Noomi zieht mit Mann und Söhnen nach Moab und verliert dort zuerst den Mann und später beide Söhne.",
+        "look": "Aus dem späteren Referenzgesicht das schmale Kinn übernehmen. Die frühe Szene kann weniger ergrautes Haar zeigen.",
+        "presence": "Ankunft im Familienverband, später sichtbar leerer Platz neben ihr.",
+        "reason": "Der Text nennt den Verlust und die Familiensituation. Ein genaues Alter ist offen."
+      },
+      {
+        "label": "Rückkehr und Klage",
+        "ref": "Rut 1,19–21",
+        "text": "In Bethlehem wird sie erkannt. Sie spricht von Bitterkeit und bittet, Mara genannt zu werden.",
+        "look": "Graue Schläfen und braunes Tuch wie in Motiv 169, die Stirn offen und dem Gegenüber zugewandt.",
+        "presence": "Sie antwortet den Frauen der Stadt.",
+        "reason": "Mara ist ihre Selbstbezeichnung in dieser Klage und keine zweite Figur."
+      },
+      {
+        "label": "Fürsorge für Obed",
+        "ref": "Rut 4,14–17",
+        "text": "Die Frauen sprechen Noomi Mut zu. Sie nimmt das Kind auf ihren Schoß und pflegt es.",
+        "look": "Dieselben Gesichtslinien im weicheren Licht, kleine Hände auf ihrem braunen Stoff.",
+        "presence": "Sie bildet mit dem Kind eine ruhige Mitte im Frauenkreis.",
+        "reason": "Der nahen Beziehung entspricht im Text Pflege. Rut bleibt die leibliche Mutter."
+      }
+    ],
+    "aliases": [
+      "Noemi",
+      "Naomi",
+      "Naemi",
+      "Noëmí",
+      "Mara"
+    ],
+    "artwork": [
+      169,
+      186
+    ],
+    "relations": [
+      {
+        "kind": "Ehemann",
+        "targetName": "Elimelech",
+        "ref": "Rut 1,2–3"
+      },
+      {
+        "kind": "Schwiegertochter",
+        "targetName": "Rut",
+        "ref": "Rut 1,14–16"
+      },
+      {
+        "kind": "Schwiegertochter",
+        "targetName": "Orpa",
+        "ref": "Rut 1,4–8"
+      }
+    ]
+  },
+  {
+    "name": "Boas",
+    "basisRef": "Rut 2,1",
+    "description": "Boas ist ein Verwandter Elimelechs und gestattet Rut, auf seinen Feldern sicher Ähren zu sammeln. Vor den Zeugen am Stadttor klärt er die Rechte an Elimelechs Besitz, heiratet Rut und wird Vater Obeds.",
+    "designNote": "Breite, eher niedrige Stirn und konzentrierter Blick. Die Stofflagen des Feldbesitzers bleiben im nächtlichen Tennenbild wiedererkennbar.",
+    "phases": [
+      {
+        "label": "Begegnung auf dem Feld",
+        "ref": "Rut 2,4–12",
+        "text": "Boas kommt zu den Schnittern, erkundigt sich nach Rut und lässt ihr Schutz und Wasser zusagen.",
+        "look": "Licht auf Stirn und Brauen, Reisestaub am Saum.",
+        "presence": "Er grüßt die Arbeitenden, dann spricht er Rut direkt an.",
+        "reason": "Der Text schildert seine soziale Stellung in konkreten Handlungen."
+      },
+      {
+        "label": "Zusage und Rechtsgeschäft",
+        "ref": "Rut 4,1–10",
+        "text": "Vor Ältesten und Zeugen übernimmt Boas die Lösung und erklärt seine Verbindung mit Rut.",
+        "look": "Gleiche Stirnlinie, am Stadttor ein Platz unter den Sitzenden. Die Sandale gehört zum Rechtsakt.",
+        "presence": "Seine Aufmerksamkeit wechselt vom anderen Verwandten zu den Zeugen.",
+        "reason": "Der private Dialog mit Rut führt in eine öffentliche Entscheidung."
+      }
+    ],
+    "aliases": [
+      "Boaz"
+    ],
+    "artwork": [
+      185
+    ],
+    "relations": [
+      {
+        "kind": "Ehefrau",
+        "targetName": "Rut",
+        "ref": "Rut 4,13"
+      },
+      {
+        "kind": "Vater von",
+        "targetName": "Obed",
+        "ref": "Rut 4,17–21"
+      }
+    ]
+  },
+  {
+    "name": "Hanna",
+    "basisRef": "1. Samuel 1,19–20",
+    "description": "Hanna betet im Heiligtum von Schilo um ein Kind und verspricht, es Gott anzuvertrauen. Nach Samuels Geburt bringt sie ihn zu Eli und besucht ihn mit einem kleinen Gewand, das sie jedes Jahr für ihn macht.",
+    "designNote": "Samuels Mutter erhält eine lange Oberlippe und ausgeprägte Fingerkuppen. Die Hände wechseln vom leeren Schoß zum selbstgenähten Kleid ihres Sohnes.",
+    "phases": [
+      {
+        "label": "Gebet in Schilo",
+        "ref": "1. Samuel 1,9–16",
+        "text": "Hanna betet weinend. Eli sieht, wie sich ihre Lippen bewegen, und missversteht ihr Schweigen.",
+        "look": "Ein enger Bildausschnitt zeigt Lippen und tränennasse Wangen.",
+        "presence": "Sie erklärt Eli mit eigener Stimme ihr Leid.",
+        "reason": "Das unhörbare Gebet ist der visuelle Ausgangspunkt ihrer Geschichte."
+      },
+      {
+        "label": "Mutter mit einem jährlichen Geschenk",
+        "ref": "1. Samuel 2,18–21",
+        "text": "Hanna bringt Samuel Jahr für Jahr ein kleines selbstgemachtes Oberkleid. Später bekommt sie weitere Kinder.",
+        "look": "Eine sichtbare Naht führt von ihren Fingern zum wachsenden Kind.",
+        "presence": "Sie prüft die Länge des Kleides an seinen Schultern.",
+        "reason": "Der wiederkehrende Besuch macht Zeit und fortdauernde Zuwendung sichtbar."
+      }
+    ],
+    "aliases": [
+      "Hannah"
+    ],
+    "relations": [
+      {
+        "kind": "Mutter von",
+        "targetName": "Samuel",
+        "ref": "1. Samuel 1,19–20"
+      },
+      {
+        "kind": "Ehemann",
+        "targetName": "Elkana",
+        "ref": "1. Samuel 1,19–20"
+      }
+    ]
+  },
+  {
+    "name": "Eli",
+    "basisRef": "1. Samuel 1,9",
+    "description": "Eli ist Priester in Schilo und hilft dem jungen Samuel zu verstehen, wer ihn nachts ruft. Im hohen Alter erfährt er vom Tod seiner Söhne und vom Verlust der Bundeslade und stirbt beim Sturz von seinem Sitz.",
+    "designNote": "Der Priester von Schilo erhält schwere Oberlider und einen breiten Mund. Seine zunehmende Sehschwäche gehört ausdrücklich zur Erzählung.",
+    "phases": [
+      {
+        "label": "Priester am Eingang",
+        "ref": "1. Samuel 1,9–17",
+        "text": "Eli beobachtet Hannas Lippen, missdeutet sie zuerst und entlässt sie mit einem Zuspruch.",
+        "look": "Sitzplatz an der Tür, ein Arm liegt quer auf der Lehne.",
+        "presence": "Zuerst prüfender, dann versöhnlicher Blick.",
+        "reason": "Seine Haltung gegenüber Hanna verändert sich im Gespräch."
+      },
+      {
+        "label": "Alter Lehrer",
+        "ref": "1. Samuel 3,2–9",
+        "text": "Elis Augen werden schwach. Er versteht schließlich, wer Samuel ruft, und lehrt ihn eine Antwort.",
+        "look": "Im Halbdunkel finden die Hände die Bettkante.",
+        "presence": "Er hört auf den wiederkehrenden Knaben und spricht aus kurzer Entfernung.",
+        "reason": "Der Verlust an Sehkraft schließt Einsicht nicht aus."
+      },
+      {
+        "label": "Warten auf die Nachricht",
+        "ref": "1. Samuel 4,13–18",
+        "text": "Der achtundneunzigjährige Eli hört vom Tod seiner Söhne und dem Verlust der Lade. Beim Bericht über die Lade fällt er und stirbt.",
+        "look": "Das schwere Sitzen und der ungenutzte Blickraum zeigen die körperliche Altersphase.",
+        "presence": "Er horcht auf Geräusche aus der Stadt.",
+        "reason": "Der Text beziffert sein Alter und beschreibt das Ende."
+      }
+    ],
+    "artwork": [
+      12
+    ],
+    "relations": [
+      {
+        "kind": "Lehrer von",
+        "targetName": "Samuel",
+        "ref": "1. Samuel 3,8–9"
+      },
+      {
+        "kind": "Vater von",
+        "targetName": "Hofni",
+        "ref": "1. Samuel 1,3"
+      },
+      {
+        "kind": "Vater von",
+        "targetName": "Pinhas",
+        "ref": "1. Samuel 1,3"
+      }
+    ]
+  },
+  {
+    "name": "Samuel",
+    "basisRef": "1. Samuel 1,20",
+    "description": "Samuel wächst bei Eli in Schilo auf und hört dort als Kind Gottes Ruf. Später spricht er als Prophet und Richter zu Israel und salbt zunächst Saul und dann David zum König.",
+    "designNote": "Eine hohe, fast dreieckige Stirn und ein zur Schallquelle gedrehtes Ohr verbinden den hörenden Jungen mit dem alten Redner.",
+    "phases": [
+      {
+        "label": "Kind im Heiligtum",
+        "ref": "1. Samuel 2,18–19",
+        "text": "Samuel dient schon als Knabe und trägt ein von seiner Mutter gebrachtes Oberkleid.",
+        "look": "Zu lange Ärmel und ein kleines Gewand lassen die kindliche Größe sichtbar werden.",
+        "presence": "Er wartet aufmerksam bei den Erwachsenen.",
+        "reason": "Der Text selbst verbindet Kinderkleidung und Dienst."
+      },
+      {
+        "label": "Der nächtliche Ruf",
+        "ref": "1. Samuel 3,3–10",
+        "text": "Samuel glaubt mehrmals, Eli rufe ihn. Schließlich hört er und antwortet.",
+        "look": "Im Lampenlicht dreht sich das bekannte Ohr zur Stimme, die Hand stützt ihn beim Aufstehen.",
+        "presence": "Seine Bewegung wechselt vom raschen Laufen zum stillen Zuhören.",
+        "reason": "Die Veränderung betrifft sein Verständnis und verlangt keinen sprunghaften Alterswechsel."
+      },
+      {
+        "label": "Richter im Land",
+        "ref": "1. Samuel 7,15–17",
+        "text": "Samuel reist als Richter von Ort zu Ort und kehrt nach Rama zurück.",
+        "look": "Gegürteter Reisemantel statt Kindergewand, das Gesicht deutlich erwachsen.",
+        "presence": "Er sitzt auf gleicher Augenhöhe mit den Menschen, die zu ihm kommen.",
+        "reason": "Das wiederkehrende Reisen zeigt den dauerhaften Dienst."
+      },
+      {
+        "label": "Alter Richter",
+        "ref": "1. Samuel 12,1–5",
+        "text": "Samuel nennt sich alt und grau, erinnert an seinen Weg seit der Jugend und fordert das Volk zu öffentlicher Prüfung auf.",
+        "look": "Graues Haar über derselben hohen Stirn, beide Hände sichtbar.",
+        "presence": "Er richtet die Frage an die ganze Versammlung.",
+        "reason": "Jugend und Alter werden hier ausdrücklich aufeinander bezogen."
+      }
+    ],
+    "artwork": [
+      12
+    ],
+    "relations": [
+      {
+        "kind": "Mutter",
+        "targetName": "Hanna",
+        "ref": "1. Samuel 1,19–20"
+      },
+      {
+        "kind": "Vater",
+        "targetName": "Elkana",
+        "ref": "1. Samuel 1,19–20"
+      }
+    ]
+  },
+  {
+    "name": "Saul",
+    "basisRef": "1. Samuel 9,2",
+    "description": "Saul, ein Benjaminiter, begegnet auf der Suche nach entlaufenen Eselinnen dem Propheten Samuel und wird zum ersten König Israels gesalbt. David kommt als Musiker an seinen Hof, gerät aber als erfolgreicher Kämpfer zunehmend in Sauls Verdacht.",
+    "designNote": "Saul überragt nach der Beschreibung die anderen um Haupteslänge. Die Körperhöhe bleibt bei Zuversicht und Angst dieselbe.",
+    "phases": [
+      {
+        "label": "Junger Suchender",
+        "ref": "1. Samuel 9,1–6",
+        "text": "Auf der Suche nach verlorenen Eselinnen ist der junge, auffallend große Saul mit einem Diener unterwegs.",
+        "look": "Lange Beine und ein Kopf, der den Horizont überragt. Einfache Reisekleidung.",
+        "presence": "Der Diener kann ihm ebenso einen Vorschlag machen wie umgekehrt.",
+        "reason": "Körpermerkmal und bescheidener Reiseanlass sind gleichermaßen belegt."
+      },
+      {
+        "label": "Als König vorgestellt",
+        "ref": "1. Samuel 10,21–24",
+        "text": "Saul wird beim Gepäck gefunden. Als er hervortritt, fällt seine Größe allen auf.",
+        "look": "Die hohen Schultern rücken aus dem Schatten des Gepäcks ins Licht.",
+        "presence": "Er tritt zögernd vor eine öffentliche Menge.",
+        "reason": "Dieselbe Größe erhält durch die neue Stellung eine andere Bedeutung."
+      },
+      {
+        "label": "König mit David als Musiker",
+        "ref": "1. Samuel 16,21–23",
+        "text": "David spielt für Saul, wenn er bedrängt ist, und Saul findet Erleichterung.",
+        "look": "Die große Gestalt sitzt tief, Hände und Schultern lösen die Anspannung.",
+        "presence": "Er richtet den Kopf zur Musik.",
+        "reason": "Saul als ruhig Zuhörender ergänzt die späteren Konfliktbilder."
+      }
+    ],
+    "aliases": [
+      "Saul, Sohn des Kisch"
+    ],
+    "artwork": [
+      51
+    ],
+    "relations": [
+      {
+        "kind": "Vater",
+        "targetName": "Kisch",
+        "ref": "1. Samuel 9,1–2"
+      },
+      {
+        "kind": "Vater von",
+        "targetName": "Jonatan",
+        "ref": "1. Samuel 14,49"
+      },
+      {
+        "kind": "Vater von",
+        "targetName": "Michal",
+        "ref": "1. Samuel 14,49"
+      }
+    ]
+  },
+  {
+    "name": "Jonatan",
+    "basisRef": "1. Samuel 14,1",
+    "description": "Jonatan, der Sohn König Sauls, unternimmt mit seinem Waffenträger einen Vorstoß gegen die Philister. Er schließt einen Bund mit David und warnt seinen Freund vor der tödlichen Feindschaft seines Vaters.",
+    "designNote": "Sauls Sohn erhält lange Gliedmaßen wie sein Vater, aber ein spitzeres Kinn. Seine Ausrüstung ist bei der Freundschaftsgeste ausdrücklich genannt.",
+    "phases": [
+      {
+        "label": "Unterwegs mit dem Waffenträger",
+        "ref": "1. Samuel 14,6–13",
+        "text": "Jonatan und sein Begleiter gehen zu den Philistern und steigen auf Händen und Füßen hinauf.",
+        "look": "Gürtel eng gebunden, staubige Handflächen am Felsen.",
+        "presence": "Er sieht vor dem Aufstieg zum Begleiter zurück.",
+        "reason": "Die Szene verlangt einen beweglichen jungen Krieger, ohne ein genaues Alter festzulegen."
+      },
+      {
+        "label": "Freundschaft mit David",
+        "ref": "1. Samuel 18,1–4",
+        "text": "Jonatan schließt mit David einen Bund und gibt ihm Kleidung, Schwert, Bogen und Gurt.",
+        "look": "Das abgenommene Obergewand liegt quer über seinen Unterarmen.",
+        "presence": "Waffen wechseln als Gabe den Besitzer.",
+        "reason": "Die Übergabe macht den Bund sichtbar."
+      },
+      {
+        "label": "Abschied auf dem Feld",
+        "ref": "1. Samuel 20,40–42",
+        "text": "Nach dem Abschicken des Knaben begegnen sich David und Jonatan, küssen sich, weinen und scheiden.",
+        "look": "Die Bogenhand ruht leer auf der Schulter des Freundes.",
+        "presence": "Enger Blickkontakt vor der Trennung.",
+        "reason": "Die öffentliche Hofgeste weicht einer privaten Abschiedsszene."
+      }
+    ],
+    "aliases": [
+      "Jonathan"
+    ],
+    "relations": [
+      {
+        "kind": "Vater",
+        "targetName": "Saul",
+        "ref": "1. Samuel 14,1"
+      },
+      {
+        "kind": "Vater von",
+        "targetName": "Mefi-Boschet",
+        "ref": "2. Samuel 4,4"
+      },
+      {
+        "kind": "Freund von",
+        "targetName": "David",
+        "ref": "1. Samuel 18,1–4"
+      }
+    ]
+  },
+  {
+    "name": "David",
+    "basisRef": "1. Samuel 16,13",
+    "description": "David kommt als junger Hirte und Musiker an Sauls Hof und lebt später auf der Flucht vor ihm. Als König macht er Jerusalem zu seiner Stadt und muss sie während des Aufstands seines Sohnes Absalom vorübergehend verlassen.",
+    "designNote": "David behält eine feine, klar gezeichnete Augenpartie und eine leichte Asymmetrie im Lächeln. Luther 1912 nennt ihn bei der Salbung bräunlich und hebt seine Augen hervor. Eine präzise Haarfarbe ist damit nicht festgelegt.",
+    "phases": [
+      {
+        "label": "Jüngster Sohn und Hirte",
+        "ref": "1. Samuel 16,10–13",
+        "text": "Der jüngste Sohn Isais hütet die Schafe und wird zur Salbung geholt. Seine Augen und Gestalt werden beschrieben.",
+        "look": "Staub am Schienbein, die Augen im Licht unter dem unbedeckten Haar.",
+        "presence": "Er steht zwischen älteren Brüdern.",
+        "reason": "Die Szene verlangt den Jüngsten, gibt aber kein genaues Alter an."
+      },
+      {
+        "label": "Musiker bei Saul",
+        "ref": "1. Samuel 16,21–23",
+        "text": "David dient bei Saul und spielt auf dem Saiteninstrument, wenn Saul bedrängt ist.",
+        "look": "Finger auf den Saiten, sein wacher Blick ruht auf dem Zuhörer. Motiv 51 zeigt die beiden gemeinsam.",
+        "presence": "Er folgt beim Spielen Sauls Reaktion.",
+        "reason": "Der Hirte tritt nun in einen direkten Dienst am Hof."
+      },
+      {
+        "label": "Junger Kämpfer",
+        "ref": "1. Samuel 17,38–40",
+        "text": "David probiert Sauls Ausrüstung, legt sie wieder ab und nimmt Stab, Steine, Tasche und Schleuder.",
+        "look": "Seine vertraute Tasche sitzt an der Hüfte. Die abgelegte Rüstung liegt abseits.",
+        "presence": "Er testet die Bewegungsfreiheit vor dem Aufbruch.",
+        "reason": "Seine eigene Art zu handeln zeigt sich über das bewusst gewählte Werkzeug."
+      },
+      {
+        "label": "Flüchtiger",
+        "ref": "1. Samuel 24,4–8",
+        "text": "In der Höhle schneidet David heimlich ein Stück von Sauls Mantel und hält seine Leute zurück.",
+        "look": "Ein Stück Mantelsaum in der ausgestreckten Hand, Höhlenstaub statt königlichem Schmuck.",
+        "presence": "Gebremste Bewegung im Dunkeln.",
+        "reason": "Der frühere Hofmusiker lebt nun mit Gefährten auf der Flucht."
+      },
+      {
+        "label": "König in Hebron und Jerusalem",
+        "ref": "2. Samuel 5,1–5",
+        "text": "David ist dreißig bei seinem Regierungsantritt. Die Ältesten schließen einen Bund mit ihm.",
+        "look": "Reiferes Gesicht mit derselben Augenpartie. Die Ältesten umgeben ihn auf engem Raum.",
+        "presence": "Er empfängt den Bund unter Zeugen.",
+        "reason": "Die neue Amtsstellung und das Erwachsenenalter sind datiert."
+      },
+      {
+        "label": "Vater in Trauer",
+        "ref": "2. Samuel 18,31–33",
+        "text": "Auf die Nachricht vom Tod Absaloms steigt der König weinend in die Kammer über dem Tor.",
+        "look": "Das Profil des Königs bleibt erkennbar, auch wenn er sich von den Boten abwendet.",
+        "presence": "Die Schultern fallen ein, sein Ruf gilt dem Sohn.",
+        "reason": "Das Vatersein tritt vor die königliche Rolle."
+      },
+      {
+        "label": "Alter König",
+        "ref": "1. Könige 1,1–4",
+        "text": "David ist alt und wird trotz mehrerer Decken nicht warm. Abischag pflegt ihn.",
+        "look": "Schmale Unterarme unter schweren Stofflagen, die Augenpartie bleibt vertraut.",
+        "presence": "Sein Körper nimmt wenig Platz in der großen Lagerstatt ein.",
+        "reason": "Die ausdrücklich erzählte Gebrechlichkeit unterscheidet den späten David vom kämpfenden jungen Mann."
+      }
+    ],
+    "artwork": [
+      51,
+      52
+    ],
+    "relations": [
+      {
+        "kind": "Vater",
+        "targetName": "Isai",
+        "ref": "1. Samuel 16,11–13"
+      },
+      {
+        "kind": "Freund von",
+        "targetName": "Jonatan",
+        "ref": "1. Samuel 18,1–4"
+      },
+      {
+        "kind": "Ehemann von",
+        "targetName": "Batseba",
+        "ref": "2. Samuel 11,26–27"
+      },
+      {
+        "kind": "Vater von",
+        "targetName": "Salomo",
+        "ref": "2. Samuel 12,24"
+      }
+    ]
+  },
+  {
+    "name": "Michal",
+    "basisRef": "1. Samuel 18,20",
+    "description": "Michal, Sauls Tochter, liebt David und verhilft ihm durch ein Fenster zur Flucht vor den Männern ihres Vaters. Als David die Bundeslade nach Jerusalem begleitet, beobachtet sie vom Fenster seinen Tanz und stellt ihn später zur Rede.",
+    "designNote": "Sauls Tochter erhält seinen hohen Wuchs als familiäre Entwurfsentscheidung. Fensterrahmen verbinden zwei sehr verschiedene Entscheidungen.",
+    "phases": [
+      {
+        "label": "Rettung am Fenster",
+        "ref": "1. Samuel 19,11–17",
+        "text": "Michal warnt David und lässt ihn durchs Fenster entkommen. Anschließend täuscht sie die Verfolger.",
+        "look": "Weit ausgestreckter Arm vor dem nächtlichen Fenster.",
+        "presence": "Sie kennt den Raum und handelt zuerst.",
+        "reason": "Der Bericht zeigt sie als eigenständige Retterin."
+      },
+      {
+        "label": "Blick auf den Festzug",
+        "ref": "2. Samuel 6,16–23",
+        "text": "Michal sieht Davids Tanz vom Fenster und spricht später offen ihre Missbilligung aus.",
+        "look": "Dasselbe hohe Profil hinter einer Fensterkante, jetzt mit Abstand zum Geschehen.",
+        "presence": "Ihr Blick bleibt auf David gerichtet.",
+        "reason": "Der wiederkehrende Bildausschnitt erhält eine andere emotionale Bedeutung."
+      }
+    ],
+    "aliases": [
+      "Michol"
+    ],
+    "relations": [
+      {
+        "kind": "Vater",
+        "targetName": "Saul",
+        "ref": "1. Samuel 18,20"
+      },
+      {
+        "kind": "Ehemann",
+        "targetName": "David",
+        "ref": "1. Samuel 18,27"
+      }
+    ]
+  },
+  {
+    "name": "Abigail",
+    "basisRef": "1. Samuel 25,3",
+    "description": "Abigail begegnet David mit Lebensmitteln und hält ihn davon ab, sich an ihrem Mann Nabal und dessen Haus zu rächen. Nach Nabals Tod nimmt sie Davids Heiratsantrag an.",
+    "designNote": "Die Erzählung hebt ihren Verstand und ihre Schönheit hervor. Für ihr Porträt eignen sich kräftige Schläfen und deutlich gezeichnete Mundwinkel.",
+    "phases": [
+      {
+        "label": "Vermittlerin auf dem Weg",
+        "ref": "1. Samuel 25,18–24",
+        "text": "Abigail trägt Lebensmittel zusammen, reitet David entgegen und spricht ihn an.",
+        "look": "Die Ärmel für die Arbeit zurückgebunden, Packtiere mit Proviant hinter ihr.",
+        "presence": "Sie steigt ab und sucht selbst das Gespräch.",
+        "reason": "Voraussicht und konkretes Handeln stehen im Vordergrund."
+      },
+      {
+        "label": "Neuer Haushalt",
+        "ref": "1. Samuel 25,39–42",
+        "text": "Nach Nabals Tod willigt Abigail ein und zieht mit Dienerinnen zu David.",
+        "look": "Das bekannte Gesicht beim Aufsteigen, die Reisegesellschaft ist sichtbar.",
+        "presence": "Sie antwortet und bricht auf.",
+        "reason": "Wieder übernimmt eine Reise die Funktion eines Lebensübergangs."
+      }
+    ],
+    "aliases": [
+      "Abigajil"
+    ],
+    "relations": [
+      {
+        "kind": "Ehemann",
+        "targetName": "Nabal",
+        "ref": "1. Samuel 25,3"
+      },
+      {
+        "kind": "Ehemann",
+        "targetName": "David",
+        "ref": "1. Samuel 25,39–42"
+      }
+    ]
+  },
+  {
+    "name": "Absalom",
+    "basisRef": "2. Samuel 3,3",
+    "description": "Absalom, ein Sohn Davids, lässt Amnon nach der Vergewaltigung seiner Schwester Tamar töten. Später beansprucht er selbst das Königtum und kommt im Kampf gegen die Truppen seines Vaters ums Leben.",
+    "designNote": "Davids Sohn wird als auffallend schön und sein Haar als besonders schwer beschrieben. Diese Textmerkmale sind von der späteren Unfallbeschreibung zu unterscheiden.",
+    "phases": [
+      {
+        "label": "Prinz am Hof",
+        "ref": "2. Samuel 14,25–26",
+        "text": "Absaloms Schönheit und das Gewicht seines jährlich geschorenen Haares werden ausdrücklich hervorgehoben.",
+        "look": "Schwere, in großen Bögen fallende Haarpartien und ein freier Hals.",
+        "presence": "Er befindet sich im Blickfeld der Hofgesellschaft.",
+        "reason": "Das Haar ist ein textlich begründetes Erkennungsmerkmal."
+      },
+      {
+        "label": "Bewerber um Macht",
+        "ref": "2. Samuel 15,1–6",
+        "text": "Absalom tritt am Tor auf, hört Anliegen an und gewinnt die Menschen für sich.",
+        "look": "Das bekannte Haar bleibt beim Zuwenden in Bewegung. Der Weg zum Tor ist frei.",
+        "presence": "Er streckt die Hand persönlich zu den Bittstellern.",
+        "reason": "Seine Wirkung auf andere ist Teil seiner politischen Strategie."
+      },
+      {
+        "label": "Im Baum gefangen",
+        "ref": "2. Samuel 18,9",
+        "text": "Beim Ritt unter dem Baum bleibt Absalom mit dem Kopf hängen, das Reittier läuft weiter.",
+        "look": "Der Kopf ist zwischen Ästen eingeklemmt. Das im Porträt wichtige Haar bleibt sichtbar, ohne den Mechanismus zu behaupten.",
+        "presence": "Die Beine verlieren den Kontakt zum Tier.",
+        "reason": "In der Stelle ist der Kopf genannt, nicht ausdrücklich ein Verfangen an den Haaren."
+      }
+    ],
+    "aliases": [
+      "Abschalom"
+    ],
+    "relations": [
+      {
+        "kind": "Vater",
+        "targetName": "David",
+        "ref": "2. Samuel 3,2–3"
+      },
+      {
+        "kind": "Schwester",
+        "targetName": "Tamar (Tochter Davids)",
+        "ref": "2. Samuel 13,1"
+      }
+    ]
+  },
+  {
+    "name": "Tamar (Tochter Davids)",
+    "basisRef": "2. Samuel 13,1",
+    "description": "Tamar, eine Tochter Davids und Schwester Absaloms, wird von ihrem Halbbruder Amnon trotz ihres Widerspruchs vergewaltigt und hinausgewiesen. Sie zerreißt ihr Gewand, macht ihre Trauer öffentlich und lebt danach im Haus ihres Bruders Absalom.",
+    "designNote": "Die Königstochter und Schwester Absaloms erhält seine ausgeprägte Stirnlinie. Das lange besondere Gewand kennzeichnet ihre Stellung am Hof.",
+    "phases": [
+      {
+        "label": "Königstochter bei Amnon",
+        "ref": "2. Samuel 13,7–12",
+        "text": "Auf Davids Geheiß bereitet Tamar Nahrung für Amnon zu. Sie widerspricht dessen Übergriff klar.",
+        "look": "Ihre Hände am Teig, später offen abwehrend vor dem eigenen Körper.",
+        "presence": "Sie spricht in eigener Sache und setzt eine Grenze.",
+        "reason": "Die Erzählung überliefert ihren Widerspruch. Er gehört ins Zentrum der Darstellung."
+      },
+      {
+        "label": "Öffentliche Klage",
+        "ref": "2. Samuel 13,18–20",
+        "text": "Nach der Vergewaltigung zerreißt Tamar ihr Gewand, legt Asche aufs Haupt und ruft laut. Sie bleibt im Haus Absaloms.",
+        "look": "Die eigene Hand auf dem Kopf und das gerissene Gewand genügen als Zeichen.",
+        "presence": "Ihr Weg führt unter den Augen der Umgebung aus dem Haus.",
+        "reason": "Würde und hörbare Klage tragen das Bild, ohne die Tat auszumalen."
+      }
+    ],
+    "aliases": [
+      "Thamar"
+    ],
+    "relations": [
+      {
+        "kind": "Bruder",
+        "targetName": "Absalom",
+        "ref": "2. Samuel 13,1"
+      },
+      {
+        "kind": "Vater",
+        "targetName": "David",
+        "ref": "2. Samuel 13,1"
+      }
+    ]
+  },
+  {
+    "name": "Mefi-Boschet",
+    "basisRef": "2. Samuel 4,4",
+    "description": "Mefi-Boschet, der Sohn Jonatans, wird als Kind auf der Flucht verletzt und bleibt an beiden Füßen beeinträchtigt. David gibt ihm später den Familienbesitz Sauls zurück und gewährt ihm einen festen Platz an der königlichen Tafel.",
+    "designNote": "Jonatans Sohn erhält dessen spitzes Kinn. Seine Mobilität und sein Platz als Tischgast gehören beide zum Porträt.",
+    "phases": [
+      {
+        "label": "Kind auf der Flucht",
+        "ref": "2. Samuel 4,4",
+        "text": "Beim Tod Sauls und Jonatans ist er fünf. Seine Amme flieht mit ihm, und bei einem Sturz werden seine Füße beeinträchtigt.",
+        "look": "Ein Kind in eigener Größe mit freier Sicht auf das Gesicht, der Bildausschnitt kann den Moment vor dem Sturz wählen.",
+        "presence": "Er sucht Halt bei der Amme.",
+        "reason": "Das ausdrücklich genannte Kindesalter ist von den späteren Hofszenen zu unterscheiden."
+      },
+      {
+        "label": "Vater und Gast an Davids Tafel",
+        "ref": "2. Samuel 9,7–13",
+        "text": "David stellt ihm Land zurück und gewährt einen Platz an seiner Tafel. Mefi-Boschet hat einen kleinen Sohn, Micha.",
+        "look": "Gleiche Augenhöhe wie andere Gäste am Tisch. Ein niedriges Fußlager kann im Entwurf seine Sitzposition unterstützen.",
+        "presence": "Er gehört sichtbar zur Tischrunde.",
+        "reason": "Der erwachsene Mann erscheint als Angehöriger einer eigenen Familie und als Gast aus eigenem Recht."
+      }
+    ],
+    "aliases": [
+      "Mephiboseth",
+      "Mefiboschet",
+      "Merib-Baal"
+    ],
+    "artwork": [
+      52
+    ],
+    "relations": [
+      {
+        "kind": "Vater",
+        "targetName": "Jonatan",
+        "ref": "2. Samuel 4,4"
+      },
+      {
+        "kind": "Großvater",
+        "targetName": "Saul",
+        "ref": "2. Samuel 4,4"
+      },
+      {
+        "kind": "Sohn",
+        "targetName": "Micha (Sohn Mefi-Boschets)",
+        "ref": "2. Samuel 9,12"
+      }
+    ]
+  },
+  {
+    "name": "Batseba",
+    "basisRef": "2. Samuel 11,3",
+    "description": "Batseba ist mit Uria verheiratet, als David sie zu sich holen lässt und später Urias Tod im Krieg veranlasst. Als Mutter Salomos tritt sie gemeinsam mit dem Propheten Nathan dafür ein, dass David seinen Sohn als Nachfolger einsetzt.",
+    "designNote": "Eine deutlich gezeichnete Nasenwurzel und waagerecht verlaufende Brauen verbinden die Witwe, Mutter und spätere Königsmutter.",
+    "phases": [
+      {
+        "label": "Witwe Urias",
+        "ref": "2. Samuel 11,26–27",
+        "text": "Batseba trauert um ihren getöteten Mann. Nach der Trauerzeit lässt David sie zu sich bringen.",
+        "look": "Das Gesicht im Profil, die Hände um ein Trauertuch geschlossen.",
+        "presence": "Ihr eigener Trauerraum bleibt im Bild.",
+        "reason": "Die knappe Erzählung benennt ihre Trauer ausdrücklich."
+      },
+      {
+        "label": "Mutter Salomos",
+        "ref": "2. Samuel 12,24–25",
+        "text": "Nach dem Verlust des ersten Kindes bringt Batseba Salomo zur Welt.",
+        "look": "Ein kleines Kind vor der bekannten Gesichtsform, einfache Tücher statt Herrschaftszeichen.",
+        "presence": "Sie hält den Säugling eng am Körper.",
+        "reason": "Die spätere Königsmutter erscheint zuerst in einer neuen familiären Situation."
+      },
+      {
+        "label": "Königsmutter am Hof",
+        "ref": "1. Könige 2,19–20",
+        "text": "Salomo geht seiner Mutter entgegen und lässt für sie einen Sitz zu seiner Rechten aufstellen. Sie trägt eine Bitte vor.",
+        "look": "Zwei Sitze und zugewandte Profile geben ihrer Stellung eine räumliche Form.",
+        "presence": "Sie spricht mit dem König in direkter Nähe.",
+        "reason": "Ihre Hofrolle ist hier durch die Platzierung ausdrücklich gekennzeichnet."
+      }
+    ],
+    "aliases": [
+      "Bath-Seba",
+      "Bathseba"
+    ],
+    "relations": [
+      {
+        "kind": "Ehemann",
+        "targetName": "Uria",
+        "ref": "2. Samuel 11,3"
+      },
+      {
+        "kind": "Ehemann",
+        "targetName": "David",
+        "ref": "2. Samuel 11,26–27"
+      },
+      {
+        "kind": "Mutter von",
+        "targetName": "Salomo",
+        "ref": "2. Samuel 12,24"
+      }
+    ]
+  },
+  {
+    "name": "Salomo",
+    "basisRef": "2. Samuel 12,24",
+    "description": "Salomo, der Sohn Davids und Batsebas, bittet Gott zu Beginn seiner Herrschaft um ein verständiges Herz, um Recht sprechen zu können. Er lässt den Tempel in Jerusalem bauen und spricht bei seiner Einweihung das Gebet vor der versammelten Gemeinde.",
+    "designNote": "Salomo teilt die Augenpartie Davids und die gerade Brauenlinie Batsebas. Seine Gesten wechseln vom empfangenden Kind zum öffentlich Redenden.",
+    "phases": [
+      {
+        "label": "Geburt und zweiter Name",
+        "ref": "2. Samuel 12,24–25",
+        "text": "Batseba gebiert Salomo. Durch den Propheten Nathan erhält er den Namen Jedidja.",
+        "look": "Säuglingsproportionen, keine Krone. Seine Hand schließt sich um einen Finger.",
+        "presence": "Vom Erwachsenenarm getragen.",
+        "reason": "Diese Phase ist familiär und geht dem Königtum voraus."
+      },
+      {
+        "label": "Junger Herrscher in Gibeon",
+        "ref": "1. Könige 3,5–12",
+        "text": "Im Traum bezeichnet sich Salomo als unerfahrenen jungen Menschen und bittet um ein hörendes, verständiges Herz.",
+        "look": "Offene Hände vor dem Körper und wenig Insignien.",
+        "presence": "Seine erste große Bitte gilt der Aufgabe des Richtens.",
+        "reason": "Die Selbstaussage begründet Jugendlichkeit und Unerfahrenheit, kein exaktes Lebensalter."
+      },
+      {
+        "label": "Bauherr und öffentlicher Beter",
+        "ref": "1. Könige 8,22–24",
+        "text": "Bei der Tempelweihe steht er vor dem Altar und breitet die Hände zum Himmel aus.",
+        "look": "Das Brauenprofil gegen den hellen Himmel, beide Arme weit geöffnet.",
+        "presence": "Er steht vor der ganzen Versammlung.",
+        "reason": "Die öffentliche Rolle unterscheidet sich vom einsamen Traum."
+      },
+      {
+        "label": "Spätes Königtum",
+        "ref": "1. Könige 11,4–9",
+        "text": "Im Alter wendet sich Salomos Herz nach dem Bericht anderen Göttern zu.",
+        "look": "Das Gesicht bleibt erkennbar, jetzt mit faltigen Augenwinkeln. Architektur und Kultorte bezeichnen die Episode.",
+        "presence": "Abgewandt von der einstigen Gebetssituation.",
+        "reason": "Der Erzähler markiert Alter und religiösen Bruch ausdrücklich."
+      }
+    ],
+    "aliases": [
+      "Salomon",
+      "Jedidja",
+      "Jedidjah"
+    ],
+    "relations": [
+      {
+        "kind": "Vater",
+        "targetName": "David",
+        "ref": "2. Samuel 12,24"
+      },
+      {
+        "kind": "Mutter",
+        "targetName": "Batseba",
+        "ref": "2. Samuel 12,24"
+      }
+    ]
+  },
+  {
+    "name": "Königin von Saba",
+    "basisRef": "1. Könige 10,1–3",
+    "description": "Die Königin von Saba reist mit einem Gefolge und kostbaren Gaben nach Jerusalem, um Salomo mit schwierigen Fragen zu prüfen. Nachdem sie seine Antworten und seinen Hof erlebt hat, spricht sie selbst ihr Urteil über seine Weisheit und Herrschaft.",
+    "designNote": "Die Erzählung nennt ihren persönlichen Namen nicht. Für die Darstellung eignet sich ein längliches Gesicht mit tiefem Haaransatz und einer schmalen, gefalteten Kopfbinde.",
+    "phases": [
+      {
+        "label": "Reisende Herrscherin",
+        "ref": "1. Könige 10,1–5",
+        "text": "Sie reist mit Gefolge und Gaben nach Jerusalem, stellt Salomo schwierige Fragen und prüft selbst, was sie dort vorfindet.",
+        "look": "Eine kleine Gefolgegruppe rahmt die Königin, ihre Finger zählen die offenen Fragen ab.",
+        "presence": "Sie eröffnet das Gespräch und schaut genau hin.",
+        "reason": "Ihr eigener Erkenntniswunsch trägt die Episode."
+      },
+      {
+        "label": "Gast, Geberin und Urteilende",
+        "ref": "1. Könige 10,6–13",
+        "text": "Sie spricht ihr Urteil aus, überreicht Kostbarkeiten und reist anschließend in ihr Land zurück.",
+        "look": "Ihre hohe Kopfbinde bleibt sichtbar, Gaben liegen zwischen zwei autonomen Herrschenden.",
+        "presence": "Die Königin spricht, der Gastgeber hört zu.",
+        "reason": "Der Rollenwechsel besteht im eigenen Urteil nach der Prüfung."
+      }
+    ],
+    "aliases": [
+      "Königin von Reicharabien",
+      "Königin von Scheba"
+    ]
+  },
+  {
+    "name": "Isebel",
+    "basisRef": "1. Könige 16,31",
+    "description": "Isebel ist die Tochter des sidonischen Königs Etbaal und die Frau König Ahabs. Um Ahab Nabots Weinberg zu verschaffen, schreibt sie in seinem Namen Briefe und lässt Nabot durch falsche Zeugen anklagen.",
+    "designNote": "Die aus Sidon stammende Königin erhält eine hohe Stirn und ruhig zusammengehaltene Schultern. Ihre Herkunft wird durch den Hofkontext erzählt, nicht durch eine Karikatur.",
+    "phases": [
+      {
+        "label": "Königin und Briefschreiberin",
+        "ref": "1. Könige 21,7–10",
+        "text": "Isebel veranlasst in Ahabs Namen Briefe über Nabot und versieht sie mit dem königlichen Siegel.",
+        "look": "Sitzende Gestalt, fester Druck auf den Siegelabdruck. Der Ring gehört rechtlich dem König.",
+        "presence": "Die Handlung bleibt ruhig trotz ihrer tödlichen Folgen.",
+        "reason": "Der Missbrauch eines konkreten Amtszeichens kennzeichnet die Episode."
+      },
+      {
+        "label": "Letzter Auftritt am Fenster",
+        "ref": "2. Könige 9,30–33",
+        "text": "Bei Jehus Ankunft schminkt Isebel ihre Augen, schmückt ihr Haupt und blickt zum Fenster hinaus.",
+        "look": "Dunkle Umrahmung der Augen ist für diese Szene ausdrücklich genannt. Aufgerichteter Kopf in der Fensteröffnung.",
+        "presence": "Sie spricht den ankommenden Jehu direkt an.",
+        "reason": "Äußere Vorbereitung und Rede sind beide überliefert."
+      }
+    ],
+    "aliases": [
+      "Jezabel"
+    ],
+    "relations": [
+      {
+        "kind": "Ehemann",
+        "targetName": "Ahab",
+        "ref": "1. Könige 16,31"
+      },
+      {
+        "kind": "Vater",
+        "targetName": "Etbaal",
+        "ref": "1. Könige 16,31"
+      }
+    ]
+  },
+  {
+    "name": "Atalja",
+    "basisRef": "2. Könige 11,1–3",
+    "description": "Nach dem Tod ihres Sohnes Ahasja greift Atalja in Juda nach der Herrschaft und lässt die königlichen Nachkommen töten. Ihr Enkel Joas überlebt im Versteck und wird gekrönt, bevor Atalja bei ihrem Sturz getötet wird.",
+    "designNote": "Für die allein regierende Königin dient eine scharf abgegrenzte Wangenlinie unter einem breiten Schläfentuch. Ihre Verwandtschaft mit Joas begründet den Thronkonflikt.",
+    "phases": [
+      {
+        "label": "Nach dem Tod ihres Sohnes",
+        "ref": "2. Könige 11,1–3",
+        "text": "Nach Ahasjas Tod greift sie nach der Herrschaft. Joas überlebt den Angriff auf die Königsfamilie verborgen.",
+        "look": "Das Schläfentuch sitzt streng am Kopf, eine freie Bildfläche zeigt den leeren Platz des Sohnes.",
+        "presence": "Sie übernimmt die Mitte des Hofes.",
+        "reason": "Die Szene markiert sowohl Verlust als auch Machtübernahme."
+      },
+      {
+        "label": "Begegnung mit dem gekrönten Joas",
+        "ref": "2. Könige 11,13–16",
+        "text": "Atalja hört den Lärm, sieht den jungen König, zerreißt ihre Kleider und ruft Verrat.",
+        "look": "Der plötzliche Riss im vormals geordneten Gewand wird sichtbar.",
+        "presence": "Ihr Ruf steht der jubelnden Menge gegenüber.",
+        "reason": "Der Verlust ihrer Herrschaft erhält durch ihre eigene Reaktion eine Form."
+      }
+    ],
+    "aliases": [
+      "Athalja"
+    ],
+    "relations": [
+      {
+        "kind": "Sohn",
+        "targetName": "Ahasja (König von Juda)",
+        "ref": "2. Könige 11,1–2"
+      },
+      {
+        "kind": "Enkel",
+        "targetName": "Joas (König von Juda)",
+        "ref": "2. Könige 11,1–3"
+      }
+    ]
+  },
+  {
+    "name": "Joas (König von Juda)",
+    "basisRef": "2. Könige 11,2",
+    "description": "Joas, der Sohn Ahasjas, überlebt als kleines Kind die Verfolgung der Königsfamilie durch Atalja und wird unter dem Schutz des Priesters Jojada mit sieben Jahren König. Während seiner Herrschaft lässt er den Tempel in Jerusalem ausbessern.",
+    "designNote": "Der aus der Königsfamilie Judas gerettete Joas ist vom gleichnamigen König Israels zu unterscheiden. Eine deutlich runde Stirn behält er in allen Altersbildern.",
+    "phases": [
+      {
+        "label": "Verstecktes Kind",
+        "ref": "2. Könige 11,2–3",
+        "text": "Joseba bringt Joas und seine Amme in Sicherheit. Er bleibt sechs Jahre verborgen.",
+        "look": "Kleiner Körper im Schutz der Amme, bei der Rettung ohne Herrschaftszeichen.",
+        "presence": "Nähe und Deckung stehen im Vordergrund.",
+        "reason": "Das Kind erscheint zuerst als gefährdeter Angehöriger der Königsfamilie."
+      },
+      {
+        "label": "Siebenjähriger König",
+        "ref": "2. Chronik 24,1",
+        "text": "Der Bericht beziffert Joas’ Alter bei der Thronbesteigung auf sieben Jahre.",
+        "look": "Kurze Kinderarme und rundes Gesicht bleiben trotz des großen Amts sichtbar.",
+        "presence": "Er ist auf die Erwachsenen in seiner Umgebung angewiesen.",
+        "reason": "Ein kindlicher Körper ist hier ausdrücklich gefordert."
+      },
+      {
+        "label": "Verantwortlich für das Bauwerk",
+        "ref": "2. Könige 12,6–12",
+        "text": "Im dreiundzwanzigsten Regierungsjahr dringt Joas auf die Ausbesserung des Tempels. Die eingehenden Mittel werden für Handwerker eingesetzt.",
+        "look": "Erwachsene Gestalt mit derselben Stirnlinie, Blick auf Truhe und Werkleute.",
+        "presence": "Er fragt nach der ausstehenden Arbeit.",
+        "reason": "Ein datiertes späteres Regierungsjahr trägt die erwachsene Darstellung."
+      }
+    ],
+    "aliases": [
+      "Joasch",
+      "Jehoasch"
+    ],
+    "relations": [
+      {
+        "kind": "Vater",
+        "targetName": "Ahasja (König von Juda)",
+        "ref": "2. Könige 11,2"
+      },
+      {
+        "kind": "Großmutter",
+        "targetName": "Atalja",
+        "ref": "2. Könige 11,1–3"
+      }
+    ]
+  },
+  {
+    "name": "Elia",
+    "basisRef": "1. Könige 17,1",
+    "description": "Elia kündigt König Ahab eine Dürre an und findet in Sarepta bei einer Witwe Unterkunft. Nach seiner Flucht vor Isebel begegnet er Gott am Horeb und beruft Elisa zu seinem Nachfolger.",
+    "designNote": "Rau wirkender Mantel und Ledergurt geben der Figur ihre Silhouette. Ob die Charakterisierung in 2. Könige 1,8 Körperhaar oder Haargewand meint, erfordert keine zeichnerische Festlegung.",
+    "phases": [
+      {
+        "label": "Bei der Witwe von Sarepta",
+        "ref": "1. Könige 17,9–16",
+        "text": "Elia begegnet der Witwe beim Holzsammeln und bittet sie um Wasser und Brot. Mehl und Öl reichen weiterhin aus.",
+        "look": "Der Mantel hängt vom langen Weg staubig herab. Die Frau hält die Zutaten selbst in der Hand.",
+        "presence": "Er ist auf die Gastfreundschaft der Familie angewiesen.",
+        "reason": "Das Bild zeigt sowohl die Witwe als Handelnde als auch den Propheten als Gast."
+      },
+      {
+        "label": "Erschöpft am Weg",
+        "ref": "1. Könige 19,4–8",
+        "text": "Nach seiner Flucht legt Elia sich unter einen Strauch. Ein Bote lässt ihn essen und trinken und stärkt ihn für den Weg.",
+        "look": "Der raue Mantel ist nun Unterlage, ein kleines Brot liegt in Reichweite.",
+        "presence": "Zusammengesunken im Schlaf, dann greift er nach Nahrung.",
+        "reason": "Die körperliche Erschöpfung darf neben seinen kraftvollen Auftritten sichtbar werden."
+      },
+      {
+        "label": "Am Eingang der Höhle",
+        "ref": "1. Könige 19,11–13",
+        "text": "Nach Wind, Beben und Feuer verhüllt Elia beim leisen Laut das Angesicht mit seinem Mantel und tritt an die Höhle.",
+        "look": "Mantelkante über Stirn und Gesicht, nur die Hand im Licht.",
+        "presence": "Leise wartend im Übergang zwischen Innen und Außen.",
+        "reason": "Der Text bindet seine Geste an den leisen Laut."
+      },
+      {
+        "label": "Abschied von Elisa",
+        "ref": "2. Könige 2,9–14",
+        "text": "Elia und Elisa werden getrennt. Elia fährt im Wetter gen Himmel, sein Mantel bleibt für Elisa zurück.",
+        "look": "Feuriger Wagen und Rosse stehen zwischen den beiden. Der Mantel ist als wiedererkennbares Objekt sichtbar.",
+        "presence": "Die Figuren wenden sich weiter einander zu.",
+        "reason": "Wagen, Trennung, Auffahrt im Wetter und zurückgelassener Mantel haben im Text verschiedene Funktionen."
+      }
+    ],
+    "aliases": [
+      "Elias",
+      "Elija"
+    ],
+    "artwork": [
+      53,
+      54
+    ],
+    "relations": [
+      {
+        "kind": "Lehrer von",
+        "targetName": "Elisa",
+        "ref": "1. Könige 19,19–21"
+      }
+    ]
+  },
+  {
+    "name": "Elisa",
+    "basisRef": "1. Könige 19,19",
+    "description": "Elisa verlässt sein Ochsengespann, als Elia seinen Mantel über ihn wirft, und wird dessen Nachfolger als Prophet. Zu ihm kommt auch der aramäische Heerführer Naaman, dem er die Waschung im Jordan aufträgt.",
+    "designNote": "Der Nachfolger Elias erhält flachere Wangen und einen anderen Haaransatz. Elias Mantel kann an beiden Figuren vorkommen und reicht als Unterscheidungszeichen nicht aus.",
+    "phases": [
+      {
+        "label": "Berufung beim Pflügen",
+        "ref": "1. Könige 19,19–21",
+        "text": "Elisa arbeitet am Pflug, als Elia seinen Mantel auf ihn wirft. Er verabschiedet sich und folgt Elia nach.",
+        "look": "Hände am Pflug, der fremde Mantel legt sich über die Arbeitskleidung.",
+        "presence": "Sein Kopf wendet sich um, der Körper steht noch im Arbeitsgang.",
+        "reason": "Der Übergang lässt die Herkunft aus konkreter Arbeit sichtbar werden."
+      },
+      {
+        "label": "Als Nachfolger am Jordan",
+        "ref": "2. Könige 2,12–15",
+        "text": "Elisa nimmt Elias Mantel auf, schlägt damit auf das Wasser und überschreitet den Jordan.",
+        "look": "Dasselbe schwere Stück Stoff liegt jetzt in Elisas eigener Hand.",
+        "presence": "Er handelt vor den beobachtenden Prophetenschülern.",
+        "reason": "Der Rollenwechsel wird am Gegenstand des Lehrers erkennbar."
+      },
+      {
+        "label": "Kranker Prophet",
+        "ref": "2. Könige 13,14–18",
+        "text": "In seiner letzten Krankheit empfängt Elisa den König. Er legt seine Hände auf dessen Hände am Bogen.",
+        "look": "Der schwache Körper bleibt auf dem Lager. Die Hände führen trotzdem die Richtung.",
+        "presence": "Er gibt klare Anweisung aus liegender Stellung.",
+        "reason": "Körperliche Krankheit und fortdauernde Lehrautorität stehen nebeneinander."
+      }
+    ],
+    "aliases": [
+      "Elischa",
+      "Eliseus"
+    ],
+    "artwork": [
+      55
+    ],
+    "relations": [
+      {
+        "kind": "Vater",
+        "targetName": "Schafat",
+        "ref": "1. Könige 19,19"
+      },
+      {
+        "kind": "Lehrer",
+        "targetName": "Elia",
+        "ref": "1. Könige 19,19–21"
+      }
+    ]
+  },
+  {
+    "name": "Naaman",
+    "basisRef": "2. Könige 5,1",
+    "description": "Naaman ist ein aramäischer Heerführer mit einer Hautkrankheit. Auf den Hinweis eines verschleppten israelitischen Mädchens reist er zu Elisa und findet Heilung, nachdem er sich auf dessen Wort hin siebenmal im Jordan gewaschen hat.",
+    "designNote": "Der Heerführer aus Aram erhält einen schräg sitzenden Haarwirbel und eine kompakte Haltung. Krankheit begründet im Text seine Reise, nicht seinen Charakter.",
+    "phases": [
+      {
+        "label": "Heerführer auf der Suche nach Heilung",
+        "ref": "2. Könige 5,1–5",
+        "text": "Der angesehene Heerführer leidet an einer Hautkrankheit. Ein aus Israel verschlepptes Mädchen spricht von dem Propheten in Samaria.",
+        "look": "Am Rand der Kleidung können veränderte Hautpartien sichtbar sein. Seine Ausrüstung liegt bereit.",
+        "presence": "Er nimmt eine Nachricht aus dem eigenen Haus ernst.",
+        "reason": "Die Handlung beginnt mit dem Wort einer sozial schwächeren Person."
+      },
+      {
+        "label": "Waschung und Rückkehr",
+        "ref": "2. Könige 5,10–15",
+        "text": "Nach anfänglichem Zorn lässt er sich von seinen Dienern zum siebenmaligen Untertauchen bewegen und kehrt zu Elisa zurück.",
+        "look": "Die militärischen Insignien liegen am Ufer. Dieselben Gesichtszüge bleiben bei veränderter Haut sichtbar.",
+        "presence": "Vom empörten Fortfahren zum freiwilligen Hinabsteigen.",
+        "reason": "Der Text beschreibt wiederhergestellte Haut wie bei einem Knaben, keine Verjüngung seiner ganzen Person."
+      }
+    ],
+    "aliases": [
+      "Naeman"
+    ],
+    "artwork": [
+      127
+    ]
+  },
+  {
+    "name": "Josia",
+    "basisRef": "2. Könige 22,1",
+    "description": "Josia wird mit acht Jahren König von Juda. Als ihm später aus dem im Tempel gefundenen Gesetzbuch vorgelesen wird, lässt er die Prophetin Hulda befragen und erneuert öffentlich den Bund.",
+    "designNote": "Ein kleiner Haarwirbel oberhalb des rechten Auges und ein leicht vorgezogener Unterkiefer gehen vom Kinderbild in das Bild des Königs über.",
+    "phases": [
+      {
+        "label": "Achtjähriger König",
+        "ref": "2. Könige 22,1–2",
+        "text": "Josia ist bei Regierungsantritt acht Jahre alt.",
+        "look": "Der Sitz ist für den Kinderkörper groß. Die Füße können auf einem niedrigen Schemel ruhen.",
+        "presence": "Er hört auf die Erwachsenen im Raum.",
+        "reason": "Das ausdrücklich genannte Alter begründet ein eigenes Kinderporträt."
+      },
+      {
+        "label": "Junger Suchender",
+        "ref": "2. Chronik 34,3",
+        "text": "Im achten Regierungsjahr sucht er, noch jung, den Gott Davids. Im zwölften beginnt er mit der Beseitigung von Kultstätten.",
+        "look": "Wachsende Schultern, derselbe Haarwirbel. Jetzt tritt er selbst aus dem Kreis der Ratgeber.",
+        "presence": "Lernbereitschaft geht in Handeln über.",
+        "reason": "Der Chronikbericht unterscheidet zwei Zeitpunkte seines jungen Königtums."
+      },
+      {
+        "label": "König hört das Gesetzbuch",
+        "ref": "2. Könige 22,8–13",
+        "text": "Schafan liest dem König aus dem gefundenen Buch vor. Josia zerreißt seine Kleider und verlangt eine Befragung.",
+        "look": "Das Gewand reißt unter den Händen des erwachsenen Königs, die Buchrolle liegt beim Vorleser.",
+        "presence": "Erschrocken, dann auf eine Auskunft drängend.",
+        "reason": "Die Entdeckung löst einen ausdrücklich erzählten Wendepunkt seiner Regierung aus."
+      }
+    ],
+    "aliases": [
+      "Joschija",
+      "Josias"
+    ],
+    "relations": [
+      {
+        "kind": "Mutter",
+        "targetName": "Jedida",
+        "ref": "2. Könige 22,1"
+      }
+    ]
+  },
+  {
+    "name": "Hulda",
+    "basisRef": "2. Könige 22,14",
+    "description": "Hulda ist eine Prophetin in Jerusalem und die Frau Schallums. Als die Gesandten König Josias sie wegen des gefundenen Gesetzbuchs befragen, kündigt sie Unheil über Jerusalem an und gibt ihnen eine eigene Botschaft für den König mit.",
+    "designNote": "Für die Prophetin ein breiter Nasenrücken und ein markant gescheiteltes Tuch. Die königlichen Abgesandten suchen sie an ihrem Wohnort auf.",
+    "phases": [
+      {
+        "label": "Befragung in Jerusalem",
+        "ref": "2. Könige 22,14–20",
+        "text": "Die königliche Delegation sucht Hulda auf. Sie gibt ihr eine Botschaft für den König mit.",
+        "look": "Ihr Sitz steht im eigenen Lebensraum; die Schreiber der Delegation wenden sich zu ihr.",
+        "presence": "Sie führt das Gespräch und bestimmt den Wortlaut ihrer Antwort.",
+        "reason": "Die eine überlieferte Begegnung trägt ein geschlossenes Porträt. Jugend oder Alter bleiben unbestimmt."
+      }
+    ],
+    "aliases": [
+      "Chulda"
+    ],
+    "relations": [
+      {
+        "kind": "Ehemann",
+        "targetName": "Schallum",
+        "ref": "2. Könige 22,14"
+      }
+    ]
+  },
+  {
+    "name": "Ester",
+    "basisRef": "Ester 2,7",
+    "description": "Ester, auch Hadassa genannt, wächst nach dem Tod ihrer Eltern bei Mordechai auf und wird Königin am persischen Hof. Als ihrem Volk die Vernichtung droht, tritt sie ungerufen vor den König und setzt sich für die Rettung der Juden ein.",
+    "designNote": "Für die Studie vor der ersten Audienz (Ester 2,12–17) erhält Ester ein herzförmiges Gesicht. Es ist an den Schläfen am breitesten und läuft in ein kleines, spitzes Kinn aus. Schmale, gerade Brauen und eine kurze Nase mit fein gerundeter Spitze halten das Gesicht auch aus der Nähe erkennbar. Diese Formen sind unser Entwurf. Die Krone kommt in der Erzählung erst nach der Begegnung hinzu.",
+    "phases": [
+      {
+        "label": "Waise und Pflegetochter",
+        "ref": "Ester 2,7",
+        "text": "Nach dem Tod beider Eltern nimmt ihr Verwandter Mordechai sie als Tochter an. Sie wird als schöne junge Frau vorgestellt.",
+        "look": "Die breite Schläfenpartie und das schmale Kinn geben schon der Pflegetochter ihre Gesichtskontur. Das genaue Alter beim Tod der Eltern bleibt offen.",
+        "presence": "Sie steht nahe bei Mordechai; der Bezug entsteht über den Blick.",
+        "reason": "Der Familienhintergrund erklärt die Verbindung, bevor Ester Königin ist."
+      },
+      {
+        "label": "Königin am Hof",
+        "ref": "Ester 2,15–17",
+        "text": "Ester gewinnt Gefallen und erhält von Ahasveros die königliche Krone.",
+        "look": "Bei der Krönung rahmt das Diadem die breiten Schläfen. Die kurze Nase und das fein zulaufende Kinn bleiben auch unter dem Schmuck deutlich.",
+        "presence": "Sie hält während der Krönung den Kopf ruhig.",
+        "reason": "Die neue Stellung ist ausdrücklich an das Aufsetzen der Krone gebunden."
+      },
+      {
+        "label": "Eintritt trotz Gefahr",
+        "ref": "Ester 5,1–3",
+        "text": "Ester zieht königliche Gewänder an und tritt in den inneren Hof. Der König streckt ihr das Zepter entgegen.",
+        "look": "Auf einer Sichtlinie liegen ihre Hand, die Zepterspitze und der Thron.",
+        "presence": "Sie überschreitet selbst die Schwelle und berührt die Spitze.",
+        "reason": "Das räumliche Risiko macht ihre politische Handlungsfähigkeit sichtbar."
+      },
+      {
+        "label": "Brief in eigener Autorität",
+        "ref": "Ester 9,29–32",
+        "text": "Ester und Mordechai bestätigen schriftlich die Purimbestimmung.",
+        "look": "Der Schreibplatz gehört beiden. Das persönliche Profil bleibt auch ohne Krone erkennbar.",
+        "presence": "Ihre Entscheidung hat über die unmittelbare Hofsituation hinaus Wirkung.",
+        "reason": "Das Buch lässt sie zuletzt selbst zur Überlieferung beitragen."
+      }
+    ],
+    "aliases": [
+      "Esther",
+      "Hadassa"
+    ],
+    "artwork": [
+      60
+    ],
+    "relations": [
+      {
+        "kind": "Vater",
+        "targetName": "Abihail",
+        "ref": "Ester 2,15"
+      },
+      {
+        "kind": "Vetter und Pflegevater",
+        "targetName": "Mordechai",
+        "ref": "Ester 2,7"
+      }
+    ]
+  },
+  {
+    "name": "Mordechai",
+    "basisRef": "Ester 2,5–7",
+    "description": "Mordechai nimmt seine verwaiste Verwandte Ester als Tochter an und deckt am Königstor einen Anschlag auf den König auf. Als Haman die Juden vernichten lassen will, drängt Mordechai Ester, am Hof für ihr Volk zu sprechen.",
+    "designNote": "Schmaler Schädel, breite Stirn und eine tiefe Falte über der Nasenwurzel. Der auffälligste Wechsel betrifft seine Kleidung.",
+    "phases": [
+      {
+        "label": "Verwandter am Königstor",
+        "ref": "Ester 2,19–23",
+        "text": "Mordechai sitzt beim Tor und erfährt von einer Verschwörung. Ester meldet seinen Hinweis.",
+        "look": "Einfache Kleidung am Rand des Hofbereichs, das Gesicht wach zu den Durchgehenden gedreht.",
+        "presence": "Er beobachtet und gibt sein Wissen weiter.",
+        "reason": "Sein Einfluss besteht zuerst ohne die späteren Insignien."
+      },
+      {
+        "label": "Öffentliche Trauer",
+        "ref": "Ester 4,1–3",
+        "text": "Nach dem Erlass zerreißt Mordechai seine Kleider, zieht Sack an, streut Asche und klagt laut.",
+        "look": "Grobes Gewebe und grauer Staub unterbrechen seine gewohnte Kontur.",
+        "presence": "Er geht sichtbar mitten durch die Stadt.",
+        "reason": "Diese Phase darf vom Aufstieg am Ende unterscheidbar bleiben."
+      },
+      {
+        "label": "Würdenträger",
+        "ref": "Ester 8,15",
+        "text": "Mordechai tritt in blau-weißer königlicher Kleidung, mit goldener Krone und Leinen-Purpurmantel heraus.",
+        "look": "Die Textfarben bestimmen diese Szene, das Gesicht bleibt unverändert wiedererkennbar.",
+        "presence": "Aufrechter Gang vor der freudigen Stadt.",
+        "reason": "Die öffentliche Umkehr wird an konkreter Kleidung sichtbar."
+      }
+    ],
+    "aliases": [
+      "Mardochai",
+      "Mordechaj"
+    ],
+    "relations": [
+      {
+        "kind": "Pflege- und Verwandtschaftsbeziehung",
+        "targetName": "Ester",
+        "ref": "Ester 2,7"
+      }
+    ]
+  },
+  {
+    "name": "Hiob",
+    "basisRef": "Hiob 1,1–3",
+    "description": "Hiob verliert seine Kinder, seinen Besitz und seine Gesundheit. Im Streit mit seinen Freunden widerspricht er der Behauptung, sein Leid beweise seine Schuld, und fordert eine Antwort von Gott.",
+    "designNote": "Eine tiefe Stirnfurche und eine leicht geneigte linke Schulter verbinden Hiobs Familien-, Leidens- und Altersbilder. Nicht jede Rede des Buches beschreibt ein historisches Einzelbild.",
+    "phases": [
+      {
+        "label": "Vater und Hausherr",
+        "ref": "Hiob 1,1–5",
+        "text": "Hiob lebt mit einer großen Familie und sorgt sich an den Festtagen um seine Kinder.",
+        "look": "Gepflegtes Gewand, freie Sicht auf das Leben der Familie im Hintergrund.",
+        "presence": "Er beobachtet aufmerksam über den eigenen Haushalt hinaus.",
+        "reason": "Die Rahmenerzählung stellt zuerst sein Leben vor den Verlusten vor."
+      },
+      {
+        "label": "Kranker im Aschehaufen",
+        "ref": "Hiob 2,7–13",
+        "text": "Hiob sitzt mit Geschwüren in der Asche. Die Freunde kommen zu ihm und sitzen zunächst schweigend dabei.",
+        "look": "Eine Scherbe in der Hand und ein niedriger Sitz genügen. Die Freunde teilen seine Höhe.",
+        "presence": "Schweigen und räumliche Nähe geben dem Leid Gewicht.",
+        "reason": "Die Krankheit ist ein zeitlicher Einschnitt. Sie definiert nicht rückwirkend sein ganzes Leben."
+      },
+      {
+        "label": "Nach den Reden",
+        "ref": "Hiob 42,7–10",
+        "text": "Hiob betet für seine Freunde. Der Erzähler verbindet damit die Wende seines Geschicks.",
+        "look": "Die zuvor verkrampften Finger liegen offen.",
+        "presence": "Er handelt für diejenigen, mit denen er gestritten hat.",
+        "reason": "Eine eigene Beziehungsphase folgt auf die langen Reden."
+      },
+      {
+        "label": "Alter im Kreis der Nachkommen",
+        "ref": "Hiob 42,13–17",
+        "text": "Er sieht mehrere Generationen und stirbt alt. Die 140 Jahre bezeichnen die Zeit nach der Wende, nicht sein gesamtes Lebensalter.",
+        "look": "Silbergraues Haar und tiefere Stirnfurche, kleine und große Nachkommen im selben Raum.",
+        "presence": "Er empfängt die Familie im Sitzen.",
+        "reason": "Die ausdrückliche Schlussnotiz begründet ein eigenständiges Altersbild."
+      }
+    ],
+    "aliases": [
+      "Ijob",
+      "Job"
+    ],
+    "relations": [
+      {
+        "kind": "Vater von",
+        "targetName": "Jemima",
+        "ref": "Hiob 42,13–15"
+      }
+    ]
+  },
+  {
+    "name": "Daniel",
+    "basisRef": "Daniel 1,6–7",
+    "description": "Daniel wird als junger Judäer nach Babylon verschleppt und für den Dienst am Königshof ausgebildet. Das Danielbuch erzählt, wie er königliche Träume deutet und auch unter einem Gebetsverbot an seinem Gebet festhält.",
+    "designNote": "Für Daniel eine lange, leicht gebogene Nasenlinie und tief sitzende Augen. Die babylonische Namensform ist von Belsazar, dem König, zu unterscheiden.",
+    "phases": [
+      {
+        "label": "Junger Verschleppter in Ausbildung",
+        "ref": "Daniel 1,3–8",
+        "text": "Daniel gehört zu den jungen Judäern, die für den Hof ausgebildet werden und neue Namen bekommen. Er sucht einen Weg, die Speisevorschriften einzuhalten.",
+        "look": "Schlanke jugendliche Proportionen. Einfache Tafeln und Speisegefäße bilden den Hofunterricht ab.",
+        "presence": "Er bittet den Aufseher um eine andere Regelung.",
+        "reason": "Auswahl und Ausbildung begründen die Jugendphase, ohne ein genaues Alter."
+      },
+      {
+        "label": "Deuter im Königshaus",
+        "ref": "Daniel 2,26–30",
+        "text": "Daniel tritt vor Nebukadnezar. Er deutet das Geheimnis als Gabe Gottes und nicht als eigene Überlegenheit.",
+        "look": "Dieselben tief sitzenden Augen; Kleidung und Standort lassen einen mit dem Hof vertrauten Mann erkennen.",
+        "presence": "Er spricht zum König, eine Hand zeigt von sich weg.",
+        "reason": "Die gewonnene Autorität unterscheidet sich von der Ausbildungssituation."
+      },
+      {
+        "label": "Dienst unter Darius und die Grube",
+        "ref": "Daniel 6,19–23",
+        "text": "Der König ruft nach Daniel, hört seine Antwort und lässt ihn unverletzt aus der Löwengrube holen.",
+        "look": "Für dieses spätere Dienststadium können die Schläfen ergraut sein. Das ist eine Gestaltung, kein vom Kapitel beziffertes Alter.",
+        "presence": "Sein Gesicht wendet sich der Stimme von oben zu.",
+        "reason": "Die Erzählung setzt ihn an einen anderen Hof. Eine genaue Alterszahl steht nicht da."
+      }
+    ],
+    "aliases": [
+      "Beltsazar",
+      "Beltschazzar"
+    ],
+    "artwork": [
+      73
+    ]
+  },
+  {
+    "name": "Jesaja",
+    "basisRef": "Jesaja 1,1",
+    "description": "Jesaja, der Sohn des Amoz, erzählt von seiner Berufung in einer Vision im Tempel. Während Jerusalem bedroht wird, tritt er mit seinem Sohn vor König Ahas und ruft ihn zur Ruhe und zum Vertrauen auf.",
+    "designNote": "Hohe, lange Stirn, betonte Lippen und ein über die Schulter gezogener Mantel dienen der Wiedererkennbarkeit. Die Vision bleibt als Vision kenntlich.",
+    "phases": [
+      {
+        "label": "Berufung in der Vision",
+        "ref": "Jesaja 6,5–8",
+        "text": "Jesaja nennt seine Lippen unrein. Ein Seraf berührt sie mit der Kohle, und Jesaja bietet sich als Bote an.",
+        "look": "Licht an der Mundpartie, Zange und Kohle beim Seraf.",
+        "presence": "Der Blick hebt sich erst nach der Berührung.",
+        "reason": "Sprache und Bereitschaft werden durch eine ausdrücklich visionäre Handlung verbunden."
+      },
+      {
+        "label": "Mit seinem Sohn bei Ahas",
+        "ref": "Jesaja 7,3–4",
+        "text": "Jesaja soll mit seinem Sohn Schear-Jaschub zum Wasserkanal gehen und König Ahas ansprechen.",
+        "look": "Dasselbe Profil im Tageslicht, der Sohn ist als eigene Person neben ihm sichtbar.",
+        "presence": "Er begegnet dem König außerhalb des Thronsaals.",
+        "reason": "Das Haus des Propheten und seine öffentliche Aufgabe berühren sich."
+      }
+    ],
+    "aliases": [
+      "Jesaja, Sohn des Amoz",
+      "Isaias"
+    ],
+    "relations": [
+      {
+        "kind": "Vater",
+        "targetName": "Amoz",
+        "ref": "Jesaja 1,1"
+      },
+      {
+        "kind": "Vater von",
+        "targetName": "Schear-Jaschub",
+        "ref": "Jesaja 7,3"
+      }
+    ]
+  },
+  {
+    "name": "Jeremia",
+    "basisRef": "Jeremia 1,1",
+    "description": "Jeremia stammt aus einer Priesterfamilie in Anatot und wendet bei seiner Berufung ein, er sei zu jung zum Reden. Während der Belagerung Jerusalems kauft er als Gefangener einen Acker in seiner Heimat und gibt damit seiner Hoffnung auf eine Rückkehr Ausdruck.",
+    "designNote": "Schmale Schultern und eine auffällige untere Lidfalte erlauben es, jungen Rufer und späteren Gefangenen auch ohne Buchrolle zu erkennen.",
+    "phases": [
+      {
+        "label": "Jung vor dem Auftrag",
+        "ref": "Jeremia 1,4–10",
+        "text": "Jeremia beruft sich auf seine Jugend und mangelnde Redefähigkeit. Die Berührung seines Mundes begleitet den Auftrag.",
+        "look": "Jugendliche Wangen und locker herabhängende Hände. Der Mund steht im Zentrum.",
+        "presence": "Zunächst zurückweichend, dann empfangend.",
+        "reason": "Die Selbstbezeichnung ist belegt. Ein genaues Kindes- oder Jugendalter bleibt offen."
+      },
+      {
+        "label": "Beobachter beim Töpfer",
+        "ref": "Jeremia 18,1–6",
+        "text": "Auf den Auftrag hin sieht Jeremia dem Töpfer zu, der ein missratenes Gefäß neu formt.",
+        "look": "Seine Hände liegen am Rand der Werkstatt, die tonbedeckten Hände des Töpfers bleiben unterscheidbar.",
+        "presence": "Er sieht genau hin, ehe er das Bild deutet.",
+        "reason": "Das Töpfern ist hier die Arbeit seines Gegenübers."
+      },
+      {
+        "label": "Gefangener schließt einen Kauf",
+        "ref": "Jeremia 32,8–14",
+        "text": "Im Wachthof kauft Jeremia den Acker seines Verwandten, wiegt Silber und gibt die Urkunden Baruch.",
+        "look": "Begrenzte Raumtiefe und offengelegte Waage, zwei Urkunden unterschiedlich verschlossen.",
+        "presence": "Sorgfältige, geschäftsmäßige Bewegungen in Gefangenschaft.",
+        "reason": "Das ungewöhnliche Rechtsgeschäft verankert die spätere Szene."
+      },
+      {
+        "label": "Mitgeführter in Ägypten",
+        "ref": "Jeremia 43,5–7",
+        "text": "Die Gruppe zieht nach Ägypten und nimmt auch Jeremia und Baruch mit.",
+        "look": "Abgetragener Reisemantel über den schmalen Schultern.",
+        "presence": "Er steht im Zug der Mitgenommenen.",
+        "reason": "Der Ortswechsel gehört zum späteren Lebensweg. Sein Tod ist in dieser Passage nicht berichtet."
+      }
+    ],
+    "aliases": [
+      "Jeremias"
+    ],
+    "artwork": [
+      15,
+      70
+    ],
+    "relations": [
+      {
+        "kind": "Vater",
+        "targetName": "Hilkija",
+        "ref": "Jeremia 1,1"
+      },
+      {
+        "kind": "Schreiber",
+        "targetName": "Baruch (Sohn Nerijas)",
+        "ref": "Jeremia 36,4"
+      }
+    ]
+  },
+  {
+    "name": "Hesekiel",
+    "basisRef": "Hesekiel 1,3",
+    "description": "Hesekiel ist Priester und lebt unter den Verschleppten in Babylonien, als ihn am Fluss Kebar eine Vision zum Propheten beruft. In der Schau vom Tal der trockenen Gebeine verkündet er dem Volk neues Leben.",
+    "designNote": "Markante Unterlippe und ein tiefer Haaransatz kennzeichnen den Priesterpropheten. Für Visionen können Perspektive und Licht wechseln, während sein Gesicht stabil bleibt.",
+    "phases": [
+      {
+        "label": "Berufung im Exil",
+        "ref": "Hesekiel 1,1–3",
+        "text": "Unter Weggeführten am Fluss Kebar empfängt Hesekiel eine Vision. Der Text nennt ihn Sohn Busis und Priester.",
+        "look": "Ein menschlicher Beobachter am Flussufer, zunächst ohne Tempelumgebung.",
+        "presence": "Er erhebt den Blick über das Wasser.",
+        "reason": "Der genannte Ort ist sein Exilsort. Das „dreißigste Jahr“ wird nicht als sicheres Lebensalter illustriert."
+      },
+      {
+        "label": "Der Verlust der Frau",
+        "ref": "Hesekiel 24,15–18",
+        "text": "Seine Frau stirbt am Abend. Für sein Verhalten werden besondere Zeichen vorgegeben.",
+        "look": "Ein leerer Platz neben der Figur markiert die Abwesenheit. Die geschlossene Mundpartie hält das Bild still.",
+        "presence": "Das vorgeschriebene äußere Verhalten lässt sein Erleben offen.",
+        "reason": "Die Passage verknüpft den Verlust seines Gegenübers mit einer prophetischen Zeichenhandlung."
+      },
+      {
+        "label": "Prophet in der Talvision",
+        "ref": "Hesekiel 37,1–10",
+        "text": "In einer Schau wird er in ein Tal voller Gebeine geführt. Aufgetragenes Reden begleitet ihre Belebung.",
+        "look": "Sein Gesicht bleibt auch in der unwirklichen Taltiefe als das des Schauenden erkennbar.",
+        "presence": "Er geht zwischen den Gebeinen und spricht auf Geheiß.",
+        "reason": "Es ist ausdrücklich eine Vision, kein gewöhnlicher Besuch eines Schlachtfelds."
+      }
+    ],
+    "aliases": [
+      "Ezechiel"
+    ],
+    "artwork": [
+      139,
+      72
+    ],
+    "relations": [
+      {
+        "kind": "Vater",
+        "targetName": "Busi",
+        "ref": "Hesekiel 1,3"
+      }
+    ]
+  },
+  {
+    "name": "Jona",
+    "basisRef": "Jona 1,1",
+    "description": "Jona, der Sohn Amittais, flieht vor dem Auftrag, Ninive Gericht anzukündigen, und wird nach einem Sturm von einem großen Fisch verschlungen. Als die Stadt später auf seine Predigt hin umkehrt und verschont bleibt, ringt er mit Gottes Erbarmen.",
+    "designNote": "Kurzer Unterkiefer, eine vor dem Sprechen oft vorgeschobene Unterlippe und ein eng über der Schulter gezogenes Tuch unterscheiden ihn von den übrigen Propheten.",
+    "phases": [
+      {
+        "label": "Flucht mit dem Schiff",
+        "ref": "Jona 1,1–6",
+        "text": "Jona weicht dem Auftrag für Ninive aus, bezahlt die Überfahrt und legt sich im Inneren des Schiffes schlafen.",
+        "look": "Zusammengerollter Körper im dunklen Schiffsraum.",
+        "presence": "Er wendet sich räumlich vom Auftrag weg.",
+        "reason": "Die erste Bewegung führt in die Gegenrichtung."
+      },
+      {
+        "label": "Zweiter Auftrag für Ninive",
+        "ref": "Jona 3,1–5",
+        "text": "Nach dem zweiten Ruf macht sich Jona nach Ninive auf und redet in der Stadt.",
+        "look": "Reisestoff über der Schulter, Stadtmauer und Zuhörende vor ihm.",
+        "presence": "Er tritt in die Tiefe der Straßen hinein.",
+        "reason": "Der gleiche Mensch folgt diesmal dem Auftrag."
+      },
+      {
+        "label": "Unter der schwindenden Pflanze",
+        "ref": "Jona 4,5–11",
+        "text": "Östlich der Stadt sitzt Jona unter einer Hütte. Der Rizinus spendet Schatten und verdorrt. Gott befragt ihn zu seinem Zorn.",
+        "look": "Ein schmaler Schatten wandert aus seinem Gesicht, das Tuch hängt schlaff.",
+        "presence": "Er bleibt im offenen Gespräch mit der Gegenfrage.",
+        "reason": "Die Erzählung endet mit Gottes Frage. Eine anschließende Bekehrung Jonas wird nicht hinzuerfunden."
+      }
+    ],
+    "aliases": [
+      "Jonas"
+    ],
+    "artwork": [
+      77
+    ],
+    "relations": [
+      {
+        "kind": "Vater",
+        "targetName": "Amittai",
+        "ref": "Jona 1,1"
+      }
+    ]
+  },
+  {
+    "name": "Esra",
+    "basisRef": "Esra 7,6–10",
+    "description": "Esra ist Priester und Schriftgelehrter und zieht von Babylon nach Jerusalem, um das Gesetz zu lehren. Am Wassertor liest er dem versammelten Volk aus dem Gesetzbuch vor.",
+    "designNote": "Lange, gerade Nase und ein kurzer, nach außen gerichteter Bart am Kinn. Die Schriftrolle ist Arbeitsmittel und wird der Handlung entsprechend eingesetzt.",
+    "phases": [
+      {
+        "label": "Schreiber auf der Reise",
+        "ref": "Esra 7,6–10",
+        "text": "Esra zieht aus Babylon nach Jerusalem. Er richtet sein Herz darauf, die Weisung zu erforschen, zu tun und zu lehren.",
+        "look": "Reisefeste Tasche für die Schriften statt eines entrollten Textes im Wind.",
+        "presence": "Aufmerksam unter den Mitreisenden.",
+        "reason": "Reise und Lebensaufgabe werden zusammen eingeführt."
+      },
+      {
+        "label": "Vorleser am Wassertor",
+        "ref": "Nehemia 8,1–5",
+        "text": "Die versammelten Männer und Frauen bitten Esra, das Buch zu bringen. Er liest von einem erhöhten Holzplatz aus.",
+        "look": "Das Buch in beiden Händen, das Gesicht für die Hörenden sichtbar.",
+        "presence": "Er hebt den Blick über die Rolle zur Versammlung.",
+        "reason": "Der öffentliche Leseakt unterscheidet sich von der Vorbereitung."
+      }
+    ],
+    "aliases": [
+      "Esdras"
+    ],
+    "artwork": [
+      128
+    ]
+  },
+  {
+    "name": "Nehemia",
+    "basisRef": "Nehemia 1,1–4",
+    "description": "Nehemia ist Mundschenk am persischen Hof, als ihn die Nachricht von Jerusalems zerstörter Mauer erreicht. Mit Erlaubnis des Königs reist er nach Jerusalem, organisiert den Wiederaufbau und wirkt als Statthalter in Juda.",
+    "designNote": "Kräftige Nasenflügel, ein leicht gesenkter Kopf beim Zuhören und ein rascher Schritt verbinden Hof und Baustelle.",
+    "phases": [
+      {
+        "label": "Mundschenk vor dem König",
+        "ref": "Nehemia 2,1–8",
+        "text": "Nehemia bringt dem König Wein. Auf die Frage nach seinem traurigen Gesicht bittet er um die Reise nach Juda und um Hilfe für den Wiederaufbau.",
+        "look": "Ein sorgfältig gehaltenes Gefäß, über dessen Rand sein angespanntes Gesicht zu sehen ist.",
+        "presence": "Er nutzt die Frage des Königs, um selbst zu sprechen.",
+        "reason": "Die Reise beginnt im persönlichen Hofdienst."
+      },
+      {
+        "label": "Nächtlicher Rundgang",
+        "ref": "Nehemia 2,12–18",
+        "text": "Nach der Ankunft untersucht er nachts die beschädigte Stadtmauer und spricht später offen über den Aufbau.",
+        "look": "Tiefes Seitenlicht auf dem Mauerbruch, freiere Arbeitskleidung.",
+        "presence": "Er misst erst mit den Augen und sammelt dann andere für die Arbeit.",
+        "reason": "Der Ortswechsel führt vom Bitten zum Organisieren."
+      }
+    ],
+    "aliases": [
+      "Nehemias"
+    ],
+    "relations": [
+      {
+        "kind": "Vater",
+        "targetName": "Hachalja",
+        "ref": "Nehemia 1,1"
+      }
+    ]
+  },
+  {
+    "name": "Amos",
+    "basisRef": "Amos 7,14–15",
+    "description": "Amos kommt aus Tekoa und beschreibt sich als Hirten und Pfleger von Maulbeerfeigen. Er spricht in Israel gegen Unrecht und besteht vor dem Priester Amazja darauf, dass Gott ihn von seiner Herde weg zum Propheten gerufen hat.",
+    "designNote": "Breite Stirn, ein ausgeprägtes Ohrläppchen und einfache Stofflagen heben Amos von höfischen Rednern ab. Für seine Herkunft beruft er sich auf konkrete Arbeit.",
+    "phases": [
+      {
+        "label": "Hirte und Bearbeiter von Maulbeerfeigen",
+        "ref": "Amos 7,14–15",
+        "text": "Amos nennt Vieh und Maulbeerfeigen als seine Arbeit, von der er für den Auftrag weggeholt wurde.",
+        "look": "Eine Hand liegt an einer Feige, die andere führt die Tiere.",
+        "presence": "Er schaut auf die Tätigkeit vor ihm.",
+        "reason": "Seine Antwort an Amazja enthält einen eigenen Rückblick auf seine Herkunft."
+      },
+      {
+        "label": "Rede gegenüber dem Priester",
+        "ref": "Amos 7,12–17",
+        "text": "Der Priester Amazja will ihn aus Bethel fortschicken. Amos antwortet mit seinem Auftrag.",
+        "look": "Die Hände, die eben als Arbeiterhände erkennbar waren, bleiben leer und frei vor dem mächtigen Gegenüber.",
+        "presence": "Er antwortet direkt und ohne Gefolge.",
+        "reason": "Das Streitgespräch begründet einen Rollenwechsel ohne angenommene Altersstufe."
+      }
+    ]
+  },
+  {
+    "name": "Lot",
+    "basisRef": "1. Mose 11,27",
+    "description": "Lot zieht mit seinem Onkel Abraham nach Kanaan und wählt für seine Herden die fruchtbare Jordangegend. Später wohnt er in Sodom und verlässt mit seiner Familie die Stadt vor ihrer Zerstörung.",
+    "designNote": "Eine breite Unterlippe und kurz geschnittene Schläfen unterscheiden ihn von Abram. In den Erzählungen entscheidet sich seine Richtung oft an einem Weg oder an einer Schwelle.",
+    "phases": [
+      {
+        "label": "Entscheidung über das Weideland",
+        "ref": "1. Mose 13,8–12",
+        "text": "Nach dem Streit der Hirten überlässt Abram Lot die Wahl. Lot sieht das bewässerte Land und zieht ostwärts.",
+        "look": "Die Augen folgen der Ebene, die Hand hält den Zeltstrick noch lose.",
+        "presence": "Er trifft seine Entscheidung selbst.",
+        "reason": "Die Trennung der Haushalte schafft zwei klar unterscheidbare Reiseetappen."
+      },
+      {
+        "label": "Bewohner Sodoms auf der Flucht",
+        "ref": "1. Mose 19,15–22",
+        "text": "Beim Aufbruch aus Sodom zögert Lot. Die Boten nehmen ihn und seine Familie bei der Hand; er bittet um Zuflucht in der kleinen Stadt.",
+        "look": "Die vertraute Hand hält diesmal keinen Zeltstrick, sie wird geführt.",
+        "presence": "Sein Blick sucht das nahe Zufluchtsziel.",
+        "reason": "Der einst selbst gewählte Wohnraum muss unter Zeitdruck verlassen werden."
+      }
+    ],
+    "aliases": [
+      "Lot, Sohn Harans"
+    ],
+    "relations": [
+      {
+        "kind": "Vater",
+        "targetName": "Haran",
+        "ref": "1. Mose 11,27"
+      },
+      {
+        "kind": "Onkel",
+        "targetName": "Abraham",
+        "ref": "1. Mose 12,5"
+      }
+    ]
+  },
+  {
+    "name": "Laban",
+    "basisRef": "1. Mose 24,29",
+    "description": "Laban, Rebekkas Bruder, nimmt seinen Neffen Jakob auf und verheiratet seine Töchter Lea und Rahel mit ihm. Als Jakob mit seiner Familie fortzieht, folgt Laban ihm und schließt mit ihm einen Bund an der Grenze.",
+    "designNote": "Eine breite, am Ende abfallende Brauenlinie und ein kurzer Bart unterscheiden ihn von seinem Neffen Jakob.",
+    "phases": [
+      {
+        "label": "Bruder Rebekkas",
+        "ref": "1. Mose 24,29–32",
+        "text": "Laban läuft zum Brunnen, begrüßt den Fremden und führt ihn mit seinen Kamelen zum Haus.",
+        "look": "Das Gesicht liegt beim Ankommen nah am Rand der Tränke.",
+        "presence": "Seine schnelle Begrüßung nimmt Raum ein.",
+        "reason": "Hier handelt er als Bruder im Elternhaus."
+      },
+      {
+        "label": "Vater und Verhandlungspartner",
+        "ref": "1. Mose 29,23–30",
+        "text": "Nach der Hochzeit mit Lea beruft Laban sich auf den örtlichen Vorrang der Erstgeborenen und vereinbart mit Jakob weitere Dienstjahre.",
+        "look": "Grau in der breiten Brauenlinie, Hände eng zusammengelegt.",
+        "presence": "Er begegnet Jakob in einer familiären und wirtschaftlichen Machtposition.",
+        "reason": "Der gleiche Mann erscheint eine Generation später als Vater zweier erwachsener Töchter."
+      },
+      {
+        "label": "Abschied an der Grenze",
+        "ref": "1. Mose 31,44–49",
+        "text": "Laban schlägt einen Bund vor. Stein und Steinhaufen bezeugen die Vereinbarung mit Jakob.",
+        "look": "Die Hand zeigt auf den Haufen zwischen den beiden Männern.",
+        "presence": "Sie stehen sich mit sichtbarem Abstand gegenüber.",
+        "reason": "Ein räumliches Zeichen schließt die lange gemeinsame Haushaltsgeschichte ab."
+      }
+    ],
+    "aliases": [
+      "Laban, Sohn Betuels"
+    ],
+    "relations": [
+      {
+        "kind": "Schwester",
+        "targetName": "Rebekka",
+        "ref": "1. Mose 24,29"
+      },
+      {
+        "kind": "Tochter",
+        "targetName": "Lea",
+        "ref": "1. Mose 29,16"
+      },
+      {
+        "kind": "Tochter",
+        "targetName": "Rahel",
+        "ref": "1. Mose 29,16"
+      }
+    ]
+  },
+  {
+    "name": "Ruben",
+    "basisRef": "1. Mose 29,32",
+    "description": "Ruben ist Leas erster Sohn und der älteste unter Jakobs Söhnen. Als seine Brüder Josef töten wollen, schlägt er vor, ihn in eine Grube zu werfen, weil er ihn später zum Vater zurückbringen will.",
+    "designNote": "Jakobs Erstgeborener erhält Leas breite Wangen und einen leicht gebeugten oberen Rücken. Er erscheint in sehr verschiedenen Rollen gegenüber jüngeren Geschwistern.",
+    "phases": [
+      {
+        "label": "Sohn bringt Feldfrüchte",
+        "ref": "1. Mose 30,14",
+        "text": "Ruben findet bei der Weizenernte Liebesäpfel und bringt sie Lea.",
+        "look": "Für diese frühe Familienepisode ein junger Körper, beide Hände voll Früchte. Ein genaues Alter ist offen.",
+        "presence": "Er sucht die Mutter auf, ohne die folgende Verhandlung der Frauen zu lenken.",
+        "reason": "Der Text bindet seine erste eigene Handlung an Mutter und Feld."
+      },
+      {
+        "label": "Ältester bei der Grube",
+        "ref": "1. Mose 37,21–22",
+        "text": "Ruben widerspricht dem Tötungsplan und will Josef später zum Vater zurückbringen.",
+        "look": "Die breite Wange tritt zwischen zwei aufgebrachte Brüder, eine Hand hält die Gruppe zurück.",
+        "presence": "Er sucht einen Ausweg innerhalb der Gruppe.",
+        "reason": "Der Sohn, der zuerst Früchte überbrachte, greift nun in eine Entscheidung seiner Brüder ein."
+      }
+    ],
+    "aliases": [
+      "Reuben"
+    ],
+    "relations": [
+      {
+        "kind": "Mutter",
+        "targetName": "Lea",
+        "ref": "1. Mose 29,32"
+      },
+      {
+        "kind": "Vater",
+        "targetName": "Jakob",
+        "ref": "1. Mose 35,22–23"
+      }
+    ]
+  },
+  {
+    "name": "Ephraim",
+    "basisRef": "1. Mose 41,52",
+    "description": "Ephraim, der jüngere Sohn Josefs und Asenats, wird in Ägypten geboren. Als Jakob die beiden Brüder segnet, legt er seine rechte Hand auf Ephraims Kopf und hält trotz Josefs Einwand an dieser Wahl fest.",
+    "designNote": "Der jüngere Sohn Josefs erhält eine rundere Wangenpartie als Manasse. Die Geburtsfolge wird durch die unterschiedliche Größe in gemeinsamen Kinderszenen sichtbar.",
+    "phases": [
+      {
+        "label": "Geburt in Ägypten",
+        "ref": "1. Mose 41,50–52",
+        "text": "Vor den Hungerjahren werden Josef zwei Söhne geboren. Er deutet den Namen des zweiten mit Fruchtbarkeit im Land seiner Bedrängnis.",
+        "look": "Ein Säugling in den Armen eines Elternteils, sein Bruder im Hintergrund.",
+        "presence": "Die Szene gehört in Josefs ägyptischen Haushalt.",
+        "reason": "Geburt und spätere Segnung liegen ausdrücklich auseinander."
+      },
+      {
+        "label": "Der jüngere beim Segen",
+        "ref": "1. Mose 48,13–20",
+        "text": "Jakob legt gegen Josefs Erwartung seine rechte Hand auf Ephraim. Josef versucht, die Hand anders zu führen.",
+        "look": "Die rundere Wange bleibt unter der rechten Hand des Großvaters erkennbar.",
+        "presence": "Er steht neben dem Bruder und wird zum Gegenstand der Verwechslung aus Sicht des Vaters.",
+        "reason": "Die Seiten und die gekreuzten Arme sind für die Geschichte entscheidend."
+      }
+    ],
+    "aliases": [
+      "Efraim"
+    ],
+    "relations": [
+      {
+        "kind": "Vater",
+        "targetName": "Josef",
+        "ref": "1. Mose 41,50–52"
+      },
+      {
+        "kind": "Mutter",
+        "targetName": "Asenat",
+        "ref": "1. Mose 41,50"
+      },
+      {
+        "kind": "Bruder",
+        "targetName": "Manasse",
+        "ref": "1. Mose 41,51–52"
+      }
+    ]
+  },
+  {
+    "name": "Manasse (Sohn Josefs)",
+    "basisRef": "1. Mose 41,51",
+    "description": "Manasse ist Josefs und Asenats erster Sohn und kommt in Ägypten zur Welt. Josef stellt ihn für den Erstgeburtssegen vor Jakob, doch der Großvater kreuzt die Hände und legt die linke auf Manasse.",
+    "designNote": "Für Josefs älteren Sohn ein längeres Untergesicht mit einer schmalen Kinnspitze. Der spätere judäische König Manasse ist eine andere Person.",
+    "phases": [
+      {
+        "label": "Erstgeborener in Ägypten",
+        "ref": "1. Mose 41,50–51",
+        "text": "Josef gibt dem Erstgeborenen einen Namen, den er mit dem Zurücklassen seiner Mühe und seines Vaterhauses verbindet.",
+        "look": "In der Geburtsszene noch rundes Kinn, dasselbe günstige Seitenlicht wie bei Josefs späteren Kindern.",
+        "presence": "Der Fokus liegt auf der Namengebung in der neuen Heimat.",
+        "reason": "Die Erstgeburt begründet Josefs Erwartung beim späteren Segen."
+      },
+      {
+        "label": "Unter der linken Hand",
+        "ref": "1. Mose 48,13–19",
+        "text": "Josef führt Manasse zu Jakobs rechter Hand, doch Jakob kreuzt die Arme und segnet ihn mit der linken.",
+        "look": "Die ältere, längliche Gesichtsform liegt unter der linken Hand. Der Bruder steht unmittelbar daneben.",
+        "presence": "Manasse bleibt voll sichtbar und wird ebenfalls gesegnet.",
+        "reason": "Der jüngere Bruder erhält Vorrang, was den älteren nicht aus dem Bild oder aus dem Segen verdrängt."
+      }
+    ],
+    "aliases": [
+      "Manasse",
+      "Manasses"
+    ],
+    "relations": [
+      {
+        "kind": "Vater",
+        "targetName": "Josef",
+        "ref": "1. Mose 41,50–51"
+      },
+      {
+        "kind": "Mutter",
+        "targetName": "Asenat",
+        "ref": "1. Mose 41,50"
+      },
+      {
+        "kind": "Bruder",
+        "targetName": "Ephraim",
+        "ref": "1. Mose 41,51–52"
+      }
+    ]
+  },
+  {
+    "name": "Schifra",
+    "basisRef": "2. Mose 1,15",
+    "description": "Schifra ist eine der beiden namentlich genannten Hebammen, denen der Pharao befiehlt, neugeborene hebräische Jungen zu töten. Aus Ehrfurcht vor Gott lässt sie die Kinder gemeinsam mit Pua am Leben.",
+    "designNote": "Eine der zwei namentlich überlieferten Hebammen. Für den Entwurf hat sie einen unregelmäßigen Scheitel und eine sanft nach außen gewölbte Nasenlinie.",
+    "phases": [
+      {
+        "label": "Hebamme vor dem König",
+        "ref": "2. Mose 1,15–17",
+        "text": "Schifra und Pua erhalten von Ägyptens König einen Tötungsbefehl und lassen die Kinder leben.",
+        "look": "Die vertrauten Werkhände bleiben nah am Körper. Hüftgurt und Haartuch gehören zur praktischen Gestaltung.",
+        "presence": "Sie steht gleichberechtigt neben Pua.",
+        "reason": "Der Text schildert eine gemeinsame Gewissensentscheidung. Die Namen dürfen nicht zu einer einzigen Figur verschmelzen."
+      }
+    ],
+    "aliases": [
+      "Siphra",
+      "Schiphra"
+    ],
+    "relations": [
+      {
+        "kind": "Handlungspartnerin",
+        "targetName": "Pua",
+        "ref": "2. Mose 1,15–17"
+      }
+    ]
+  },
+  {
+    "name": "Pua",
+    "basisRef": "2. Mose 1,15",
+    "description": "Pua widersetzt sich mit der Hebamme Schifra dem Tötungsbefehl des Pharao. Als der König sie zur Rede stellt, erklären die Frauen, die Hebräerinnen hätten schon vor der Ankunft der Hebamme geboren.",
+    "designNote": "Die zweite Hebamme erhält zum Unterschied von Schifra eine hohe, abgerundete Stirn und kurz eingerollte Ärmel über den Unterarmen.",
+    "phases": [
+      {
+        "label": "Antwort der beiden Hebammen",
+        "ref": "2. Mose 1,17–21",
+        "text": "Pua und Schifra lassen die Knaben leben. Gemeinsam antworten sie, als der König Rechenschaft verlangt.",
+        "look": "Pua ist leicht seitlich auf den König ausgerichtet. Ihr Körper bleibt bei der Kollegin.",
+        "presence": "Beide tragen die Verantwortung. Wer von ihnen welchen Satz sagt, bleibt offen.",
+        "reason": "Das gemeinsame Handeln ist belegt; eine Rangordnung wäre erfunden."
+      }
+    ],
+    "aliases": [
+      "Pua, Hebamme"
+    ],
+    "relations": [
+      {
+        "kind": "Handlungspartnerin",
+        "targetName": "Schifra",
+        "ref": "2. Mose 1,15–17"
+      }
+    ]
+  },
+  {
+    "name": "Jitro",
+    "basisRef": "2. Mose 3,1",
+    "description": "Jitro ist Priester in Midian und der Schwiegervater des Mose. Nach dem Auszug bringt er Zippora und ihre Söhne zu Mose und rät ihm, die Rechtsprechung mit geeigneten Männern zu teilen.",
+    "designNote": "Der midianitische Priester wird in 2. Mose 3 Jitro genannt; die frühere Familiengeschichte nennt Reguel. Der Namenswechsel wird offen behandelt. Klare Stirnfalten und breite Hände prägen die Referenz.",
+    "phases": [
+      {
+        "label": "Besuch mit der Familie",
+        "ref": "2. Mose 18,1–9",
+        "text": "Jitro bringt Zippora und ihre Söhne zu Mose. Dieser empfängt ihn, erzählt vom Geschehen und findet einen freudigen Zuhörer.",
+        "look": "Breite Hände nehmen den Reisesack ab. Die Familienmitglieder stehen mit im Bild.",
+        "presence": "Er hört auf Moses Bericht, ehe er antwortet.",
+        "reason": "Die Begegnung stellt seine familiäre Rolle vor die spätere Beratungsaufgabe."
+      },
+      {
+        "label": "Berater des Mose",
+        "ref": "2. Mose 18,13–23",
+        "text": "Jitro beobachtet, wie Menschen lange auf Mose warten, und rät zur Verteilung der Rechtsprechung.",
+        "look": "Dieselben Hände teilen beim Erklären eine Menge gedanklich in kleinere Gruppen.",
+        "presence": "Er bleibt am Rand des Andrangs stehen und fragt nach.",
+        "reason": "Sein Rat folgt im Text ausdrücklich aus eigener Beobachtung."
+      }
+    ],
+    "aliases": [
+      "Jethro",
+      "Jitro, Schwiegervater Moses"
+    ],
+    "relations": [
+      {
+        "kind": "Schwiegersohn",
+        "targetName": "Mose",
+        "ref": "2. Mose 3,1"
+      }
+    ]
+  },
+  {
+    "name": "Bezalel",
+    "basisRef": "2. Mose 31,2–5",
+    "description": "Bezalel, Sohn Uris aus dem Stamm Juda, erhält den Auftrag, Geräte und Ausstattung für das Heiligtum anzufertigen. Er arbeitet mit Holz, Metall und Edelsteinen und fertigt die Bundeslade an.",
+    "designNote": "Der Kunsthandwerker erhält einen ruhigen Blick aus leicht zusammengezogenen Lidern. Splitter, Späne und Metallspuren dürfen handwerksspezifisch wechseln.",
+    "phases": [
+      {
+        "label": "Berufung zum Herstellen und Entwerfen",
+        "ref": "2. Mose 31,2–6",
+        "text": "Bezalel, Sohn Uris und Enkel Hurs, erhält Fähigkeiten für Metall, Stein und Holz. Oholiab und weitere Kunstverständige arbeiten mit.",
+        "look": "Auf dem Tisch liegen ein unfertiges Werkstück und passendes Werkzeug anstelle beliebiger Kostbarkeiten.",
+        "presence": "Er prüft die Oberfläche gegen das Licht.",
+        "reason": "Der Auftrag erklärt seinen Blick und seine Handarbeit."
+      },
+      {
+        "label": "An der Lade",
+        "ref": "2. Mose 37,1–5",
+        "text": "Bezalel fertigt die Lade aus Holz, überzieht sie mit Gold und versieht sie mit Ringen und Tragestangen.",
+        "look": "Dasselbe Gesicht neben dem kantigen Holz. Eine Hand führt die Stange durch den Ring.",
+        "presence": "Er prüft Form, Anschluss und Tragbarkeit.",
+        "reason": "Die ausgeführte Arbeit konkretisiert die früher genannte Begabung."
+      }
+    ],
+    "aliases": [
+      "Bezaleel",
+      "Bezalel, Sohn Uris"
+    ],
+    "relations": [
+      {
+        "kind": "Vater",
+        "targetName": "Uri",
+        "ref": "2. Mose 31,2"
+      },
+      {
+        "kind": "Mitarbeiter",
+        "targetName": "Oholiab",
+        "ref": "2. Mose 31,6"
+      }
+    ]
+  },
+  {
+    "name": "Barak",
+    "basisRef": "Richter 4,6",
+    "description": "Barak, der Sohn Abinoams, sammelt auf Deboras Wort hin Kämpfer aus Naftali und Sebulon am Berg Tabor. Er besteht darauf, dass Debora mitzieht, und führt die Truppen gegen Siseras Heer.",
+    "designNote": "Für Barak eine gerade Schulterlinie und hoch angesetzte, breite Wangenknochen. Die Beziehung zwischen Debora und ihm wird über wechselseitige Blicke sichtbar.",
+    "phases": [
+      {
+        "label": "Befehl und Rückfrage",
+        "ref": "Richter 4,6–10",
+        "text": "Debora lässt ihn holen. Barak knüpft sein Mitgehen an ihre Begleitung.",
+        "look": "Gegürtete Kleidung, doch die Hände bleiben im Gespräch offen.",
+        "presence": "Er wartet sichtbar auf ihre Antwort.",
+        "reason": "Die Begegnung setzt vor seinem militärischen Aufbruch ein."
+      },
+      {
+        "label": "Abstieg vom Tabor",
+        "ref": "Richter 4,14–16",
+        "text": "Nach Deboras Aufforderung zieht Barak vom Berg hinab und verfolgt die Wagen und das Heer.",
+        "look": "Die steile Schräge des Hangs betont den ganzen Körper in Bewegung.",
+        "presence": "Er geht nun vor den anderen.",
+        "reason": "Die Szene zeigt den Übergang von der Beratung zur Ausführung."
+      }
+    ],
+    "aliases": [
+      "Barak, Sohn Abinoams"
+    ],
+    "relations": [
+      {
+        "kind": "Vater",
+        "targetName": "Abinoam",
+        "ref": "Richter 4,6"
+      },
+      {
+        "kind": "Verbündete",
+        "targetName": "Debora",
+        "ref": "Richter 4,8–10"
+      }
+    ]
+  },
+  {
+    "name": "Jaël",
+    "basisRef": "Richter 4,17",
+    "description": "Jaël, die Frau des Keniters Heber, nimmt den fliehenden Heerführer Sisera in ihr Zelt auf. Während er schläft, tötet sie ihn und zeigt ihn anschließend dem herankommenden Barak.",
+    "designNote": "Ein schmales Gesicht und die beim Spannen von Zeltseilen erprobten Hände bilden die künstlerische Referenz. Ihre Verbindung zu Heber wird eigens benannt.",
+    "phases": [
+      {
+        "label": "Am Eingang des Zeltes",
+        "ref": "Richter 4,17–20",
+        "text": "Jaël geht Sisera entgegen, lädt ihn ins Zelt ein, deckt ihn zu und reicht Milch.",
+        "look": "Ihr Gesicht liegt zwischen Tageslicht und Zeltinnerem. Der Milchschlauch bleibt in ihrer Hand.",
+        "presence": "Sie leitet als Hausherrin jede Bewegung im Raum.",
+        "reason": "Ihre Stellung und Kenntnis des eigenen Raums erklären die Szene."
+      },
+      {
+        "label": "Begegnung mit Barak",
+        "ref": "Richter 4,21–22",
+        "text": "Jaël tötet den schlafenden Sisera mit Zeltpflock und Hammer. Später zeigt sie Barak, wen er gesucht hat.",
+        "look": "Ein Pflock und der niedrige Eingang genügen zur räumlichen Einordnung. Der Blick liegt auf Jaël und dem Ankommenden.",
+        "presence": "Sie führt Barak ins Zelt.",
+        "reason": "Das zweite Bild kann die Folgen über die Begegnung zeigen."
+      }
+    ],
+    "aliases": [
+      "Jael",
+      "Jahel"
+    ],
+    "relations": [
+      {
+        "kind": "Ehemann",
+        "targetName": "Heber (Keniter)",
+        "ref": "Richter 4,17"
+      }
+    ]
+  },
+  {
+    "name": "Orpa",
+    "basisRef": "Rut 1,4",
+    "description": "Orpa ist eine Moabiterin und wird wie ihre Schwägerin Rut zur Witwe. Sie begleitet Noomi zunächst auf dem Weg nach Juda, küsst sie zum Abschied und kehrt nach Noomis Drängen zu ihrem eigenen Volk zurück.",
+    "designNote": "Orpa erhält einen geraderen Scheitel und ein rundes, weich geschnittenes Kinn. Für den Abschied ist sie ebenso ernst zu nehmen wie Rut.",
+    "phases": [
+      {
+        "label": "Abschied auf der Straße",
+        "ref": "Rut 1,8–15",
+        "text": "Die beiden jungen Witwen weinen. Orpa küsst Noomi zum Abschied und kehrt zurück. Rut bleibt bei ihr.",
+        "look": "Eine Hand berührt noch Noomis Tuch. Orpas Füße können sich bereits zum Rückweg drehen.",
+        "presence": "Der Abschied ist liebevoll und sichtbar schwer.",
+        "reason": "Die Szene beschreibt Umkehr und Trauer. Feigheit oder ein späteres Schicksal werden nicht hinzugefügt."
+      }
+    ],
+    "aliases": [
+      "Opra",
+      "Orpha"
+    ],
+    "relations": [
+      {
+        "kind": "Schwiegermutter",
+        "targetName": "Noomi",
+        "ref": "Rut 1,4–8"
+      }
+    ]
+  },
+  {
+    "name": "Obed",
+    "basisRef": "Rut 4,17",
+    "description": "Obed ist der Sohn Ruts und des Boas und wird nach seiner Geburt von Noomi auf den Schoß genommen. Das Rutbuch schließt mit seiner Familienlinie, in der er als Vater Isais und Großvater Davids erscheint.",
+    "designNote": "Ruts Sohn bildet in den Illustrationen den sichtbaren Verbindungspunkt zwischen den Generationen. Fiktive Erwachsenenhandlungen sind für ihn entbehrlich.",
+    "phases": [
+      {
+        "label": "Säugling im Frauenkreis",
+        "ref": "Rut 4,13–17",
+        "text": "Rut gebiert den Sohn und Noomi nimmt ihn auf den Schoß. Frauen der Nachbarschaft nennen ihn Obed.",
+        "look": "Unbedecktes, kleines Gesicht zwischen den klar unterscheidbaren Händen der Erwachsenen.",
+        "presence": "Seine Blickrichtung kann die beiden Frauen im Bild verbinden.",
+        "reason": "Die Namengebung und das Pflegen werden verschiedenen Personen zugeschrieben."
+      },
+      {
+        "label": "Vater in der Genealogie",
+        "ref": "Rut 4,21–22",
+        "text": "Die Geschlechterfolge nennt Obed als Vater Isais und damit als Großvater Davids.",
+        "look": "In einer Ahnentafel genügt ein erwachsenes Seitenprofil mit Ruts Brauen als frei gewähltem Familienmerkmal.",
+        "presence": "Nur im Generationenbezug darstellen.",
+        "reason": "Die Vaterschaft ist belegt; eine selbständig erzählte Szene aus seinem Erwachsenenleben fehlt."
+      }
+    ],
+    "aliases": [
+      "Obed, Sohn des Boas"
+    ],
+    "artwork": [
+      186
+    ],
+    "relations": [
+      {
+        "kind": "Mutter",
+        "targetName": "Rut",
+        "ref": "Rut 4,13–17"
+      },
+      {
+        "kind": "Vater",
+        "targetName": "Boas",
+        "ref": "Rut 4,13–17"
+      },
+      {
+        "kind": "Sohn",
+        "targetName": "Isai",
+        "ref": "Rut 4,17"
+      }
+    ]
+  },
+  {
+    "name": "Nathan (Prophet)",
+    "basisRef": "2. Samuel 7,2–4",
+    "description": "Der Prophet Nathan spricht mit David über dessen Wunsch, Gott ein Haus zu bauen. Nach Urias Tod erzählt er dem König vom geraubten Lamm eines armen Mannes und bringt ihn dazu, sein eigenes Unrecht zu erkennen.",
+    "designNote": "Das Gesicht des Propheten erhält tiefe seitliche Stirnlinien und eine kleine Lücke zwischen den Brauen. Der gleichnamige Sohn Davids ist eine andere Person.",
+    "phases": [
+      {
+        "label": "Berater bei der Baufrage",
+        "ref": "2. Samuel 7,2–5",
+        "text": "Nathan reagiert auf Davids Tempelgedanken und erhält in der Nacht ein Wort, das er weitergeben soll.",
+        "look": "Sitz auf Augenhöhe im ersten Gespräch, später ein einzelnes Gesicht im Abendlicht.",
+        "presence": "Er lässt sich in seiner ersten Einschätzung korrigieren.",
+        "reason": "Die Erzählung unterscheidet seinen eigenen Rat von der darauf folgenden Botschaft."
+      },
+      {
+        "label": "Gleichnis vor David",
+        "ref": "2. Samuel 12,1–7",
+        "text": "Nathan erzählt die Geschichte vom genommenen Lamm. Als David zornig urteilt, bezieht Nathan die Erzählung auf den König.",
+        "look": "Die Hände schildern zunächst ein kleines Tier. Beim Wendepunkt ruhen sie.",
+        "presence": "Der Blick bleibt auf David gerichtet.",
+        "reason": "Der Wechsel von Erzählung zu Anrede macht seine Haltung als Gegenüber des Königs verständlich."
+      }
+    ],
+    "aliases": [
+      "Nathan",
+      "Natan"
+    ],
+    "relations": [
+      {
+        "kind": "Berater von",
+        "targetName": "David",
+        "ref": "2. Samuel 7,2–4"
+      }
+    ]
+  },
+  {
+    "name": "Waschti",
+    "basisRef": "Ester 1,9",
+    "description": "Waschti ist Königin am persischen Hof und gibt während des Festes des Königs ein eigenes Mahl für die Frauen. Als Ahasveros sie vor seine Gäste rufen lässt, verweigert sie den Auftritt und verliert ihre königliche Stellung.",
+    "designNote": "Das Buch schildert eine persische Königin mit eigenem Fest für die Frauen. Ein breites, nach hinten gebundenes Haarband unterscheidet die vorgeschlagene Silhouette von Esters.",
+    "phases": [
+      {
+        "label": "Gastgeberin der Frauen",
+        "ref": "Ester 1,9",
+        "text": "Waschti veranstaltet im Königshaus ein eigenes Mahl für die Frauen.",
+        "look": "Ihre Position ist am eigenen Tisch, ihr Blick bei ihren Gästen.",
+        "presence": "Aufmerksam an ihrem eigenen Fest beteiligt.",
+        "reason": "Waschti wird zunächst als handelnde Gastgeberin eingeführt."
+      },
+      {
+        "label": "Verweigerung des Auftritts",
+        "ref": "Ester 1,10–12",
+        "text": "Der König verlangt, sie mit der Krone vorzuführen. Waschti verweigert das Kommen.",
+        "look": "Sie bleibt im eigenen Raum. Boten markieren die offene Schwelle.",
+        "presence": "Ruhig in der eigenen Entscheidung. Ein nicht überlieferter Beweggrund bleibt offen.",
+        "reason": "Der entscheidende Akt besteht darin, dem Befehl fernzubleiben."
+      }
+    ],
+    "aliases": [
+      "Vasthi",
+      "Vasti"
+    ],
+    "relations": [
+      {
+        "kind": "Ehemann",
+        "targetName": "Ahasveros",
+        "ref": "Ester 1,10–12"
+      }
+    ]
+  },
+  {
+    "name": "Hiskija",
+    "basisRef": "2. Könige 18,1",
+    "description": "Hiskija, der Sohn des Ahas, wird mit 25 Jahren König von Juda. Als Sanherib Jerusalem bedroht, breitet Hiskija den Brief der assyrischen Seite im Tempel aus und bittet Gott um Rettung.",
+    "designNote": "Eine niedrige Stirn und kleine, tief ansetzende Ohren kennzeichnen den König. Das Krankenzimmer soll dasselbe Gesicht zeigen wie die öffentlichen Szenen.",
+    "phases": [
+      {
+        "label": "Junger Regierungsantritt",
+        "ref": "2. Könige 18,1–4",
+        "text": "Hiskija ist fünfundzwanzig bei seinem Regierungsantritt. Die Erzählung nennt seine Reformen.",
+        "look": "Erwachsener Körper und offener Blick, noch ohne spätere Zeichen der Krankheit.",
+        "presence": "Er tritt mit Verantwortung vor den Hof.",
+        "reason": "Das ausdrücklich genannte Alter begründet eine bestimmte Erwachsenenphase."
+      },
+      {
+        "label": "König mit einem bedrohlichen Brief",
+        "ref": "2. Könige 19,14–16",
+        "text": "Hiskija liest das Schreiben und breitet es vor Gott aus.",
+        "look": "Der Brief liegt offen; die bekannten Ohren und Stirn sind im gesenkten Profil sichtbar.",
+        "presence": "Er richtet die Bedrohung in einer Bitte an Gott.",
+        "reason": "Das Gebet erhält durch den mitgebrachten Brief einen körperlichen Ort."
+      },
+      {
+        "label": "Krank am Hof",
+        "ref": "2. Könige 20,1–7",
+        "text": "Hiskija ist todkrank, wendet sein Gesicht zur Wand und weint. Eine weitere Botschaft kündigt Genesung an.",
+        "look": "Seine Gesichtshälfte im Streiflicht der Wand. Die Hand liegt unterhalb des Kissens.",
+        "presence": "Zunächst zurückgezogen, dann ansprechbar.",
+        "reason": "Hier stehen Verwundbarkeit und Hoffnung im Vordergrund statt Herrschaftsgesten."
+      }
+    ],
+    "aliases": [
+      "Hiskia",
+      "Ezechias"
+    ],
+    "relations": [
+      {
+        "kind": "Vater",
+        "targetName": "Ahas",
+        "ref": "2. Könige 18,1"
+      },
+      {
+        "kind": "Mutter",
+        "targetName": "Abi",
+        "ref": "2. Könige 18,2"
+      }
+    ]
+  },
+  {
+    "name": "Nebukadnezar",
+    "basisRef": "Daniel 1,1",
+    "description": "Nebukadnezar ist der babylonische König, dessen Heere Jerusalem einnehmen und Teile der Bevölkerung verschleppen. Das Danielbuch erzählt von seinen Träumen und davon, wie er seine Herrschaft zeitweilig verliert und zurückerhält.",
+    "designNote": "Breite, kurze Nase und eine schwere Kieferlinie dienen im Entwurf als sichtbare Konstante über die extremen Rollenwechsel des Danielbuchs hinweg.",
+    "phases": [
+      {
+        "label": "König unter den Weisen",
+        "ref": "Daniel 2,26–30",
+        "text": "Nebukadnezar fordert von Daniel Auskunft über das Traumgeheimnis. Daniel antwortet ihm.",
+        "look": "Ein breiter Thronsitz, die Hand am Rand der Lehne. Daniels Körper hat im Bild eigenen Platz.",
+        "presence": "Er verlangt eine Antwort, muss dafür aber zuhören.",
+        "reason": "Hofrang und Abhängigkeit von Deutung stehen nebeneinander."
+      },
+      {
+        "label": "Verlust der königlichen Stellung",
+        "ref": "Daniel 4,30–33",
+        "text": "Die Erzählung führt vom königlichen Selbstlob zur Vertreibung unter die Tiere. Haar und Nägel werden auffällig lang beschrieben.",
+        "look": "Bei gleichbleibender Kieferlinie wechseln Körperhaltung, Haar und Hände. Federn und Klauen sind Vergleiche des Textes.",
+        "presence": "Der Mann ist ungeschützt im Freien statt über der Stadt.",
+        "reason": "Der starke Wandel ist erzählerisch belegt, ohne dass daraus eine moderne medizinische Diagnose folgt."
+      },
+      {
+        "label": "Rückkehr zur Herrschaft",
+        "ref": "Daniel 4,34–37",
+        "text": "Mit der Rückkehr von Einsicht und Herrschaft schließt der Bericht mit Lob.",
+        "look": "Dasselbe breite Gesicht nun aufwärts gerichtet. Die königliche Umgebung kehrt wieder.",
+        "presence": "Seine Rede gilt dem, den er jetzt lobt.",
+        "reason": "Der erneute Statuswechsel rahmt das Kapitel."
+      }
+    ],
+    "aliases": [
+      "Nebukadrezar",
+      "Nabuchodonosor"
+    ]
+  }
+]

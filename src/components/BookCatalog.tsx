@@ -1,18 +1,16 @@
-import { router, useFocusEffect } from "expo-router";
+import { Link, router, useFocusEffect } from "expo-router";
 import { useState, useCallback } from "react";
 import { Pressable, ScrollView, StyleSheet, Text, TextInput, View } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import { type CatalogBook, type EditionId, editionBooks, editions, missingGerman } from "../data/readingEditions";
 import { getBook, getVerse, formatReference } from "../data/bible";
+import { foldSearchText } from "../lib/catalogSearch";
 import { getReadingPosition, type ReadingPosition, useProfile } from "../lib/storage";
 import { classicTheme, createThemedStyles, spacing, useColors, useClassicScheme } from "../theme";
+import { BookOverview } from "./BookOverview";
 import { BookTileGrid, tileGutter } from "./BookTileGrid";
 
 const editionIds = Object.keys(editions) as EditionId[];
-
-function fold(value: string) {
-  return value.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/ß/g, "ss");
-}
 
 function Choice({ text, active, onPress }: { text: string; active?: boolean; onPress: () => void }) {
   const styles = useStyles();
@@ -48,9 +46,9 @@ export function BookCatalog({ inTab = false, preferInterests = false }: { inTab?
   const edition = chosenEdition ?? (preferInterests || (inTab && additional.length > 0) ? suggested : "luther");
   const all = editionBooks(edition);
   const name = query.trim();
-  const term = fold(name);
+  const term = foldSearchText(name);
   const alias = name ? getBook(name)?.id : undefined;
-  const matches = all.filter((b) => !term || fold(b.name).includes(term) || fold(b.id).includes(term) || alias === b.id);
+  const matches = all.filter((b) => !term || foldSearchText(b.name).includes(term) || foldSearchText(b.id).includes(term) || alias === b.id);
   if (preferInterests) matches.sort((a, b) => Number(preferredBooks.includes(b.id)) - Number(preferredBooks.includes(a.id)));
 
   function close() {
@@ -81,10 +79,14 @@ export function BookCatalog({ inTab = false, preferInterests = false }: { inTab?
     {(!inTab || selected) && <View style={styles.bar}><Pressable accessibilityRole="button" onPress={close} style={styles.back}><Text style={styles.buttonText}>‹ Zurück</Text></Pressable></View>}
     <View style={[styles.headingRow, inTab && !selected && { paddingTop: spacing.md }]}>
       <Text accessibilityRole="header" style={styles.title}>{selected ? selected.name : inTab ? "Bibel" : "Alle Bücher"}</Text>
+      {!selected && <Link href="/figuren" asChild><Pressable accessibilityRole="link" style={styles.back}>
+        <Text style={styles.buttonText}>Figuren</Text>
+      </Pressable></Link>}
       {inTab && !selected && <Pressable accessibilityRole="button" onPress={() => router.push("/textsuche")} style={styles.back}><Text style={styles.buttonText}>Textsuche</Text></Pressable>}
     </View>
     {selected && <ScrollView contentContainerStyle={styles.chapters}>
       <Text style={styles.subtitle}>{editions[edition].title} · {editions[edition].language}</Text>
+      <BookOverview key={edition + ":" + selected.id} edition={edition} book={selected} />
       <View style={styles.grid}>{selected.sections.map((s, index) => <Choice key={index} text={s} onPress={() => openSection(index)} />)}</View>
     </ScrollView>}
     <BookTileGrid key={wishes ? "wishes" : edition} testID="catalog-book-grid" edition={edition} books={wishes ? [] : matches}

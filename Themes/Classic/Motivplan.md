@@ -1,5 +1,7 @@
 # Motivplan für die Bibel-App
 
+Für neue und überarbeitete Figurenzeichnungen die passende Lebensphase und die familiären Bezüge vor dem Bildauftrag nachschlagen. Bei Rut und Noomi führen die Dossiers direkt zu den vorhandenen Bildreferenzen. [Charakterbibliothek](../../Sources/Charakterbibliothek/Charakterbibliothek.html) · [Hinweise für die Bildredaktion](../../Sources/Charakterbibliothek/README.md)
+
 ## Welche Bilder auf „Heute“ erscheinen
 
 Der Classic-Bestand umfasst **187 nummerierte Illustrationen**. Mit den Motiven 165–187 kamen 23 neue Aquarelle hinzu. Sie begleiten unter anderem Advent, Karwoche und Ostern, zwei weitere Szenen aus der Rut-Reihe und die Erschaffung der Menschen als Gottes Ebenbild. Alle 187 Motive sind als PNG-Original, als optimiertes WebP für die App und als quadratische Bücherkachel vorhanden. In der durchsuchbaren Galerie lassen sich die Dateien einzeln öffnen. [Bildverzeichnis](motive/Bildverzeichnis.html) · [PNG-Originale](motive/originale/) · [App-Bilder](motive/app/) · [Bücherkacheln](motive/kacheln/) · [Produktionsprompts](motive/Produktionsprompts.json)

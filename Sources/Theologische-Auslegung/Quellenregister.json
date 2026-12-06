@@ -1,0 +1,478 @@
+{
+  "stand": "2026-12-06",
+  "verwendungszweck": "Quellendokumentation und interne Auslegungsnotizen für den Bibelchat. Die Original-PDFs sind unverändert. Die deutschen Kurzfassungen sind redaktionelle Bearbeitungen.",
+  "quellen": [
+    {
+      "id": "gies-2023",
+      "datei": "Originale/Gies-2023-Schoepfungserzaehlungen.pdf",
+      "sha256": "f1deed26ba43222b4b9b0d801f7559774d46ad11c3182c0b83787b9a0902cded",
+      "autoren": [
+        "Kathrin Gies"
+      ],
+      "titel": "(Un-)gerechte Texte und (un-)gerechte Lektüren. Ein biblisches ›anything goes‹? Überlegungen zu den Schöpfungserzählungen",
+      "jahr": 2023,
+      "sprache": "de",
+      "publikation": "(Un-)Gerechtigkeit!? Beteiligung des Christentums an einer (un)gerechten Welt, University of Bamberg Press, S. 109–132",
+      "doi": "10.20378/irb-59684",
+      "werkseite": "https://extern.fis.uni-bamberg.de/entities/publication/e56f3815-d1c7-4d31-982c-7b893c9a448e/",
+      "download": "https://extern.fis.uni-bamberg.de/files/f5335ce1-d169-4c00-8cc1-d1922ba2f0c7/fisba59684.pdf",
+      "lizenz": "CC BY 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/4.0/",
+      "urheberangabe": "Kathrin Gies · University of Bamberg Press",
+      "lizenznachweis": "Werkdatensatz sowie verlinktes Lizenzzeichen auf PDF-S. 1",
+      "fremdmaterial": "Zitate aus der Auslegungsliteratur und übernommene Übersetzungen gesondert behandeln.",
+      "einordnung": "Alttestamentliche Wissenschaft und Wirkungsgeschichte, Institut für Katholische Theologie Bamberg",
+      "bibelbezug": "Gen 1,27–28",
+      "fundstelle": "S. 112–114 (Abschnitt 2.1)",
+      "pdf_seiten": [
+        4,
+        5,
+        6
+      ],
+      "redaktionelle_kurzfassung_de": "Gies liest die Gottesebenbildlichkeit als eine Würde und Aufgabe, die Frauen und Männern gemeinsam zukommt. Sie verbindet den Herrschaftsauftrag mit der Verantwortung für eine gerechte Ordnung.",
+      "versbereiche": [
+        {
+          "buch": "gen",
+          "kapitel": 1,
+          "von": 26,
+          "bis": 28
+        }
+      ],
+      "traditionsbezug": [
+        "catholic"
+      ]
+    },
+    {
+      "id": "gertz-2024",
+      "datei": "Originale/Gertz-2024-Mensch-Schoepfung-Welt.pdf",
+      "sha256": "2a4cb107eb135904aa3f078e50178fb456fa9538d38be59aa481c4568ddf2740",
+      "autoren": [
+        "Jan Christian Gertz"
+      ],
+      "titel": "Mensch – Schöpfung – Welt. Grundmotive alttestamentlicher Schöpfungskonzeptionen",
+      "jahr": 2024,
+      "sprache": "de",
+      "publikation": "Cursor_ Zeitschrift für explorative Theologie, Ausgabe Theologien in der Klimakrise, Release 1",
+      "doi": "10.21428/fb61f6aa.5af61496",
+      "werkseite": "https://cursor.pubpub.org/pub/0vdla6gw/release/1",
+      "download": "https://assets.pubpub.org/dhl2uharq54ja8jr88q3kicnvdrhh0ia.pdf",
+      "lizenz": "CC BY 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/4.0/",
+      "urheberangabe": "Jan Christian Gertz · Cursor_ Zeitschrift für explorative Theologie",
+      "lizenznachweis": "Lizenzfeld des Artikels und PDF-S. 1",
+      "fremdmaterial": "Der Artikel enthält unter anderem Übersetzungen altorientalischer Texte anderer Autoren.",
+      "einordnung": "Historisch-literarische Exegese im Kontext evangelischer Theologie",
+      "bibelbezug": "Gen 2,15",
+      "fundstelle": "S. 7 und Anm. 22 auf S. 16",
+      "pdf_seiten": [
+        7,
+        16
+      ],
+      "redaktionelle_kurzfassung_de": "Gertz erklärt die Arbeit im Garten Eden aus der Vorstellungswelt altorientalischer Palast- und Tempelgärten. Für die Erzählung selbst versteht er sie als Privileg des Menschen im Garten Gottes.",
+      "versbereiche": [
+        {
+          "buch": "gen",
+          "kapitel": 2,
+          "von": 15,
+          "bis": 15
+        }
+      ],
+      "traditionsbezug": [
+        "protestant"
+      ]
+    },
+    {
+      "id": "cohen-2019",
+      "datei": "Originale/Cohen-2019-Genesis-Buber-Schweid.pdf",
+      "sha256": "127b877cc4224c152dbf9c43cdb8d5dc7f2fc5a20adcf5cd2f4c447882ba2b8e",
+      "autoren": [
+        "Jonathan Cohen"
+      ],
+      "titel": "Form and Content in Buber’s and Schweid’s Literary-Philosophical Readings of Genesis",
+      "jahr": 2019,
+      "sprache": "en",
+      "publikation": "Religions 10(6), 398",
+      "doi": "10.3390/rel10060398",
+      "werkseite": "https://www.mdpi.com/2077-1444/10/6/398",
+      "download": "https://mdpi-res.com/d_attachment/religions/religions-10-00398/article_deploy/religions-10-00398.pdf",
+      "lizenz": "CC BY 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/4.0/",
+      "urheberangabe": "© 2019 Jonathan Cohen · Lizenznehmer MDPI",
+      "lizenznachweis": "Artikelende und PDF-S. 24",
+      "fremdmaterial": "Zitate von Buber, Schweid und deren Übersetzern haben eigene Urheber.",
+      "einordnung": "Moderne jüdische Bibelphilosophie, Vergleich von Martin Buber und Eliezer Schweid",
+      "bibelbezug": "Gen 1–3, besonders Gen 2,15",
+      "fundstelle": "S. 5 und 20 (Abschnitte 2 und 4)",
+      "pdf_seiten": [
+        5,
+        20
+      ],
+      "redaktionelle_kurzfassung_de": "Cohen zeigt zwei jüdische Lesarten. Bei Buber erfährt der Mensch sich im einen Schöpfungsbericht als spät Hinzugekommener, im anderen als Mittelpunkt seiner erlebten Welt. Bei Schweid gehört zur Gabe einer bewohnbaren Erde die Verpflichtung, ihr zu dienen und sie zu bewahren.",
+      "versbereiche": [
+        {
+          "buch": "gen",
+          "kapitel": 1,
+          "von": 1,
+          "bis": 1
+        },
+        {
+          "buch": "gen",
+          "kapitel": 2,
+          "von": 4,
+          "bis": 4
+        },
+        {
+          "buch": "gen",
+          "kapitel": 1,
+          "von": 26,
+          "bis": 31
+        },
+        {
+          "buch": "gen",
+          "kapitel": 2,
+          "von": 7,
+          "bis": 9
+        },
+        {
+          "buch": "gen",
+          "kapitel": 2,
+          "von": 15,
+          "bis": 15
+        }
+      ],
+      "traditionsbezug": [
+        "jewish"
+      ]
+    },
+    {
+      "id": "stevanus-2023",
+      "datei": "Originale/Stevanus-2023-Geisttaufe.pdf",
+      "sha256": "d7426750b57f0fed046e6971979df80e53c0853ed9edcaf14e3aac672ae2484a",
+      "autoren": [
+        "Kalis Stevanus",
+        "Ivan Th. J. Weismann",
+        "Christopher J. Luthy",
+        "Daniel Ronda",
+        "Randy F. Rouw"
+      ],
+      "titel": "A critical study of Pentecostal understanding of the baptism of the Holy Spirit in Acts",
+      "jahr": 2023,
+      "sprache": "en",
+      "publikation": "HTS Teologiese Studies/Theological Studies 79(2), a8115",
+      "doi": "10.4102/hts.v79i2.8115",
+      "werkseite": "https://hts.org.za/index.php/hts/article/view/8115",
+      "download": "https://hts.org.za/index.php/hts/article/download/8115/24509",
+      "lizenz": "CC BY 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/4.0/",
+      "urheberangabe": "© 2023 die fünf genannten Autoren · Lizenznehmer AOSIS",
+      "lizenznachweis": "Artikellizenz auf der Werkseite und PDF-S. 1",
+      "fremdmaterial": "AOSIS-Bedingungen § 8.2 für den Einzelartikel. Bibel- und Forschungszitate separat prüfen.",
+      "einordnung": "Exegetische Kritik an einer pfingstkirchlichen Deutung",
+      "bibelbezug": "Apg 2,1–13.38–39 und Apg 8,14–17",
+      "fundstelle": "S. 2–3 und 5",
+      "pdf_seiten": [
+        2,
+        3,
+        5
+      ],
+      "redaktionelle_kurzfassung_de": "Die Autorengruppe liest die Pfingsterzählung im Zusammenhang der Ausbreitung der frühen Kirche. Für Samaria hebt sie hervor, dass Lukas den Geistempfang schildert und Zungenrede unerwähnt lässt. Sie sieht keine Grundlage dafür, Zungenrede bei allen Glaubenden vorauszusetzen.",
+      "versbereiche": [
+        {
+          "buch": "act",
+          "kapitel": 2,
+          "von": 1,
+          "bis": 13
+        },
+        {
+          "buch": "act",
+          "kapitel": 2,
+          "von": 38,
+          "bis": 39
+        },
+        {
+          "buch": "act",
+          "kapitel": 8,
+          "von": 14,
+          "bis": 19
+        }
+      ],
+      "traditionsbezug": []
+    },
+    {
+      "id": "nel-2023",
+      "datei": "Originale/Nel-2023-Geisttaufe.pdf",
+      "sha256": "ee60f8818b9031c1d66c7f7c45cdd4c06d827a71f874823c6feed827a41bed4b",
+      "autoren": [
+        "Marius Nel"
+      ],
+      "titel": "Glossolalia, Spirit baptism and Pentecostals: Revisiting the book of Acts",
+      "jahr": 2023,
+      "sprache": "en",
+      "publikation": "Theologia Viatorum 47(1), a222",
+      "doi": "10.4102/tv.v47i1.222",
+      "werkseite": "https://theologiaviatorum.org/index.php/tv/article/view/222",
+      "download": "https://theologiaviatorum.org/index.php/tv/article/download/222/536",
+      "lizenz": "CC BY 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/4.0/",
+      "urheberangabe": "© 2023 Marius Nel · Lizenznehmer AOSIS",
+      "lizenznachweis": "Artikellizenz auf der Werkseite und PDF-S. 1",
+      "fremdmaterial": "AOSIS-Bedingungen § 8.2 für den Einzelartikel. Bibel- und Forschungszitate separat prüfen.",
+      "einordnung": "Pfingsttheologische Replik auf Stevanus und Mitautoren",
+      "bibelbezug": "Apg 1,8 und Apg 8,14–19 im Vergleich mit Apg 2, 10 und 19",
+      "fundstelle": "S. 5 und 7–8",
+      "pdf_seiten": [
+        5,
+        7,
+        8
+      ],
+      "redaktionelle_kurzfassung_de": "Nel liest den Geistempfang als Befähigung zum Zeugnis. Für Samaria schließt er aus Simons Reaktion und weiteren Erzählungen auf ein wahrnehmbares Zeichen und hält Zungenrede für die Erklärung. Diese Einzelheit erschließt der Autor aus dem Vergleich.",
+      "versbereiche": [
+        {
+          "buch": "act",
+          "kapitel": 1,
+          "von": 8,
+          "bis": 8
+        },
+        {
+          "buch": "act",
+          "kapitel": 2,
+          "von": 1,
+          "bis": 13
+        },
+        {
+          "buch": "act",
+          "kapitel": 8,
+          "von": 14,
+          "bis": 19
+        },
+        {
+          "buch": "act",
+          "kapitel": 10,
+          "von": 44,
+          "bis": 48
+        },
+        {
+          "buch": "act",
+          "kapitel": 19,
+          "von": 1,
+          "bis": 7
+        }
+      ],
+      "traditionsbezug": [
+        "free-church"
+      ]
+    },
+    {
+      "id": "nuessel-2021",
+      "datei": "Originale/Nuessel-2021-Oekumenische-Gespraeche.pdf",
+      "sha256": "18bcce82807301a7b6d2d56494d9ccfedcce5d501dc5246b0b95385d915bc833",
+      "autoren": [
+        "Friederike Nüssel"
+      ],
+      "titel": "Konsensbemühungen versus Profilbildung in gegenwärtigen ökumenischen Gesprächen",
+      "jahr": 2021,
+      "sprache": "de",
+      "publikation": "Jahrbuch für badische Kirchen- und Religionsgeschichte 15, S. 235–246",
+      "doi": "10.57962/regionalia-25559",
+      "werkseite": "https://regionalia.blb-karlsruhe.de/frontdoor/index/index/docId/25559",
+      "download": "https://regionalia.blb-karlsruhe.de/files/25559/BLB_Nuessel_Konsensbemuehungen.pdf",
+      "lizenz": "CC BY 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/4.0/",
+      "urheberangabe": "Friederike Nüssel · Digitalausgabe der Badischen Landesbibliothek",
+      "lizenznachweis": "Werkdatensatz und Vorsatz auf PDF-S. 1",
+      "fremdmaterial": "Übernommene Zitate aus Dialog- und Bekenntnistexten separat prüfen. Als Themenbeleg zur Taufe erschließen.",
+      "einordnung": "Evangelische systematische Theologie, Bericht aus der gemeinsamen Leitung des lutherisch-mennonitisch-katholischen Dialogs",
+      "bibelbezug": null,
+      "fundstelle": "S. 241–243, Abschnitt 3 (Taufdialog von 2012 bis 2017)",
+      "pdf_seiten": [
+        8,
+        9,
+        10
+      ],
+      "redaktionelle_kurzfassung_de": "Nüssel zeigt, wie die drei Delegationen den Zusammenhang von Taufe, Vergebung und menschlicher Entscheidung unterschiedlich erklären. Sie macht deutlich, dass die Übereinstimmungen je nach Einzelfrage zwischen anderen Gesprächspartnern verlaufen.",
+      "versbereiche": [],
+      "traditionsbezug": [
+        "protestant",
+        "free-church",
+        "catholic"
+      ]
+    },
+    {
+      "id": "huovinen-2024",
+      "datei": "Originale/Huovinen-2024-Chrysostomus-und-geistliche-Nahrung.pdf",
+      "sha256": "bbb1ab7dc33a2179b521fc8ec903350ea9edcd6ba3d6be86b900a36e51264b41",
+      "autoren": [
+        "Harri Huovinen"
+      ],
+      "titel": "Physical and Spiritual Nourishment in the Catechetical Homilies of John Chrysostom",
+      "jahr": 2024,
+      "sprache": "en",
+      "publikation": "Journal of the International Society for Orthodox Church Music 8(1), S. 1–16",
+      "doi": "10.57050/jisocm.142370",
+      "werkseite": "https://journal.fi/jisocm/article/view/142370",
+      "download": "https://journal.fi/jisocm/article/download/142370/94105/350033",
+      "lizenz": "CC BY 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/4.0/",
+      "urheberangabe": "© 2024 Harri Huovinen",
+      "lizenznachweis": "Abschnitt License der Werkseite und PDF-S. 1",
+      "fremdmaterial": "Englische Chrysostomus-Übersetzungen und übernommene Textausgaben gesondert behandeln.",
+      "einordnung": "Historische Auslegung in den antiochenischen Taufkatechesen des Johannes Chrysostomus, 4. Jahrhundert",
+      "bibelbezug": "Ex 16–17 und Joh 6,56",
+      "fundstelle": "S. 8, Abschnitt zu geistlicher Nahrung",
+      "pdf_seiten": [
+        8
+      ],
+      "redaktionelle_kurzfassung_de": "Huovinen zeigt, wie Chrysostomus das Manna und das Wasser aus dem Felsen auf die Eucharistie bezieht. Mit Joh 6,56 deutet der Prediger den Empfang als Gemeinschaft, in der Christus und die Empfangenden ineinander bleiben.",
+      "versbereiche": [
+        {
+          "buch": "exo",
+          "kapitel": 16,
+          "von": 13,
+          "bis": 16
+        },
+        {
+          "buch": "exo",
+          "kapitel": 17,
+          "von": 5,
+          "bis": 7
+        },
+        {
+          "buch": "joh",
+          "kapitel": 6,
+          "von": 56,
+          "bis": 56
+        }
+      ],
+      "traditionsbezug": []
+    },
+    {
+      "id": "obrien-2026",
+      "datei": "Originale/OBrien-2026-Kinder-und-Eucharistie.pdf",
+      "sha256": "c215d192ff0bffa3f3bd0c69ff7e00f042222b96334ef728a9098287e9ef2ce6",
+      "autoren": [
+        "Christopher M. O’Brien"
+      ],
+      "titel": "Children and the Eucharist in Roman Catholicism",
+      "jahr": 2026,
+      "sprache": "en",
+      "publikation": "Ex Fonte – Journal of Ecumenical Studies in Liturgy 5, S. 243–286",
+      "doi": "10.25365/exf-2026-5-12",
+      "werkseite": "https://exfonte.org/index.php/exf/article/view/9742",
+      "download": "https://exfonte.org/index.php/exf/article/download/9742/10593",
+      "lizenz": "CC BY 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/4.0/",
+      "urheberangabe": "© 2026 Christopher M. O’Brien",
+      "lizenznachweis": "Abschnitt License der Werkseite und PDF-S. 2",
+      "fremdmaterial": "Konzils- und Vätertexte sowie deren Übersetzungen gesondert behandeln.",
+      "einordnung": "Römisch-katholische Liturgiegeschichte und theologischer Vorschlag des Autors",
+      "bibelbezug": "Joh 6,53–56",
+      "fundstelle": "S. 247 und 259 zur historischen Entwicklung, S. 272 zum Vorschlag des Autors",
+      "pdf_seiten": [
+        5,
+        17,
+        30
+      ],
+      "redaktionelle_kurzfassung_de": "O’Brien zeigt, wie Augustinus mit der Brotrede Jesu die Kommunion auch für Säuglinge begründet. Für das Konzil von Trient erklärt er, warum der tatsächliche Empfang vor dem Vernunftalter als entbehrlich für das Heil galt. Eine Wiederaufnahme der Säuglingskommunion im römischen Ritus ist O’Briens eigener Vorschlag.",
+      "versbereiche": [
+        {
+          "buch": "joh",
+          "kapitel": 6,
+          "von": 53,
+          "bis": 56
+        }
+      ],
+      "traditionsbezug": [
+        "catholic"
+      ]
+    },
+    {
+      "id": "mosoiu-2021",
+      "datei": "Originale/Mosoiu-2021-Taufe-Eucharistie-und-Einheit.pdf",
+      "sha256": "598d1902ab6d4a00b13e1e8e3c6ba77a442a659beddd75a335b08f91375ee92a",
+      "autoren": [
+        "Nicolae V. Moșoiu"
+      ],
+      "titel": "The mystery and the unity of the Church: Considerations from an Eastern Orthodox perspective",
+      "jahr": 2021,
+      "sprache": "en",
+      "publikation": "HTS Teologiese Studies/Theological Studies 77(4), a6707",
+      "doi": "10.4102/hts.v77i4.6707",
+      "werkseite": "https://hts.org.za/index.php/hts/article/view/6707",
+      "download": "https://hts.org.za/index.php/hts/article/download/6707/19593",
+      "lizenz": "CC BY 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/4.0/",
+      "urheberangabe": "© 2021 Nicolae V. Moșoiu · Lizenznehmer AOSIS",
+      "lizenznachweis": "Artikellizenz auf der Werkseite und PDF-S. 1",
+      "fremdmaterial": "AOSIS-Bedingungen § 8.2 für den Einzelartikel. Liturgie- und Stăniloae-Zitate gesondert behandeln.",
+      "einordnung": "Ostorthodoxe systematische Theologie, namentlich vertretene Deutung",
+      "bibelbezug": "Mt 26,26–29, Lk 24,30–31 und 1 Kor 11,26–31",
+      "fundstelle": "S. 7–8, Abschnitt «The breaking of the bread»",
+      "pdf_seiten": [
+        7,
+        8
+      ],
+      "redaktionelle_kurzfassung_de": "Moșoiu liest das Wiedererkennen Christi beim Brotbrechen in Emmaus eucharistisch. Er verbindet die Gegenwart Christi im Mahl mit der Einheit der Menschen, die daran teilnehmen.",
+      "versbereiche": [
+        {
+          "buch": "mat",
+          "kapitel": 26,
+          "von": 26,
+          "bis": 29
+        },
+        {
+          "buch": "luk",
+          "kapitel": 24,
+          "von": 30,
+          "bis": 31
+        },
+        {
+          "buch": "1co",
+          "kapitel": 11,
+          "von": 26,
+          "bis": 31
+        }
+      ],
+      "traditionsbezug": [
+        "orthodox"
+      ]
+    },
+    {
+      "id": "olver-2026",
+      "datei": "Originale/Olver-2026-Book-of-Common-Prayer.pdf",
+      "sha256": "5226c579cd973448bd9c77cedb013a123bd7c5cfb711f5391ee035e64f4a1d31",
+      "autoren": [
+        "Matthew S. C. Olver"
+      ],
+      "titel": "The Bible Rearranged—How the Rites of the 1979 American Book of Common Prayer Use the Bible as a Source",
+      "jahr": 2026,
+      "sprache": "en",
+      "publikation": "Religions 17(1), 28. Online veröffentlicht am 26. Dezember 2025",
+      "doi": "10.3390/rel17010028",
+      "werkseite": "https://www.mdpi.com/2077-1444/17/1/28",
+      "download": "https://mdpi-res.com/d_attachment/religions/religions-17-00028/article_deploy/religions-17-00028.pdf",
+      "lizenz": "CC BY 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/4.0/",
+      "urheberangabe": "© 2025 Matthew S. C. Olver · Lizenznehmer MDPI",
+      "lizenznachweis": "Artikelende und PDF-S. 1",
+      "fremdmaterial": "Wortlaut des Gebetbuchs, fremde Übersetzungen, Tabellen und Beispielzitate gesondert prüfen.",
+      "einordnung": "Anglikanische Liturgiewissenschaft zur US-Episkopalkirche und ihrem Gebetbuch von 1979",
+      "bibelbezug": "1 Kor 5,7–8",
+      "fundstelle": "S. 18, Abschnitt 2.6.5 zum Brotbrechen",
+      "pdf_seiten": [
+        18
+      ],
+      "redaktionelle_kurzfassung_de": "Olver zeigt, wie ein Gesang beim Brotbrechen den Paulusvers über das bereits geschehene Paschaopfer in die Gegenwartsform überträgt. Er deutet die grammatische Änderung als Aussage darüber, wie die Gemeinde das Opfer Christi in der Feier erfährt.",
+      "versbereiche": [
+        {
+          "buch": "1co",
+          "kapitel": 5,
+          "von": 7,
+          "bis": 8
+        }
+      ],
+      "traditionsbezug": [
+        "anglican"
+      ]
+    }
+  ]
+}

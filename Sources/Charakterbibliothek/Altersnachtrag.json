@@ -1,0 +1,431 @@
+[
+  {
+    "id": "tipnr-H5166H",
+    "name": "Nehemia",
+    "basisRef": "Nehemia 5,14",
+    "description": "Nehemia selbst unterscheidet seine zwölf Jahre als Statthalter von einer späteren Rückkehr nach Jerusalem. Die Zahlen beziehen sich auf das Königtum des Artaxerxes.",
+    "phases": [
+      {
+        "label": "Zwölf Jahre als Statthalter",
+        "ref": "Nehemia 5,14–17",
+        "text": "Vom 20. bis zum 32. Jahr des Königs ist Nehemia Statthalter in Juda. Er erinnert an den Verzicht auf die übliche Versorgung aus dem Land und an die Menschen an seinem Tisch.",
+        "look": "Die beim nächtlichen Rundgang noch eng gehaltenen Hände können hier offen über der gemeinsamen Tafel liegen. Schlichte Gefäße grenzen den Tisch vom persischen Hof ab.",
+        "presence": "Er macht einem der vielen Gäste Platz.",
+        "reason": "Zwölf Amtsjahre sind ausdrücklich gezählt. Der gemeinsame Tisch zeigt, woran Nehemia diesen Abschnitt in seinem Bericht festmacht."
+      },
+      {
+        "label": "Nach dem Aufenthalt beim König erneut in Jerusalem",
+        "ref": "Nehemia 13,6–9",
+        "text": "Im 32. Jahr geht Nehemia zum König. Nach einiger Zeit kehrt er mit Erlaubnis nach Jerusalem zurück und räumt die für Tobia eingerichtete Kammer.",
+        "look": "Das vertraute Gesicht mit etwas stärkeren Linien um die Augen. Die Ärmel sind zurückgenommen, beide Hände greifen nach einem Gegenstand aus der Kammer.",
+        "presence": "Wieder vor Ort packt er selbst an.",
+        "reason": "Die Rückreise markiert eine neue Amtsphase. Für den zwischenzeitlichen Aufenthalt gibt der Bericht keine genauere Dauer an."
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "tipnr-H0635",
+    "name": "Ester",
+    "basisRef": "Ester 2,12–16",
+    "description": "Zwischen der Aufnahme der jungen Ester am Hof und ihrer Krönung schildert die Erzählung die Vorbereitung der Frauen im königlichen Haus.",
+    "phases": [
+      {
+        "label": "Die zwölf Monate vor der Audienz",
+        "ref": "Ester 2,12–16",
+        "text": "Die Frauen werden zwölf Monate auf die Begegnung vorbereitet. Für die Hälfte der Zeit nennt der Text Myrrhenöl. Als Ester an der Reihe ist, hält sie sich an Hegais Rat.",
+        "look": "Ein kleines Gefäß und ein einfach gefaltetes Tuch neben Ester. Das Haar lässt sich bereits in der später wiederkehrenden Scheitellinie ordnen.",
+        "presence": "Sie hört Hegai zu, bevor sie etwas für den Gang zum König auswählt.",
+        "reason": "Die zwölf Monate bezeichnen die vorgeschriebene Vorbereitungszeit. Für Esters Lebensalter gibt es hier keine Zahl.",
+        "beforeLabel": "Königin am Hof"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "tipnr-H1732",
+    "name": "David",
+    "basisRef": "Psalm 37,25",
+    "description": "Psalm 37 wird in der Überschrift David zugeordnet. Die Rückschau des Textes kann deshalb neben seinen erzählten Altersbildern als eigene poetische Stimme erscheinen.",
+    "phases": [
+      {
+        "label": "Rückblick der David zugeschriebenen Psalmstimme",
+        "ref": "Psalm 37,25–26",
+        "text": "Der Sprecher erinnert sich an seine Jugend und spricht als alt gewordener Mensch über Gerechtigkeit, Brot und die kommenden Generationen.",
+        "look": "Die gealterte Hand kann neben einem Stück Brot liegen. Für diese Szene bleiben Krone und Hofgewand außerhalb des Bildes.",
+        "presence": "Er wendet sich redend an eine jüngere Person.",
+        "reason": "Psalm 37,1 nennt David in der Überschrift. Der Vers gestaltet einen Altersrückblick und lässt dessen biografischen Zeitpunkt offen."
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "red-betende-stimme-psalm-71",
+    "name": "Betende Stimme im Psalm 71",
+    "basisRef": "Psalm 71,5–6",
+    "description": "Ein namenloses Ich blickt im Gebet von der Kindheit bis ins graue Alter. Der Psalm der App nennt weder einen menschlichen Namen noch ein Geschlecht.",
+    "phases": [
+      {
+        "label": "Jugend im Rückblick",
+        "ref": "Psalm 71,5–6",
+        "text": "Das betende Ich spricht von Vertrauen seit der Jugend und erinnert in einer weiteren Verdichtung an die Geburt.",
+        "look": "Eine jüngere Gestalt mit noch glattem Gesicht. Eine offene Hand neben dem Körper kann als Erkennungszeichen in der späteren Darstellung wiederkehren.",
+        "presence": "Das Gesicht hebt sich beim Ansprechen Gottes.",
+        "reason": "Der erste Abschnitt ist eine poetische Rückschau. Eine konkrete Kindheitsbegebenheit oder ein Ort sind nicht überliefert."
+      },
+      {
+        "label": "Im Alter zwischen Bitte und Weitergabe",
+        "ref": "Psalm 71,17–18",
+        "text": "Das Ich bittet, auch im grauen Alter begleitet zu bleiben, um der kommenden Generation von Gottes Kraft zu erzählen.",
+        "look": "Die jetzt ältere Hand bleibt offen. Einzelne graue Strähnen passen zur Formulierung des Gebets.",
+        "presence": "Mitten im Gebet kann sich die Stimme einem jüngeren Gegenüber zuwenden.",
+        "reason": "Die Verbindung zur nächsten Generation steht ausdrücklich im Psalm. Er gibt keinen Anlass zur Gleichsetzung mit David oder einem anderen Namensträger."
+      }
+    ],
+    "relations": [],
+    "type": "Psalmstimme"
+  },
+  {
+    "id": "tipnr-G2424G",
+    "name": "Jesus von Nazareth",
+    "basisRef": "Lukas 2,21",
+    "description": "Lukas unterscheidet die Namengebung am achten Tag und das weitere Aufwachsen in Nazareth.",
+    "phases": [
+      {
+        "label": "Namengebung am achten Tag",
+        "ref": "Lukas 2,21",
+        "text": "Lukas verbindet die Beschneidung am achten Tag mit der Namengebung Jesu.",
+        "look": "Ein kleines Gesicht in enger Wicklung. Der Blick der Erwachsenen kann den Namen tragen, während sie sich einander zuwenden.",
+        "presence": "Das Kind liegt ruhig in beiden Armen eines Erwachsenen.",
+        "reason": "Der Vers nennt exakt acht Tage. Die Namengebung lässt sich zeigen, ohne die Zeremonie auszumalen.",
+        "beforeLabel": "Kleines Kind auf der Flucht"
+      },
+      {
+        "label": "Weiteres Aufwachsen in Nazareth",
+        "ref": "Lukas 2,51–52",
+        "text": "Nach der Tempelerzählung kehrt Jesus nach Nazareth zurück. Lukas fasst sein weiteres Wachstum an Alter und Weisheit zusammen.",
+        "look": "Die vertraute Brauen- und Nasenlinie in einem Gesicht zwischen Kindheit und Erwachsenenalter weiterführen. Eine etwas längere Silhouette reicht als Hinweis.",
+        "presence": "Im familiären Umfeld bleibt er seinen Eltern zugewandt.",
+        "reason": "Die Zusammenfassung folgt auf das zwölfte Lebensjahr. Für diese Jahre beschreibt Lukas keine einzelnen Arbeitstage oder Unterrichtsszenen.",
+        "beforeLabel": "Öffentliches Wirken, etwa dreißig"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "tipnr-G3972G",
+    "name": "Paulus",
+    "basisRef": "Apostelgeschichte 22,3",
+    "description": "Paulus unterscheidet in seinen Reden den Geburtsort Tarsus von seiner Erziehung und Ausbildung in Jerusalem.",
+    "phases": [
+      {
+        "label": "Frühe Ausbildung bei Gamaliel",
+        "ref": "Apostelgeschichte 22,3; Apostelgeschichte 26,4–5",
+        "text": "In der Apostelgeschichte erinnert sich Paulus an seine Jugend in Jerusalem und die Unterweisung im überlieferten Gesetz bei Gamaliel.",
+        "look": "Beim jüngeren Paulus kann die später markante Stirn schon erkennbar sein. Er nimmt gegenüber dem sitzenden Lehrer einen niedrigen Platz ein.",
+        "presence": "Die Aufmerksamkeit bleibt ganz beim Lehrenden.",
+        "reason": "Die beiden Rückblicke verbinden frühes Leben und Ausbildung. Ein Eintrittsalter in den Unterricht wird nicht genannt.",
+        "beforeLabel": "Junger Mann in Jerusalem"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "sz-gelahmter-am-schonen-tor",
+    "name": "Gelähmter am Schönen Tor",
+    "basisRef": "Apostelgeschichte 4,14",
+    "description": "Das Alter des Mannes wird erst in der Erzählung über die anschließende Befragung der Apostel ausdrücklich genannt.",
+    "phases": [
+      {
+        "label": "Mit über 40 als Zeuge an ihrer Seite",
+        "ref": "Apostelgeschichte 4,14–22",
+        "text": "Der Geheilte steht während der Auseinandersetzung bei Petrus und Johannes. Am Ende des Abschnitts erfahren die Lesenden, dass er damals über vierzig Jahre alt war.",
+        "look": "Eine stehende Gestalt mit den vertrauten Gesichtszügen aus der Szene am Tor. Beide Füße tragen das Gewicht selbst.",
+        "presence": "Er bleibt neben den beiden Aposteln sichtbar, während andere sprechen.",
+        "reason": "Sein Stehen ist in Vers 14 belegt. Vers 22 nennt sein Alter und gibt damit mehr als die Dauer der seit der Geburt bestehenden Einschränkung an."
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "sz-blindgeborener-in-jerusalem",
+    "name": "Blindgeborener in Jerusalem",
+    "basisRef": "Johannes 9,18–23",
+    "description": "Die Eltern des geheilten Mannes verknüpfen die Erinnerung an seine Geburt mit einem Hinweis auf seine heutige Fähigkeit, selbst Auskunft zu geben.",
+    "phases": [
+      {
+        "label": "Alt genug, selbst zu sprechen",
+        "ref": "Johannes 9,18–23",
+        "text": "Die Eltern bestätigen, dass ihr Sohn blind geboren wurde, und verweisen die Fragenden an ihn selbst: Er ist alt genug, selbst zu antworten.",
+        "look": "Die Eltern stehen seitlich. Die erwachsene Gestalt des Sohnes kann im folgenden Bild unbegleitet den Fragenden gegenüberstehen.",
+        "presence": "Die Darstellung verlagert die Aufmerksamkeit von den Eltern auf seine eigene Stimme.",
+        "reason": "Die Szene belegt soziale Eigenständigkeit. Auf ein genaues Lebensjahr oder eine bestimmte damalige Altersgrenze lässt der Wortlaut keinen Schluss zu."
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "tipnr-H5146",
+    "name": "Noah",
+    "basisRef": "1. Mose 5,32",
+    "description": "Genesis setzt Noahs Lebensalter ausdrücklich zur Generation seiner Söhne, zum Beginn der Flut und zu seinem Lebensende in Beziehung.",
+    "phases": [
+      {
+        "label": "Mit 500 Jahren in der Generationenfolge",
+        "ref": "1. Mose 5,32",
+        "text": "Der Vers leitet mit Noahs 500. Lebensjahr zur Nennung seiner drei Söhne Sem, Ham und Japhet über.",
+        "look": "Ein Erwachsener mit weit auseinanderliegenden Händen. Drei getrennte Bildfelder können die Familienzweige sichtbar machen.",
+        "presence": "Noah steht als gemeinsame Bezugsperson am Übergang zur nächsten Generation.",
+        "reason": "Die Altersangabe begleitet die Aufzählung. Der Text setzt die drei Söhne damit nicht als Drillinge voraus.",
+        "beforeLabel": "Bau und Vorbereitung"
+      },
+      {
+        "label": "Mit 600 Jahren beim Einsetzen der Flut",
+        "ref": "1. Mose 7,6–11",
+        "text": "Noah ist 600 Jahre alt, als die Flut beginnt. Die Familie geht in die Arche.",
+        "look": "Mit einem Fuß über der Schwelle, eine Hand am Türrahmen. Die bereits für den Bau verwendeten Gesichtszüge bleiben erhalten.",
+        "presence": "Noah verlagert sein Gewicht vom Land ins Innere der Arche.",
+        "reason": "Mit dem Einsetzen der Flut setzt die Erzählung nach der Bauphase eine ausdrückliche Altersmarke.",
+        "beforeLabel": "Land nach der Flut"
+      },
+      {
+        "label": "Mit 950 Jahren am Lebensende",
+        "ref": "1. Mose 9,28–29",
+        "text": "Genesis unterscheidet die 350 Jahre nach der Flut von Noahs Gesamtalter von 950 Jahren beim Tod.",
+        "look": "Die vertrauten großen Hände nun ruhend, das Haar stark gelichtet. Für das Abschlussbild genügt ein enger Ausschnitt.",
+        "presence": "Im Bild trägt die Ruhe des Körpers das Ende der langen Erzählung.",
+        "reason": "Die 350 und die 950 Jahre haben im Text verschiedene Bezugspunkte."
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "tipnr-H0085",
+    "name": "Abraham",
+    "basisRef": "1. Mose 16,15–16",
+    "description": "Für die Geburten Ismaels und Isaaks nennt Genesis zwei unterschiedliche Lebensalter Abrahams.",
+    "phases": [
+      {
+        "label": "Mit 86 bei Ismaels Geburt",
+        "ref": "1. Mose 16,15–16",
+        "text": "Hagar bekommt einen Sohn. Abram nennt ihn Ismael und ist zu diesem Zeitpunkt 86 Jahre alt.",
+        "look": "Hagar hält das Kind. Abrams bekannte Brauenlinie und sein im Sprechen geöffneter Mund setzen den Vater daneben ins Bild.",
+        "presence": "Er nimmt den Namen des Kindes in den Mund und wendet sich Hagar zu.",
+        "reason": "Altersangabe, Mutter und Namengebung stehen unmittelbar beieinander.",
+        "beforeLabel": "Neuer Name im hohen Alter"
+      },
+      {
+        "label": "Mit 100 bei Isaaks Geburt",
+        "ref": "1. Mose 21,3–5",
+        "text": "Abraham gibt dem von Sara geborenen Sohn den Namen Isaak. Bei der Geburt ist er hundert Jahre alt.",
+        "look": "Die frühere Sprechhaltung wiederholt sich in einem sichtbar älteren Gesicht. Sara und Isaak bestimmen die zweite Familienkonstellation.",
+        "presence": "Die Augen suchen das Kind an Saras Seite.",
+        "reason": "Genesis gibt Abrahams Alter hier wiederum ausdrücklich an.",
+        "beforeLabel": "Vater und Abschied"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "tipnr-H8283",
+    "name": "Sara",
+    "basisRef": "1. Mose 23,1–2",
+    "description": "Die Erzählung nennt Saras eigenes Gesamtalter und den Ort, an dem Abraham um sie trauert.",
+    "phases": [
+      {
+        "label": "Mit 127 Jahren in Hebron",
+        "ref": "1. Mose 23,1–2",
+        "text": "Sara stirbt mit 127 Jahren in Kirjat-Arba, das mit Hebron gleichgesetzt wird. Abraham beklagt und beweint sie.",
+        "look": "Das alte Gesicht kann mit der vertrauten Mundlinie ruhig erscheinen. Im selben Bildrahmen bleibt Platz für Abrahams Trauer.",
+        "presence": "Die erzählte Aktion liegt nun bei dem trauernden Angehörigen.",
+        "reason": "Der Text nennt das genaue Sterbealter Saras. Eine letzte Rede oder Handlung ist nicht überliefert."
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "tipnr-H3327",
+    "name": "Isaak",
+    "basisRef": "1. Mose 25,24–26",
+    "description": "Für Isaak sind das Alter bei der Geburt der Zwillinge und das Gesamtalter am Ende nachprüfbar.",
+    "phases": [
+      {
+        "label": "Mit 60 Vater von Zwillingen",
+        "ref": "1. Mose 25,24–26",
+        "text": "Bei der Geburt Esaus und Jakobs ist Isaak 60 Jahre alt. Die Erzählung nennt die an Esaus Ferse liegende Hand Jakobs.",
+        "look": "Die beiden Säuglinge bleiben unterscheidbar. Isaaks schon aus dem frühen Erwachsenenalter bekannte Profilform kann in einem nun reiferen Gesicht erscheinen.",
+        "presence": "Er richtet den Blick auf die beiden Kinder.",
+        "reason": "Die Zahl 60 gehört ausdrücklich zu Isaak. Die Erzählung beschreibt auch die Reihenfolge der Geburten.",
+        "beforeLabel": "Alternder Vater beim Segen"
+      },
+      {
+        "label": "Mit 180 Jahren am Lebensende",
+        "ref": "1. Mose 35,27–29",
+        "text": "Jakob trifft in Mamre bei seinem Vater ein. Isaak stirbt mit 180 Jahren. Esau und Jakob begraben ihn gemeinsam.",
+        "look": "Das schmal gewordene Gesicht des Vaters liegt zwischen den beiden erwachsenen Söhnen. Ihre früheren Unterschiede bleiben in den Profilen lesbar.",
+        "presence": "Beim Abschied stehen die Brüder auf derselben Seite des Grabes.",
+        "reason": "Die Begräbnishandlung verbindet die Söhne. Das Sterbealter wird im vorangehenden Vers beziffert."
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "tipnr-H6215G",
+    "name": "Esau",
+    "basisRef": "1. Mose 26,34–35",
+    "description": "Esau erhält für die Heirat mit Judit und Basemat eine ausdrückliche Altersangabe.",
+    "phases": [
+      {
+        "label": "Mit 40 Jahren verheiratet",
+        "ref": "1. Mose 26,34–35",
+        "text": "Mit vierzig Jahren heiratet Esau Judit, die Tochter Beeris, und Basemat, die Tochter Elons.",
+        "look": "Die kräftige Behaarung wird über Handrücken und Unterarm angedeutet. Die beiden Frauen stehen mit eigenständigen Gesichtern im Bild.",
+        "presence": "Der erwachsene Esau nimmt seinen Platz zwischen den neu verbundenen Familien ein.",
+        "reason": "Beide Frauen und Esaus Alter stehen in diesem Abschnitt. Aus dem Wortlaut ergibt sich keine bestimmte Hochzeitszeremonie.",
+        "beforeLabel": "Jäger und älterer Sohn"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "tipnr-H3458G",
+    "name": "Ismael",
+    "basisRef": "1. Mose 17,25",
+    "description": "Ismael wird sowohl im Bundesschluss als Jugendlicher als auch am Ende seines Lebens durch eine eigene Alterszahl bezeichnet.",
+    "phases": [
+      {
+        "label": "Mit 13 Jahren beim Bundeszeichen",
+        "ref": "1. Mose 17,23–26",
+        "text": "Ismael ist bei seiner Beschneidung 13 Jahre alt. Der Abschnitt unterscheidet an diesem Tag zwischen ihm und seinem 99-jährigen Vater.",
+        "look": "Eine noch schmale Schulterlinie und das seit der Kindheit vertraute Profil. Die Nähe zum älteren Vater genügt als sichtbares Merkmal.",
+        "presence": "Er steht neben Abraham und gehört in dieser Szene ausdrücklich zu dessen Haus.",
+        "reason": "Die Quelle beziffert beide Lebensalter. Eine Darstellung des Eingriffs ist für die erkennbare Lebensstufe entbehrlich.",
+        "beforeLabel": "Knabe in der Wüste"
+      },
+      {
+        "label": "Mit 137 Jahren am Lebensende",
+        "ref": "1. Mose 25,17",
+        "text": "Die Genealogie nennt 137 Lebensjahre Ismaels und berichtet von seinem Tod.",
+        "look": "Der im Erwachsenenbild kräftige Unterarm liegt jetzt mit sichtbaren Sehnen auf dem Gewand. Die Hände ruhen geöffnet.",
+        "presence": "Eine gelöste, zurückgenommene Haltung schließt sein Porträt.",
+        "reason": "Der Vers gibt die Gesamtzeit seines Lebens an und beschreibt keinen näheren Todesumstand."
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "tipnr-H3478",
+    "name": "Jakob",
+    "basisRef": "1. Mose 47,8–9",
+    "description": "Vor dem Pharao benennt Jakob sein eigenes Alter. Die spätere Erzählung unterscheidet davon die Jahre, die er insgesamt in Ägypten verbringt.",
+    "phases": [
+      {
+        "label": "Mit 130 Jahren vor dem Pharao",
+        "ref": "1. Mose 47,7–10",
+        "text": "Der Pharao fragt Jakob nach seinem Alter. Jakob nennt 130 Jahre und deutet sie als die Jahre seiner Wanderschaft.",
+        "look": "Jakobs gewohntes Profil und sein durch das Ringen betroffener Gang bleiben erkennbar. Der prächtigere Hof bildet einen schlichten Hintergrund für die persönliche Auskunft.",
+        "presence": "Der alte Mann antwortet und segnet den Pharao.",
+        "reason": "Anders als beim späteren Segen für seine Enkel spricht Jakob hier selbst über sein Lebensalter.",
+        "beforeLabel": "Alter Vater in Ägypten"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "tipnr-H3091G",
+    "name": "Josua",
+    "basisRef": "Josua 24,29–30",
+    "description": "Nach der überlieferten Abschiedsrede nennt das Josuabuch das Lebensalter seines Titelhelden und den Ort seiner Bestattung.",
+    "phases": [
+      {
+        "label": "Mit 110 Jahren am Lebensende",
+        "ref": "Josua 24,29–30",
+        "text": "Josua, der Sohn Nuns, stirbt mit 110 Jahren. Er wird auf seinem Erbgebiet in Timnat-Serach bestattet.",
+        "look": "Die vertraute Gestalt des alten Anführers kann durch das ruhende Gewand und den Blick auf die Hügellandschaft in Erinnerung bleiben.",
+        "presence": "Andere übernehmen den letzten Weg auf seinem Erbgebiet.",
+        "reason": "Der Text beziffert den Tod gesondert. Die frühere Abschiedsrede hat hier ihren erzählerischen Abschluss."
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "tipnr-H3101I",
+    "name": "Joas (König von Juda)",
+    "basisRef": "2. Chronik 24,24–25",
+    "description": "Der Lebensweg des früh gekrönten Joas endet in der Chronik nach einem Feldzug mit Krankheit und einer Verschwörung in seinem Haus.",
+    "phases": [
+      {
+        "label": "Krank am Ende der Herrschaft",
+        "ref": "2. Chronik 24,24–25",
+        "text": "Nach dem Abzug des syrischen Heers ist Joas schwer krank. Seine Diener töten ihn auf dem Bett.",
+        "look": "Die Gesichtszüge des früheren Königs bleiben im Liegen erkennbar. Das Gewand ist gelockert, der um ihn frei gewordene Raum erhält Gewicht.",
+        "presence": "Den Blick zum Eingang des Raumes wenden, aus dem sich die Diener nähern.",
+        "reason": "Die Chronik trägt eine deutlich andere letzte Lebenssituation bei. Sie beziffert hier kein Sterbealter."
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "tipnr-H2977G",
+    "name": "Josia",
+    "basisRef": "2. Chronik 35,18–19",
+    "description": "Neben dem jugendlichen Suchen und der Gesetzbuchlesung überliefert die Chronik eine konkrete spätere Amtshandlung Josias.",
+    "phases": [
+      {
+        "label": "Das Passafest im 18. Regierungsjahr",
+        "ref": "2. Chronik 35,16–19",
+        "text": "Die Chronik datiert das von Josia und der versammelten Gemeinschaft gehaltene Passafest in sein 18. Regierungsjahr.",
+        "look": "Im Gewand des erwachsenen Königs bleibt die Kontur des früheren Knabengesichts erkennbar. Festversammlung und Dienste stehen im Vordergrund.",
+        "presence": "Josia bleibt Teil der versammelten Menschen.",
+        "reason": "Das 18. Jahr zählt ab dem Herrschaftsantritt. Josia war bei seiner Einsetzung acht Jahre alt."
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "red-gog-der-weissagung",
+    "name": "Gog aus dem Land Magog",
+    "aliases": [
+      "Gog",
+      "Gog der Weissagung",
+      "Gog, Fürst von Mesech und Tubal"
+    ],
+    "type": "Vision",
+    "basisRef": "Hesekiel 38,2",
+    "description": "Hesekiel erhält den Auftrag, Gog anzusprechen. In der Weissagung führt dieser Fürst aus dem Land Magog ein Heer vom Norden her gegen Israel. Die Rede kündigt seinen Sturz und seine Bestattung in einem Tal in Israel an.",
+    "identityNote": "Gog gehört hier zur Zukunftsschau des Propheten. In 1. Chronik 5,4 trägt ein Nachkomme Rubens denselben Namen. Offenbarung 20,8 greift die Namen Gog und Magog für Völker auf.",
+    "refs": [
+      "Hesekiel 38,3",
+      "Hesekiel 38,14",
+      "Hesekiel 38,16",
+      "Hesekiel 38,18",
+      "Hesekiel 39,1",
+      "Hesekiel 39,11"
+    ],
+    "relations": [
+      {
+        "kind": "Prophet, der ihn anspricht",
+        "target": "tipnr-H3168H",
+        "ref": "Hesekiel 38,2–3"
+      }
+    ],
+    "phases": [
+      {
+        "label": "Der angekündigte Zug aus dem Norden",
+        "ref": "Hesekiel 38,14–16",
+        "text": "Der Prophet spricht Gog direkt an und schildert seinen künftigen Zug mit vielen Völkern und Pferden. Das Heer gleicht einer Wolke über dem Land.",
+        "look": "Eine einzelne berittene Gestalt hebt sich vor den dicht gestaffelten Reitern ab. Gesicht, Kleidung und Alter bleiben offen.",
+        "presence": "Die Spitze des Zuges ist dem Land zugewandt. Der Abstand zu den folgenden Reihen macht die Führungsrolle sichtbar.",
+        "reason": "Pferde, Herkunftsrichtung und Wolkenvergleich stehen in der Weissagung. Eine bestimmte historische Krone oder Uniform lässt sich daraus nicht ableiten."
+      },
+      {
+        "label": "Das angekündigte Grab",
+        "ref": "Hesekiel 39,4; Hesekiel 39,11",
+        "text": "Die Weissagung kündigt Gogs Fall auf den Bergen Israels an. Ein Tal soll zum Begräbnisort für Gog und sein Heer werden.",
+        "look": "Das Tal und die Begräbnisstätte können die Komposition tragen. Eine gedachte Darstellung der Person kann die Silhouette aus der ersten Szene aufnehmen.",
+        "presence": "Das Gefolge zieht nicht mehr voran. Die Stille des Tals vermittelt das Ende des Feldzugs.",
+        "reason": "Die zweite Szene bezeichnet einen Wechsel im prophetisch geschilderten Geschehen. Eine neue Altersstufe ist damit nicht belegt."
+      }
+    ]
+  }
+]

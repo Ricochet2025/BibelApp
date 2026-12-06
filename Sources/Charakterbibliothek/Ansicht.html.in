@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="de">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light dark"><title>Charakterbibliothek · Bibel-App</title>
+<style>
+:root{color-scheme:light dark;--paper:#f8f6f0;--card:#fffdf8;--ink:#24352b;--muted:#506156;--edge:#d1d2c4;--green:#264d39;--pale:#e5ebe0;--copper:#795325;--wrap:1390px;--serif:Georgia,'Times New Roman',serif;--sans:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}
+@media(prefers-color-scheme:dark){:root{--paper:#17211b;--card:#1f2c23;--ink:#eeeee3;--muted:#bec8bb;--edge:#495a4d;--green:#bedabf;--pale:#2d4132;--copper:#dfbc85}}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:18px}body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.53 var(--sans)}a{color:var(--green);text-underline-offset:3px}button,input,select{font:inherit;color:inherit}button,select{cursor:pointer}button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--copper);outline-offset:3px}button{background:transparent}h1,h2,h3,h4,p{margin:0}header{border-bottom:1px solid var(--edge);background:var(--card)}.top,.wrap,.foot{max-width:var(--wrap);margin:auto}.top{min-height:75px;padding:13px clamp(18px,4vw,70px);display:flex;align-items:center;justify-content:space-between;gap:14px}.brand{display:flex;align-items:center;gap:10px;font:600 clamp(17px,2vw,22px) var(--serif);letter-spacing:-.03em}.brand svg{color:var(--green)}.top nav{display:flex;gap:18px;align-items:center}.top button,.plain{padding:7px 0;border:0;color:var(--green);font-weight:550;font-size:.87rem}.wrap{display:grid;grid-template-columns: minmax(255px,330px) minmax(0,1fr);gap:clamp(22px,4vw,70px);padding:30px clamp(18px,4vw,70px) 60px}.rail{align-self:start;position:sticky;top:15px;max-height:calc(100dvh - 30px);display:flex;flex-direction:column;min-height:260px}.rail h2{font:500 27px var(--serif);margin-bottom:13px}.filters{display:grid;gap:8px}.field{width:100%;border:1px solid var(--edge);border-radius:8px;background:var(--card);height:40px;padding:0 10px}.filters label{font-size:.77rem;font-weight:650;color:var(--muted);display:block}.filters input[type=search]{height:44px}.split{display:grid;grid-template-columns:1fr 1fr;gap:7px}.split select{font-size:.82rem}.check{display:flex!important;align-items:center;gap:8px;margin:2px 0 0}.check input{accent-color:var(--green);width:16px;height:16px}.count{margin:14px 0 6px;font-size:.77rem;color:var(--muted);font-variant-numeric:tabular-nums}.results{overflow:auto;overscroll-behavior:contain;border-block:1px solid var(--edge);min-height:120px}.result{border:0;border-bottom:1px solid var(--edge);text-align:left;padding:9px 10px;width:100%;display:block}.result:last-child{border-bottom:0}.result:hover,.result[aria-current=true]{background:var(--pale)}.result[aria-current=true]{box-shadow:inset 3px 0 var(--green)}.result strong{display:block;font:600 16px var(--serif)}.result small,.muted{color:var(--muted)}.result small{font-size:.75rem}.pager{display:flex;justify-content:space-between;gap:7px;padding-top:6px}.pager button,.action{border:1px solid var(--edge);border-radius:7px;padding:5px 10px;background:var(--card);color:var(--green);font-weight:600;font-size:.8rem}button:disabled{opacity:.42;cursor:default}
+main{min-width:0}.hero{display:flex;align-items:stretch;min-height:200px;background:var(--pale);border:1px solid var(--edge);border-radius:13px;overflow:hidden}.heroText{padding:clamp(20px,3.8vw,48px);align-self:center;flex:1;min-width:0}.heroMeta,.tag{font-size:.76rem;font-weight:650;color:var(--muted);letter-spacing:.025em}.hero h1{font:500 clamp(31px,4.6vw,66px)/1.07 var(--serif);letter-spacing:-.047em;margin:8px 0 10px;overflow-wrap:anywhere}.hero p{font-size:.9rem}.intro{font-family:var(--serif);font-size:clamp(19px,2vw,24px);line-height:1.55;margin-top:22px;max-width:72ch}.aliases{font-size:.84rem;margin-top:8px;color:var(--muted)}.anchor,.note{margin-top:14px;font-size:.91rem;padding:11px 15px;border-left:3px solid var(--copper);background:var(--card)}.sections{display:flex;flex-wrap:wrap;gap:14px;margin-top:20px;padding:12px 0;border-block:1px solid var(--edge);font-size:.87rem;font-weight:600}.section{margin-top:28px}.section h2,.dialog h2{font:550 clamp(24px,2.4vw,31px)/1.18 var(--serif);letter-spacing:-.025em;margin-bottom:12px}.phases{display:grid;gap:12px}.phase{border:1px solid var(--edge);border-radius:9px;padding:15px clamp(14px,2vw,23px);background:var(--card)}.phase h3{font:600 20px/1.25 var(--serif);margin:2px 0}.ref{color:var(--copper);font-size:.8rem;font-weight:600}.phase dl{display:grid;grid-template-columns:108px 1fr;gap:8px 16px;margin:14px 0 2px;font-size:.93rem}.phase dt{color:var(--muted);font-size:.85rem;font-weight:650}.phase dd{margin:0}.links{padding:0;list-style:none;margin:0}.links li{padding:8px 0;border-bottom:1px solid var(--edge);font-size:.93rem}.links small{font-size:.75rem;color:var(--muted)}.itemJump{color:var(--green);font-weight:600}.refset{display:flex;flex-wrap:wrap;gap:4px 11px;margin:8px 0;max-height:20em;overflow:auto;line-height:1.7;color:var(--muted);font-size:.88rem}.excerpt{margin:12px 0;padding:14px 20px;background:var(--card);border-left:2px solid var(--edge);font:18px/1.6 var(--serif)}.excerpt cite{display:block;color:var(--muted);font:0.76rem var(--sans);margin-top:7px}details{margin-top:11px}summary{cursor:pointer;font-weight:600;color:var(--green);font-size:.9rem}.artlinks{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:.92rem}.foot{padding:16px clamp(18px,4vw,70px) 30px;color:var(--muted);font-size:.82rem;border-top:1px solid var(--edge)}.dialog{background:var(--card);color:var(--ink);border:1px solid var(--edge);border-radius:12px;max-width:min(660px,92vw);max-height:84dvh;padding:clamp(20px,4vw,36px)}.dialog::backdrop{background:#121b17a0}.dialog p{margin:10px 0}.diaActions{text-align:right}.mobileOnly{display:none}.hide{display:none!important}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}[tabindex="-1"]:focus{outline:none}
+@media(max-width:750px){.top{min-height:56px}.top nav{gap:12px}.top nav button{font-size:.77rem}.brand svg{width:22px}.wrap{display:block;padding-top:14px}.rail{position:static;max-height:none;min-height:0;margin-bottom:14px}.rail h2{display:none}.mobileOnly{display:block}.railToggle{width:100%;padding:11px;border:1px solid var(--edge);border-radius:8px;background:var(--card);color:var(--green);font-weight:650;text-align:left}.railbody{display:none;padding:14px 0}.rail.open .railbody{display:block}.rail .results{max-height:45dvh}.hero{min-height:160px}.phase dl{grid-template-columns:1fr;gap:2px}.phase dd+dt{margin-top:7px}.sections{gap:8px 15px}.heroText{padding:18px}.intro{margin-top:14px}.foot{padding-bottom:18px}.desktopPrint{display:none}}
+@media(min-width:751px){.railbody{min-height:0;display:flex;flex-direction:column;flex:1}}
+.portraitHero{display:grid;grid-template-columns:minmax(0,1fr) minmax(190px,33%);align-items:center}
+.portraitHero .heroText{padding:clamp(18px,3vw,40px)}
+.portraitHero .portraitPhase{margin-top:10px;font:500 1.06rem/1.35 var(--serif)}
+.portraitHero .portraitRef{margin-top:3px;color:var(--muted);font-size:.82rem}
+.portraitPhoto{display:block;margin:14px 14px 14px 0}
+.portraitPhoto img{display:block;width:100%;height:auto;border-radius:8px}
+.designReason{margin:18px 0 0;font-size:.95rem;line-height:1.55}.designReason strong{display:block;color:var(--muted);font-size:.8rem;margin-bottom:3px}
+.portraitActions{display:flex;flex-wrap:wrap;gap:7px 16px;margin-top:16px;font-size:.84rem;font-weight:600}
+@media(max-width:520px){.portraitHero{grid-template-columns:1fr}.portraitHero .heroText{padding-bottom:0}.portraitPhoto{width:calc(100% - 36px);max-width:268px;margin:16px auto 18px}}
+@media print{.portraitHero{grid-template-columns:1fr 100px}.portraitHero .heroText,.portraitPhoto{padding:0;margin:0}.portraitActions{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{.top,.rail,.sections,.foot,.dialog,.action,.desktopPrint{display:none!important}.wrap{display:block;padding:0}.hero{min-height:0;border:none}.heroText{padding:0}.phase{break-inside:avoid}.refset{max-height:none;overflow:visible}.section,.intro{margin-top:13px}body{background:white;color:black}.intro{font-size:16px}.phase dl{font-size:12px}.hero h1{font-size:35px}.section h2{font-size:22px}}
+</style></head>
+<body><header><div class="top"><div class="brand"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2.5 5.5c4.5-1.6 8.2-.7 11.5 1.6 3.3-2.3 7-3.2 11.5-1.6v16c-4.4-1.5-8-.8-11.5 1.6-3.5-2.4-7.1-3.1-11.5-1.6zM14 7.1v16"/></svg>Charakterbibliothek</div><nav><a href="Portraetseiten/index.html">Porträtseiten</a><button id="info">Quellen &amp; Umfang</button><button class="desktopPrint" id="print">Porträt drucken</button></nav></div></header>
+<div class="wrap"><aside class="rail" id="rail"><button class="mobileOnly railToggle" id="toggle" aria-expanded="false" aria-controls="railbody">Figuren suchen ▾</button><div class="railbody" id="railbody"><h2>Figurenregister</h2><div class="filters"><label for="q">Suche</label><input id="q" class="field" type="search" placeholder="Name, Schreibweise oder Bibelstelle"><div class="split"><div><label for="book">Buch</label><select class="field" id="book"><option value="">Alle Bücher</option></select></div><div><label for="type">Figur</label><select class="field" id="type"><option value="">Alle Arten</option></select></div></div><label class="check"><input type="checkbox" id="multi">Mehrere Phasen oder Szenen</label><label class="check"><input type="checkbox" id="withPortrait">Mit Porträtentwurf</label></div><p class="count" id="count" aria-live="polite"></p><div class="results" id="results"></div><div class="pager"><button id="prev">‹ Zurück</button><button class="plain" id="reset">Zurücksetzen</button><button id="next">Weiter ›</button></div></div></aside><main id="detail" tabindex="-1"></main></div>
+<footer class="foot">Bibel-App · Illustrationsdokumentation · Namensregister nach STEPBible / Tyndale House Cambridge (CC BY 4.0). <button class="plain" id="infoBottom">Quellen und Bearbeitung</button></footer>
+<dialog id="dialog" class="dialog"><h2>Quellen und Umfang</h2><p id="stat"></p><p>Das Personenregister unterscheidet auch gleichnamige Menschen. Für Personen aus einer Namensliste gilt die angegebene Stelle als Beleg ihrer Nennung. Eine unbekannte Lebensphase trägt die Kennzeichnung „Alter offen“. Die unterschiedlichen Altersstufen einer Figur und weitere szenische Zustände stehen in ihrem eigenen Porträt.</p><p>Gesichtsmerkmale, Farben, Haltung und Bildregie sind Zeichenentscheidungen. Die Rubrik „Textbefund“ hält fest, was die jeweilige Stelle trägt. Unbenannte Menschen, Gleichnisse, Gruppen und Visionen sind gesondert bezeichnet. Bei umstrittenen Gleichsetzungen sind verschiedene Darstellungen möglich. Anonymen Nebenfiguren und Varianten der weiteren biblischen Bücher kann keine abschließende Gesamtzahl zugewiesen werden.</p><p>Die Kernidentitäten und genealogischen Daten stammen von STEPBible auf Grundlage der Arbeit am Tyndale House in Cambridge, lizenziert unter CC BY 4.0. Für diese Bibliothek wurden Identitäten ausgewählt, Benennungen ins Deutsche übertragen, Belege und Beziehungen geprüft sowie eigene Bildentwürfe und zusätzliche Figuren ergänzt. Deutsche Textfenster beruhen auf der Lutherbibel 1912. Zu den weiteren Quellen gehören die gebündelten Ausgaben von Menge, Brenton und der Vulgata.</p><p><a href="https://github.com/STEPBible/STEPBible-Data/tree/be4191f0082aeedddb0eff0c02c966292b2bd641/Proper%20Nouns">STEPBible, verwendete Revision</a> · <a href="https://creativecommons.org/licenses/by/4.0/deed.de">CC BY 4.0</a> · <a href="https://ebible.org/deu1912/">Lutherbibel 1912</a></p><p><a href="README.md">Redaktionsgrundlagen &amp; Bildquellen</a> · <a href="Quellen-Personenregister.md">Herkunft des Registers</a> · <a href="Ergaenzungsbuecher-Quellen.md">Weitere biblische Bücher</a></p><div class="diaActions"><button class="action" id="export">Daten als JSON speichern</button> <button class="action" id="close">Schließen</button></div></dialog>
+<script id="data" type="application/json">__BIBLIOTHEK__</script>
+<script id="thumbnails" type="application/json">__PORTRAETVORSCHAUEN__</script>
+<script>
+'use strict';
+const data=JSON.parse(document.getElementById('data').textContent);
+const portraitPreviews=JSON.parse(document.getElementById('thumbnails').textContent);
+const $=id=>document.getElementById(id);
+const esc=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const norm=s=>String(s??'').toLocaleLowerCase('de-DE').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ß/g,'ss').replace(/[^a-z0-9]/g,'');
+const splitRefs=refs=>refs.flatMap(ref=>ref.split(/\s*;\s*/));
+const bookOf=ref=>{
+ const name=(ref.match(/^(.*?)\s+\d+[,.:]/)||[])[1]||'';
+ return name==='Psalm'?'Psalmen':name;
+};
+const jump=id=>'<a class="itemJump" href="#'+encodeURIComponent(id)+'">'+esc(byId.get(id)?.name||id)+'</a>';
+const byId=new Map(data.figuren.map(p=>[p.id,p]));
+function linkedText(text,spans=[]){
+ const pieces=[];let cursor=0;
+ for(const [start,end,id] of spans){
+  pieces.push(esc(text.slice(cursor,start)), '<a href="#'+encodeURIComponent(id)+'">'+esc(text.slice(start,end))+'</a>');
+  cursor=end;
+ }
+ return pieces.join('')+esc(text.slice(cursor));
+}
+const ordered=data.figuren.slice().sort((a,b)=>a.name.localeCompare(b.name,'de',{sensitivity:'base'})||a.id.localeCompare(b.id));
+const bookNames=new Set(ordered.flatMap(p=>splitRefs(p.refs).map(bookOf).filter(Boolean)));
+const bookAliases=new Map([...bookNames].map(name=>[norm(name),name]));
+// Die gebündelten Buchnamen bleiben auch beim Öffnen als lokale Einzeldatei verfügbar.
+const alternateBooks={
+ "1. Mose": "Genesis 1Mo 1Mos Gen",
+ "2. Mose": "Exodus 2Mo 2Mos Ex",
+ "3. Mose": "Levitikus 3Mo 3Mos Lev",
+ "4. Mose": "Numeri 4Mo 4Mos Num",
+ "5. Mose": "Deuteronomium 5Mo 5Mos Dtn Deut",
+ "Josua": "Jos",
+ "Richter": "Ri",
+ "Rut": "Ruth",
+ "1. Samuel": "1Sam 1Sa",
+ "2. Samuel": "2Sam 2Sa",
+ "1. Könige": "1Kön 1Kö 1Kgs",
+ "2. Könige": "2Kön 2Kö 2Kgs",
+ "1. Chronik": "1Chr",
+ "2. Chronik": "2Chr",
+ "Esra": "Esr",
+ "Nehemia": "Neh",
+ "Ester": "Esther",
+ "Hiob": "Ijob Hi",
+ "Psalmen": "Ps Psalm",
+ "Sprüche": "Spr Sprichwörter",
+ "Prediger": "Pred Kohelet Koh",
+ "Hoheslied": "Hld Hohelied Sng",
+ "Jesaja": "Jes",
+ "Jeremia": "Jer",
+ "Klagelieder": "Klgl Kla",
+ "Hesekiel": "Hes Ezechiel Ez Ezk",
+ "Daniel": "Dan",
+ "Hosea": "Hos",
+ "Joel": "Jol",
+ "Amos": "Am",
+ "Obadja": "Obd Ob",
+ "Micha": "Mi",
+ "Nahum": "Nam Nah",
+ "Habakuk": "Hab",
+ "Haggai": "Hag",
+ "Maleachi": "Mal",
+ "Jona": "Jon Jona",
+ "Zefanja": "Zef Zephanja Zeph",
+ "Sacharja": "Sach",
+ "Matthäus": "Mt Matt Mat",
+ "Markus": "Mk Mrk Mar",
+ "Lukas": "Lk Luk",
+ "Johannes": "Jhn JohEv Joh Jn",
+ "Apostelgeschichte": "Apg",
+ "Römer": "Röm",
+ "1. Korinther": "1Kor 1Cor",
+ "2. Korinther": "2Kor 2Cor",
+ "Galater": "Gal",
+ "Epheser": "Eph",
+ "Philipper": "Phil Php",
+ "Kolosser": "Kol",
+ "1. Thessalonicher": "1Thess",
+ "2. Thessalonicher": "2Thess",
+ "1. Timotheus": "1Tim",
+ "2. Timotheus": "2Tim",
+ "Titus": "Tit",
+ "Philemon": "Phlm",
+ "Hebräer": "Hebr",
+ "Jakobus": "Jak Jas",
+ "1. Petrus": "1Petr 1Pet 1P",
+ "2. Petrus": "2Petr 2Pet 2P",
+ "1. Johannes": "1Joh 1Jn",
+ "2. Johannes": "2Joh 2Jn",
+ "3. Johannes": "3Joh 3Jn",
+ "Judas": "Jud",
+ "Offenbarung": "Offb Off Apk",
+ "Judit": "Jdt Judith",
+ "Tobit": "Tob Tobias",
+ "Weisheit": "Weish",
+ "Jesus Sirach": "Sir",
+ "Baruch": "Bar",
+ "1. Makkabäer": "1Makk",
+ "2. Makkabäer": "2Makk",
+ "3. Makkabäer": "3Makk",
+ "4. Makkabäer": "4Makk"
+};
+for(const [book,spellings] of Object.entries(alternateBooks)){
+ if(bookNames.has(book))for(const alias of spellings.split(' '))bookAliases.set(norm(alias),book);
+}
+function position(chapter,verse,suffix,upper=false){
+ return [Number(chapter),Number(verse),suffix?suffix.toLowerCase().charCodeAt(0)-96:(upper?27:0)];
+}
+function comparePosition(a,b){return a[0]-b[0]||a[1]-b[1]||a[2]-b[2]}
+function parsePassage(value){
+ const match=value.trim().match(/^(.+?)\s*(\d+)\s*(?:[,.:]\s*(\d+)\s*([a-z])?(?:\s*[-–—]\s*(?:(\d+)\s*[,.:]\s*)?(\d+)\s*([a-z])?)?)?$/i);
+ if(!match)return null;
+ const [,name,chapter,verse,suffix,endChapter,endVerse,endSuffix]=match;
+ const book=bookAliases.get(norm(name));if(!book)return null;
+ const start=position(chapter,verse??0,suffix);
+ const end=position(endChapter??chapter,endVerse??verse??Infinity,endVerse?endSuffix:suffix,true);
+ return {book,start,end};
+}
+const indices=new Map(ordered.map(p=>{
+ const refs=splitRefs(p.refs).map(text=>({text,passage:parsePassage(text),normalized:norm(text)}));
+ return [p.id,{names:[p.name,...p.aliases,p.id].map(norm),refs,books:new Set(refs.map(r=>r.passage?.book).filter(Boolean))}];
+}));
+const pageSize=40;let page=0,selected='',matches=[];
+const shownRefs=new Map();
+for(const [id,values] of [['book',bookNames],['type',new Set(ordered.map(p=>p.type))]]) {
+ [...values].sort((a,b)=>a.localeCompare(b,'de',{numeric:true})).forEach(v=>$(id).add(new Option(v,v)));
+}
+function filter(reset=true){
+ if(reset)page=0;
+ const value=$('q').value,q=norm(value),passage=parsePassage(value),book=$('book').value,type=$('type').value;
+ const requirePortrait=$('withPortrait').checked;
+ const reversed=passage&&comparePosition(passage.start,passage.end)>0;
+ shownRefs.clear();
+ matches=ordered.filter(p=>{
+  const ix=indices.get(p.id);
+  if(requirePortrait&&!p.portrait)return false;
+  if((book&&!ix.books.has(book))||(type&&p.type!==type)||($('multi').checked&&p.phases.length<2)||reversed)return false;
+  if(passage){
+   if(book&&book!==passage.book)return false;
+   const hit=ix.refs.find(({passage:r})=>r&&r.book===passage.book&&comparePosition(r.start,passage.end)<=0&&comparePosition(passage.start,r.end)<=0);
+   if(hit)shownRefs.set(p.id,hit.text);
+   return Boolean(hit);
+  }
+  if(q&&!ix.names.some(x=>x.includes(q))&&!ix.refs.some(r=>r.normalized.includes(q)))return false;
+  if(book){const hit=ix.refs.find(r=>r.passage?.book===book);if(hit)shownRefs.set(p.id,hit.text)}
+  return true;
+ });
+ if(q&&!passage)matches.sort((a,b)=>priority(a,q)-priority(b,q));
+ page=Math.max(0,Math.min(page,Math.ceil(matches.length/pageSize)-1));list();
+}
+function priority(p,q){const ix=indices.get(p.id);return norm(p.name)===q?0:ix.names.includes(q)?1:ix.names.some(s=>s.startsWith(q))?2:3}
+function list(){const start=page*pageSize,end=Math.min(start+pageSize,matches.length);$('count').textContent=matches.length?(start+1)+'–'+end+' von '+matches.length.toLocaleString('de-DE')+' Einträgen':'Kein passender Eintrag';$('results').innerHTML=matches.slice(start,end).map(p=>'<button class="result" data-id="'+esc(p.id)+'" aria-current="'+(selected===p.id)+'"><strong>'+esc(p.name)+'</strong><small>'+esc(p.role||p.type)+' · '+esc(shownRefs.get(p.id)||p.refs[0])+'</small></button>').join('');$('results').scrollTop=0;$('prev').disabled=page===0;$('next').disabled=end>=matches.length}
+function closeRail(){$('rail').classList.remove('open');$('toggle').setAttribute('aria-expanded','false')}
+function choose(id,focus=true){id=data.redirects[id]??id;const p=byId.get(id);if(!p)return;selected=id;
+ const art=(p.artwork||[]).map(id=>data.motive[String(id)]).filter(Boolean);
+ const portrait=p.portrait;
+ const heroClass=portrait?'hero portraitHero':'hero';
+ let h='<section class="'+heroClass+'"><div class="heroText"><div class="heroMeta">'+esc(p.type)+(p.role?' · '+esc(p.role):'')+(portrait?' · '+esc(portrait.status):'')+'</div><h1>'+esc(p.name)+'</h1>';
+ if(portrait){
+  h+='<p class="portraitPhase">'+esc(portrait.phase)+'</p><p class="portraitRef">'+esc(portrait.ref)+'</p>';
+  h+='<div class="portraitActions">'+(p.portraitPage?'<a href="'+esc(p.portraitPage)+'">Porträtseite mit Bildszenen</a>':'')+'<a href="'+esc(portrait.path)+'">Einzelbild öffnen</a>'+(portrait.comparison?'<a href="'+esc(portrait.comparison)+'">Vergleichstafel öffnen</a>':'')+'</div></div>';
+  h+='<a class="portraitPhoto" href="'+esc(portrait.path)+'"><img alt="Porträtentwurf von '+esc(p.name)+' in Großansicht öffnen" src="'+esc(portraitPreviews[p.id])+'"></a>';
+ }else{
+  h+='<p>'+esc(p.refs[0])+'</p></div>';
+ }
+ h+='</section><p class="intro">'+linkedText(p.description,p.descriptionLinks)+'</p>';
+ if(typeof p.registerDesign==='boolean')h+='<p class="aliases">'+(p.registerDesign?'Zeichenentwurf zum Registerbeleg':'Zeichenfassung zur belegten Szene oder Lebensphase')+'</p>';
+ if(p.aliases.length)h+='<p class="aliases">Weitere Namensformen · '+p.aliases.map(esc).join(' · ')+'</p>';
+ if(p.identityNote)h+='<p class="note">'+esc(p.identityNote)+'</p>';
+ if(p.designReason)h+='<p class="designReason"><strong>Warum ein eigener Entwurf vorgesehen ist</strong>'+esc(p.designReason)+'</p>';
+ if(p.designNote)h+='<p class="anchor"><b>Gestaltung der Figur.</b> '+esc(p.designNote)+'</p>';
+ if(p.marker)h+='<p class="anchor"><b>Wiedererkennung im Entwurf.</b> Für diese Figur '+esc(p.marker)+' beibehalten.</p>';
+ h+='<nav class="sections" aria-label="Abschnitte"><a href="#phasen" data-scroll="phasen">Zeichenfassungen ('+p.phases.length+')</a><a href="#familie" data-scroll="familie">Beziehungen</a><a href="#belege" data-scroll="belege">Belegstellen</a>'+(art.length?'<a href="#bilder" data-scroll="bilder">Vorhandene Motive</a>':'')+'</nav><section id="phasen" class="section"><h2>Lebensphasen und Szenen</h2><div class="phases">';
+ for(const ph of p.phases){h+='<article class="phase"><h3>'+esc(ph.label)+'</h3><div class="ref">'+esc(ph.ref)+'</div><dl>'+[['Textbefund',ph.text],['Aussehen',ph.look],['Auftreten',ph.presence],['Begründung',ph.reason]].filter(x=>x[1]).map(([k,v])=>'<dt>'+k+'</dt><dd>'+linkedText(v,k==='Textbefund'?ph.textLinks:undefined)+'</dd>').join('')+'</dl></article>'}h+='</div></section>';
+ if(p.additionalNotes?.length)h+='<details><summary>Weitere Überlieferung</summary>'+p.additionalNotes.map(x=>'<p class="note">'+esc(x)+'</p>').join('')+'</details>';
+ h+='<section id="familie" class="section"><h2>Beziehungen</h2>';
+ for(const cat of ['Familie','Weitere Beziehungen']){const rel=p.family.filter(x=>x.category===cat);if(rel.length)h+='<h3 class="tag">'+cat+'</h3><ul class="links">'+rel.map(r=>'<li>'+esc(r.kind)+' · '+(r.target?jump(r.target):esc(r.name))+(r.uncertain?' <em>(Zuordnung unsicher)</em>':'')+'<br><small>'+esc(r.ref||'STEPBible TIPNR · genealogische Zuordnung ohne eigenen Einzelvers')+'</small>'+(r.note?'<br><small>'+esc(r.note)+'</small>':'')+'</li>').join('')+'</ul>'}
+ if(!p.family.length&&!p.incoming.length)h+='<p class="muted">In den ausgewerteten Quellen ist für diesen Eintrag keine Beziehung verzeichnet.</p>';
+ if(p.incoming.length)h+='<details><summary>In Familienangaben weiterer Einträge ('+p.incoming.length+')</summary><ul>'+p.incoming.map(id=>'<li>'+jump(id)+'</li>').join('')+'</ul></details>';h+='</section>';
+ if(art.length)h+='<section id="bilder" class="section"><h2>Vorhandene Classic-Motive</h2><ul class="links">'+art.map(a=>'<li><a href="'+esc(a.path)+'">'+esc(a.title)+'</a> · '+esc(a.reference)+(a.description?'<p>'+esc(a.description)+'</p>':'')+'</li>').join('')+'</ul></section>';
+ h+='<section id="belege" class="section"><h2>Belegstellen</h2>';if(p.refExcerpt?.text)h+='<blockquote class="excerpt">'+linkedText(p.refExcerpt.text,p.refExcerpt.links)+'<cite>'+esc(p.refExcerpt.ref)+' · '+esc(({menge:'Menge-Bibel',vulgata:'Vulgata Clementina',septuaginta:'Septuaginta · Brenton'})[p.refExcerpt.edition]||'Lutherbibel 1912')+'</cite></blockquote>';
+ if(p.roleSource)h+='<p class="aliases">Rollenangabe · '+esc(p.roleSource)+(p.roleRef?' · '+esc(p.roleRef):'')+'</p>';
+ if(p.parallelRefs?.length)h+='<p class="note"><b>Parallelüberlieferung.</b> '+p.parallelRefs.map(esc).join(' · ')+'</p>';
+ h+='<div class="refset">'+p.refs.map(r=>'<span>'+esc(r)+'</span>').join('')+'</div><p class="aliases">'+esc(p.origin.join(' · '))+' · Kennung '+esc(p.id)+'</p></section>';
+ $('detail').innerHTML=h;document.title=p.name+' · Charakterbibliothek';list();if(focus){closeRail();$('detail').focus({preventScroll:true});window.scrollTo({top:0,behavior:'instant'})}
+}
+$('results').addEventListener('click',e=>{const b=e.target.closest('button[data-id]');if(!b)return;if(location.hash==='#'+b.dataset.id)choose(b.dataset.id);else location.hash=b.dataset.id});
+$('detail').addEventListener('click',e=>{const b=e.target.closest('[data-scroll]');if(b){e.preventDefault();$(b.dataset.scroll).scrollIntoView()}});
+window.addEventListener('hashchange',()=>{let id;try{id=decodeURIComponent(location.hash.slice(1))}catch{return}choose(id)});
+$('q').addEventListener('input',()=>filter());for(const id of ['book','type','multi','withPortrait'])$(id).addEventListener('change',()=>filter());
+$('prev').onclick=()=>{page--;filter(false)};$('next').onclick=()=>{page++;filter(false)};$('reset').onclick=()=>{$('q').value='';$('book').value='';$('type').value='';$('multi').checked=false;$('withPortrait').checked=false;filter();$('q').focus()};
+$('toggle').onclick=()=>{const show=$('rail').classList.toggle('open');$('toggle').setAttribute('aria-expanded',String(show));if(show)$('q').focus()};
+$('stat').textContent=data.umfang.text;for(const id of ['info','infoBottom'])$(id).onclick=()=>$('dialog').showModal();$('close').onclick=()=>$('dialog').close();$('print').onclick=()=>window.print();
+$('export').onclick=()=>{const u=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=u;a.download='Charakterbibliothek.json';a.click();setTimeout(()=>URL.revokeObjectURL(u),3000)};
+filter();let initial='';try{initial=decodeURIComponent(location.hash.slice(1))}catch{}choose(byId.has(initial)||data.redirects[initial]?initial:'tipnr-H7327',false);
+</script></body></html>

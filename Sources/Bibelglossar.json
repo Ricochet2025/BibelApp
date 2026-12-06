@@ -1,0 +1,134 @@
+[
+  {
+    "begriff": "Bund",
+    "suchformen": ["Bundes", "Bünde", "Bündnisse", "Bündnis"],
+    "erklaerung": "Ein Bund stiftet eine verbindliche Beziehung. Nach der Flut sagt Gott Noah und den Lebewesen Schutz vor einer weiteren solchen Flut zu. Abraham und seinen Nachkommen verspricht Gott, ihr Gott zu sein.",
+    "belege": ["GEN 9:11", "GEN 9:10", "GEN 17:7"]
+  },
+  {
+    "begriff": "Gnade",
+    "suchformen": ["Gnade Gottes", "Gottes Gnade"],
+    "erklaerung": "Gnade meint Gottes unverdiente Zuwendung. Der Epheserbrief beschreibt die Rettung als Geschenk Gottes. Im Römerbrief erklärt Paulus damit, wie Menschen vor Gott gerecht werden.",
+    "belege": ["EPH 2:8", "ROM 3:24"]
+  },
+  {
+    "begriff": "Reich Gottes",
+    "suchformen": ["Reiches Gottes", "Gottesreich", "Gottesherrschaft", "Himmelreich"],
+    "erklaerung": "Der Ausdruck beschreibt, dass Gott als König regiert. Jesus kündigt die Nähe dieser Herrschaft an. Im Vaterunser bitten die Betenden darum, dass sie kommt und Gottes Wille auf der Erde geschieht.",
+    "belege": ["MAR 1:15", "MAT 6:10", "MAT 4:17"]
+  },
+  {
+    "begriff": "Messias",
+    "suchformen": ["der Gesalbte", "den Gesalbten", "Gesalbter"],
+    "erklaerung": "Messias bedeutet Gesalbter. Bei Jesaja wird der persische König Kyrus so bezeichnet. Im Johannesevangelium verwendet Andreas den Titel für Jesus. Wer gemeint ist, ergibt sich aus der jeweiligen Stelle.",
+    "belege": ["JOH 1:41", "ISA 45:1", "JOH 1:42"]
+  },
+  {
+    "begriff": "Gerechtigkeit",
+    "suchformen": ["Gottes Gerechtigkeit"],
+    "erklaerung": "Gerechtigkeit betrifft das Verhältnis zu anderen Menschen und zu Gott. Jesaja fordert dazu auf, Unterdrückten zu helfen und das Recht von Witwen und Waisen zu schützen. Paulus spricht im Römerbrief davon, wie Menschen durch Glauben vor Gott gerecht werden.",
+    "belege": ["ISA 1:17", "ROM 3:22"]
+  },
+  {
+    "begriff": "Tora",
+    "suchformen": ["Torah", "Weisung Gottes", "Gesetz des Herrn"],
+    "erklaerung": "Das hebräische Wort Tora bedeutet Weisung. Es bezeichnet unter anderem die fünf Bücher Mose. Psalm 1 beschreibt die Freude an Gottes Weisung und das Nachdenken darüber. Im fünften Buch Mose sollen Gottes Worte im Herzen und im Alltag ihren Platz haben.",
+    "belege": ["PSA 1:2", "DEU 6:6", "DEU 6:7"]
+  },
+  {
+    "begriff": "Sabbat",
+    "suchformen": ["Schabbat", "Sabbats", "Sabbattag", "Sabbatgebot"],
+    "erklaerung": "Der Sabbat ist der siebte Tag der Woche, an dem die Arbeit ruht. Das Gebot schließt auch Dienende, Fremde und Tiere ein. Im fünften Buch Mose wird die Ruhe mit Israels Erinnerung an die Befreiung aus der Sklaverei verbunden.",
+    "belege": ["EXO 20:10", "DEU 5:15"]
+  },
+  {
+    "begriff": "Pessach",
+    "suchformen": ["Passa", "Passah", "Pascha", "Passahfest", "Passafest", "Pessachfest"],
+    "erklaerung": "Pessach ist das jüdische Fest zur Erinnerung an die Befreiung aus Ägypten. Das zweite Buch Mose erzählt von der Rettung der israelitischen Familien und davon, wie die Feier diese Erinnerung an kommende Generationen weitergeben soll.",
+    "belege": ["EXO 12:27", "EXO 12:14", "EXO 12:26"]
+  },
+  {
+    "begriff": "Taufe",
+    "suchformen": ["Taufverständnis", "Kindertaufe", "Glaubenstaufe", "Erwachsenentaufe", "Säuglingstaufe"],
+    "erklaerung": "Die Taufe ist eine christliche Handlung mit Wasser. Im Matthäusevangelium beauftragt Jesus seine Jünger zu taufen. Paulus deutet die Taufe als Verbindung mit Jesu Tod und als Beginn eines neuen Lebens.",
+    "belege": ["MAT 28:19", "ROM 6:4", "ACT 8:38"]
+  },
+  {
+    "begriff": "Abendmahl",
+    "suchformen": ["Abendmahls", "Eucharistie", "Herrenmahl", "Mahl des Herrn"],
+    "erklaerung": "Beim Abendmahl teilt die christliche Gemeinde Brot und Kelch in Erinnerung an Jesus. Paulus verbindet die Feier mit der Verkündigung seines Todes und der Erwartung seiner Wiederkunft.",
+    "belege": ["1CO 11:24", "1CO 11:26"]
+  },
+  {
+    "begriff": "Umkehr",
+    "suchformen": ["Buße", "Buße tun", "Bekehrung"],
+    "erklaerung": "Umkehr bedeutet, die eigene Richtung zu ändern und sich Gott zuzuwenden. In der Apostelgeschichte wird sie mit der Vergebung von Sünden verbunden. Im Gleichnis vom verlorenen Sohn wird sie anschaulich, als der Sohn aufsteht und zu seinem Vater zurückgeht.",
+    "belege": ["ACT 3:19", "LUK 15:18", "LUK 15:20"]
+  },
+  {
+    "begriff": "Vergebung",
+    "suchformen": ["Sündenvergebung", "Verzeihung"],
+    "erklaerung": "Vergebung bedeutet, dass Schuld einem Menschen erlassen wird. Im Vaterunser bitten Menschen Gott um Vergebung und sprechen zugleich davon, wie sie mit der Schuld anderer umgehen. Der Epheserbrief verbindet gegenseitige Vergebung mit Gottes Zuwendung.",
+    "belege": ["MAT 6:12", "EPH 4:32"]
+  },
+  {
+    "begriff": "Sünde",
+    "suchformen": ["Sünden"],
+    "erklaerung": "Sünde bezeichnet Schuld vor Gott. Psalm 32 beschreibt, wie jemand die eigene Schuld eingesteht und Vergebung erfährt. Der erste Johannesbrief greift diesen Zusammenhang zwischen Bekenntnis und Vergebung auf.",
+    "belege": ["PSA 32:5", "1JO 1:9"]
+  },
+  {
+    "begriff": "Versöhnung",
+    "suchformen": ["versöhnen", "versöhnt"],
+    "erklaerung": "Bei Versöhnung geht es um eine Beziehung, die nach Feindschaft wiederhergestellt wird. Paulus beschreibt sie als etwas, das von Gott ausgeht und durch Christus geschieht. Er verbindet sie mit dem Auftrag, diese Botschaft weiterzutragen.",
+    "belege": ["ROM 5:10", "2CO 5:18"]
+  },
+  {
+    "begriff": "Barmherzigkeit",
+    "suchformen": ["Erbarmen", "barmherzig"],
+    "erklaerung": "Barmherzigkeit zeigt sich darin, dass die Not eines anderen Menschen jemanden bewegt und zum Handeln bringt. Im Gleichnis vom Samariter wird das an der Versorgung eines Verletzten greifbar.",
+    "belege": ["LUK 10:33", "LUK 10:34", "LUK 10:37"]
+  },
+  {
+    "begriff": "Nächstenliebe",
+    "suchformen": ["Liebe zum Nächsten", "den Nächsten lieben"],
+    "erklaerung": "Das Gebot, den Nächsten zu lieben wie sich selbst, steht in der Tora. Im Gleichnis vom Samariter fragt Jesus, wer dem Verletzten zum Nächsten geworden ist. Die Antwort verweist auf den Menschen, der ihm geholfen hat.",
+    "belege": ["LEV 19:18", "LUK 10:36", "LUK 10:37"]
+  },
+  {
+    "begriff": "Glaube",
+    "suchformen": ["der Glaube", "den Glauben", "im Glauben", "dem Glauben", "des Glaubens", "mein Glaube"],
+    "erklaerung": "Glaube kann das Vertrauen auf Gott und seine Zusage bezeichnen. So reagiert Abram auf Gottes Versprechen. Der Hebräerbrief verknüpft Glauben mit der Zuversicht auf das Erhoffte, das noch unsichtbar ist.",
+    "belege": ["GEN 15:6", "HEB 11:1"]
+  },
+  {
+    "begriff": "Hoffnung",
+    "suchformen": ["hoffen auf Gott"],
+    "erklaerung": "Hoffnung richtet sich auf etwas Gutes, das noch aussteht. Im Römerbrief gehört dazu, auf das Unsichtbare zu warten. Paulus verbindet diese Hoffnung mit Gott als ihrer Quelle.",
+    "belege": ["ROM 8:24", "ROM 8:25", "ROM 15:13"]
+  },
+  {
+    "begriff": "Segen",
+    "suchformen": ["Gottes Segen", "Segenswort"],
+    "erklaerung": "Beim Segnen wird einem Menschen Gutes von Gott zugesprochen. Der priesterliche Segen bittet um Schutz. In der Geschichte Abrams reicht der Segen über ihn selbst hinaus, denn auch andere sollen durch ihn Segen erfahren.",
+    "belege": ["NUM 6:24", "GEN 12:2", "GEN 12:3"]
+  },
+  {
+    "begriff": "Gebet",
+    "suchformen": ["Gebete", "Gebets", "beten", "Vaterunser", "Vater unser"],
+    "erklaerung": "Im Gebet wenden Menschen sich an Gott. Im Vaterunser lehrt Jesus eine gemeinsame Anrede und Bitten. Die Psalmen geben auch Klage und bedrängenden Fragen Raum.",
+    "belege": ["MAT 6:9", "MAT 6:10", "PSA 13:2"]
+  },
+  {
+    "begriff": "Heiliger Geist",
+    "suchformen": ["Heilige Geist", "Heiligen Geist", "Heiligen Geistes", "Heiligem Geist"],
+    "erklaerung": "Im Johannesevangelium beschreibt Jesus den Heiligen Geist als Beistand, der die Jünger lehrt und an seine Worte erinnert. Die Pfingsterzählung schildert, wie der Geist Menschen zum Sprechen in anderen Sprachen befähigt.",
+    "belege": ["JOH 14:26", "ACT 2:4"]
+  },
+  {
+    "begriff": "Ebenbild Gottes",
+    "suchformen": ["Gottesebenbildlichkeit", "Gottebenbildlichkeit", "Bild Gottes"],
+    "erklaerung": "Die erste Schöpfungserzählung beschreibt den Menschen als Gottes Bild und nennt dabei Mann und Frau. Daran schließt sich ein gemeinsamer Segen und ein Auftrag in Bezug auf die Erde und ihre Lebewesen an.",
+    "belege": ["GEN 1:27", "GEN 1:28"]
+  }
+]

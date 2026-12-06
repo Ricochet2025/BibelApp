@@ -4,8 +4,27 @@ import { Pressable, ScrollView, StyleSheet, Text, View } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import { editionBooks, editions, isEdition, sectionText } from "../data/readingEditions";
 import { ChapterIllustrations } from "../components/ChapterIllustrations";
+import { ScriptureNames } from "../components/ScriptureNames";
+import { sectionMentions, type FigureMention } from "../data/figureMentions";
 import { saveReadingPosition, useProfile } from "../lib/storage";
 import { classicTheme, createThemedStyles, readingFontSize, spacing } from "../theme";
+
+function SectionBody({ text, mentions, size }: { text: string; mentions: readonly FigureMention[]; size: number }) {
+  const styles = useStyles();
+  const paragraphs = [];
+  let start = 0;
+  function paragraph(end: number) {
+    return <Text selectable key={start} style={[styles.body, { fontSize: size, lineHeight: Math.round(size * 1.52) }]}>
+      <ScriptureNames text={text.slice(start, end)} offset={start} mentions={mentions} />
+    </Text>;
+  }
+  for (const separator of text.matchAll(/\n\s*\n/g)) {
+    paragraphs.push(paragraph(separator.index));
+    start = separator.index + separator[0].length;
+  }
+  paragraphs.push(paragraph(text.length));
+  return <>{paragraphs}</>;
+}
 
 export default function EditionReader() {
   const styles = useStyles();
@@ -28,12 +47,12 @@ export default function EditionReader() {
   return <SafeAreaView style={styles.page}>
     <View style={styles.actions}><Pressable accessibilityRole="button" onPress={close} style={styles.button}><Text style={styles.link}>‹ Bücher</Text></Pressable>
       <Pressable accessibilityRole="button" accessibilityLabel="Schriftgröße ändern" onPress={()=>router.push("/schriftgroesse")} style={styles.button}><Text style={styles.link}>Aa</Text></Pressable></View>
-    {text && book && isEdition(id) ? <ScrollView ref={list} contentContainerStyle={styles.content}>
+    {text && book && isEdition(id) && id !== "luther" ? <ScrollView ref={list} contentContainerStyle={styles.content}>
       <Text style={styles.edition}>{editions[id].title} · {editions[id].language}</Text>
       <Text accessibilityRole="header" style={styles.heading}>{book.name} · {book.sections[index]}</Text>
       <ChapterIllustrations key={id + "/" + book.id + "/" + index} edition={id} bookId={book.id}
         bookName={book.name} chapter={chapter ? Number(chapter[1]) : undefined} />
-      {text.split(/\n\s*\n/).map((part,i)=><Text selectable key={i} style={[styles.body,{fontSize:size,lineHeight:Math.round(size*1.52)}]}>{part}</Text>)}
+      <SectionBody text={text} size={size} mentions={sectionMentions(id, book.id, index)} />
       <View style={styles.actions}>{index>0 && <Pressable accessibilityRole="button" style={styles.button} onPress={()=>page(index-1)}><Text style={styles.link}>‹ Zurückblättern</Text></Pressable>}
         {index+1<book.sections.length && <Pressable accessibilityRole="button" style={styles.button} onPress={()=>page(index+1)}><Text style={styles.link}>Weiterblättern ›</Text></Pressable>}</View>
     </ScrollView> : <Text style={styles.edition}>Dieser Abschnitt ist nicht verfügbar.</Text>}

@@ -3,6 +3,8 @@ import { FlatList, Pressable, StyleSheet, Text, TextInput, View } from "react-na
 import { SafeAreaView } from "react-native-safe-area-context";
 import { router } from "expo-router";
 import { formatReference, searchBible } from "../data/bible";
+import { ScriptureNames } from "../components/ScriptureNames";
+import { verseMentions } from "../data/figureMentions";
 import { useProfile } from "../lib/storage";
 import { classicTheme, createThemedStyles, readingFontSize, spacing, useColors, useClassicScheme } from "../theme";
 
@@ -50,19 +52,18 @@ export default function SearchScreen() {
             {term ? `Keine Treffer für „${term}“.` : "Suche in der Lutherbibel 1912, zum Beispiel nach „Hirte“ oder „Psalm 23,1“."}
           </Text>
         }
-        renderItem={({ item }) => (
-          <Pressable
-            accessibilityRole="button"
-            accessibilityHint="Öffnet den Vers im Kapitel"
-            style={({ pressed }) => [styles.resultItem, pressed && styles.pressed]}
-            onPress={() => router.push({ pathname: "/reader", params: {
+        renderItem={({ item }) => {
+          const openVerse = () => router.push({ pathname: "/reader", params: {
               bookId: item.bookId, chapter: item.chapter, verse: item.verse,
-            } })}
-          >
-            <Text style={styles.resultRef}>{formatReference(item)}</Text>
-            <Text style={[styles.resultText, { fontSize, lineHeight: Math.ceil(fontSize * 1.45) }]}>{item.text}</Text>
-          </Pressable>
-        )}
+          } });
+          return <View style={styles.resultItem}>
+            <Text accessibilityRole="link" accessibilityHint="Öffnet den Vers im Kapitel" onPress={openVerse}
+              style={styles.resultRef}>{formatReference(item)}</Text>
+            <Text onPress={openVerse} style={[styles.resultText, { fontSize, lineHeight: Math.ceil(fontSize * 1.45) }]}>
+              <ScriptureNames text={item.text} mentions={verseMentions(item)} />
+            </Text>
+          </View>;
+        }}
       />
     </SafeAreaView>
   );
@@ -84,7 +85,6 @@ const useStyles = createThemedStyles((colors) => StyleSheet.create({
   },
   resultList: { paddingHorizontal: spacing.lg, paddingBottom: spacing.xl },
   resultItem: { paddingVertical: spacing.md, borderBottomWidth: 1, borderBottomColor: colors.border },
-  pressed: { backgroundColor: colors.sage },
   resultRef: { fontSize: 15, fontWeight: "600", color: colors.primary, marginBottom: spacing.xs },
   resultText: { fontFamily: classicTheme.serif, color: colors.text },
   hint: { fontSize: 15, color: colors.textMuted, lineHeight: 22, marginTop: spacing.md },

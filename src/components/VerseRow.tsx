@@ -2,6 +2,9 @@ import React from "react";
 import { View, Text, Pressable, StyleSheet, Share } from "react-native";
 import { createThemedStyles, spacing } from "../theme";
 import { Verse } from "../types/bible";
+import { getBook, getVerse } from "../data/bible";
+import { verseMentions } from "../data/figureMentions";
+import { ScriptureNames } from "./ScriptureNames";
 
 type Props = {
   bookName: string;
@@ -23,6 +26,8 @@ export default function VerseRow({
   onToggleFavorite,
 }: Props) {
   const styles = useStyles();
+  const book = getBook(bookName);
+  const reference = book && { bookId: book.id, chapter, verse: verse.verse };
   function onShare() {
     Share.share({
       message: `"${verse.text}"\n— ${bookName} ${chapter},${verse.verse}\n\nGeteilt aus der Bibel-App`,
@@ -33,7 +38,8 @@ export default function VerseRow({
     <View style={styles.row}>
       <Text style={styles.verseText}>
         <Text style={styles.verseNumber}>{verse.verse} </Text>
-        {verse.text}
+        {reference && getVerse(reference)?.text === verse.text
+          ? <ScriptureNames text={verse.text} mentions={verseMentions(reference)} /> : verse.text}
       </Text>
       <View style={styles.actions}>
         <Pressable onPress={onToggleFavorite} hitSlop={8}>

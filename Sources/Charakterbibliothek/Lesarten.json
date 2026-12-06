@@ -1,0 +1,46 @@
+[
+  {
+    "id": "red-admin-im-stammbaum-nach-lukas",
+    "name": "Admin",
+    "aliases": ["Ἀδμίν"],
+    "type": "Genealogisch genannte Person",
+    "basisEdition": "menge",
+    "basisRef": "Lukas 3,33",
+    "description": "In der Menge-Bibel steht Admin in Jesu Stammbaum zwischen Amminadab und Arni. Lukas zählt die Generationen rückwärts auf. So geht die Reihe von Amminadab über Admin zu Arni.",
+    "identityNote": "An dieser Stelle bestehen unterschiedliche Lesarten. Die Menge-Bibel nennt Admin und Arni, die Lutherbibel 1912 nennt Ram, die Vulgata nennt Aram. Die kürzere Namensfolge erlaubt keine eindeutige persönliche Gleichsetzung.",
+    "relations": [
+      {"kind": "Vater in der Namensfolge der Menge-Bibel", "target": "red-arni-im-stammbaum-nach-lukas", "ref": "Lukas 3,33"},
+      {"kind": "Kind in der Namensfolge der Menge-Bibel", "target": "tipnr-H5992G", "ref": "Lukas 3,33"}
+    ],
+    "phases": [{
+      "label": "In der Reihe der Vorfahren",
+      "ref": "Lukas 3,33",
+      "text": "Über Admin steht in dieser Fassung sein Name in der Folge der Generationen. Der Vers nennt keine Lebensdaten oder Handlungen.",
+      "look": "Schlichte Kleidung mit einem lose über die Schulter gelegten Tuch kann den Entwurf tragen. Alter und körperliche Merkmale bleiben offen.",
+      "presence": "In einem Bild des Stammbaums kann Admin sich der nachfolgenden Generation zuwenden.",
+      "reason": "Blickrichtung und Tuch helfen, die Nachbarschaft der Namen im Bild zu lesen. Beide sind zeichnerische Vorschläge."
+    }]
+  },
+  {
+    "id": "red-arni-im-stammbaum-nach-lukas",
+    "name": "Arni",
+    "aliases": ["Ἀρνί"],
+    "type": "Genealogisch genannte Person",
+    "basisEdition": "menge",
+    "basisRef": "Lukas 3,33",
+    "description": "Die Menge-Bibel führt Arni in Jesu Stammbaum auf. In der aufsteigenden Namensreihe folgt er auf Admin, vor ihm lebte nach dieser Lesart Hezron.",
+    "identityNote": "Die Menge-Bibel nennt zwischen Amminadab und Hezron zwei Namen, Admin und Arni. In der Lutherbibel 1912 steht an dieser Stelle Ram, in der Vulgata Aram. Die Zuordnung eines dieser Namen zu derselben Person bleibt offen.",
+    "relations": [
+      {"kind": "Vater in der Namensfolge der Menge-Bibel", "target": "tipnr-H2696H", "ref": "Lukas 3,33"},
+      {"kind": "Kind in der Namensfolge der Menge-Bibel", "target": "red-admin-im-stammbaum-nach-lukas", "ref": "Lukas 3,33"}
+    ],
+    "phases": [{
+      "label": "In der Reihe der Vorfahren",
+      "ref": "Lukas 3,33",
+      "text": "Arni erscheint im Stammbaum durch seine Position zwischen zwei Generationen. Der Vers gibt kein bestimmtes Lebensalter an.",
+      "look": "Ein einfaches Gewand mit schmalem Saum lässt das Profil frei. Gesicht und Haar sind künstlerisch offen.",
+      "presence": "Für eine Darstellung mit Hezron und Admin lässt sich Arni im Halbprofil zwischen beiden anordnen.",
+      "reason": "Die Stellung in der Gruppe folgt der Reihenfolge der Namen. Die Haltung macht diese Verbindung sichtbar."
+    }]
+  }
+]

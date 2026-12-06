@@ -35,7 +35,7 @@ function loadArtwork() {
   }
   return compile(filename);
 }
-const { artworkFor, artworkForReading, chapterArtwork, todayArtwork, bookBackground, bookThumbnail } = loadArtwork();
+const { artworkFor, artworkForReading, chapterArtwork, chapterGallery, todayArtwork, bookBackground, bookThumbnail } = loadArtwork();
 
 test("Die Zuordnungen folgen der Verszählung genau der bezeichneten Ausgabe", () => {
   const ids = new Set(), areas = new Set();
@@ -86,6 +86,23 @@ test("Stellenmotive, Werkzitate und Buchkacheln behalten ihre jeweilige Zuordnun
   assert.equal(watch.id, bookThumbnail("hab").id);
   assert.deepEqual(watch.focus, { x: 0.5, y: 0.5 });
   assert.ok(bookThumbnail("hab").focus.y < 0.5);
+});
+
+test("Die Kapitelgalerie enthält das Buchbild genau einmal und kennzeichnet seine Rolle", () => {
+  for (const edition of ["luther", ...Object.keys(editions)]) {
+    const genesis = bookBackground("gen");
+    for (const chapter of [undefined, 1, 2, 9]) {
+      const figures = chapterGallery(edition, "gen", chapter);
+      assert.deepEqual(figures.filter(figure => figure.isBook).map(figure => figure.image.id), [genesis.id]);
+      const passages = chapterArtwork(edition, "gen", chapter);
+      assert.deepEqual(figures.filter(figure => figure.passage).map(figure => figure.image.id),
+        [...passages].sort((a, b) => a.start - b.start).map(image => image.id));
+      assert.equal(figures.length, new Set(figures.map(figure => figure.image.id)).size);
+    }
+  }
+  assert.deepEqual(chapterGallery("luther", "gen", 9).map(figure => [figure.image.id, !!figure.passage, figure.isBook]),
+    [["motif-024", true, false], ["motif-001", false, true]]);
+  assert.ok(chapterGallery("luther", "gen", 1).some(figure => figure.passage && figure.isBook));
 });
 
 test("Jeder Bucheintrag hat ein gemeinsames hochauflösendes Buchmotiv und die passende Kachel", () => {

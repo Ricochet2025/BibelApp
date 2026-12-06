@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Image, Modal, Pressable, ScrollView, StyleSheet, Text, View, useWindowDimensions } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
-import { bookBackground, chapterArtwork } from "../data/classicArtwork";
+import { chapterGallery } from "../data/classicArtwork";
 import type { EditionId } from "../data/readingEditions";
 import { classicTheme, createThemedStyles, spacing } from "../theme";
 
@@ -11,16 +11,12 @@ export function ChapterIllustrations({ edition, bookId, bookName, chapter }: Pro
   const styles = useStyles();
   const [visible, setVisible] = useState(false);
   const { width, height } = useWindowDimensions();
-  const passages = chapter === undefined ? [] : chapterArtwork(edition, bookId, chapter);
+  const figures = chapterGallery(edition, bookId, chapter);
+  const hasPassages = figures.some(figure => figure.passage);
   const chapterBook = bookId === "psa" ? "Psalm" : bookName;
-  const title = passages.length ? chapterBook + " " + chapter : bookName;
-  const label = passages.length > 1 ? passages.length + " Bilder zu diesem Kapitel"
-    : passages.length === 1 ? "Bild zum Kapitel ansehen" : "Bild zum Buch ansehen";
-  const figures = passages.length
-    ? [...passages].sort((a, b) => a.start - b.start).map((image) => ({
-        image, range: image.start === image.end ? "Vers " + image.start : "Verse " + image.start + "–" + image.end,
-      }))
-    : [{ image: bookBackground(bookId), range: undefined }];
+  const title = hasPassages ? chapterBook + " " + chapter : bookName;
+  const label = !hasPassages ? "Bild zum Buch ansehen"
+    : figures.length === 1 ? "Bild zu Kapitel und Buch ansehen" : "Bilder zu Kapitel und Buch ansehen";
   const close = () => setVisible(false);
   return (
     <View>
@@ -36,13 +32,14 @@ export function ChapterIllustrations({ edition, bookId, bookName, chapter }: Pro
             </Pressable>
           </View>
           <ScrollView contentContainerStyle={styles.gallery}>
-            {figures.map(({ image, range }) => {
+            {figures.map(({ image, isBook, passage }) => {
               const displayWidth = Math.min(width - 2 * spacing.lg, height * 0.67 * image.width / image.height);
+              const range = passage && (passage.start === passage.end ? "Vers " + passage.start : "Verse " + passage.start + "–" + passage.end);
               return <View style={styles.figure} key={image.id} testID={"chapter-artwork-" + image.id}>
                 <Image source={image.source} resizeMode="contain" accessible={false}
                   style={{ width: displayWidth, height: displayWidth * image.height / image.width }} />
                 <Text style={styles.caption}>{image.title}</Text>
-                {range && <Text style={styles.range}>{range}</Text>}
+                <Text style={styles.range}>{[range, isBook && "Buchbild"].filter(Boolean).join(" · ")}</Text>
               </View>;
             })}
           </ScrollView>

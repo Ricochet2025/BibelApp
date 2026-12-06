@@ -1,0 +1,83 @@
+[
+  {
+    "primary": "tipnr-H0893H",
+    "secondary": "zus-esd-8-37-bebai",
+    "name": "Bebai, Vater des Sacharja",
+    "aliases": ["Bebai"],
+    "refs": ["Esra 8,11", "1. Esdras 8,37"],
+    "note": "In beiden Rückkehrlisten heißt Sacharjas Vater Bebai. Sacharja reist jeweils mit 28 Männern nach Jerusalem. Bebais Name bezeichnet im selben Vers auch die größere Sippe, aus der sie kommen.",
+    "sources": ["https://bible.usccb.org/bible/ezra/8", "https://ccat.sas.upenn.edu/nets/edition/15-1esdras-nets.pdf#page=11"]
+  },
+  {
+    "primary": "tipnr-H3087",
+    "secondary": "tipnr-H3136G",
+    "name": "Jozadak, Vater des Hohepriesters",
+    "aliases": ["Jozadak", "Jehozadak", "Josedek", "Iosedek"],
+    "refs": ["Esra 3,2", "Esra 10,18", "Haggai 1,1", "1. Esdras 9,19"],
+    "note": "Esra und Haggai nennen Jozadak als Vater des Hohepriesters, dessen Name als Jesua oder Josua erscheint. Auch die griechische Esdrasfassung führt die Priesterfamilie auf diesen Vater zurück.",
+    "sources": ["https://tips.translation.bible/story/sil-translators-notes-on-ezra-1018/"]
+  },
+  {
+    "primary": "tipnr-H4271",
+    "secondary": "zus-maaseja-grossvater-baruchs",
+    "name": "Maaseja, Großvater Baruchs",
+    "aliases": ["Maaseja", "Machseja", "Mahseja"],
+    "refs": ["Jeremia 32,12", "Baruch 1,1"],
+    "note": "Jeremia und das Baruchbuch nennen dieselben drei Generationen. Baruch ist der Sohn Nerijas und der Enkel Maasejas. Das Baruchbuch führt die Abstammung über Maaseja hinaus bis zu Hilkija weiter.",
+    "sources": ["https://publikationen.uni-tuebingen.de/xmlui/bitstream/handle/10900/126879/FischerG_084.pdf"]
+  },
+  {
+    "primary": "tipnr-H2069N",
+    "secondary": "zus-esd-8-34-zaraias",
+    "name": "Sebadja, Sohn Michaels",
+    "aliases": ["Sebadja", "Zaraias"],
+    "refs": ["Esra 8,8", "1. Esdras 8,34"],
+    "note": "Esra nennt ihn Sebadja. Im griechischen Esdrasbuch heißt er Zaraias. Beide Listen nennen Michael als seinen Vater und dieselbe Sippe. Esra zählt 80 Begleiter, die griechische Fassung 70.",
+    "sources": ["https://www.biblegateway.com/resources/encyclopedia-of-the-bible/Zaraias", "https://ccat.sas.upenn.edu/nets/edition/15-1esdras-nets.pdf#page=11"]
+  },
+  {
+    "primary": "tipnr-H7935L",
+    "secondary": "zus-esd-8-92-iechonias",
+    "name": "Sechanja, Sohn Jehiels",
+    "aliases": ["Sechanja", "Jechonias", "Iechonias"],
+    "refs": ["Esra 10,2", "1. Esdras 8,92", "Nehemia 3,29"],
+    "note": "Bei der Versammlung vor Esra nennt die hebräische Fassung den Sprecher Sechanja und die griechische Jechonias. Beide nennen auch seinen Vater Jehiel. Ob er mit dem gleichnamigen Vater Semajas aus Nehemia 3,29 identisch ist, bleibt offen.",
+    "sources": ["https://bible.usccb.org/bible/ezra/10", "https://ccat.sas.upenn.edu/nets/edition/15-1esdras-nets.pdf"]
+  },
+  {
+    "primary": "tipnr-H0623G",
+    "secondary": "tipnr-H0623I",
+    "name": "Asaph, Sänger unter David",
+    "aliases": ["Asaph", "Asaf"],
+    "refs": ["1. Chronik 15,17", "1. Chronik 9,15", "Nehemia 11,17", "Nehemia 12,35"],
+    "note": "Nach Annemarie Franks Auswertung ist der Sänger unter David derselbe Asaph, den die späteren Familienlisten als Vorfahren nennen. In Jerusalem wirken Generationen später seine Nachkommen.",
+    "sources": ["https://publikationen.uni-tuebingen.de/xmlui/bitstream/handle/10900/143112/Frank_001.pdf?isAllowed=y&sequence=1#page=38"]
+  },
+  {
+    "primary": "tipnr-H2139J",
+    "secondary": "tipnr-H2147K",
+    "name": "Sakkur, Sohn Asaphs",
+    "aliases": ["Sakkur", "Sichri", "Sabdi"],
+    "refs": ["1. Chronik 25,2", "1. Chronik 9,15", "Nehemia 11,17", "Nehemia 12,35"],
+    "note": "In Matthanjas Ahnenreihe steht zwischen Micha und Asaph in der Chronik Sichri, in Nehemia 11 Sabdi und in Nehemia 12 Sakkur. Annemarie Frank versteht diese Namen als Formen für denselben Vorfahren.",
+    "sources": ["https://publikationen.uni-tuebingen.de/xmlui/bitstream/handle/10900/143112/Frank_001.pdf?isAllowed=y&sequence=1#page=153"]
+  },
+  {
+    "primary": "tipnr-H4316G",
+    "secondary": "tipnr-H4316I",
+    "name": "Micha aus Asaphs Sängerfamilie",
+    "aliases": ["Micha", "Michaja"],
+    "refs": ["1. Chronik 9,15", "Nehemia 11,17", "Nehemia 11,22", "Nehemia 12,35"],
+    "note": "Die Chronik und die Familienlisten in Nehemia nennen Micha oder Michaja als Vater Matthanjas. Annemarie Frank führt diese Nennungen auf denselben Angehörigen der Sängerfamilie zurück.",
+    "sources": ["https://publikationen.uni-tuebingen.de/xmlui/bitstream/handle/10900/143112/Frank_001.pdf?isAllowed=y&sequence=1#page=153"]
+  },
+  {
+    "primary": "tipnr-H4983G",
+    "secondary": "tipnr-H4983O",
+    "name": "Matthanja aus Asaphs Sängerfamilie",
+    "aliases": ["Matthanja", "Mattanja"],
+    "refs": ["1. Chronik 9,15", "Nehemia 11,17", "Nehemia 11,22", "Nehemia 12,35"],
+    "note": "Die Familienlisten nennen Matthanja als Sohn Michas. Annemarie Frank zählt den Leiter des Dankgebets in Jerusalem und den in den Abstammungsreihen genannten Matthanja als denselben Sänger.",
+    "sources": ["https://publikationen.uni-tuebingen.de/xmlui/bitstream/handle/10900/143112/Frank_001.pdf?isAllowed=y&sequence=1#page=99"]
+  }
+]

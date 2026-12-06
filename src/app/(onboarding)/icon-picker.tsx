@@ -23,7 +23,7 @@ export default function IconPickerScreen() {
   return (
     <OnboardingScaffold
       title="Welches App-Icon gefällt dir am besten?"
-      subtitle="Nur eine erste Vorliebe – das fertige Icon kommt noch vom Design-Team."
+      subtitle="Deine Auswahl wird als Vorliebe im Profil gespeichert."
       step={13}
       totalSteps={15}
       primaryLabel="Weiter"

@@ -1,0 +1,497 @@
+{
+  "szene-rebekka-wasser": {
+    "title": "Rebekka schöpft Wasser",
+    "reference": "1. Mose 24,17–20",
+    "file": "szene-rebekka-wasser.jpg"
+  },
+  "szene-rebekka-aufbruch": {
+    "title": "Rebekka bricht auf",
+    "reference": "1. Mose 24,57–61",
+    "file": "szene-rebekka-aufbruch.jpg"
+  },
+  "szene-lea-juda": {
+    "title": "Lea gibt Juda seinen Namen",
+    "reference": "1. Mose 29,35",
+    "file": "szene-lea-juda.jpg"
+  },
+  "szene-rahel-herde": {
+    "title": "Rahel kommt mit der Herde",
+    "reference": "1. Mose 29,6–10",
+    "file": "szene-rahel-herde.jpg"
+  },
+  "szene-schwestern-feld": {
+    "title": "Rahel und Lea beraten sich mit Jakob",
+    "reference": "1. Mose 31,4–16",
+    "file": "szene-schwestern-feld.jpg"
+  },
+  "szene-hagar-abschied": {
+    "title": "Abraham verabschiedet Hagar und Ismael",
+    "reference": "1. Mose 21,14",
+    "file": "szene-hagar-abschied.jpg"
+  },
+  "szene-david-salbung": {
+    "title": "Samuel salbt David",
+    "reference": "1. Samuel 16,13",
+    "file": "szene-david-salbung.jpg"
+  },
+  "szene-rut-boas": {
+    "title": "Boas spricht mit Rut auf dem Feld",
+    "reference": "Rut 2,8–12",
+    "file": "szene-rut-boas.jpg"
+  },
+  "szene-johannes-boten": {
+    "title": "Johannes sendet zwei Boten",
+    "reference": "Lukas 7,18–20",
+    "file": "szene-johannes-boten.jpg"
+  },
+  "szene-ester-vor-dem-koenig": {
+    "title": "Ester tritt vor den König",
+    "reference": "Ester 5,1–2",
+    "file": "szene-ester-vor-dem-koenig.jpg"
+  },
+  "szene-atlas-eden-weg": {
+    "title": "Der Weg aus dem Garten",
+    "reference": "1. Mose 3,21–24",
+    "file": "szene-atlas-eden-weg.jpg"
+  },
+  "szene-atlas-set-geburt": {
+    "title": "Eva gibt Set seinen Namen",
+    "reference": "1. Mose 4,25",
+    "file": "szene-atlas-set-geburt.jpg"
+  },
+  "szene-atlas-brueder-arbeit": {
+    "title": "Hirte und Ackerbauer",
+    "reference": "1. Mose 4,2",
+    "file": "szene-atlas-brueder-arbeit.jpg"
+  },
+  "szene-atlas-gaben-brueder": {
+    "title": "Die Gaben der Brüder",
+    "reference": "1. Mose 4,3–5",
+    "file": "szene-atlas-gaben-brueder.jpg"
+  },
+  "szene-atlas-arche-eintritt": {
+    "title": "Die Familie betritt die Arche",
+    "reference": "1. Mose 7,7",
+    "file": "szene-atlas-arche-eintritt.jpg"
+  },
+  "szene-atlas-arche-austritt": {
+    "title": "Wieder auf festem Boden",
+    "reference": "1. Mose 8,15–19",
+    "file": "szene-atlas-arche-austritt.jpg"
+  },
+  "szene-atlas-sara-isaak": {
+    "title": "Sara spricht über ihr Lachen",
+    "reference": "1. Mose 21,1–7",
+    "file": "szene-atlas-sara-isaak.jpg"
+  },
+  "szene-atlas-aufbruch-haran": {
+    "title": "Aufbruch aus Haran",
+    "reference": "1. Mose 12,4–5",
+    "file": "szene-atlas-aufbruch-haran.jpg"
+  },
+  "szene-atlas-machpela-brueder": {
+    "title": "Isaak und Ismael in Machpela",
+    "reference": "1. Mose 25,8–10",
+    "file": "szene-atlas-machpela-brueder.jpg"
+  },
+  "szene-atlas-brueder-begegnung": {
+    "title": "Esau umarmt Jakob",
+    "reference": "1. Mose 33,3–4",
+    "file": "szene-atlas-brueder-begegnung.jpg"
+  },
+  "szene-atlas-esau-vater": {
+    "title": "Esau kommt zu seinem Vater",
+    "reference": "1. Mose 27,30–38",
+    "file": "szene-atlas-esau-vater.jpg"
+  },
+  "szene-atlas-laban-begruessung": {
+    "title": "Laban begrüßt seinen Neffen",
+    "reference": "1. Mose 29,12–14",
+    "file": "szene-atlas-laban-begruessung.jpg"
+  },
+  "szene-atlas-laban-vereinbarung": {
+    "title": "Steine als Zeugen",
+    "reference": "1. Mose 31,44–52",
+    "file": "szene-atlas-laban-vereinbarung.jpg"
+  },
+  "szene-atlas-ruben-feld": {
+    "title": "Ruben bringt seiner Mutter Früchte",
+    "reference": "1. Mose 30,14",
+    "file": "szene-atlas-ruben-feld.jpg"
+  },
+  "szene-atlas-ruben-zisterne": {
+    "title": "Ruben erhebt Einspruch",
+    "reference": "1. Mose 37,19–24",
+    "file": "szene-atlas-ruben-zisterne.jpg"
+  },
+  "szene-atlas-tamar-vaterhaus": {
+    "title": "Tamar kehrt in ihr Elternhaus zurück",
+    "reference": "1. Mose 38,11",
+    "file": "szene-atlas-tamar-vaterhaus.jpg"
+  },
+  "szene-atlas-tamar-pfand": {
+    "title": "Siegel, Schnur und Stab",
+    "reference": "1. Mose 38,16–18",
+    "file": "szene-atlas-tamar-pfand.jpg"
+  },
+  "szene-atlas-benjamin-tisch": {
+    "title": "Benjamins Anteil am Tisch",
+    "reference": "1. Mose 43,31–34",
+    "file": "szene-atlas-benjamin-tisch.jpg"
+  },
+  "szene-atlas-juda-benjamin": {
+    "title": "Juda tritt für Benjamin ein",
+    "reference": "1. Mose 44,30–34",
+    "file": "szene-atlas-juda-benjamin.jpg"
+  },
+  "szene-atlas-ephraim-haus": {
+    "title": "Josefs Söhne in Ägypten",
+    "reference": "1. Mose 41,50–52",
+    "file": "szene-atlas-ephraim-haus.jpg"
+  },
+  "szene-atlas-josefssoehne-segen": {
+    "title": "Jakob kreuzt beim Segen die Hände",
+    "reference": "1. Mose 48,13–20",
+    "file": "szene-atlas-josefssoehne-segen.jpg"
+  },
+  "szene-atlas-amme-nil": {
+    "title": "Eine Amme für das Kind am Nil",
+    "reference": "2. Mose 2,7–9",
+    "file": "szene-atlas-amme-nil.jpg"
+  },
+  "szene-atlas-mose-adoption": {
+    "title": "Der Junge kommt zur Königstochter",
+    "reference": "2. Mose 2,10",
+    "file": "szene-atlas-mose-adoption.jpg"
+  },
+  "szene-atlas-mirjam-aaron": {
+    "title": "Drei Geschwister vor dem Zelt",
+    "reference": "4. Mose 12,1–5",
+    "file": "szene-atlas-mirjam-aaron.jpg"
+  },
+  "szene-atlas-schifra-befehl": {
+    "title": "Die Hebammen vor dem König",
+    "reference": "2. Mose 1,15–16",
+    "file": "szene-atlas-schifra-befehl.jpg"
+  },
+  "szene-atlas-pua-kinder": {
+    "title": "Die Hebammen lassen die Kinder leben",
+    "reference": "2. Mose 1,17",
+    "file": "szene-atlas-pua-kinder.jpg"
+  },
+  "szene-atlas-aaron-mose": {
+    "title": "Aaron begegnet Mose am Gottesberg",
+    "reference": "2. Mose 4,27–28",
+    "file": "szene-atlas-aaron-mose.jpg"
+  },
+  "szene-atlas-kaleb-josua": {
+    "title": "Zwei Kundschafter sprechen zum Volk",
+    "reference": "4. Mose 14,6–9",
+    "file": "szene-atlas-kaleb-josua.jpg"
+  },
+  "szene-atlas-kaleb-gebirge": {
+    "title": "Kaleb bittet um das Bergland",
+    "reference": "Josua 14,10–14",
+    "file": "szene-atlas-kaleb-gebirge.jpg"
+  },
+  "szene-atlas-debora-barak": {
+    "title": "Barak bittet Debora mitzugehen",
+    "reference": "Richter 4,6–10",
+    "file": "szene-atlas-debora-barak.jpg"
+  },
+  "szene-atlas-debora-lied": {
+    "title": "Debora und Barak singen",
+    "reference": "Richter 5,1–3",
+    "file": "szene-atlas-debora-lied.jpg"
+  },
+  "szene-atlas-jael-milch": {
+    "title": "Jaël bietet Sisera Milch an",
+    "reference": "Richter 4,18–19",
+    "file": "szene-atlas-jael-milch.jpg"
+  },
+  "szene-atlas-jael-barak": {
+    "title": "Jaël geht Barak entgegen",
+    "reference": "Richter 4,22",
+    "file": "szene-atlas-jael-barak.jpg"
+  },
+  "szene-atlas-lot-ebene": {
+    "title": "Lot wählt die Jordanebene",
+    "reference": "1. Mose 13,8–12",
+    "file": "szene-atlas-lot-ebene.jpg"
+  },
+  "szene-atlas-hanna-eli": {
+    "title": "Eli hört Hanna an",
+    "reference": "1. Samuel 1,12–17",
+    "file": "szene-atlas-hanna-eli.jpg"
+  },
+  "szene-atlas-samuel-gebracht": {
+    "title": "Hanna bringt Samuel nach Schilo",
+    "reference": "1. Samuel 1,24–28",
+    "file": "szene-atlas-samuel-gebracht.jpg"
+  },
+  "szene-atlas-saul-festtafel": {
+    "title": "Der leere Platz an Sauls Tafel",
+    "reference": "1. Samuel 20,24–29",
+    "file": "szene-atlas-saul-festtafel.jpg"
+  },
+  "szene-atlas-jonatan-mantel": {
+    "title": "Jonatan gibt David seinen Mantel",
+    "reference": "1. Samuel 18,1–4",
+    "file": "szene-atlas-jonatan-mantel.jpg"
+  },
+  "szene-atlas-michal-fenster": {
+    "title": "Michal hilft David durch das Fenster",
+    "reference": "1. Samuel 19,11–12",
+    "file": "szene-atlas-michal-fenster.jpg"
+  },
+  "szene-atlas-michal-festzug": {
+    "title": "Michal sieht den Einzug der Lade",
+    "reference": "2. Samuel 6,14–16",
+    "file": "szene-atlas-michal-festzug.jpg"
+  },
+  "szene-atlas-abigail-weg": {
+    "title": "Abigail begegnet David auf dem Weg",
+    "reference": "1. Samuel 25,18–24",
+    "file": "szene-atlas-abigail-weg.jpg"
+  },
+  "szene-atlas-abigail-aufbruch": {
+    "title": "Abigail macht sich auf den Weg zu David",
+    "reference": "1. Samuel 25,39–42",
+    "file": "szene-atlas-abigail-aufbruch.jpg"
+  },
+  "szene-atlas-batseba-nathan": {
+    "title": "Nathan kommt zu Batsebas Audienz",
+    "reference": "1. Könige 1,22–24",
+    "file": "szene-atlas-batseba-nathan.jpg"
+  },
+  "szene-atlas-batseba-salomo": {
+    "title": "Salomo empfängt seine Mutter",
+    "reference": "1. Könige 2,19–20",
+    "file": "szene-atlas-batseba-salomo.jpg"
+  },
+  "szene-atlas-nathan-schaf": {
+    "title": "Nathan erzählt vom einzigen Lamm",
+    "reference": "2. Samuel 12,1–7",
+    "file": "szene-atlas-nathan-schaf.jpg"
+  },
+  "szene-atlas-saba-fragen": {
+    "title": "Die Königin von Saba stellt ihre Fragen",
+    "reference": "1. Könige 10,1–5",
+    "file": "szene-atlas-saba-fragen.jpg"
+  },
+  "szene-atlas-saba-gaben": {
+    "title": "Gaben für Salomo",
+    "reference": "1. Könige 10,9–13",
+    "file": "szene-atlas-saba-gaben.jpg"
+  },
+  "szene-atlas-elisa-pflug": {
+    "title": "Elia wirft seinen Mantel über Elisa",
+    "reference": "1. Könige 19,19–21",
+    "file": "szene-atlas-elisa-pflug.jpg"
+  },
+  "szene-atlas-naaman-elisa": {
+    "title": "Naaman kehrt zu Elisa zurück",
+    "reference": "2. Könige 5,14–16",
+    "file": "szene-atlas-naaman-elisa.jpg"
+  },
+  "szene-atlas-jeremia-toepfer": {
+    "title": "Jeremia schaut dem Töpfer zu",
+    "reference": "Jeremia 18,1–6",
+    "file": "szene-atlas-jeremia-toepfer.jpg"
+  },
+  "szene-atlas-jeremia-kauf": {
+    "title": "Jeremia unterzeichnet den Kaufvertrag",
+    "reference": "Jeremia 32,8–12",
+    "file": "szene-atlas-jeremia-kauf.jpg"
+  },
+  "szene-atlas-daniel-speisen": {
+    "title": "Daniel spricht über die Speisen am Hof",
+    "reference": "Daniel 1,8–9",
+    "file": "szene-atlas-daniel-speisen.jpg"
+  },
+  "szene-atlas-mordechai-trauer": {
+    "title": "Mordechai klagt öffentlich in Susa",
+    "reference": "Ester 4,1–3",
+    "file": "szene-atlas-mordechai-trauer.jpg"
+  },
+  "szene-atlas-mordechai-ring": {
+    "title": "Der Siegelring für Mordechai",
+    "reference": "Ester 8,1–2",
+    "file": "szene-atlas-mordechai-ring.jpg"
+  },
+  "szene-atlas-judit-proviant": {
+    "title": "Judit und ihre Vertraute packen den Proviant",
+    "reference": "Judit 10,4–6 · Menge",
+    "file": "szene-atlas-judit-proviant.jpg"
+  },
+  "szene-atlas-judit-freilassung": {
+    "title": "Judit schenkt ihrer Vertrauten die Freiheit",
+    "reference": "Judit 16,22–23 · Menge",
+    "file": "szene-atlas-judit-freilassung.jpg"
+  },
+  "szene-atlas-tobias-sara": {
+    "title": "Sara und Tobias beten miteinander",
+    "reference": "Tobit 8,4–8 · Menge",
+    "file": "szene-atlas-tobias-sara.jpg"
+  },
+  "szene-atlas-tobit-sara": {
+    "title": "Tobit begrüßt Sara am Tor von Ninive",
+    "reference": "Tobit 11,15–16 · Menge",
+    "file": "szene-atlas-tobit-sara.jpg"
+  },
+  "szene-atlas-tobit-raphael": {
+    "title": "Raphael nennt seinen Namen",
+    "reference": "Tobit 12,11–16 · Menge",
+    "file": "szene-atlas-tobit-raphael.jpg"
+  },
+  "szene-atlas-anna-ziegenbock": {
+    "title": "Anna bringt ihren Lohn nach Hause",
+    "reference": "Tobit 2,11–14 · Menge",
+    "file": "szene-atlas-anna-ziegenbock.jpg"
+  },
+  "szene-atlas-esra-nehemia": {
+    "title": "Esra und Nehemia sprechen zum Volk",
+    "reference": "Nehemia 8,9–10",
+    "file": "szene-atlas-esra-nehemia.jpg"
+  },
+  "szene-atlas-esra-ahawa": {
+    "title": "Esra ruft am Ahawa zum Fasten",
+    "reference": "Esra 8,21–23",
+    "file": "szene-atlas-esra-ahawa.jpg"
+  },
+  "szene-atlas-nehemia-hof": {
+    "title": "Nehemia bittet den König um Briefe",
+    "reference": "Nehemia 2,4–8",
+    "file": "szene-atlas-nehemia-hof.jpg"
+  },
+  "szene-atlas-jona-schiff": {
+    "title": "Der Schiffsführer weckt Jona",
+    "reference": "Jona 1,5–6",
+    "file": "szene-atlas-jona-schiff.jpg"
+  },
+  "szene-atlas-zacharias-raeucheraltar": {
+    "title": "Zacharias hört die Ankündigung",
+    "reference": "Lukas 1,8–20",
+    "file": "szene-atlas-zacharias-raeucheraltar.jpg"
+  },
+  "szene-atlas-johannes-schreibtafel": {
+    "title": "Der Name des Kindes",
+    "reference": "Lukas 1,57–64",
+    "file": "szene-atlas-johannes-schreibtafel.jpg"
+  },
+  "szene-atlas-hanna-gebet": {
+    "title": "Hanna betet im Tempel",
+    "reference": "Lukas 2,36–37",
+    "file": "szene-atlas-hanna-gebet.jpg"
+  },
+  "szene-atlas-hanna-kind": {
+    "title": "Hanna spricht von dem Kind",
+    "reference": "Lukas 2,36–38",
+    "file": "szene-atlas-hanna-kind.jpg"
+  },
+  "szene-atlas-lazarus-heraustreten": {
+    "title": "Lazarus kommt aus dem Grab",
+    "reference": "Johannes 11,38–44",
+    "file": "szene-atlas-lazarus-heraustreten.jpg"
+  },
+  "szene-atlas-betanien-narde": {
+    "title": "Ein Mahl und der Duft der Narde",
+    "reference": "Johannes 12,1–3",
+    "file": "szene-atlas-betanien-narde.jpg"
+  },
+  "szene-atlas-zebedaeus-ruf": {
+    "title": "Die Brüder verlassen das Boot",
+    "reference": "Markus 1,19–20",
+    "file": "szene-atlas-zebedaeus-ruf.jpg"
+  },
+  "szene-atlas-brueder-plaetze": {
+    "title": "Jakobus und Johannes äußern eine Bitte",
+    "reference": "Markus 10,35–40",
+    "file": "szene-atlas-brueder-plaetze.jpg"
+  },
+  "szene-atlas-philippus-nathanael": {
+    "title": "Philippus lädt Nathanael ein",
+    "reference": "Johannes 1,43–46",
+    "file": "szene-atlas-philippus-nathanael.jpg"
+  },
+  "szene-atlas-andreas-philippus": {
+    "title": "Eine Bitte der Festbesucher",
+    "reference": "Johannes 12,20–22",
+    "file": "szene-atlas-andreas-philippus.jpg"
+  },
+  "szene-atlas-andreas-simon": {
+    "title": "Andreas bringt Simon zu Jesus",
+    "reference": "Johannes 1,40–42",
+    "file": "szene-atlas-andreas-simon.jpg"
+  },
+  "szene-atlas-juenger-nachtfang": {
+    "title": "Vor dem nächtlichen Fischfang",
+    "reference": "Johannes 21,1–3",
+    "file": "szene-atlas-juenger-nachtfang.jpg"
+  },
+  "szene-atlas-thomas-begegnung": {
+    "title": "Jesus spricht Thomas an",
+    "reference": "Johannes 20,26–29",
+    "file": "szene-atlas-thomas-begegnung.jpg"
+  },
+  "szene-atlas-apollos-ephesus": {
+    "title": "Ein Gespräch über den Weg Gottes",
+    "reference": "Apostelgeschichte 18,24–26",
+    "file": "szene-atlas-apollos-ephesus.jpg"
+  },
+  "szene-atlas-apollos-achaia": {
+    "title": "Apollos legt in Achaia die Schrift aus",
+    "reference": "Apostelgeschichte 18,27–28",
+    "file": "szene-atlas-apollos-achaia.jpg"
+  },
+  "szene-atlas-lydia-haus": {
+    "title": "Wieder im Haus der Lydia",
+    "reference": "Apostelgeschichte 16,40",
+    "file": "szene-atlas-lydia-haus.jpg"
+  },
+  "szene-atlas-timotheus-lystra": {
+    "title": "Timotheus schließt sich der Reise an",
+    "reference": "Apostelgeschichte 16,1–4",
+    "file": "szene-atlas-timotheus-lystra.jpg"
+  },
+  "szene-atlas-salamis-helfer": {
+    "title": "Johannes hilft in Salamis",
+    "reference": "Apostelgeschichte 13,4–5",
+    "file": "szene-atlas-salamis-helfer.jpg"
+  },
+  "szene-atlas-barnabas-markus-schiff": {
+    "title": "Barnabas reist mit Markus weiter",
+    "reference": "Apostelgeschichte 15,36–40",
+    "file": "szene-atlas-barnabas-markus-schiff.jpg"
+  },
+  "szene-atlas-johanna-galilaea": {
+    "title": "Frauen unterstützen die Reise durch Galiläa",
+    "reference": "Lukas 8,1–3",
+    "file": "szene-atlas-johanna-galilaea.jpg"
+  },
+  "szene-atlas-johanna-zeugnis": {
+    "title": "Die Frauen berichten den Aposteln",
+    "reference": "Lukas 24,8–11",
+    "file": "szene-atlas-johanna-zeugnis.jpg"
+  },
+  "szene-atlas-sychar-einladung": {
+    "title": "Die Frau erzählt in Sychar von Jesus",
+    "reference": "Johannes 4,28–30",
+    "file": "szene-atlas-sychar-einladung.jpg"
+  },
+  "szene-atlas-tabita-naehen": {
+    "title": "Tabita näht ein Gewand",
+    "reference": "Apostelgeschichte 9,36–39",
+    "file": "szene-atlas-tabita-naehen.jpg"
+  },
+  "szene-atlas-tabita-aufstehen": {
+    "title": "Petrus reicht Tabita die Hand",
+    "reference": "Apostelgeschichte 9,40–41",
+    "file": "szene-atlas-tabita-aufstehen.jpg"
+  },
+  "szene-atlas-zachaeus-entschluss": {
+    "title": "Zachäus sagt Wiedergutmachung zu",
+    "reference": "Lukas 19,5–9",
+    "file": "szene-atlas-zachaeus-entschluss.jpg"
+  }
+}

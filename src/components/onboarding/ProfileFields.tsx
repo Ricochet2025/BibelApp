@@ -4,7 +4,7 @@ import { SafeAreaView } from "react-native-safe-area-context";
 import { calendarOptions, type CalendarPreference } from "../../data/calendarOptions";
 import { goalOptions, scriptureBooks, scriptureGroups, sizeOptions, sourceOptions, traditionOptions, type ProfileOption } from "../../data/profileOptions";
 import { usesUnencryptedLan } from "../../lib/api";
-import { getVerse } from "../../data/bible";
+import { PassageNames } from "../ScriptureNames";
 import { classicTheme, createThemedStyles, readingFontSize, spacing, useClassicScheme, useColors, type ReadingSize } from "../../theme";
 import { Choice } from "./ClassicStep";
 
@@ -43,7 +43,7 @@ export function TextSizeChoices({ value, onChange }: SingleProps<ReadingSize>) {
   return <>
     <View style={styles.sample}>
       <Text style={[styles.sampleText, { fontSize: readingFontSize(value) }]}>
-        {getVerse({ bookId: "psa", chapter: 23, verse: 1 })?.text}
+        <PassageNames reference={{ bookId: "psa", chapter: 23, verse: 1 }} />
       </Text>
       <Text style={styles.citation}>Psalm 23,1 · Lutherbibel 1912</Text>
     </View>

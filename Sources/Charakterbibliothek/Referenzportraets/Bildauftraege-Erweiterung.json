@@ -1,0 +1,565 @@
+{
+  "grundauftrag": "Create ONE square, head-and-shoulders character study for a reference atlas of the Bible. Careful observational drawing, coloured pencil, graphite and restrained burnt umber on matte warm ivory paper, soft daylight. Life-size natural proportions, a completely ordinary plausible individual, fully visible hair and jaw, smooth tonal transitions; period-appropriate cloth at shoulders, plain softly lit background. Use the distinguishing characteristics below subtly. Allow the age and facial silhouette to read clearly even in a small thumbnail. No frame, letters, halo or insignia.",
+  "portraets": [
+    {
+      "id": "tipnr-H0121G",
+      "file": "Adam",
+      "phase": "Außerhalb des Gartens",
+      "ref": "1. Mose 3,21–24",
+      "prompt": "Adam, mature adult just outside the garden, fully clothed in simple wrapped cloth. Short tightly curled black hair cut close to the head; exceptionally broad but natural high forehead, clean-shaven cheeks and jaw with just a hint of stubble, deep-set calm dark eyes, broad mouth and a soft chin. Three-quarter, level chin; no long wavy hair, no beard. One earth-darkened broad fingertip visible at bottom."
+    },
+    {
+      "id": "tipnr-H2332",
+      "file": "Eva",
+      "phase": "Mutterschaft nach dem Verlust",
+      "ref": "1. Mose 4,25",
+      "prompt": "Eigenständiges Referenzporträt von Eva. Erwachsene Mutter nach dem Verlust Abels. Eine leicht gebogene Nasenlinie, locker zurückgestrichene Haarsträhnen, ein offen prüfender Blick und stille Aufmerksamkeit."
+    },
+    {
+      "id": "tipnr-H7014B",
+      "file": "Kain",
+      "phase": "Ackerbauer und Bruder",
+      "ref": "1. Mose 4,2–7",
+      "prompt": "Eigenständiges Referenzporträt von Kain. Erwachsener Ackerbauer mit kurzem Hals, kräftiger Daumenwurzel und breitem Untergesicht. Das gesenkte Kinn macht seine Unsicherheit beim Darbringen der Feldfrüchte sichtbar, ohne ihn zu dämonisieren."
+    },
+    {
+      "id": "tipnr-H1893",
+      "file": "Abel",
+      "phase": "Hirte und Opfernder",
+      "ref": "1. Mose 4,2–5",
+      "prompt": "Eigenständiges Referenzporträt von Abel. Erwachsener Hirte mit schmalem Kinn, dicht an den Körper genommenen Armen und länglichen Augen. An seinem Ärmel ist ein Saum aus Wolle zu sehen. Ihn ruhig und gegenwärtig zeigen."
+    },
+    {
+      "id": "tipnr-H5146",
+      "file": "Noah",
+      "phase": "Bau und Vorbereitung",
+      "ref": "1. Mose 6,13–22",
+      "prompt": "Eigenständiges Referenzporträt von Noah. Alter Familienvater mit breiten Backenknochen, grauem gewelltem Bart und kantigen Handknöcheln. Den Blick hebt er vom Holz, das er für den Bau vorbereitet."
+    },
+    {
+      "id": "sz-frau-noahs",
+      "file": "Frau-Noahs",
+      "phase": "Beim Eintritt in die Arche",
+      "ref": "1. Mose 7,7",
+      "prompt": "Eigenständiges Referenzporträt von Frau Noahs. Reife Frau mit kompaktem Körperbau und dunklem, an den Schläfen ergrautem Haaransatz unter einem zurückgeschobenen Tuch. Beim Betreten der Arche schaut sie gesammelt nach vorn."
+    },
+    {
+      "id": "tipnr-H8283",
+      "file": "Sara",
+      "phase": "Gelächter an der Zeltöffnung",
+      "ref": "1. Mose 18,9–15",
+      "prompt": "Eigenständiges Referenzporträt von Sara. Alte Frau mit grauem Mittelscheitel, leicht gewölbter Oberlippe, wachen Mundwinkeln und langen Fingern. Das gerade unterdrückte Lachen sitzt im Mund und nicht in überzeichneten Falten."
+    },
+    {
+      "id": "tipnr-H3327",
+      "file": "Isaak",
+      "phase": "Begegnung mit Rebekka",
+      "ref": "1. Mose 24,63–67",
+      "prompt": "Eigenständiges Referenzporträt von Isaak. Erwachsener aus dem Süden Kanaans, als Rebekka ankommt. Langes Gesicht, weiches Kinn, schmal auslaufender Bart. Der Blick hebt sich aus dem Feld in den Abendhimmel."
+    },
+    {
+      "id": "tipnr-H3458G",
+      "file": "Ismael",
+      "phase": "Bogenschütze in Paran",
+      "ref": "1. Mose 21,20–21",
+      "prompt": "Eigenständiges Referenzporträt von Ismael. Junger erwachsener Bewohner der Wüste Paran, mit einer widerspenstigen Strähne an der Schläfe, einem leicht schiefliegenden Scheitel und wachem Fernblick. Leinen am Hals, schlichtes Leder am Schulterriemen."
+    },
+    {
+      "id": "tipnr-H3478",
+      "file": "Jakob",
+      "phase": "Allein auf dem Weg",
+      "ref": "1. Mose 28,10–17",
+      "prompt": "Eigenständiges Referenzporträt von Jakob. Junger erwachsener Reisender in Bethel mit schmalem Gesicht und unterschiedlich hohen Brauen. Kurzer dichter Bart, braune Stoffkante an seiner Schulter, müder Blick nach dem langen Weg."
+    },
+    {
+      "id": "tipnr-H6215G",
+      "file": "Esau",
+      "phase": "Als erwachsener Jäger im Haus seines Vaters",
+      "ref": "1. Mose 25,27–28",
+      "prompt": "Eigenständiges Referenzporträt von Esau. Erwachsener älterer Zwilling bei der Wiederbegegnung mit Jakob, mit einem warm rotbraunen Bartton, kräftigen Unterarmen und offenem, erleichtertem Blick. Die Brüder haben verwandte Augen."
+    },
+    {
+      "id": "tipnr-H3837A",
+      "file": "Laban",
+      "phase": "Abschied an der Grenze",
+      "ref": "1. Mose 31,44–49",
+      "prompt": "Eigenständiges Referenzporträt von Laban. Älterer Familienvater an der Grenze zu Gilead; breite Brauen, die zur Schläfe abfallen, kurzer silbriger Bart, gerade Mundlinie und ein prüfender Seitenblick."
+    },
+    {
+      "id": "tipnr-H3063G",
+      "file": "Juda",
+      "phase": "Für Benjamin eintreten",
+      "ref": "1. Mose 44,30–34",
+      "prompt": "Eigenständiges Referenzporträt von Juda. Reifer Mann aus Jakobs Familie vor Josef. Kantiges Untergesicht, eng anliegender Bart, ruhiger Blick trotz sichtlicher Anspannung. Die Schultern richten sich auf, als er für Benjamin eintritt."
+    },
+    {
+      "id": "tipnr-H7205",
+      "file": "Ruben",
+      "phase": "Ältester bei der Grube",
+      "ref": "1. Mose 37,21–22",
+      "prompt": "Eigenständiges Referenzporträt von Ruben. Junger erwachsener ältester Bruder bei der Grube, breite Wangen wie Lea und ein leicht gebeugter oberer Rücken. Dichtes dunkles Haar, schützend einwärts gewendeter Kopf."
+    },
+    {
+      "id": "tipnr-H1144G",
+      "file": "Benjamin",
+      "phase": "Begegnung in Ägypten",
+      "ref": "1. Mose 43,29–31",
+      "prompt": "Eigenständiges Referenzporträt von Benjamin. Junger erwachsener Sohn Rahels bei der Begegnung in Ägypten. Die sanfte Nasenwurzel und Stirnlinie erinnern an seine Mutter; ein schmales Obergesicht und kurze Locken rahmen den aufmerksamen Blick."
+    },
+    {
+      "id": "tipnr-H0669G",
+      "file": "Ephraim",
+      "phase": "Der jüngere beim Segen",
+      "ref": "1. Mose 48,13–20",
+      "prompt": "Eigenständiges Referenzporträt von Ephraim. Jüngerer der beiden Söhne Josefs beim Segen im Nildelta. Jugendlich dargestellter Mann mit runden Wangen, dunklen Locken und leicht auseinanderstehenden Brauen. Schlichtes ägyptisches Leinen."
+    },
+    {
+      "id": "tipnr-H4519G",
+      "file": "Manasse-Sohn-Josefs",
+      "phase": "Unter der linken Hand",
+      "ref": "1. Mose 48,13–19",
+      "prompt": "Manasseh firstborn son of Joseph and Asenath, adolescent growing up in Egypt at the blessing. Slender long oval face with slightly broad nose tip, gently projecting ears. Very dark straight cropped hair cut above the ears with a soft fringe typical of an ordinary Egyptian household, no beard. Thoughtful unmoving mouth. Natural youthful proportions and simple undyed Egyptian flax shoulder linen. Draw him looking to his left."
+    },
+    {
+      "id": "tipnr-H4813G",
+      "file": "Mirjam",
+      "phase": "Prophetin nach dem Durchzug",
+      "ref": "2. Mose 15,20–21",
+      "prompt": "Eigenständiges Referenzporträt von Mirjam. Ältere erwachsene Prophetin nach dem Durchzug durch das Meer. Kräftiger Brauenbogen, kantiges Kinn und offene Lippen im ersten Ton eines Liedes. Haar unter schlicht gebundenem Kopftuch, aufrechte Haltung."
+    },
+    {
+      "id": "tipnr-H0175",
+      "file": "Aaron",
+      "phase": "Sprecher an Moses Seite",
+      "ref": "2. Mose 4,14–16",
+      "prompt": "Eigenständiges Referenzporträt von Aaron. Älterer Sprecher vor dem Auszug, mit breitem Kiefer, lebhaften Augen und vollem, grau durchsetztem Bart. Sein Gesicht wendet sich einem Gegenüber zu. Ein einfaches Gewand gehört zu dieser Zeit vor der priesterlichen Einsetzung."
+    },
+    {
+      "id": "tipnr-H3115",
+      "file": "Jochebed",
+      "phase": "Mutter baut den Korb",
+      "ref": "2. Mose 2,2–4",
+      "prompt": "Eigenständiges Referenzporträt von Jochebed. Erwachsene Mutter eines kleinen Kindes in Ägypten. Gerade Brauen und die kräftige Handfläche nahe am Korb, an einem Finger dunkle Spuren vom Abdichten. Einfache Stoffe, konzentrierter Gesichtsausdruck."
+    },
+    {
+      "id": "tipnr-H6547O",
+      "file": "Tochter-des-Pharao",
+      "phase": "Bei der Entdeckung des Kindes im Schilf",
+      "ref": "2. Mose 2,5–6",
+      "prompt": "Eigenständiges Referenzporträt von Tochter des Pharao, die Mose aufnimmt. Erwachsene ägyptische Königstochter am Nil. Geflochtene Seitensträhnen, feines ungeschmücktes Leinen, sanft gerundete Wangenknochen. Ihr Blick senkt sich auf das weinende Kind, ohne ein höfisches Lächeln."
+    },
+    {
+      "id": "tipnr-H8236",
+      "file": "Schifra",
+      "phase": "Hebamme vor dem König",
+      "ref": "2. Mose 1,15–17",
+      "prompt": "Eigenständiges Referenzporträt von Schifra. Erfahrene ältere Hebamme in Ägypten. Unregelmäßiger Scheitel, sanft gebogene Nase, schmale Lidränder und ein ausdrucksvoll geschlossener Mund. Das praktische Haartuch liegt flach hinter den Ohren."
+    },
+    {
+      "id": "tipnr-H6326",
+      "file": "Pua",
+      "phase": "Antwort der beiden Hebammen",
+      "ref": "2. Mose 1,17–21",
+      "prompt": "Eigenständiges Referenzporträt von Pua. Erwachsene Hebamme in Ägypten. Hohe abgerundete Stirn, weich am Kiefer auslaufende Wangen, klar waagerechte Brauen, hochgeschobene Arbeitsärmel. Sie hält den Blick ihres Gegenübers aus."
+    },
+    {
+      "id": "tipnr-H3091G",
+      "file": "Josua-Sohn-Nuns",
+      "phase": "Führung nach Mose",
+      "ref": "Josua 1,1–9",
+      "prompt": "Eigenständiges Referenzporträt von Josua. Reifer Anführer nach Moses Tod, mit dichtem, leicht ergrautem Haaransatz und hoher Nasenwurzel. Er nimmt den Kopf zurück, bevor er zu den Wartenden spricht. Einfache Reisekleidung."
+    },
+    {
+      "id": "tipnr-H3612G",
+      "file": "Kaleb",
+      "phase": "Mit 85 bittet er um das Bergland",
+      "ref": "Josua 14,10–13",
+      "prompt": "Eigenständiges Referenzporträt von Kaleb. Fünfundachtzigjähriger vor Josua in Gilgal. Hoch angesetzte Brauen, schlanke Nase und ein kurzer weißer Bart. Die ruhige Haltung lässt die im Text beschriebene Zuversicht in seine Kraft erkennen."
+    },
+    {
+      "id": "tipnr-H1683H",
+      "file": "Debora-Richterin",
+      "phase": "Gericht unter der Palme",
+      "ref": "Richter 4,4–5",
+      "prompt": "Eigenständiges Referenzporträt von Debora. Reife Richterin und Prophetin. Längliches Gesicht, grau durchzogene dunkle Haare und kräftige, ruhig aufliegende Unterarme. Unter der Palme wendet sie den Kopf dem nächsten Ratsuchenden zu."
+    },
+    {
+      "id": "tipnr-H1301",
+      "file": "Barak",
+      "phase": "Befehl und Rückfrage",
+      "ref": "Richter 4,6–10",
+      "prompt": "Eigenständiges Referenzporträt von Barak. Erwachsener Mann aus Kedesch, mit gerader Schulterlinie und hoch angesetzten, breiten Wangenknochen. Kurzer dunkelbrauner Bart, aufmerksamer Blick zu Debora, einfache gegürtete Reisebekleidung."
+    },
+    {
+      "id": "tipnr-H3278",
+      "file": "Jael",
+      "phase": "Am Eingang des Zeltes",
+      "ref": "Richter 4,17–20",
+      "prompt": "Eigenständiges Referenzporträt von Jaël. Erwachsene Keniterin zwischen Tageslicht und Zelteingang. Schmales Gesicht, ungleich gerundete Lippen, dunkel gebundenes Haar und kräftige, vom Spannen der Zeltseile geübte Hände."
+    },
+    {
+      "id": "tipnr-H3876G",
+      "file": "Lot",
+      "phase": "Entscheidung über das Weideland",
+      "ref": "1. Mose 13,8–12",
+      "prompt": "Eigenständiges Referenzporträt von Lot. Erwachsener Viehhalter vor der Trennung von Abram. Breite Unterlippe, kurz gehaltene Schläfen und sorgfältig getrimmter Bart. Er schaut über die Weideflächen, den Kopf leicht seitwärts geneigt."
+    },
+    {
+      "id": "tipnr-H8559G",
+      "file": "Tamar-Schwiegertochter-Judas",
+      "phase": "Witwe im Elternhaus",
+      "ref": "1. Mose 38,11",
+      "prompt": "Eigenständiges Referenzporträt von Tamar. Junge erwachsene Witwe im Haus ihres Vaters. Feine Nasenspitze, klar sichtbare Fingergelenke und ein flach um die Schultern gelegtes Witwengewand. Der ernste Blick bewahrt ihre Eigenständigkeit."
+    },
+    {
+      "id": "tipnr-H2584",
+      "file": "Hanna",
+      "phase": "Beim Gebet in Schilo",
+      "ref": "1. Samuel 1,9–16",
+      "prompt": "Erwachsene Frau aus dem Bergland Ephraims. Eher kurzes, nach unten breites Gesicht, lange Oberlippe, aufgeweichter Tränenrand, dunkler feiner Zopf unter unauffälligem Tuch. Ruhiges stilles Sprechen, keine gefalteten Hände."
+    },
+    {
+      "id": "tipnr-H5941",
+      "file": "Eli",
+      "phase": "Am Eingang des Heiligtums von Schilo",
+      "ref": "1. Samuel 1,9–17",
+      "prompt": "Älterer Priester. Schwerere Oberlider über braunen Augen, breiter Mund, kurzer flächiger grauer Bart, voller Hals; einfaches Leinen. Leicht vorgeneigte, aufmerksam fragende Kopfhaltung."
+    },
+    {
+      "id": "tipnr-H7586G",
+      "file": "Saul",
+      "phase": "Als König mit David als Musiker",
+      "ref": "1. Samuel 16,21–23",
+      "prompt": "Großgewachsener König in den mittleren Jahren; langer Hals, hoch ansetzende schmale Wangen, kräftiges dunkles Haar, kurzer Bart mit ersten grauen Stellen; seitlich lauschend, keinerlei Krone."
+    },
+    {
+      "id": "tipnr-H3083H",
+      "file": "Jonatan",
+      "phase": "Bei der Freundschaftsgabe an David",
+      "ref": "1. Samuel 18,1–4",
+      "prompt": "Junger erwachsener Sohn Sauls, langer Hals, schlankes spitz zulaufendes Kinn, feine helle Narbe am linken Kinn als zurückhaltendes Detail, dunkle Locken, leicht geneigt und lebendig; Alltagsmantel."
+    },
+    {
+      "id": "tipnr-H4324G",
+      "file": "Michal",
+      "phase": "In der Nacht, in der David flieht",
+      "ref": "1. Samuel 19,11–12",
+      "prompt": "Junge erwachsene Israelitin, hochgewachsen wie ihr Vater Saul, lange Halslinie, breite sanfte Kieferwinkel und schwere gerade Brauen. Fest gebundene geflochtene Haare, wacher seitlicher Blick, an einem dunklen Fenster."
+    },
+    {
+      "id": "tipnr-H0026G",
+      "file": "Abigail",
+      "phase": "Auf dem Weg zu David",
+      "ref": "1. Samuel 25,18–24",
+      "prompt": "Erwachsene Frau aus Maon zur Zeit Davids, kräftige Schläfen, fein gefurchte Mundwinkel, gedrungene breite Nase, mit zurückgebundenem Arbeitsärmel, mittelbraunes Kopftuch. Aufmerksam abwägend, mit eigener Autorität."
+    },
+    {
+      "id": "tipnr-H1339",
+      "file": "Batseba",
+      "phase": "Als Königsmutter beim Empfang durch Salomo",
+      "ref": "1. Könige 2,19–20",
+      "prompt": "Ältere judäische Frau; deutlich gezeichnete Nasenwurzel, waagerechte Brauen, dunkles ergrautes Haar, sehnige Hände, eine sauber gefaltete Stoffbahn. Würde ohne Prunk, lebhafter aufmerksamer Blick."
+    },
+    {
+      "id": "tipnr-H5416H",
+      "file": "Nathan-Prophet",
+      "phase": "Während seiner Erzählung vor David",
+      "ref": "2. Samuel 12,1–7",
+      "prompt": "Mann mittleren Alters aus Juda mit schmaler Lücke zwischen den Brauen, zwei seitlichen Stirnfalten, vollen Wangen; kurzer dichter kastanienbrauner Bart, leicht geöffnete Lippen; ruhig erzählender Blick."
+    },
+    {
+      "id": "tipnr-H8010",
+      "file": "Salomo",
+      "phase": "Als junger König in Gibeon",
+      "ref": "1. Könige 3,5–12",
+      "prompt": "Junger erwachsener Judäer; warme aufmerksam gezeichnete Augen wie David und gerade Brauen wie Batseba, kurzer weicher Bart, schmales Untergesicht. Undyed woven garment, quiet listening, no crown."
+    },
+    {
+      "id": "tipnr-H4436G",
+      "file": "Koenigin-von-Saba",
+      "phase": "Als Besucherin am Hof in Jerusalem",
+      "ref": "1. Könige 10,1–5",
+      "prompt": "Erfahrene südarabische Herrscherin im mittleren Erwachsenenalter, tief ansetzendes dichtes gewelltes Haar, längliches ebenmäßiges Gesicht, brauner Teint, fein gefaltete gewebte Stirnbinde und ein kleines Metallgehänge. Wach prüfende Miene."
+    },
+    {
+      "id": "tipnr-H0477",
+      "file": "Elisa",
+      "phase": "Beim Pflügen vor seiner Berufung",
+      "ref": "1. Könige 19,19–21",
+      "prompt": "Erwachsener Pflüger im Jordantal; flache Wangen, breiter an den Schläfen zurückweichender Haaransatz, warm dunkler kurzer Bart, wettergebräunter Nacken; im Leinenkragen, Kopf von der Arbeit aufgerichtet."
+    },
+    {
+      "id": "tipnr-H5283I",
+      "file": "Naaman",
+      "phase": "Auf der Reise zum Propheten in Israel",
+      "ref": "2. Könige 5,4–9",
+      "prompt": "Aramäischer Offizier in den mittleren Jahren, kompakt, schräg sitzender Haarwirbel, kurzer dunkler sorgsam gepflegter Bart; schwere untere Gesichtshälfte. Reisemantel. Mäßig selbstsicherer, gespannter Blick; würdevolle Darstellung."
+    },
+    {
+      "id": "tipnr-H3414L",
+      "file": "Jeremia",
+      "phase": "Als Beobachter in der Werkstatt des Töpfers",
+      "ref": "Jeremia 18,1–6",
+      "prompt": "Jeremiah from Anathoth at the potter's workshop, an adult Judean prophet. Very straight black hair loosely bound at the nape, visibly smooth crown, no curls at all. Narrow shoulders and a long cheek plane with a visible but gently drawn fold below the lower eyelids. Slender jaw, two days' stubble with clean long cheeks, no thick beard. Attentive sideways gaze under straight dark eyebrows, a little grey at the temples. Ordinary muted clay-colour linen at shoulders and gentle side light. A particular thoughtful man, natural proportions."
+    },
+    {
+      "id": "tipnr-H1840G",
+      "file": "Daniel",
+      "phase": "Als junger Judäer in der Ausbildung in Babylon",
+      "ref": "Daniel 1,3–8",
+      "prompt": "Judäischer Jugendlicher in der babylonischen Hofausbildung, lange leicht gebogene Nasenlinie, tief sitzende Augen, glatte Wangen, dunkelgelocktes kurzes Haar, schlanker Hals; ziviler schlichter Stoff, konzentriert."
+    },
+    {
+      "id": "tipnr-H4782H",
+      "file": "Mordechai",
+      "phase": "Als wachsamer Angehöriger am Königstor",
+      "ref": "Ester 2,19–23",
+      "prompt": "Erwachsener Jude im persischen Susa, schmale Kopfform mit breiter Stirn, tiefe einzelne Falte über der Nasenwurzel, eng gelockter braungrauer Bart. Schlichtes Gewand, seitlich lauschend."
+    },
+    {
+      "id": "zus-judit",
+      "file": "Judit",
+      "phase": "In ihrer Dachhütte in Betylua",
+      "ref": "Judit 8,5–6",
+      "prompt": "Erwachsene verwitwete Frau mit schmalem langem Gesicht, nach unten gerundetem Kinn, einzelner dunkler Haarsträhne unter grobem Trauertuch. Klarer entschlossener Blick, schlichtes weiches Seitenlicht."
+    },
+    {
+      "id": "zus-tobias",
+      "file": "Tobias",
+      "phase": "Beim Aufbruch aus Ninive",
+      "ref": "Tobit 5,16–17",
+      "prompt": "Junger erwachsener Reisender in Ninive; breite Wangen wie sein Vater, Grübchen nur an einer Wange wie Anna, kräftiges schwarzes, locker gekräuseltes Haar, kleine Ohren. Schmaler Reisegurt am Halsansatz."
+    },
+    {
+      "id": "zus-tobit",
+      "file": "Tobit",
+      "phase": "Als erblindeter Vater in Ninive",
+      "ref": "Tobit 2,9–10",
+      "prompt": "Älterer jüdischer Vater aus Ninive, breite Wangen, tief ansetzende Ohren, graues lockiges Haar und Vollbart, warme braune Haut, weicher und ungerichteter Blick; keine Augenbinde. Kopf zur Stimme geneigt."
+    },
+    {
+      "id": "zus-sara-tochter-raguels",
+      "file": "Sara-Tochter-Raguels",
+      "phase": "Beim Gebet in Ekbatana",
+      "ref": "Tobit 3,10–11",
+      "prompt": "Junge erwachsene Frau aus Ekbatana, kräftiger gerader Nasenrücken, kurzes weiches Kinn, kleiner Schönheitsfleck an linker Schläfe, dichtes dunkles Haar in geflochtener Schlaufe, ruhige Augen mit Tränenspuren; offenes Fenster seitlich."
+    },
+    {
+      "id": "zus-raphael",
+      "file": "Raphael",
+      "phase": "Als Reisebegleiter unter dem Namen Asarja",
+      "ref": "Tobit 5,12",
+      "prompt": "An ordinary young adult male traveler in ancient Media, wiry, high cheekbones, wide-set hazel eyes, closely cropped dark hair, short narrow beard. Dusty shoulder wrap, relaxed gaze. Human appearance, no wings, halo or supernatural details."
+    },
+    {
+      "id": "zus-anna-frau-tobits",
+      "file": "Anna-Frau-Tobits",
+      "phase": "Als Textilarbeiterin in Ninive",
+      "ref": "Tobit 2,11–12",
+      "prompt": "Ältere Frau eines Handwerkerhaushalts in Ninive, breites Gesicht mit kleinem einseitigem Wangengrübchen, kompakte Stirn, kurzes kräftiges Kinn, graue Strähnen im dunklen Haar; Kleid mit sichtbarem Webrand, kluger direkter Blick."
+    },
+    {
+      "id": "zus-judits-hausverwalterin",
+      "file": "Judits-Hausverwalterin",
+      "phase": "Beim gemeinsamen Aufbruch mit Judit",
+      "ref": "Judit 10,5–6",
+      "prompt": "Erwachsene Hausverwalterin in Betylua, rundliche Stirn, kurze Nase, dichtes lockiges Haar unter festgebundenem Tuch. Tief ansetzende Augen, breitere Wangen als Judit; am Schulteransatz der breite Gurt des Proviants."
+    },
+    {
+      "id": "tipnr-H5830G",
+      "file": "Esra",
+      "phase": "Beim Vorlesen am Wassertor",
+      "ref": "Nehemia 8,1–3",
+      "prompt": "Älterer judäischer Schriftgelehrter mit langer gerader Nase und kurzem nach vorn gerichtetem Kinnbart; graumeliertes kräftiges Haar, ruhiger weit tragender Blick, schlichte gewebte Kleidung, ohne moderne Brille."
+    },
+    {
+      "id": "tipnr-H5166H",
+      "file": "Nehemia",
+      "phase": "Als Mundschenk vor dem persischen König",
+      "ref": "Nehemia 2,1–8",
+      "prompt": "Reifer judäischer Mundschenk am persischen Hof, stämmige Schultern, kräftige Nasenflügel, dunkle kurze Locken, gepflegter schlichter Bart. Er hält den Kopf beim Zuhören leicht gesenkt; keine Amtszeichen."
+    },
+    {
+      "id": "tipnr-H3124",
+      "file": "Jona",
+      "phase": "Unter der verdorrenden Staude bei Ninive",
+      "ref": "Jona 4,6–8",
+      "prompt": "Erwachsener Reisender mit kurzem Unterkiefer und leicht vorgeschobener Unterlippe, schmaler müder Augenpartie, dünnem dunklem Bart mit wenigen grauen Haaren. Tuch über einer Schulter, Hitze auf der Haut."
+    },
+    {
+      "id": "tipnr-G1665G",
+      "file": "Elisabeth",
+      "phase": "Bei Marias Besuch im judäischen Bergland",
+      "ref": "Lukas 1,39–45",
+      "prompt": "Ältere Frau, schon in vorgerücktem Alter schwanger. Rundes Kinn, einzelne silbrige Strähnen zwischen dunklen Wellen, breiter ruhiger Mund, weich um die Schultern gelegtes Gewebe. Herzlich zugewandt."
+    },
+    {
+      "id": "tipnr-G2197H",
+      "file": "Zacharias",
+      "phase": "Als Priester während seines Dienstes",
+      "ref": "Lukas 1,8–13",
+      "prompt": "Älterer Priester in Jerusalem. Hohe glatte Stirn, eher schmales Gesicht und voller silbergrauer Bart mit leichter Welle, schlichter heller Leinenkragen, fragend angehobener Blick."
+    },
+    {
+      "id": "tipnr-G2501G",
+      "file": "Josef-von-Nazareth",
+      "phase": "Als Vater auf der Reise mit dem Kind",
+      "ref": "Matthäus 2,13–15",
+      "prompt": "Erwachsener Judäer aus dem Haushalt Marias, kräftiger Nacken, hellere Stelle im kurzen Bart am Kinn, wache Augen mit geradem Oberlid. Ein eng geschlagener Reisemantel. Ruhig und aufmerksam."
+    },
+    {
+      "id": "tipnr-G0451",
+      "file": "Hanna-Prophetin",
+      "phase": "Als hochbetagte Prophetin im Tempel",
+      "ref": "Lukas 2,36–38",
+      "prompt": "Hochbetagte jüdische Frau in Jerusalem; breites weich auslaufendes Kinn, feine Falten um den Mund, weiße Haarsträhnen unter hellem Tuch, reger einladender Blick. Natürlich altersgerecht, nicht gebrechlich stilisieren."
+    },
+    {
+      "id": "tipnr-G3136",
+      "file": "Marta",
+      "phase": "Bei der Begegnung mit Jesus vor Betanien",
+      "ref": "Johannes 11,20–27",
+      "prompt": "Erwachsene Judäerin aus Betanien, gerade markante Nase, fester Oberlidbogen, dunkles Tuch eng am Scheitel; breiterer Kiefer als ihre Schwester Maria. Konzentriertes Gegenüber, Trauer ohne Pathos."
+    },
+    {
+      "id": "tipnr-G3137J",
+      "file": "Maria-von-Betanien",
+      "phase": "Als Schwester des verstorbenen Lazarus",
+      "ref": "Johannes 11,28–35",
+      "prompt": "Erwachsene Judäerin aus Betanien; schmaler Nasensteg und längliche Wangen wie beim Bruder, etwas breitere Schläfen, locker an den Nacken gelegtes Tuch. Große ruhige Augen, zurückgenommene Trauer."
+    },
+    {
+      "id": "tipnr-G2976H",
+      "file": "Lazarus-von-Betanien",
+      "phase": "Als Gast beim Mahl in Betanien",
+      "ref": "Johannes 12,1–2",
+      "prompt": "Erwachsener Judäer, am Tisch wieder unter seinen Freunden. Langes schmales Gesicht, feiner Nasensteg wie seine Schwester Maria, kräftiges dunkles Haar, kurzer lichter Bart an den Wangen. Schlichter Hausmantel."
+    },
+    {
+      "id": "tipnr-G0406",
+      "file": "Andreas",
+      "phase": "Als Fischer am See von Galiläa",
+      "ref": "Matthäus 4,18–20",
+      "prompt": "Galiläischer Fischer im frühen mittleren Erwachsenenalter, deutlich gerundete Wangenknochen als dezenter Bezug zu seinem Bruder Simon, weichere Brauen, welliges dunkles Haar, offener kurzer Bart. Wettergegerbte Haut."
+    },
+    {
+      "id": "tipnr-G2385G",
+      "file": "Jakobus-Zebedaeus",
+      "phase": "Bei der Arbeit im Boot des Vaters",
+      "ref": "Markus 1,19–20",
+      "prompt": "Erwachsener Fischer am See, eckiges Kinn, tief liegende Oberlidfalte wie bei seinem Bruder Johannes, kräftige Nase, kurzes gewelltes Haar, ein Ärmel aufgerollt."
+    },
+    {
+      "id": "tipnr-G2491H",
+      "file": "Johannes-Zebedaeus",
+      "phase": "Bei der Berufung am See",
+      "ref": "Markus 1,19–20",
+      "prompt": "Erwachsener galiläischer Fischer mit weicher Kinnlinie, der familiären tief liegenden Oberlidfalte, dunklem kurz im Nacken gebundenen Haar, leichtem Bartschatten, aufmerksam gewandtem Kopf."
+    },
+    {
+      "id": "tipnr-G5376G",
+      "file": "Philippus-Apostel",
+      "phase": "Bei seiner Begegnung mit Nathanael",
+      "ref": "Johannes 1,43–46",
+      "prompt": "Erwachsener Mann aus Betsaida, breiter Mund, schmaler unterer Wangenbereich, fast gerade Haarlinie mit kurzen dichten Locken. Schulter frei beweglich unter einem hellen Wollüberwurf. Einladender Blick."
+    },
+    {
+      "id": "tipnr-G3482",
+      "file": "Nathanael",
+      "phase": "Bei der Begegnung mit Jesus",
+      "ref": "Johannes 1,47–50",
+      "prompt": "Erwachsener Galiläer, hohe Schläfen, voller gewellter Bart mit rundem Abschluss, leicht asymmetrische Brauen, nachdenklicher Blick über einen schmalen Nasenrücken. Ockerfarbener Umschlag am Gewand."
+    },
+    {
+      "id": "tipnr-G2381",
+      "file": "Thomas",
+      "phase": "Bei der Begegnung mit dem Auferstandenen",
+      "ref": "Johannes 20,26–29",
+      "prompt": "Erwachsener Jünger in Jerusalem; schmale Wangen, tiefliegende Augen, halblanges leicht ergrautes Haar hinter dem Ohr, seitlich gefalteter Mantel. Konzentrierte, berührte Aufmerksamkeit."
+    },
+    {
+      "id": "tipnr-G4252",
+      "file": "Priska",
+      "phase": "Bei der Arbeit im Haus in Korinth",
+      "ref": "Apostelgeschichte 18,2–3",
+      "prompt": "Erwachsene jüdische Handwerkerin in Korinth, kompakte Gesichtsform, gerundete Nasenspitze, festgesteckter dunkler Zopf. Zwei Stofflagen mit schmaler dunkler Einfassung; gerader, lebhaft prüfender Blick."
+    },
+    {
+      "id": "tipnr-G0207",
+      "file": "Aquila",
+      "phase": "Als Zeltmacher in Korinth",
+      "ref": "Apostelgeschichte 18,1–3",
+      "prompt": "Erwachsener jüdischer Handwerker aus Pontus, jetzt in Korinth, schmale gerundete Schultern, eng geschnittener Bart, auffallend gerader Haaransatz. Zurückgelegtes Schultertuch, aufmerksame Miene."
+    },
+    {
+      "id": "tipnr-G0625",
+      "file": "Apollos",
+      "phase": "Als Redner in Ephesus",
+      "ref": "Apostelgeschichte 18,24–26",
+      "prompt": "Erwachsener alexandrinischer Jude im östlichen Mittelmeerraum, kräftige Nasenwurzel, weicher Bartabschluss, leicht geöffnete Lippen, dichtes kurzes Haar. Einfacher Reisemantel, dem Gespräch zugewandt."
+    },
+    {
+      "id": "tipnr-G3070",
+      "file": "Lydia",
+      "phase": "Beim Gebet am Fluss vor Philippi",
+      "ref": "Apostelgeschichte 16,13–15",
+      "prompt": "Erwachsene Händlerin aus Thyatira, in Makedonien am Fluss, weich zulaufendes Kinn, dunkles Haar in einem niedrigen Knoten, leichter Stoff mit kleiner gedämpft purpurfarbener Webkante. Hörende Haltung."
+    },
+    {
+      "id": "tipnr-G4609",
+      "file": "Silas",
+      "phase": "Als Reisegefährte in Philippi",
+      "ref": "Apostelgeschichte 16,25–32",
+      "prompt": "Silas during his journey to Philippi, a Jewish man from Jerusalem. For this character study show an adult aged around fifty as an artistic decision. Broad, distinctly round face with full cheeks, full lower lids, receding temples and very short salt-and-pepper hair. A close cropped grizzled goatee split down the middle, clean cheeks and no long beard. Natural three-quarter pose, looking quietly over his left shoulder. Soft undyed traveller's mantle."
+    },
+    {
+      "id": "tipnr-G5095G",
+      "file": "Timotheus",
+      "phase": "Als jüngerer Mitarbeiter aus Lystra",
+      "ref": "Apostelgeschichte 16,1–3",
+      "prompt": "Junger erwachsener Timotheus aus Lystra. Große dunkle Augen, links eine leicht höher ansetzende Braue, schlanke noch jugendliche Wangen und kurzer Flaumbart; einfacher Reisemantel. Aufmerksame Haltung."
+    },
+    {
+      "id": "tipnr-G0921G",
+      "file": "Barnabas",
+      "phase": "Als Begleiter auf der Reise nach Zypern",
+      "ref": "Apostelgeschichte 13,2–5",
+      "prompt": "Erwachsener jüdischer Mann aus Zypern, voller Unterbart, gerade Nase, dickes leicht gewelltes Haar mit etwas Grau an den Schläfen, breiter gewebter Gürtel nur angedeutet. Gelassener seitlicher Blick."
+    },
+    {
+      "id": "tipnr-G3138",
+      "file": "Johannes-Markus",
+      "phase": "Als Helfer auf der Reise mit Barnabas und Saulus",
+      "ref": "Apostelgeschichte 13,4–5",
+      "prompt": "Junger erwachsener Reisender im östlichen Mittelmeerraum. Schmaler Mund, kräftiger Brauenbogen, glatt zurückgenommenes kurzes Haar, nur leichter Bartansatz; Gurt der Reisetasche über einer Schulter."
+    },
+    {
+      "id": "tipnr-G2489",
+      "file": "Johanna",
+      "phase": "Als Unterstützerin auf der Reise durch Galiläa",
+      "ref": "Lukas 8,1–3",
+      "prompt": "Erwachsene Galiläerin mit langer gerader Gesichtslinie und hohen, natürlich ausgeprägten Wangen, sauber gefaltetes schmales Kopftuch, sichtbares fein gewelltes Schläfenhaar. Praktisch und konzentriert."
+    },
+    {
+      "id": "sz-samaritanerin-am-jakobsbrunnen",
+      "file": "Samaritanerin-am-Brunnen",
+      "phase": "Im Gespräch am Jakobsbrunnen",
+      "ref": "Johannes 4,7–15",
+      "prompt": "Erwachsene Samaritanerin in der Landschaft von Sychar, weiche waagerechte Brauen, breite Schläfen, längliches Kinn, kräftige dunkelbraune Zöpfe unter losem ockerfarbenem Kopftuch. Aufgeschlossen und fragend."
+    },
+    {
+      "id": "tipnr-G5000",
+      "file": "Tabita",
+      "phase": "Als Jüngerin und Näherin in Joppe",
+      "ref": "Apostelgeschichte 9,36–39",
+      "prompt": "Erwachsene Handwerkerin in der Hafenstadt Joppe. Kleine gebogene Nase, etwas tiefer liegende helle braune Augen, dichtes dunkles Haar mit silbrigen Fäden, verwaschenes blaues Schultertuch. Konzentrierte Wärme."
+    },
+    {
+      "id": "tipnr-G2195",
+      "file": "Zachaeus",
+      "phase": "Als Gastgeber Jesu in Jericho",
+      "ref": "Lukas 19,5–8",
+      "prompt": "Erwachsener Mann in Jericho, kompakter Körperbau, schmale Mundlinie, hohe runde Stirn, dunkles gelocktes Haar an den Seiten und kurzer fleckig ergrauter Bart. Dunkler schmaler Mantelsaum, offener Blick."
+    }
+  ]
+}

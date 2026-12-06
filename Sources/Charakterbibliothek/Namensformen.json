@@ -1,0 +1,477 @@
+{
+  "Rab-mag": {
+    "name": "Rab-Mag",
+    "unnamed": true,
+    "onlyAliases": [],
+    "note": "Assyrische oder babylonische Amtsbezeichnung; ein Eigenname ist mit diesem Titel nicht gegeben."
+  },
+  "Rab-saris": {
+    "name": "Rab-Saris",
+    "unnamed": true,
+    "onlyAliases": [],
+    "note": "Assyrische oder babylonische Amtsbezeichnung; ein Eigenname ist mit diesem Titel nicht gegeben."
+  },
+  "Rabshakeh": {
+    "name": "Rabschake",
+    "unnamed": true,
+    "onlyAliases": [],
+    "note": "Assyrische oder babylonische Amtsbezeichnung; ein Eigenname ist mit diesem Titel nicht gegeben."
+  },
+  "Maher-shalal-hash-baz": {
+    "name": "Maher-Schalal-Hasch-Bas"
+  },
+  "Ishbi-benob": {
+    "name": "Jischbi-Benob"
+  },
+  "Pochereth-hazzebaim": {
+    "name": "Pocheret-Hazzebaim"
+  },
+  "Ben-ammi": {
+    "name": "Ben-Ammi"
+  },
+  "Ben-abinadab": {
+    "name": "Ben-Abinadab",
+    "discardCandidate": true,
+    "basisEdition": "vulgata"
+  },
+  "Ben-Geber": {
+    "name": "Ben-Geber",
+    "discardCandidate": true,
+    "basisEdition": "vulgata"
+  },
+  "Ben-deker": {
+    "name": "Ben-Deker",
+    "discardCandidate": true,
+    "basisEdition": "vulgata"
+  },
+  "Ben-hesed": {
+    "name": "Ben-Hesed",
+    "discardCandidate": true,
+    "basisEdition": "vulgata"
+  },
+  "Ben-hur": {
+    "name": "Ben-Hur",
+    "discardCandidate": true,
+    "basisEdition": "vulgata"
+  },
+  "Cyrus": {
+    "name": "Kyrus"
+  },
+  "Artaxerxes": {
+    "name": "Artaxerxes"
+  },
+  "Shiloh": {
+    "name": "Schilo",
+    "discardCandidate": true,
+    "note": "Die Stelle ist übersetzungs- und auslegungsabhängig. Luther 1912 schreibt „der Held“."
+  },
+  "Azariahu": {
+    "name": "Asarja"
+  },
+  "Azaziah": {
+    "name": "Asasja"
+  },
+  "Azzur": {
+    "name": "Assur"
+  },
+  "Bani": {
+    "name": "Bani"
+  },
+  "Chenaanah": {
+    "name": "Kenaana"
+  },
+  "Gabbai": {
+    "name": "Gabbai"
+  },
+  "Hezekiah": {
+    "name": "Hiskia"
+  },
+  "Joda": {
+    "name": "Joda"
+  },
+  "Malchijah": {
+    "name": "Malchija"
+  },
+  "Puah@Jdg.10.1": {
+    "name": "Phua"
+  },
+  "Pyrrhus": {
+    "name": "Pyrrhus",
+    "note": "Sopaters Vater ist in einer griechischen Texttradition genannt; Luther 1912 nennt an dieser Stelle nur Sopater."
+  },
+  "Sallai": {
+    "name": "Sallai"
+  },
+  "Ucal": {
+    "name": "Ukal"
+  },
+  "Ithiel": {
+    "name": "Itiel"
+  },
+  "Uzzi": {
+    "name": "Usi"
+  },
+  "Uzziah": {
+    "name": "Usija"
+  },
+  "Zaccur": {
+    "name": "Sakkur"
+  },
+  "Ebed-Melech": {
+    "name": "Ebed-Melech"
+  },
+  "Tiglath-pileser": {
+    "name": "Tiglat-Pileser"
+  },
+  "Zechariah@Luk.1.5-": {
+    "name": "Zacharias"
+  },
+  "Zechariah@Mat.23.35-Luk": {
+    "name": "Zacharias"
+  },
+  "Junia": {
+    "name": "Junia"
+  },
+  "Nympha": {
+    "name": "Nympha"
+  },
+  "Sceva": {
+    "name": "Skevas"
+  },
+  "Chuza": {
+    "name": "Chusa"
+  },
+  "Chloe": {
+    "name": "Chloë"
+  },
+  "Semein": {
+    "name": "Semeï"
+  },
+  "Mattatha": {
+    "name": "Mattata"
+  },
+  "Menna": {
+    "name": "Menna"
+  },
+  "Ben@1Ch.15.18": {
+    "name": "Ben",
+    "discardCandidate": true,
+    "note": "Textvariante: Luther 1912 verbindet die Namen in „Ben-Jaesiel“."
+  },
+  "Jaaziel@1Ch.15.18-": {
+    "name": "Jaasiël",
+    "discardCandidate": true,
+    "note": "Textvariante: Luther 1912 verbindet in 1. Chronik 15,18 die Namen in „Ben-Jaesiel“."
+  },
+  "Salome@Mat.14.6": {
+    "name": "Tochter der Herodias",
+    "aliases": [
+      "Salome"
+    ],
+    "note": "Matthäus und Markus nennen sie bei dieser Szene „Tochter der Herodias“. Salome ist eine außerbiblische Identifizierung.",
+    "unnamed": true
+  },
+  "Bath-shua@Gen.38.2-1Ch": {
+    "name": "Tochter Schuas",
+    "aliases": [
+      "Bat-Schua"
+    ],
+    "note": "1. Mose 38,2 bezeichnet sie über ihren Vater. Bat-Schua wird auch als Name gelesen.",
+    "unnamed": true
+  },
+  "Jehudijah@1Ch.4.18": {
+    "name": "Judäische Frau Mereds",
+    "aliases": [
+      "Jehudija"
+    ],
+    "note": "Die Übersetzungen unterscheiden Herkunftsangabe und Eigennamen.",
+    "unnamed": true
+  },
+  "Melzar@Dan.1.11-": {
+    "name": "Aufseher Daniels",
+    "aliases": [
+      "Melzar"
+    ],
+    "note": "Luther 1912 übersetzt die Bezeichnung in Daniel 1,11.16 als Amt. Andere Übersetzungen geben sie als Namen wieder.",
+    "unnamed": true
+  },
+  "Hammelech@Jer.36.26-": {
+    "name": "Der König (Hammelech)",
+    "note": "Hebräisch „der König“. Ob ein Eigenname oder ein Titel gemeint ist, hängt von der Übersetzung ab.",
+    "unnamed": true
+  },
+  "Ithiel@Pro.30.1": {
+    "name": "Itiel",
+    "note": "Die hebräische Wortfolge lässt sich unterschiedlich gliedern. Luther 1912 und Menge geben an dieser Stelle ein Gebet wieder. Auch die Vulgata nennt hier keinen Itiel. Der gleichnamige Benjaminiter in Nehemia 11,7 hat einen eigenen Eintrag.",
+    "description": "Nach einer Lesart von Sprüche 30,1 richtet Agur seinen Spruch an Itiel und Ukal."
+  },
+  "Ucal@Pro.30.1": {
+    "name": "Ukal",
+    "note": "Das Personenregister übernimmt die Lesart als Eigenname. Luther 1912 und Menge deuten die hebräische Wortfolge als Teil eines Gebets. Die Vulgata umschreibt die Aussage ebenfalls ohne diesen Namen.",
+    "description": "Eine Lesart von Sprüche 30,1 nennt Ukal neben Itiel als Empfänger des Spruchs von Agur."
+  },
+  "Nero": {
+    "name": "Nero",
+    "note": "Philipper 4,22 spricht vom Haus des Kaisers. Der Name Nero begegnet in späteren Schlussvermerken zum zweiten Timotheusbrief. Die in der App enthaltenen Ausgaben nennen ihn an diesen Stellen nicht.",
+    "description": "Das Personenregister bringt Nero mit dem kaiserlichen Umfeld in Verbindung, aus dem in Philipper 4,22 Grüße kommen."
+  },
+  "Adino": {
+    "name": "Adino",
+    "note": "Die Septuaginta schreibt Ἀδινὼν. Luther 1912 und Menge lesen an dieser Stelle eine Handlung mit dem Speer. Die Vulgata bietet eine andere Formulierung.",
+    "description": "In der griechischen Fassung von 2. Samuel 23,8 erscheint Adino im Verzeichnis der Krieger Davids. Der Vers nennt ihn in der Erzählung vom Kampf gegen achthundert Gegner.",
+    "basisEdition": "septuaginta"
+  },
+  "Aramitess@1Ch.7.14": {
+    "name": "Aramäische Nebenfrau Manasses",
+    "unnamed": true,
+    "note": "Die Frau wird durch ihre Herkunft und als Mutter bezeichnet."
+  },
+  "Jashar": {
+    "name": "Jaschar",
+    "note": "„Buch des Frommen“ beziehungsweise „Buch Jaschar“ ist ein Buchtitel. Ein Mann dieses Namens ist in diesen Versen nicht ausdrücklich genannt."
+  },
+  "Jesus": {
+    "name": "Jesus",
+    "aliases": [
+      "Jesus Christus",
+      "Christus",
+      "Immanuel"
+    ],
+    "discardCandidate": true
+  },
+  "Queen_of_Sheba": {
+    "name": "Königin von Saba",
+    "aliases": [
+      "Königin von Reicharabien"
+    ],
+    "discardCandidate": true,
+    "unnamed": true
+  },
+  "Mary_Magdalene": {
+    "name": "Maria Magdalena",
+    "discardCandidate": true
+  },
+  "Sergius_Paulus": {
+    "name": "Sergius Paulus",
+    "discardCandidate": true
+  },
+  "Canaanite_woman@Gen.46.10-Exo": {
+    "name": "Kanaanitische Mutter Schauls",
+    "unnamed": true
+  },
+  "huge_man@2Sa.21.20-1Ch": {
+    "name": "Sechsfingriger Kämpfer von Gat",
+    "unnamed": true
+  },
+  "daughter_of_Annas@Jhn.18.13": {
+    "name": "Tochter des Hannas",
+    "unnamed": true,
+    "note": "Johannes nennt Hannas den Schwiegervater von Kajaphas. Die Tochter bleibt unbenannt."
+  },
+  "daughter_of_Machir@1Ch.2.21": {
+    "name": "Tochter Machirs",
+    "unnamed": true
+  },
+  "daughter_of_Meshullam@Neh.6.18": {
+    "name": "Tochter Meschullams",
+    "unnamed": true
+  },
+  "daughter_of_Pharaoh@1Ki.3.1": {
+    "name": "Tochter des Pharao, Frau Salomos",
+    "unnamed": true
+  },
+  "daughter_of_Pharaoh@Exo.2.5": {
+    "name": "Tochter des Pharao, die Mose aufnimmt",
+    "unnamed": true
+  },
+  "daughter_of_Putiel@Exo.6.25": {
+    "name": "Tochter Putiels",
+    "unnamed": true
+  },
+  "daughter_of_Sanballat@Neh.13.28": {
+    "name": "Tochter Sanballats",
+    "unnamed": true,
+    "note": "Über den Schwiegersohn ihres Vaters erkennbar."
+  },
+  "daughter_of_Shecaniah@Neh.6.18": {
+    "name": "Tochter Schechanjas",
+    "unnamed": true,
+    "note": "Über den Schwiegersohn ihres Vaters erkennbar."
+  },
+  "daughter1_of_Lot@Gen.19.37": {
+    "name": "Ältere Tochter Lots",
+    "unnamed": true
+  },
+  "daughter2_of_Lot@Gen.19.38": {
+    "name": "Jüngere Tochter Lots",
+    "unnamed": true
+  },
+  "father_of_Timothy@Act.16.1": {
+    "name": "Griechischer Vater des Timotheus",
+    "unnamed": true
+  },
+  "motherInLaw_of_Peter@Mat.8.14-Luk": {
+    "name": "Schwiegermutter des Petrus",
+    "unnamed": true
+  },
+  "sister_of_Tahpenes@1Ki.11.19": {
+    "name": "Schwester der Königin Tachpenes",
+    "unnamed": true
+  },
+  "son_of_Joiada@Neh.13.28": {
+    "name": "Sohn Jojadas, Schwiegersohn Sanballats",
+    "unnamed": true
+  },
+  "a_wife_of_Ezekiel@Ezk.24.18": {
+    "name": "Frau des Propheten Ezechiel",
+    "unnamed": true
+  },
+  "a_wife_of_Lot@Gen.19.15-": {
+    "name": "Lots Frau",
+    "unnamed": true
+  },
+  "a_wife_of_Peter@Mat.8.14-1Co": {
+    "name": "Frau des Petrus",
+    "unnamed": true,
+    "note": "Die Evangelien erwähnen die Schwiegermutter des Petrus. 1. Korinther 9,5 verweist auf Kephas im Zusammenhang mit der Begleitung durch eine gläubige Ehefrau."
+  },
+  "a_wife_of_Jerahmeel@1Ch.2.26": {
+    "name": "Weitere Frau Jerachmeels",
+    "unnamed": true,
+    "note": "1. Chronik 2,26 nennt Atara eine weitere Frau Jerachmeels. Der Name der anderen Frau steht hier nicht."
+  },
+  "So": {
+    "name": "So"
+  },
+  "Neriah": {
+    "name": "Nerija"
+  },
+  "Raphu": {
+    "name": "Raphu"
+  },
+  "Salu": {
+    "name": "Salu"
+  },
+  "Tohu": {
+    "name": "Tohu"
+  },
+  "Noah@Num.26.33-Jos": {
+    "name": "Noa",
+    "onlyAliases": [
+      "Noah"
+    ]
+  },
+  "Mary@Mat.1.16-Act": {
+    "name": "Maria"
+  },
+  "Israel@Gen.25.26-Rev": {
+    "name": "Jakob",
+    "onlyAliases": [
+      "Israel"
+    ]
+  },
+  "Abiel@1Sa.9.1-1Ch": {
+    "name": "Abiel",
+    "onlyAliases": [],
+    "note": "Die Zuordnung weiterer Namen in den benjaminitischen Geschlechtsregistern ist umstritten."
+  },
+  "Zizah@1Ch.23.10-": {
+    "name": "Sisa"
+  },
+  "Barachel": {
+    "name": "Barachel"
+  },
+  "Seth": {
+    "name": "Set",
+    "onlyAliases": [
+      "Seth"
+    ]
+  },
+  "Phoebe": {
+    "name": "Phöbe"
+  },
+  "Pharaoh@1Ch.4.18": {
+    "name": "Pharao, Vater Bitjas",
+    "onlyAliases": [
+      "Pharao"
+    ],
+    "unnamed": true,
+    "note": "Der Text bezeichnet den Herrscher durch den ägyptischen Königstitel. Eine historische Identifizierung wird nicht vorausgesetzt."
+  },
+  "Pharaoh@1Ki.3.1-Sng": {
+    "name": "Pharao zur Zeit Salomos",
+    "onlyAliases": [
+      "Pharao"
+    ],
+    "unnamed": true,
+    "note": "Der Text bezeichnet den Herrscher durch den ägyptischen Königstitel. Eine historische Identifizierung wird nicht vorausgesetzt."
+  },
+  "Pharaoh@2Ki.18.21-Isa": {
+    "name": "Pharao zur Zeit Hiskias",
+    "onlyAliases": [
+      "Pharao"
+    ],
+    "unnamed": true,
+    "note": "Der Text bezeichnet den Herrscher durch den ägyptischen Königstitel. Eine historische Identifizierung wird nicht vorausgesetzt."
+  },
+  "Pharaoh@Exo.1.11-Heb": {
+    "name": "Pharao der Unterdrückung",
+    "onlyAliases": [
+      "Pharao"
+    ],
+    "unnamed": true,
+    "note": "Der Text bezeichnet den Herrscher durch den ägyptischen Königstitel. Eine historische Identifizierung wird nicht vorausgesetzt."
+  },
+  "Pharaoh@Exo.3.10-Rom": {
+    "name": "Pharao des Auszugs",
+    "onlyAliases": [
+      "Pharao"
+    ],
+    "unnamed": true,
+    "note": "Der Text bezeichnet den Herrscher durch den ägyptischen Königstitel. Eine historische Identifizierung wird nicht vorausgesetzt."
+  },
+  "Pharaoh@Gen.12.15-": {
+    "name": "Pharao zur Zeit Abrams",
+    "onlyAliases": [
+      "Pharao"
+    ],
+    "unnamed": true,
+    "note": "Der Text bezeichnet den Herrscher durch den ägyptischen Königstitel. Eine historische Identifizierung wird nicht vorausgesetzt."
+  },
+  "Pharaoh@Gen.37.36-Act": {
+    "name": "Pharao zur Zeit Josefs",
+    "onlyAliases": [
+      "Pharao"
+    ],
+    "unnamed": true,
+    "note": "Der Text bezeichnet den Herrscher durch den ägyptischen Königstitel. Eine historische Identifizierung wird nicht vorausgesetzt."
+  },
+  "Tabitha": {
+    "name": "Tabita",
+    "onlyAliases": [
+      "Tabea",
+      "Dorkas"
+    ]
+  },
+  "Appaim@1Ch.2.30-": {
+    "name": "Appaim",
+    "note": "Als Angehöriger des Geschlechtsregisters aufgeführt (1. Chronik 2,30–31). STEPBible klassifiziert die hebräische Namensform auch kollektiv."
+  },
+  "Shulammites@Sng.6.13": {
+    "name": "Sulamith",
+    "onlyAliases": [
+      "Schulammit",
+      "Schulamitin"
+    ],
+    "note": "Eine Frau wird im Hohenlied im Singular so angeredet. Ob Eigenname oder Herkunftsbezeichnung, bleibt offen."
+  },
+  "Beno@1Ch.24.26-": {
+    "name": "Beno",
+    "onlyAliases": [
+      "Benno"
+    ],
+    "description": "Die Vulgata nennt Benno in der Liste der Nachkommen Meraris als Sohn des Oziau (1. Chronik 24,26).",
+    "note": "Die hebräische Form benô kann „sein Sohn“ bedeuten. Luther 1912 und Menge lesen hier eine Verwandtschaftsangabe. Das Personenregister führt die Namenslesart unter Beno, die Vulgata schreibt Benno.",
+    "basisEdition": "vulgata"
+  }
+}
