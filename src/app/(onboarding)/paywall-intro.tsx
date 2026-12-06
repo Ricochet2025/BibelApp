@@ -2,7 +2,7 @@ import React from "react";
 import { View, Text, StyleSheet, Pressable, Platform } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import { useRouter } from "expo-router";
-import { colors, spacing } from "../../theme";
+import { spacing } from "../../theme";
 
 export default function PaywallIntroScreen() {
   const router = useRouter();
@@ -28,13 +28,13 @@ export default function PaywallIntroScreen() {
 }
 
 const styles = StyleSheet.create({
-  container: { flex: 1, backgroundColor: colors.background, padding: spacing.lg, justifyContent: "space-between" },
+  container: { flex: 1, backgroundColor: "#19181B", padding: spacing.lg, justifyContent: "space-between" },
   content: { flex: 1, justifyContent: "center", alignItems: "center" },
   title: {
     fontSize: 30,
     lineHeight: 38,
     fontWeight: "700",
-    color: colors.text,
+    color: "#F9F6ED",
     textAlign: "center",
     fontFamily: Platform.select({ ios: "Georgia", android: "serif", default: "serif" }),
     marginBottom: spacing.md,
@@ -42,7 +42,7 @@ const styles = StyleSheet.create({
   subtitle: {
     fontSize: 16,
     lineHeight: 23,
-    color: colors.textMuted,
+    color: "rgba(249,246,237,0.6)",
     textAlign: "center",
     marginBottom: spacing.xl,
   },
@@ -50,20 +50,20 @@ const styles = StyleSheet.create({
     flexDirection: "row",
     alignItems: "center",
     gap: spacing.md,
-    backgroundColor: colors.sage,
+    backgroundColor: "#242226",
     borderRadius: 20,
     borderWidth: 1,
-    borderColor: colors.border,
+    borderColor: "#3A3A3C",
     paddingVertical: spacing.lg,
     paddingHorizontal: spacing.xl,
   },
   badgeIcon: { fontSize: 36 },
-  badgeText: { fontSize: 18, fontWeight: "700", color: colors.primary, lineHeight: 24 },
+  badgeText: { fontSize: 18, fontWeight: "700", color: "#D9A441", lineHeight: 24 },
   button: {
-    backgroundColor: colors.primary,
+    backgroundColor: "#D9A441",
     borderRadius: 16,
     paddingVertical: spacing.md,
     alignItems: "center",
   },
-  buttonText: { color: "#fff", fontSize: 16, fontWeight: "700" },
+  buttonText: { color: "#241C0C", fontSize: 16, fontWeight: "700" },
 });

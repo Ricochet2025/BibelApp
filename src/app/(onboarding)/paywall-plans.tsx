@@ -2,7 +2,7 @@ import React, { useEffect, useRef, useState } from "react";
 import { View, Text, StyleSheet, Pressable, Platform, ScrollView, LayoutChangeEvent } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import { useRouter } from "expo-router";
-import { colors, spacing } from "../../theme";
+import { spacing } from "../../theme";
 import { useOnboarding } from "../../context/OnboardingContext";
 import { saveOnboardingProfile } from "../../lib/storage";
 
@@ -147,58 +147,58 @@ export default function PaywallPlansScreen() {
 }
 
 const styles = StyleSheet.create({
-  container: { flex: 1, backgroundColor: colors.background },
+  container: { flex: 1, backgroundColor: "#19181B" },
   body: { flex: 1, paddingHorizontal: spacing.lg, paddingTop: spacing.md },
   title: {
     fontSize: 24,
     lineHeight: 30,
     fontWeight: "700",
-    color: colors.text,
+    color: "#F9F6ED",
     fontFamily: Platform.select({ ios: "Georgia", android: "serif", default: "serif" }),
     marginBottom: spacing.sm,
   },
   bullets: { marginBottom: spacing.md, gap: 6 },
   bulletRow: { flexDirection: "row", alignItems: "flex-start", gap: spacing.sm },
-  bulletCheck: { color: colors.primary, fontWeight: "700", fontSize: 14, marginTop: 2 },
-  bulletText: { flex: 1, color: colors.textMuted, fontSize: 14, lineHeight: 19 },
+  bulletCheck: { color: "#D9A441", fontWeight: "700", fontSize: 14, marginTop: 2 },
+  bulletText: { flex: 1, color: "rgba(249,246,237,0.6)", fontSize: 14, lineHeight: 19 },
   plans: { gap: spacing.sm, marginBottom: spacing.md },
   plan: {
     borderWidth: 2,
-    borderColor: colors.border,
+    borderColor: "#3A3A3C",
     borderRadius: 16,
     padding: spacing.md,
-    backgroundColor: colors.surface,
+    backgroundColor: "#242226",
   },
-  planSelected: { borderColor: colors.primary, backgroundColor: colors.sage },
+  planSelected: { borderColor: "#D9A441", backgroundColor: "rgba(217,164,65,0.12)" },
   planBadge: {
     position: "absolute",
     top: -11,
     left: spacing.md,
-    backgroundColor: colors.primary,
+    backgroundColor: "#D9A441",
     borderRadius: 10,
     paddingHorizontal: spacing.sm,
     paddingVertical: 3,
   },
-  planBadgeText: { color: "#fff", fontSize: 11, fontWeight: "700" },
+  planBadgeText: { color: "#241C0C", fontSize: 11, fontWeight: "700" },
   planRow: { flexDirection: "row", justifyContent: "space-between", alignItems: "center" },
-  planLabel: { fontSize: 16, fontWeight: "700", color: colors.text },
-  planPrice: { fontSize: 16, fontWeight: "700", color: colors.primary },
-  planSub: { fontSize: 13, color: colors.textMuted, marginTop: 2 },
+  planLabel: { fontSize: 16, fontWeight: "700", color: "#F9F6ED" },
+  planPrice: { fontSize: 16, fontWeight: "700", color: "#D9A441" },
+  planSub: { fontSize: 13, color: "rgba(249,246,237,0.55)", marginTop: 2 },
   slider: { flexGrow: 0, marginTop: spacing.xs },
   slide: { alignItems: "center", paddingHorizontal: spacing.lg, paddingVertical: spacing.sm },
   slideIcon: { fontSize: 32, marginBottom: spacing.xs },
-  slideTitle: { fontSize: 15, fontWeight: "700", color: colors.text, marginBottom: 2, textAlign: "center" },
-  slideText: { fontSize: 13, lineHeight: 18, color: colors.textMuted, textAlign: "center" },
+  slideTitle: { fontSize: 15, fontWeight: "700", color: "#F9F6ED", marginBottom: 2, textAlign: "center" },
+  slideText: { fontSize: 13, lineHeight: 18, color: "rgba(249,246,237,0.55)", textAlign: "center" },
   dots: { flexDirection: "row", justifyContent: "center", gap: 6, marginTop: spacing.xs },
-  dot: { width: 6, height: 6, borderRadius: 3, backgroundColor: colors.border },
-  dotActive: { backgroundColor: colors.primary, width: 16 },
+  dot: { width: 6, height: 6, borderRadius: 3, backgroundColor: "#3A3A3C" },
+  dotActive: { backgroundColor: "#D9A441", width: 16 },
   button: {
-    backgroundColor: colors.primary,
+    backgroundColor: "#D9A441",
     borderRadius: 16,
     paddingVertical: spacing.md,
     alignItems: "center",
     marginHorizontal: spacing.lg,
     marginBottom: spacing.md,
   },
-  buttonText: { color: "#fff", fontSize: 16, fontWeight: "700" },
+  buttonText: { color: "#241C0C", fontSize: 16, fontWeight: "700" },
 });
