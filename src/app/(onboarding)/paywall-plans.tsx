@@ -90,17 +90,6 @@ export default function PaywallPlansScreen() {
 
         <View style={styles.plans}>
           <Pressable
-            style={[styles.plan, plan === "yearly" && styles.planSelected]}
-            onPress={() => setPlan("yearly")}
-          >
-            <View style={styles.planBadge}><Text style={styles.planBadgeText}>Am beliebtesten</Text></View>
-            <View style={styles.planRow}>
-              <Text style={styles.planLabel}>Jährlich</Text>
-              <Text style={styles.planPrice}>77 Cent / Woche</Text>
-            </View>
-            <Text style={styles.planSub}>entspricht 29,99 € im Jahr</Text>
-          </Pressable>
-          <Pressable
             style={[styles.plan, plan === "monthly" && styles.planSelected]}
             onPress={() => setPlan("monthly")}
           >
@@ -109,6 +98,17 @@ export default function PaywallPlansScreen() {
               <Text style={styles.planPrice}>2,99 € / Monat</Text>
             </View>
             <Text style={styles.planSub}>3 Tage kostenlos testen, danach monatlich kündbar</Text>
+          </Pressable>
+          <Pressable
+            style={[styles.plan, plan === "yearly" && styles.planSelected]}
+            onPress={() => setPlan("yearly")}
+          >
+            <View style={styles.planBadge}><Text style={styles.planBadgeText}>Am beliebtesten</Text></View>
+            <View style={styles.planRow}>
+              <Text style={styles.planLabel}>Jährlich</Text>
+              <Text style={styles.planPrice}>0,57 € / Woche</Text>
+            </View>
+            <Text style={styles.planSub}>entspricht 29,99 € im Jahr</Text>
           </Pressable>
         </View>
 
