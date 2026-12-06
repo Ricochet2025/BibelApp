@@ -1,9 +1,9 @@
 import React from "react";
 import { View, Text, StyleSheet, Pressable } from "react-native";
 import { useRouter } from "expo-router";
-import OnboardingScaffold from "../../components/onboarding/OnboardingScaffold";
-import { useOnboarding } from "../../context/OnboardingContext";
-import { colors, spacing } from "../../theme";
+import OnboardingScaffold from "../components/onboarding/OnboardingScaffold";
+import { useOnboarding } from "../context/OnboardingContext";
+import { colors, spacing } from "../theme";
 
 // Platzhalter-Icon-Stile – echte App-Icon-Assets kommen später vom Design.
 const iconOptions = [

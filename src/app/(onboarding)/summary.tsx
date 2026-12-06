@@ -9,8 +9,8 @@ export default function SummaryScreen() {
   const router = useRouter();
   const { data } = useOnboarding();
 
-  function finish() {
-    router.push("/(onboarding)/paywall-intro");
+  function next() {
+    router.push("/(onboarding)/source");
   }
 
   return (
@@ -20,12 +20,12 @@ export default function SummaryScreen() {
           Schön, dich kennenzulernen{data.name ? `, ${data.name}` : ""}!
         </Text>
         <Text style={styles.subtitle}>
-          Dein Profil ist eingerichtet. Du kannst alle Angaben jederzeit in den
-          Einstellungen anpassen oder löschen.
+          In den folgenden Fragen lernen wir dich noch etwas besser kennen, damit du
+          das beste Erlebnis mit der App bekommst.
         </Text>
       </View>
-      <Pressable style={styles.button} onPress={finish}>
-        <Text style={styles.buttonText}>Zur Bibel-App</Text>
+      <Pressable style={styles.button} onPress={next}>
+        <Text style={styles.buttonText}>Weiter</Text>
       </Pressable>
     </SafeAreaView>
   );

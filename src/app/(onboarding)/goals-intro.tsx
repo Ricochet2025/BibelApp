@@ -10,6 +10,8 @@ export default function GoalsIntroScreen() {
       title="Jetzt personalisieren wir deine Erfahrung"
       onContinue={() => router.push("/(onboarding)/goals")}
       backgroundImage={require("../../../assets/onboarding/faith-shepherd.webp")}
+      backgroundImageAspectRatio={2534 / 887}
+      backgroundImageFocalY={0.28}
     />
   );
 }

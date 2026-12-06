@@ -14,7 +14,7 @@ export default function ContentTypeScreen() {
       title="Welche Art von Inhalten bevorzugst du?"
       subtitle="Mehrfachauswahl möglich."
       step={7}
-      totalSteps={15}
+      totalSteps={13}
       primaryLabel="Weiter"
       onPrimaryPress={() => router.push("/(onboarding)/goals-intro")}
       onSkip={() => router.push("/(onboarding)/goals-intro")}

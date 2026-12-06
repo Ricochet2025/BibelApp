@@ -13,8 +13,8 @@ export default function HabitHelperScreen() {
     <OnboardingScaffold
       title="Was würde dir helfen, Glauben zur täglichen Gewohnheit zu machen?"
       subtitle="Mehrfachauswahl möglich."
-      step={14}
-      totalSteps={15}
+      step={12}
+      totalSteps={13}
       primaryLabel="Weiter"
       onPrimaryPress={() => router.push("/(onboarding)/verse-3")}
       onSkip={() => router.push("/(onboarding)/verse-3")}

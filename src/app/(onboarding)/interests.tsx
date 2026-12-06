@@ -14,7 +14,7 @@ export default function InterestsScreen() {
       title="Welche Themen interessieren dich?"
       subtitle="Optional – hilft uns, passende Verse & Lektionen vorzuschlagen."
       step={9}
-      totalSteps={15}
+      totalSteps={13}
       primaryLabel="Weiter"
       onPrimaryPress={() => router.push("/(onboarding)/struggling-with")}
       onSkip={() => router.push("/(onboarding)/struggling-with")}

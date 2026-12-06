@@ -2,8 +2,8 @@ import React from "react";
 import { View, Text, StyleSheet, Pressable } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import { useRouter } from "expo-router";
-import { useOnboarding } from "../../context/OnboardingContext";
-import { colors, spacing } from "../../theme";
+import { useOnboarding } from "../context/OnboardingContext";
+import { colors, spacing } from "../theme";
 
 const DAYS = ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"];
 

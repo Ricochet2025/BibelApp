@@ -53,7 +53,7 @@ export default function NotificationSetupScreen() {
       setNotificationPermissionGranted(false);
     } finally {
       setRequesting(false);
-      router.push("/(onboarding)/summary");
+      router.push("/(onboarding)/paywall-intro");
     }
   }
 
@@ -61,8 +61,8 @@ export default function NotificationSetupScreen() {
     <OnboardingScaffold
       title="Lass Gott dich zur richtigen Zeit finden"
       subtitle="Kurze Momente der Besinnung können viel für deinen Glauben bewirken."
-      step={15}
-      totalSteps={15}
+      step={13}
+      totalSteps={13}
       primaryLabel={requesting ? "Einen Moment …" : "Erlauben & speichern"}
       primaryDisabled={requesting}
       onPrimaryPress={allowAndSave}

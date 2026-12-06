@@ -1,9 +1,9 @@
 import React from "react";
 import { View, Text, StyleSheet, Pressable } from "react-native";
 import { useRouter } from "expo-router";
-import OnboardingScaffold from "../../components/onboarding/OnboardingScaffold";
-import { useOnboarding, TextSizePreference } from "../../context/OnboardingContext";
-import { colors, spacing } from "../../theme";
+import OnboardingScaffold from "../components/onboarding/OnboardingScaffold";
+import { useOnboarding, TextSizePreference } from "../context/OnboardingContext";
+import { colors, spacing } from "../theme";
 
 // Platzhalter-Looks: noch kein echtes Theming, nur die Vorlieben-Auswahl fürs Onboarding.
 const themeOptions: { value: string; label: string; swatch: string; sample: string }[] = [

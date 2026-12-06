@@ -14,7 +14,7 @@ export default function StrugglingWithScreen() {
       title="Womit kämpfst du gerade?"
       subtitle="Mehrfachauswahl möglich."
       step={10}
-      totalSteps={15}
+      totalSteps={13}
       primaryLabel="Weiter"
       onPrimaryPress={() => router.push("/(onboarding)/grateful-for")}
       onSkip={() => router.push("/(onboarding)/grateful-for")}

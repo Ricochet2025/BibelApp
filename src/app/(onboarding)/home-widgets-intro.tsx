@@ -1,8 +1,9 @@
 import React, { useEffect, useState } from "react";
-import { View, Text, StyleSheet, Pressable, Animated } from "react-native";
+import { View, Text, StyleSheet, Pressable, Animated, Platform } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import { useRouter } from "expo-router";
-import SkyBackground from "../../components/onboarding/SkyBackground";
+import { LinearGradient } from "expo-linear-gradient";
+import { BlurView } from "expo-blur";
 import { colors, spacing } from "../../theme";
 
 const DAYS = ["M", "D", "M", "D", "F", "S", "S"];
@@ -108,13 +109,35 @@ export default function HomeWidgetsIntroScreen() {
 
       <View style={styles.mockupWrap}>
         <View style={styles.mockup}>
-          <SkyBackground topColor="#2E2117" bottomColor="#E6B673">
-            <View style={styles.mockupContent}>
-              <Animated.View style={[styles.widgetCard, { opacity }]}>
-                {WIDGETS[index].render()}
-              </Animated.View>
+          <LinearGradient
+            colors={["#1B1A3B", "#3E2E6B", "#8A4F8F", "#E8A463"]}
+            locations={[0, 0.4, 0.72, 1]}
+            start={{ x: 0.15, y: 0 }}
+            end={{ x: 0.85, y: 1 }}
+            style={StyleSheet.absoluteFill}
+          />
+          <View style={styles.mockupContent}>
+            <View style={styles.lockClock}>
+              <Text style={styles.lockTime}>9:41</Text>
+              <Text style={styles.lockDate}>Montag, 6. Dezember</Text>
             </View>
-          </SkyBackground>
+
+            <Animated.View style={[styles.widgetCard, { opacity }]}>
+              <BlurView intensity={40} tint="dark" style={styles.widgetBlur}>
+                {WIDGETS[index].render()}
+              </BlurView>
+            </Animated.View>
+
+            <View style={styles.lockBottomRow}>
+              <View style={styles.lockIconCircle}>
+                <Text style={styles.lockIconGlyph}>🔦</Text>
+              </View>
+              <View style={styles.homeIndicator} />
+              <View style={styles.lockIconCircle}>
+                <Text style={styles.lockIconGlyph}>📷</Text>
+              </View>
+            </View>
+          </View>
         </View>
       </View>
 
@@ -156,21 +179,38 @@ const styles = StyleSheet.create({
     flex: 1,
     alignItems: "center",
     justifyContent: "flex-start",
-    paddingTop: spacing.xl,
+    paddingTop: spacing.lg,
     paddingHorizontal: spacing.md,
+    paddingBottom: spacing.sm,
+  },
+  lockClock: { alignItems: "center", marginBottom: spacing.md },
+  lockTime: {
+    fontSize: 44,
+    fontWeight: "600",
+    color: "#fff",
+    fontFamily: Platform.select({ ios: "System", android: "sans-serif", default: "system-ui" }),
+  },
+  lockDate: {
+    fontSize: 12,
+    fontWeight: "500",
+    color: "rgba(255,255,255,0.85)",
+    marginTop: 2,
   },
   widgetCard: {
     width: "100%",
-    backgroundColor: "rgba(253,251,246,0.96)",
     borderRadius: 18,
+    overflow: "hidden",
+  },
+  widgetBlur: {
     padding: spacing.sm + 2,
+    backgroundColor: "rgba(20,16,30,0.28)",
   },
   widgetRow: { flexDirection: "row", alignItems: "center", gap: spacing.sm },
   streakBadge: {
     width: 40,
     height: 40,
     borderRadius: 20,
-    backgroundColor: "#F1E4C8",
+    backgroundColor: "rgba(255,255,255,0.18)",
     alignItems: "center",
     justifyContent: "center",
   },
@@ -179,7 +219,7 @@ const styles = StyleSheet.create({
     width: 40,
     height: 40,
     borderRadius: 12,
-    backgroundColor: "#F1E4C8",
+    backgroundColor: "rgba(255,255,255,0.18)",
     alignItems: "center",
     justifyContent: "center",
   },
@@ -189,23 +229,47 @@ const styles = StyleSheet.create({
     fontSize: 10,
     fontWeight: "700",
     letterSpacing: 1,
-    color: colors.textMuted,
+    color: "rgba(255,255,255,0.75)",
     marginBottom: 4,
   },
-  widgetBody: { fontSize: 12, lineHeight: 16, color: colors.text, fontWeight: "600" },
+  widgetBody: { fontSize: 12, lineHeight: 16, color: "#fff", fontWeight: "600" },
   dayDots: { flexDirection: "row", gap: 4 },
   dayDot: {
     width: 16,
     height: 16,
     borderRadius: 8,
     borderWidth: 1,
-    borderColor: colors.border,
+    borderColor: "rgba(255,255,255,0.4)",
     alignItems: "center",
     justifyContent: "center",
   },
-  dayDotFilled: { backgroundColor: colors.accent, borderColor: colors.accent },
-  dayDotText: { fontSize: 8, fontWeight: "700", color: colors.textMuted },
-  dayDotTextFilled: { color: "#fff" },
+  dayDotFilled: { backgroundColor: "#fff", borderColor: "#fff" },
+  dayDotText: { fontSize: 8, fontWeight: "700", color: "rgba(255,255,255,0.75)" },
+  dayDotTextFilled: { color: "#2E2117" },
+  lockBottomRow: {
+    flex: 1,
+    width: "100%",
+    flexDirection: "row",
+    alignItems: "flex-end",
+    justifyContent: "space-between",
+    paddingBottom: spacing.xs,
+  },
+  lockIconCircle: {
+    width: 32,
+    height: 32,
+    borderRadius: 16,
+    backgroundColor: "rgba(255,255,255,0.18)",
+    alignItems: "center",
+    justifyContent: "center",
+  },
+  lockIconGlyph: { fontSize: 14 },
+  homeIndicator: {
+    width: 70,
+    height: 4,
+    borderRadius: 2,
+    backgroundColor: "rgba(255,255,255,0.7)",
+    marginBottom: 10,
+  },
   button: {
     backgroundColor: colors.primary,
     borderRadius: 16,

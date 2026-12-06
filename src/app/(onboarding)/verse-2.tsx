@@ -9,7 +9,7 @@ export default function Verse2Screen() {
     <TypewriterVerse
       verse="Sei stark und mutig! Fürchte dich nicht, denn der Herr, dein Gott, ist mit dir in allem, was du tun wirst."
       reference="Josua 1,9"
-      onContinue={() => router.push("/(onboarding)/appearance")}
+      onContinue={() => router.push("/(onboarding)/habit-helper")}
     />
   );
 }

@@ -14,7 +14,7 @@ export default function GoalsScreen() {
       title="Warum möchtest du die App nutzen?"
       subtitle="Mehrfachauswahl möglich."
       step={8}
-      totalSteps={15}
+      totalSteps={13}
       primaryLabel="Weiter"
       primaryDisabled={data.goals.length === 0}
       onPrimaryPress={() => router.push("/(onboarding)/interests")}
