@@ -9,6 +9,7 @@ import { spacing } from "../../theme";
 type Props = {
   eyebrow?: string;
   title?: string;
+  compactTitle?: boolean;
   subtitle?: string;
   hint?: string;
   buttonLabel?: string;
@@ -20,6 +21,7 @@ type Props = {
 export default function SectionIntro({
   eyebrow,
   title,
+  compactTitle,
   subtitle,
   hint,
   buttonLabel = "Weiter",
@@ -54,7 +56,9 @@ export default function SectionIntro({
           <View style={styles.imageSpacer} />
           <View style={styles.bottomContent}>
             {eyebrow ? <Text style={styles.eyebrow}>{eyebrow}</Text> : null}
-            {title ? <Text style={styles.title}>{title}</Text> : null}
+            {title ? (
+              <Text style={[styles.title, compactTitle && styles.titleCompact]}>{title}</Text>
+            ) : null}
             {subtitle ? <Text style={styles.subtitle}>{subtitle}</Text> : null}
             {hint ? <Text style={styles.hint}>{hint}</Text> : null}
           </View>
@@ -108,6 +112,12 @@ const styles = StyleSheet.create({
     color: "#FFF8EC",
     fontFamily: Platform.select({ ios: "Georgia", android: "serif", default: "serif" }),
     marginBottom: spacing.sm,
+  },
+  titleCompact: {
+    fontSize: 17,
+    lineHeight: 24,
+    fontWeight: "500",
+    fontFamily: Platform.select({ ios: "System", android: "sans-serif", default: "system-ui" }),
   },
   subtitle: {
     fontSize: 16,

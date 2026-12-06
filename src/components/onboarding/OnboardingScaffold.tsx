@@ -81,7 +81,7 @@ export default function OnboardingScaffold({
 }
 
 const styles = StyleSheet.create({
-  container: { flex: 1, backgroundColor: colors.background },
+  container: { flex: 1, backgroundColor: colors.paper },
   header: {
     flexDirection: "row",
     alignItems: "center",
