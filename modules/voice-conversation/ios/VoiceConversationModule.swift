@@ -14,6 +14,8 @@ public final class VoiceConversationModule: Module {
   private var request: SFSpeechAudioBufferRecognitionRequest?
   private var recognition: SFSpeechRecognitionTask?
   private var player: AVAudioPlayerNode?
+  private let media = ReplyPlayback()
+  private var reading = false
   private var timer: Timer?
   private var silence: Timer?
   private var generation = 0
@@ -45,8 +47,16 @@ public final class VoiceConversationModule: Module {
         }
       }
     }.runOnQueue(.main)
-    AsyncFunction("play") { (encoded: String) throws in
-      guard self.active, let bytes = Data(base64Encoded: encoded) else { return }
+    AsyncFunction("readAloud") { (text: String, encoded: String?) throws in
+      self.close()
+      try self.independentPlayback(encoded.flatMap { Data(base64Encoded: $0) }, text: text)
+    }.runOnQueue(.main)
+    AsyncFunction("play") { (encoded: String, text: String) throws in
+      guard self.active else { throw voiceError("Das Sprachgespräch wurde beendet.") }
+      guard !encoded.isEmpty, let bytes = Data(base64Encoded: encoded), bytes.count.isMultiple(of: 2) else {
+        try self.independentPlayback(nil, text: text)
+        return
+      }
       guard let format = AVAudioFormat(standardFormatWithSampleRate: 24000, channels: 1), bytes.count >= 2,
             let buffer = AVAudioPCMBuffer(pcmFormat: format, frameCapacity: AVAudioFrameCount(bytes.count / 2)),
             let samples = buffer.floatChannelData?[0] else { throw voiceError("Die Sprachausgabe war leer.") }
@@ -56,7 +66,8 @@ public final class VoiceConversationModule: Module {
           samples[index] = Float(raw.loadUnaligned(fromByteOffset: index * 2, as: Int16.self)) / 32768
         }
       }
-      try self.listen(playback: buffer)
+      do { try self.listen(playback: buffer, spokenText: text, pcm: bytes) }
+      catch { try self.independentPlayback(bytes, text: text) }
     }.runOnQueue(.main)
     AsyncFunction("listen") { self.resumeListening() }.runOnQueue(.main)
     AsyncFunction("pause") {
@@ -68,7 +79,30 @@ public final class VoiceConversationModule: Module {
     OnDestroy { DispatchQueue.main.async { self.close() } }
   }
 
-  private func listen(playback: AVAudioPCMBuffer? = nil) throws {
+  private func independentPlayback(_ pcm: Data?, text: String) throws {
+    stopOutput()
+    stopInput()
+    reading = true
+    do {
+      try media.start(pcm: pcm, text: text, level: { [weak self] value in
+        self?.sendEvent("voice", ["level": value])
+      }, finished: { [weak self] success in
+        guard let self else { return }
+        self.reading = false
+        if !success {
+          self.close()
+          self.sendEvent("voice", ["error": "Die Wiedergabe wurde unterbrochen.", "reading": false])
+        } else if self.active { self.resumeListening() }
+        else {
+          try? AVAudioSession.sharedInstance().setActive(false, options: .notifyOthersOnDeactivation)
+          self.sendEvent("voice", ["reading": false])
+        }
+      })
+      sendEvent("voice", active ? ["state": "speaking"] : ["reading": true])
+    } catch { close(); throw error }
+  }
+
+  private func listen(playback: AVAudioPCMBuffer? = nil, spokenText: String = "", pcm: Data? = nil) throws {
     stopOutput()
     stopInput()
     guard active else { return }
@@ -79,6 +113,9 @@ public final class VoiceConversationModule: Module {
     let session = AVAudioSession.sharedInstance()
     try session.setCategory(.playAndRecord, mode: .voiceChat, options: [.defaultToSpeaker, .allowBluetoothHFP])
     try session.setActive(true)
+    if session.currentRoute.outputs.contains(where: { $0.portType == .builtInReceiver }) {
+      try session.overrideOutputAudioPort(.speaker)
+    }
     let inputEngine = AVAudioEngine()
     let node = inputEngine.inputNode
     // Put microphone and playback in the same voice-processing graph so the
@@ -103,6 +140,7 @@ public final class VoiceConversationModule: Module {
     text = ""
     node.installTap(onBus: 0, bufferSize: 1024, format: format) { buffer, _ in input.append(buffer) }
     try inputEngine.start()
+    let playbackStarted = ProcessInfo.processInfo.systemUptime
     if let playback, let output = player {
       output.scheduleBuffer(playback, completionCallbackType: .dataPlayedBack) { [weak self, weak output] _ in
         DispatchQueue.main.async {
@@ -113,8 +151,15 @@ public final class VoiceConversationModule: Module {
       output.play()
       sendEvent("voice", ["state": "speaking"])
       timer = Timer.scheduledTimer(withTimeInterval: 0.06, repeats: true) { [weak self] _ in
-        guard let self, let rendered = output.lastRenderTime, let moment = output.playerTime(forNodeTime: rendered),
-              let samples = playback.floatChannelData?[0] else { return }
+        guard let self, self.player === output else { return }
+        guard let rendered = output.lastRenderTime, let moment = output.playerTime(forNodeTime: rendered),
+              moment.sampleRate > 0, moment.sampleTime > 0, let samples = playback.floatChannelData?[0] else {
+          if ProcessInfo.processInfo.systemUptime - playbackStarted > 1 {
+            do { try self.independentPlayback(pcm, text: spokenText) }
+            catch { self.sendEvent("voice", ["error": "Die Stimme konnte nicht abgespielt werden."]) }
+          }
+          return
+        }
         let start = max(0, Int(Double(moment.sampleTime) * playback.format.sampleRate / moment.sampleRate))
         let end = min(start + 1024, Int(playback.frameLength))
         guard start < end else { return }
@@ -128,12 +173,19 @@ public final class VoiceConversationModule: Module {
       DispatchQueue.main.async {
         guard let self, self.request === input, self.active else { return }
         if let result {
-          if self.player != nil && result.bestTranscription.formattedString.isEmpty { return }
-          self.text = result.bestTranscription.formattedString
-          if self.player != nil && !self.text.isEmpty {
+          let heard = result.bestTranscription.formattedString
+          if self.player != nil {
+            // Reject loudspeaker echo and spurious first hypotheses. Explicit
+            // stop commands can still interrupt the reply with a single word.
+            let words = Self.words(heard)
+            let command = ["stopp", "stop", "halt", "warte"].contains(words)
+            guard !words.isEmpty, command || (ProcessInfo.processInfo.systemUptime - playbackStarted > 0.45
+                  && words.split(separator: " ").count >= 2 && !(" " + Self.words(spokenText) + " ").contains(" " + words + " "))
+            else { return }
             self.stopOutput()
             self.sendEvent("voice", ["state": "listening"])
           }
+          self.text = heard
           self.sendEvent("voice", ["partial": self.text])
           self.silence?.invalidate()
           if result.isFinal { self.finishInput(); return }
@@ -148,6 +200,10 @@ public final class VoiceConversationModule: Module {
         }
       }
     }
+  }
+
+  private static func words(_ value: String) -> String {
+    value.lowercased().split(whereSeparator: { !$0.isLetter && !$0.isNumber }).joined(separator: " ")
   }
 
   private func finishInput() {
@@ -174,6 +230,8 @@ public final class VoiceConversationModule: Module {
   }
 
   private func stopOutput() {
+    media.stop()
+    reading = false
     timer?.invalidate()
     timer = nil
     let previous = player
@@ -192,7 +250,7 @@ public final class VoiceConversationModule: Module {
 
   private func close() {
     generation += 1
-    let wasActive = active
+    let wasActive = active || reading
     active = false
     stopInput()
     stopOutput()

@@ -74,9 +74,13 @@ class ChatContract(unittest.TestCase):
         self.assertEqual((speech["input"], speech["voice"], speech["response_format"]), ("Ich höre dir zu.", "onyx", "pcm"))
         self.assertIn("behutsam", speech["instructions"])
         self.assertNotIn("Heute fehlt", speech["instructions"])
-        self.assertEqual(self.post(speak=True).json()["audio"], None)
+        limited_voice = self.post(speak=True).json()
+        self.assertIsNone(limited_voice["audio"])
+        self.assertNotIn("guthaben", limited_voice["voiceNotice"].lower())
         self.assertEqual(len(self.outgoing), 3)
-        self.assertEqual(self.post().status_code, 429)
+        limited_text = self.post()
+        self.assertEqual(limited_text.status_code, 429)
+        self.assertNotIn("guthaben", limited_text.json()["detail"].lower())
 
     def test_exact_citation_and_provider_contract(self):
         reply = self.post(history=[{"role": "user", "text": "Was ist ein Psalm?"}])

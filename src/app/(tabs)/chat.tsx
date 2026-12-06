@@ -43,6 +43,8 @@ function Chat() {
   const [voice, setVoice] = useState<"off" | "starting" | "listening" | "thinking" | "speaking" | "muted">("off");
   const [tone, setTone] = useState<Tone>("calm");
   const [partial, setPartial] = useState("");
+  const [reading, setReading] = useState<Turn | null>(null);
+  const lastRecording = useRef<{ turn: Turn; audio: string } | null>(null);
   const engaged = useRef(false);
   const [turns, setTurns] = useState<Turn[]>([]);
   const [draft, setDraft] = useState("");
@@ -53,15 +55,27 @@ function Chat() {
   const stop = useCallback(() => {
     engaged.current = false;
     request.current?.abort(); request.current = null;
-    setPending(false); setPartial(""); setVoice("off");
+    setPending(false); setPartial(""); setVoice("off"); setReading(null);
     void voiceBridge?.stop();
-  }, [setPartial, setVoice, setPending]);
+  }, [setPartial, setVoice, setPending, setReading]);
   useFocusEffect(useCallback(() => {
     const sub = AppState.addEventListener("change", state => { if (state === "background") stop(); });
     return () => { sub.remove(); stop(); };
   }, [stop]));
 
-  function clear() { stop(); setTurns([]); setDraft(""); setError(""); }
+  function clear() {
+    stop(); lastRecording.current = null; setTurns([]); setDraft(""); setError("");
+    router.navigate("/(tabs)");
+  }
+  async function readAloud(turn: Turn) {
+    if (!voiceBridge || engaged.current) return;
+    setError("");
+    if (reading === turn) { setReading(null); await voiceBridge.stop(); return; }
+    setReading(turn);
+    const cached = lastRecording.current;
+    try { await voiceBridge.readAloud(turn.text, cached?.turn === turn ? cached.audio : null); }
+    catch { setReading(null); setError("Die Antwort konnte nicht vorgelesen werden."); }
+  }
   async function send(question = draft.trim(), spoken = false) {
     if (!question || !consent || request.current) return;
     if (question.length > 1200) { stop(); setError("Die Nachricht ist zu lang. Bitte fasse dich etwas kürzer."); return; }
@@ -80,14 +94,19 @@ function Chat() {
           history: turns.slice(-6).map(({ role, text }) => ({ role, text: text.slice(0, 1600) })) }),
       });
       const value = await result.json().catch(() => null);
-      if (!result.ok) throw new Error(typeof value?.detail === "string" ? value.detail : "Der Bibelserver konnte die Frage nicht beantworten.");
+      if (!result.ok) {
+        const message = result.status === 429 || result.status >= 500 ? "Die Begleitung ist gerade nicht verfügbar. Versuche es später erneut."
+          : typeof value?.detail === "string" ? value.detail : "Die Nachricht konnte nicht gesendet werden.";
+        throw new Error(message);
+      }
       const answer = checkedAnswer(value);
       if (request.current !== controller) return;
       setTurns((prior) => [...prior, { role: "user", text: question }, answer]); setDraft(""); setPartial("");
       if (spoken && engaged.current) {
         setTone(Object.hasOwn(toneColors, value.tone) ? value.tone : "calm");
-        if (typeof value.audio === "string" && value.audio) await voiceBridge?.play(value.audio);
-        else { stop(); setError(value.voiceNotice ?? "Die Sprachausgabe ist gerade nicht verfügbar."); }
+        const audio = typeof value.audio === "string" ? value.audio : "";
+        if (audio) lastRecording.current = { turn: answer, audio };
+        await voiceBridge?.play(audio, answer.text);
       }
     } catch (e) {
       if (request.current !== controller) return;
@@ -103,14 +122,17 @@ function Chat() {
   }
   async function startVoice() {
     if (!voiceBridge || !consent || engaged.current || request.current) return;
-    engaged.current = true; setVoice("starting"); setError(""); setTone("calm");
+    engaged.current = true; setReading(null); setVoice("starting"); setError(""); setTone("calm");
     try { await voiceBridge.start(); }
     catch (e) { if (engaged.current) { stop(); setError(e instanceof Error ? e.message : "Das Mikrofon konnte nicht starten."); } }
   }
   const receive = useRef<(e: VoiceEvent) => void>(() => {});
   useEffect(() => {
     receive.current = e => {
-      if (!engaged.current) return;
+      if (!engaged.current) {
+        if (e.reading === false) { setReading(null); if (e.error) setError(e.error); }
+        return;
+      }
       if (e.error) { stop(); setError(e.error); }
       else if (e.utterance) void send(e.utterance, true);
       else if (e.state) { setVoice(e.state); setPartial(""); }
@@ -147,14 +169,21 @@ function Chat() {
               </Text>
             </View>;
           })}
+          {voiceBridge && voice === "off" && turn.role === "assistant" && <Pressable accessibilityRole="button"
+            accessibilityLabel={reading === turn ? "Vorlesen beenden" : "Antwort vorlesen"} style={styles.smallButton} onPress={() => void readAloud(turn)}>
+            <Text style={styles.link}>{reading === turn ? "Vorlesen beenden" : "Anhören"}</Text>
+          </Pressable>}
         </View>)}
-        {pending && voice === "off" && <View accessibilityLiveRegion="polite" style={styles.wait}><ActivityIndicator color={colors.primary} /><Text style={styles.label}>Antwort wird vorbereitet …</Text></View>}
+        {pending && voice === "off" && <ActivityIndicator accessibilityLabel="Antwort wird vorbereitet" color={colors.primary} />}
         {!!error && <Text accessibilityRole="alert" style={styles.error}>{error}</Text>}
       </ScrollView>
       {voice !== "off" && <View style={styles.voicePanel}>
-        <VoiceCross tone={tone} speaking={voice === "speaking"} />
-        <Text accessibilityLiveRegion="polite" style={styles.title}>{voiceLabel}</Text>
-        {!!partial && <Text style={styles.body} numberOfLines={3}>{partial}</Text>}
+        <View accessible={voice === "thinking"} accessibilityRole={voice === "thinking" ? "progressbar" : undefined}
+          accessibilityLabel={voice === "thinking" ? "Antwort wird vorbereitet" : undefined}>
+          <VoiceCross tone={tone} speaking={voice === "speaking"} thinking={voice === "thinking"} />
+        </View>
+        {voice !== "thinking" && <Text accessibilityLiveRegion="polite" style={styles.title}>{voiceLabel}</Text>}
+        {voice === "listening" && !!partial && <Text style={styles.body} numberOfLines={3}>{partial}</Text>}
         <View style={styles.composer}>
           {(voice === "listening" || voice === "speaking" || voice === "muted") && <Pressable accessibilityRole="button" style={styles.smallButton}
             onPress={() => {
@@ -170,13 +199,18 @@ function Chat() {
         <Pressable accessibilityRole="button" accessibilityState={{ disabled: pending || !draft.trim() }} disabled={pending || !draft.trim()}
           style={[styles.primary, (pending || !draft.trim()) && styles.disabled]} onPress={() => void send()}><Text style={styles.primaryText}>Senden</Text></Pressable>
         {voiceBridge && <Pressable accessibilityRole="button" accessibilityLabel="Sprachchat starten" disabled={pending}
-          onPress={() => void startVoice()} style={styles.smallButton}><Text style={styles.link}>Sprachchat</Text></Pressable>}
+          accessibilityHint="Öffnet das Sprachgespräch" accessibilityState={{ disabled: pending }} onPress={() => void startVoice()}
+          style={({ pressed }) => [styles.voiceButton, (pressed || pending) && styles.disabled]}>
+          {[10, 22, 16, 8].map((height) => <View accessible={false} key={height} style={[styles.voiceBar, { height }]} />)}
+        </Pressable>}
       </View>}
     </KeyboardAvoidingView>
   </SafeAreaView>;
 }
 
 const useStyles = createThemedStyles((colors) => StyleSheet.create({
+  voiceButton: { width: 46, height: 46, borderRadius: 23, backgroundColor: colors.primary, alignItems: "center", justifyContent: "center", flexDirection: "row", gap: 3 },
+  voiceBar: { width: 3, borderRadius: 2, backgroundColor: colors.light },
   voicePanel: { flex: 1, justifyContent: "center", alignItems: "center", paddingHorizontal: spacing.md, backgroundColor: colors.paper },
   page: { flex: 1, backgroundColor: colors.background },
   header: { flexDirection: "row", justifyContent: "space-between", alignItems: "center", paddingHorizontal: spacing.lg, paddingVertical: spacing.sm },

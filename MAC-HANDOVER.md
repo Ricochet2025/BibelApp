@@ -1,5 +1,11 @@
 # Auf dem Mac weiterarbeiten
 
+## 6. Dezember 2026 · Build 15
+
+„Bibel-App Test“ 1.0.0 (15) ist auf Saschas iPhone 16 Pro installiert und gestartet. In der Begleitung öffnet der runde Button mit vier Balken den Sprachchat. Während die Antwort entsteht, kreist ein Lichtpunkt um das Kreuz. „Beenden“ löscht das Gespräch und öffnet „Heute“. Bei erschöpftem Testkontingent zeigt die App einen allgemeinen Verfügbarkeitshinweis.
+
+Der Sprachchat kann eine KI-Aufnahme auch bei ausgefallener Mikrofonerkennung abspielen. Fehlt die Aufnahme, liest iOS den Antworttext vor. Im Simulator lief eine echte, 7,35 Sekunden lange KI-Aufnahme bis zum Ende über den Lautsprecherausgang. Auch das Vorlesen mit der deutschen Gerätestimme wurde dort abgeschlossen. Die hörbare Wiedergabe am physischen iPhone ist noch offen.
+
 ## 6. Dezember 2026 · Build 14
 
 „Bibel-App Test“ 1.0.0 (14) wurde auf Saschas iPhone 16 Pro installiert. Die Versionsabfrage am Gerät und der Start waren erfolgreich. Unter „Profil → Chat & Sprache“ lassen sich die Freigabe zur Übermittlung an OpenAI sowie die optionalen religiösen Sichtweisen bis zum Widerruf speichern. Neue Installationen erreichen diese Einstellungen im Onboarding.

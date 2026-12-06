@@ -149,9 +149,9 @@ async def ask_model(client, model, body, witnesses, studies, terms, people):
         raise HTTPException(504, "Die Antwort hat zu lange gedauert.") from None
     except APIStatusError as error:
         if error.code == "insufficient_quota":
-            raise HTTPException(503, "Das OpenAI-Projekt hat kein verfügbares API-Guthaben.") from None
+            raise HTTPException(503, "Die Begleitung ist gerade nicht verfügbar. Versuche es später erneut.") from None
         if error.status_code in (401, 403, 404):
-            raise HTTPException(503, "Der Modellzugang des OpenAI-Projekts muss geprüft werden.") from None
+            raise HTTPException(503, "Die Begleitung ist gerade nicht verfügbar. Versuche es später erneut.") from None
         if error.status_code == 429:
             raise HTTPException(503, "OpenAI ist gerade ausgelastet. Bitte versuche es später erneut.") from None
         raise HTTPException(502, "Der Bibelchat konnte gerade keine Antwort abrufen.") from None
@@ -223,7 +223,7 @@ def create_app(budget=None, client_factory=None):
         if body.perspectives and not body.perspectiveConsent:
             raise HTTPException(403, "Für diese Gesprächsperspektiven fehlt die separate Zustimmung.")
         if request.app.state.client is None:
-            raise HTTPException(503, "Der OpenAI-Zugang für den Bibelchat ist noch nicht eingerichtet.")
+            raise HTTPException(503, "Die Begleitung ist gerade nicht verfügbar. Versuche es später erneut.")
         previous = next((t.text for t in reversed(body.history) if t.role == "user"), "")
         try:
             terms = match_terms(body.question)
@@ -243,7 +243,7 @@ def create_app(budget=None, client_factory=None):
         except (sqlite3.Error, psycopg.Error):
             raise HTTPException(503, "Die Datenbank des Bibelchats ist gerade nicht erreichbar.") from None
         if not available:
-            raise HTTPException(429, "Das Testguthaben für den Bibelchat ist aufgebraucht.")
+            raise HTTPException(429, "Die Begleitung ist gerade nicht verfügbar. Versuche es später erneut.")
         studies = []
         if body.includeCommentary:
             studies = select_studies(query, witnesses, topic_refs, body.perspectives, body.question)
@@ -251,7 +251,7 @@ def create_app(budget=None, client_factory=None):
         if body.speak:
             try:
                 if not await run_in_threadpool(budget.reserve):
-                    reply.voiceNotice = "Die Textantwort ist da. Für die Stimme ist das Testguthaben aufgebraucht."
+                    reply.voiceNotice = "Die Sprachausgabe ist gerade nicht verfügbar."
                 else:
                     async with asyncio.timeout(TIMEOUT):
                         speech = await request.app.state.client.audio.speech.create(

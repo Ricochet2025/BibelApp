@@ -57,7 +57,7 @@ Für den Chat speichert der Server ausschließlich den Verbrauchszähler. Bei ge
 
 ## Persönliche Gespräche und iPhone-Sprachchat
 
-Bei persönlichen Anliegen kann die KI frei und ohne Versangabe antworten. Für Bibelauslegungen prüft der Server weiter die Belegverse. Mit `speak: true` kann der Client die Antwort zusätzlich als Base64-kodiertes Mono-PCM (24 kHz, 16 Bit Little Endian) anfordern. Das iPhone liefert ein lokal erkanntes Transkript. Pro Gesprächsbeitrag reserviert der Server einen Modellaufruf für den Text und einen weiteren für die verlangte Sprachausgabe. Bei erschöpftem Stimmkontingent bleibt die Textantwort lesbar. Die KI wählt eine von vier Sprechweisen; die konkreten Regieanweisungen stammen vom Server.
+Bei persönlichen Anliegen kann die KI frei und ohne Versangabe antworten. Für Bibelauslegungen prüft der Server weiter die Belegverse. Mit `speak: true` kann der Client die Antwort zusätzlich als Base64-kodiertes Mono-PCM (24 kHz, 16 Bit Little Endian) anfordern. Das iPhone liefert ein lokal erkanntes Transkript. Pro Gesprächsbeitrag reserviert der Server einen Modellaufruf für den Text und einen weiteren für die verlangte Sprachausgabe. Ist die serverseitige Stimme zeitweise nicht verfügbar, kann das iPhone die erhaltene Antwort lokal vorlesen. „Anhören“ spielt die letzte verfügbare Aufnahme erneut ab und verwendet für reine Textantworten die deutsche Gerätestimme. Die KI wählt eine von vier Sprechweisen; die konkreten Regieanweisungen stammen vom Server.
 
 ## Bibelglossar
 
