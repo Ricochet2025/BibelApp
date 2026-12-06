@@ -22,14 +22,13 @@ export default function WelcomeScreen() {
       />
       <SafeAreaView style={styles.container}>
         <View style={styles.content}>
-          <Text style={styles.eyebrow}>BIBEL · APP</Text>
           <Text style={styles.title}>Näher bei{"\n"}Gottes Wort</Text>
           <Text style={styles.subtitle}>
-            Dein Begleiter für Bibellese, Gebet{"\n"}und geistliches Wachstum.
+            Bibel verstehen, tägliches Gebet{"\n"}und Glauben stärken.
           </Text>
         </View>
         <View style={styles.footer}>
-          <Pressable style={styles.button} onPress={() => router.push("/(onboarding)/intro")}>
+          <Pressable style={styles.button} onPress={() => router.push("/(onboarding)/journey-verse")}>
             <Text style={styles.buttonText}>Weiter</Text>
           </Pressable>
           <Text style={styles.legal}>
@@ -55,13 +54,7 @@ const styles = StyleSheet.create({
   content: {
     flex: 1,
     justifyContent: "flex-end",
-  },
-  eyebrow: {
-    fontSize: 13,
-    fontWeight: "700",
-    letterSpacing: 2,
-    color: "rgba(255,255,255,0.75)",
-    marginBottom: spacing.md,
+    marginBottom: spacing.xl,
   },
   title: {
     fontSize: 42,
