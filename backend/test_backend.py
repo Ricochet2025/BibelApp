@@ -73,6 +73,7 @@ class ChatContract(unittest.TestCase):
         speech = self.outgoing[-1]
         self.assertEqual((speech["input"], speech["voice"], speech["response_format"]), ("Ich höre dir zu.", "onyx", "pcm"))
         self.assertIn("behutsam", speech["instructions"])
+        self.assertIn("freundlich", speech["instructions"])
         self.assertNotIn("Heute fehlt", speech["instructions"])
         limited_voice = self.post(speak=True).json()
         self.assertIsNone(limited_voice["audio"])
@@ -81,6 +82,15 @@ class ChatContract(unittest.TestCase):
         limited_text = self.post()
         self.assertEqual(limited_text.status_code, 429)
         self.assertNotIn("guthaben", limited_text.json()["detail"].lower())
+
+    def test_missing_reference_can_be_spoken_without_a_text_model_call(self):
+        with patch("backend.app.find_witnesses", return_value=[]):
+            reply = self.post(question="Psalm 999,1", speak=True)
+        self.assertEqual(reply.status_code, 200)
+        self.assertEqual(reply.json()["audio"], "AAE=")
+        self.assertEqual(len(self.outgoing), 1)
+        self.assertEqual(self.outgoing[0]["input"], reply.json()["answer"])
+        self.assertEqual(self.outgoing[0]["voice"], "onyx")
 
     def test_exact_citation_and_provider_contract(self):
         reply = self.post(history=[{"role": "user", "text": "Was ist ein Psalm?"}])

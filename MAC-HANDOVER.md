@@ -1,5 +1,11 @@
 # Auf dem Mac weiterarbeiten
 
+## 6. Dezember 2026 · Build 16
+
+„Bibel-App Test“ 1.0.0 (16) ist auf Saschas iPhone 16 Pro installiert und gestartet. Der Sprachchat pausiert das Mikrofon während der Antwort und spielt die Onyx-Aufnahme über denselben Audioplayer wie „Anhören“. Nach dem letzten Ton oder einem Tipp auf „Unterbrechen“ wird das Mikrofon wieder aktiv. Die freundliche, sonore Grundstimme bleibt auch bei wechselnder Sprechweise erhalten. Jede gesprochene Antwort lässt sich im Verlauf in ihrer Originalaufnahme erneut anhören.
+
+Ein separater Test mit dem Audioplayer aus Build 16 spielte auf diesem iPhone nach dem Wechsel aus dem Mikrofonmodus zwei Testaufnahmen und anschließend die erste erneut ab. Alle drei Durchgänge erreichten das Ende mit messbarem Pegel am eingebauten Lautsprecherausgang. Die Chatoberfläche wurde mit zwei simulierten Sprachbeiträgen und einer fehlenden Aufnahme geprüft. Der persönliche Höreindruck im Gespräch steht noch aus.
+
 ## 6. Dezember 2026 · Build 15
 
 „Bibel-App Test“ 1.0.0 (15) ist auf Saschas iPhone 16 Pro installiert und gestartet. In der Begleitung öffnet der runde Button mit vier Balken den Sprachchat. Während die Antwort entsteht, kreist ein Lichtpunkt um das Kreuz. „Beenden“ löscht das Gespräch und öffnet „Heute“. Bei erschöpftem Testkontingent zeigt die App einen allgemeinen Verfügbarkeitshinweis.

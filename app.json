@@ -16,7 +16,7 @@
         "NSSpeechRecognitionUsageDescription": "Dein iPhone wandelt deine gesprochenen Nachrichten auf dem Gerät in Text um.",
         "UIStatusBarHidden": true
       },
-      "buildNumber": "15"
+      "buildNumber": "16"
     },
     "android": {
       "adaptiveIcon": {

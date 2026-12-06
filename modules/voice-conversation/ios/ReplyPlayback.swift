@@ -9,15 +9,16 @@ final class ReplyPlayback: NSObject, AVAudioPlayerDelegate, AVSpeechSynthesizerD
   private var completion: ((Bool) -> Void)?
   private var meter: Timer?
 
-  func start(pcm: Data?, text: String, level: @escaping (Float) -> Void,
+  func start(recording: URL?, text: String, level: @escaping (Float) -> Void,
              finished: @escaping (Bool) -> Void) throws {
     stop()
     let session = AVAudioSession.sharedInstance()
+    if session.category == .playAndRecord { try session.setActive(false) }
     try session.setCategory(.playback, mode: .spokenAudio)
     try session.setActive(true)
     completion = finished
-    if let pcm, !pcm.isEmpty, pcm.count.isMultiple(of: 2) {
-      let output = try AVAudioPlayer(data: Self.wave(pcm))
+    if let recording {
+      let output = try AVAudioPlayer(contentsOf: recording)
       audio = output
       output.delegate = self
       output.isMeteringEnabled = true
@@ -38,18 +39,6 @@ final class ReplyPlayback: NSObject, AVAudioPlayerDelegate, AVSpeechSynthesizerD
       utterance = phrase
       speech.speak(phrase)
     }
-  }
-
-  private static func wave(_ pcm: Data) -> Data {
-    var data = Data()
-    func tag(_ label: String) { data.append(contentsOf: label.utf8) }
-    func number<T: FixedWidthInteger>(_ value: T) {
-      withUnsafeBytes(of: value.littleEndian) { data.append(contentsOf: $0) }
-    }
-    tag("RIFF"); number(UInt32(36 + pcm.count)); tag("WAVE"); tag("fmt "); number(UInt32(16))
-    number(UInt16(1)); number(UInt16(1)); number(UInt32(24000)); number(UInt32(48000))
-    number(UInt16(2)); number(UInt16(16)); tag("data"); number(UInt32(pcm.count)); data.append(pcm)
-    return data
   }
 
   func stop() {
@@ -78,5 +67,45 @@ final class ReplyPlayback: NSObject, AVAudioPlayerDelegate, AVSpeechSynthesizerD
   }
   func speechSynthesizer(_ synthesizer: AVSpeechSynthesizer, didCancel phrase: AVSpeechUtterance) {
     if utterance === phrase { finish(false) }
+  }
+}
+
+// Each reply owns its original waveform for the lifetime of the chat.
+final class ReplyRecordings {
+  private let directory = FileManager.default.temporaryDirectory.appendingPathComponent("VoiceReplies", isDirectory: true)
+
+  init() { clear() }
+
+  func store(_ encoded: String) throws -> String {
+    guard let pcm = Data(base64Encoded: encoded), !pcm.isEmpty, pcm.count.isMultiple(of: 2) else {
+      throw invalidRecording()
+    }
+    try FileManager.default.createDirectory(at: directory, withIntermediateDirectories: true)
+    let id = UUID().uuidString
+    try Self.wave(pcm).write(to: url(for: id), options: [.atomic, .completeFileProtection])
+    return id
+  }
+
+  func url(for id: String) throws -> URL {
+    guard let uuid = UUID(uuidString: id) else { throw invalidRecording() }
+    return directory.appendingPathComponent(uuid.uuidString).appendingPathExtension("wav")
+  }
+
+  private func invalidRecording() -> NSError {
+    NSError(domain: "VoiceConversation", code: 3, userInfo: [NSLocalizedDescriptionKey: "Die KI-Aufnahme konnte nicht geöffnet werden."])
+  }
+
+  func clear() { try? FileManager.default.removeItem(at: directory) }
+
+  private static func wave(_ pcm: Data) -> Data {
+    var data = Data()
+    func tag(_ label: String) { data.append(contentsOf: label.utf8) }
+    func number<T: FixedWidthInteger>(_ value: T) {
+      withUnsafeBytes(of: value.littleEndian) { data.append(contentsOf: $0) }
+    }
+    tag("RIFF"); number(UInt32(36 + pcm.count)); tag("WAVE"); tag("fmt "); number(UInt32(16))
+    number(UInt16(1)); number(UInt16(1)); number(UInt32(24000)); number(UInt32(48000))
+    number(UInt16(2)); number(UInt16(16)); tag("data"); number(UInt32(pcm.count)); data.append(pcm)
+    return data
   }
 }

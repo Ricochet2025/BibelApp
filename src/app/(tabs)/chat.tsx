@@ -10,7 +10,7 @@ import { formatReference, getVerse } from "../../data/bible";
 import { classicTheme, createThemedStyles, readingFontSize, spacing, useColors, useClassicScheme } from "../../theme";
 import type { VerseRef } from "../../types/bible";
 
-type Turn = { role: "user" | "assistant"; text: string; citations?: VerseRef[] };
+type Turn = { role: "user" | "assistant"; text: string; recording?: string; citations?: VerseRef[] };
 
 function checkedAnswer(value: unknown): Turn {
   if (!value || typeof value !== "object" || !("answer" in value) || typeof value.answer !== "string"
@@ -44,7 +44,6 @@ function Chat() {
   const [tone, setTone] = useState<Tone>("calm");
   const [partial, setPartial] = useState("");
   const [reading, setReading] = useState<Turn | null>(null);
-  const lastRecording = useRef<{ turn: Turn; audio: string } | null>(null);
   const engaged = useRef(false);
   const [turns, setTurns] = useState<Turn[]>([]);
   const [draft, setDraft] = useState("");
@@ -63,8 +62,10 @@ function Chat() {
     return () => { sub.remove(); stop(); };
   }, [stop]));
 
+  useEffect(() => () => { void voiceBridge?.clearRecordings(); }, []);
+
   function clear() {
-    stop(); lastRecording.current = null; setTurns([]); setDraft(""); setError("");
+    stop(); void voiceBridge?.clearRecordings(); setTurns([]); setDraft(""); setError("");
     router.navigate("/(tabs)");
   }
   async function readAloud(turn: Turn) {
@@ -72,8 +73,7 @@ function Chat() {
     setError("");
     if (reading === turn) { setReading(null); await voiceBridge.stop(); return; }
     setReading(turn);
-    const cached = lastRecording.current;
-    try { await voiceBridge.readAloud(turn.text, cached?.turn === turn ? cached.audio : null); }
+    try { await voiceBridge.readAloud(turn.text, turn.recording ?? null); }
     catch { setReading(null); setError("Die Antwort konnte nicht vorgelesen werden."); }
   }
   async function send(question = draft.trim(), spoken = false) {
@@ -101,12 +101,16 @@ function Chat() {
       }
       const answer = checkedAnswer(value);
       if (request.current !== controller) return;
+      if (spoken && typeof value.audio === "string" && value.audio) {
+        try { answer.recording = await voiceBridge?.keepRecording(value.audio); }
+        catch { /* The transcript remains available when a recording is unusable. */ }
+        if (request.current !== controller) return;
+      }
       setTurns((prior) => [...prior, { role: "user", text: question }, answer]); setDraft(""); setPartial("");
       if (spoken && engaged.current) {
+        if (!answer.recording) throw new Error("Die KI-Stimme ist gerade nicht verfügbar. Du kannst die Antwort hier lesen.");
         setTone(Object.hasOwn(toneColors, value.tone) ? value.tone : "calm");
-        const audio = typeof value.audio === "string" ? value.audio : "";
-        if (audio) lastRecording.current = { turn: answer, audio };
-        await voiceBridge?.play(audio, answer.text);
+        await voiceBridge?.play(answer.recording);
       }
     } catch (e) {
       if (request.current !== controller) return;
@@ -170,8 +174,8 @@ function Chat() {
             </View>;
           })}
           {voiceBridge && voice === "off" && turn.role === "assistant" && <Pressable accessibilityRole="button"
-            accessibilityLabel={reading === turn ? "Vorlesen beenden" : "Antwort vorlesen"} style={styles.smallButton} onPress={() => void readAloud(turn)}>
-            <Text style={styles.link}>{reading === turn ? "Vorlesen beenden" : "Anhören"}</Text>
+            accessibilityLabel={reading === turn ? "Vorlesen beenden" : turn.recording ? "KI-Antwort anhören" : "Mit iPhone-Stimme vorlesen"} style={styles.smallButton} onPress={() => void readAloud(turn)}>
+            <Text style={styles.link}>{reading === turn ? "Vorlesen beenden" : turn.recording ? "Anhören" : "Mit iPhone-Stimme vorlesen"}</Text>
           </Pressable>}
         </View>)}
         {pending && voice === "off" && <ActivityIndicator accessibilityLabel="Antwort wird vorbereitet" color={colors.primary} />}

@@ -237,17 +237,16 @@ def create_app(budget=None, client_factory=None):
             glossary_refs = [ref for term in terms for ref in term["belege"]]
             witnesses = await run_in_threadpool(find_witnesses, query, previous if query != previous else "",
                                                 topic_refs=[*topic_refs, *glossary_refs, *person_witnesses(people)])
-            if not witnesses and REFERENCE.search(folded(body.question)):
-                return ChatAnswer(answer=NO_EVIDENCE)
-            available = await run_in_threadpool(budget.reserve)
+            missing_reference = not witnesses and REFERENCE.search(folded(body.question)) is not None
+            if not missing_reference and not await run_in_threadpool(budget.reserve):
+                raise HTTPException(429, "Die Begleitung ist gerade nicht verfügbar. Versuche es später erneut.")
         except (sqlite3.Error, psycopg.Error):
             raise HTTPException(503, "Die Datenbank des Bibelchats ist gerade nicht erreichbar.") from None
-        if not available:
-            raise HTTPException(429, "Die Begleitung ist gerade nicht verfügbar. Versuche es später erneut.")
-        studies = []
-        if body.includeCommentary:
-            studies = select_studies(query, witnesses, topic_refs, body.perspectives, body.question)
-        reply = await ask_model(request.app.state.client, request.app.state.model, body, witnesses, studies, terms, people)
+        if missing_reference:
+            reply = ChatAnswer(answer=NO_EVIDENCE)
+        else:
+            studies = select_studies(query, witnesses, topic_refs, body.perspectives, body.question) if body.includeCommentary else []
+            reply = await ask_model(request.app.state.client, request.app.state.model, body, witnesses, studies, terms, people)
         if body.speak:
             try:
                 if not await run_in_threadpool(budget.reserve):
@@ -256,7 +255,8 @@ def create_app(budget=None, client_factory=None):
                     async with asyncio.timeout(TIMEOUT):
                         speech = await request.app.state.client.audio.speech.create(
                             model="gpt-4o-mini-tts", voice="onyx", input=reply.answer, response_format="pcm",
-                            instructions="Sprich Deutsch mit sonorer männlicher Stimme. Lies nur den Antworttext. "
+                            instructions="Sprich Deutsch mit sonorer männlicher Stimme, freundlich und zugewandt, wie im persönlichen Gespräch. "
+                                         "Betone sinntragende Wörter natürlich. Lies nur den Antworttext. "
                                          + VOICE_DIRECTION[reply.tone],
                         )
                     reply.audio = base64.b64encode(speech.content).decode("ascii")

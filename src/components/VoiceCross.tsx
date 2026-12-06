@@ -6,8 +6,9 @@ import { useColors } from "../theme";
 export type VoiceEvent = { reading?: boolean; state?: "listening" | "speaking"; level?: number; utterance?: string; partial?: string; error?: string };
 type Bridge = {
   start(): Promise<boolean>; stop(): Promise<void>; pause(): Promise<void>;
-  play(audio: string, text: string): Promise<void>;
-  readAloud(text: string, audio: string | null): Promise<void>; listen(): Promise<void>;
+  keepRecording(audio: string): Promise<string>; clearRecordings(): Promise<void>;
+  play(recording: string): Promise<void>;
+  readAloud(text: string, recording: string | null): Promise<void>; listen(): Promise<void>;
   addListener(event: "voice", callback: (event: VoiceEvent) => void): { remove(): void };
 };
 export const voiceBridge = Platform.OS === "ios" ? requireOptionalNativeModule<Bridge>("VoiceConversation") : null;
