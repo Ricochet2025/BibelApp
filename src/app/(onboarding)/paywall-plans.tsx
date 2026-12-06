@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from "react";
-import { View, Text, StyleSheet, Pressable, Platform, ScrollView, LayoutChangeEvent } from "react-native";
+import { View, Text, StyleSheet, Pressable, Platform, ScrollView, Image, LayoutChangeEvent } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import { useRouter } from "expo-router";
 import { spacing } from "../../theme";
@@ -13,10 +13,9 @@ const bullets = [
 ];
 
 const features = [
-  { icon: "📖", title: "Bibel lesen & durchsuchen", text: "Finde Verse, setze Lesezeichen, speichere Favoriten." },
-  { icon: "💬", title: "KI-Chat zur Bibel", text: "Stelle Fragen und erhalte sofort verständliche Antworten." },
-  { icon: "✍️", title: "Journal schreiben", text: "Halte deine Gedanken, Gebete und Erkenntnisse fest." },
-  { icon: "🌱", title: "Geistlich wachsen", text: "Lernmodus, Erinnerungen und ein Belohnungssystem." },
+  { key: "bible-study", image: require("../../../assets/onboarding/feature-bible-study.webp") },
+  { key: "ai-chat", image: require("../../../assets/onboarding/feature-ai-chat.webp") },
+  { key: "daily-verses", image: require("../../../assets/onboarding/feature-daily-verses.webp") },
 ];
 
 type PlanId = "monthly" | "yearly";
@@ -125,16 +124,14 @@ export default function PaywallPlansScreen() {
           style={styles.slider}
         >
           {features.map((feature) => (
-            <View key={feature.title} style={[styles.slide, { width: sliderWidth || undefined }]}>
-              <Text style={styles.slideIcon}>{feature.icon}</Text>
-              <Text style={styles.slideTitle}>{feature.title}</Text>
-              <Text style={styles.slideText}>{feature.text}</Text>
+            <View key={feature.key} style={[styles.slide, { width: sliderWidth || undefined }]}>
+              <Image source={feature.image} style={styles.slideImage} resizeMode="cover" />
             </View>
           ))}
         </ScrollView>
         <View style={styles.dots}>
           {features.map((feature, index) => (
-            <View key={feature.title} style={[styles.dot, index === slide && styles.dotActive]} />
+            <View key={feature.key} style={[styles.dot, index === slide && styles.dotActive]} />
           ))}
         </View>
       </View>
@@ -185,10 +182,14 @@ const styles = StyleSheet.create({
   planPrice: { fontSize: 16, fontWeight: "700", color: "#D9A441" },
   planSub: { fontSize: 13, color: "rgba(249,246,237,0.55)", marginTop: 2 },
   slider: { flexGrow: 0, marginTop: spacing.xs },
-  slide: { alignItems: "center", paddingHorizontal: spacing.lg, paddingVertical: spacing.sm },
-  slideIcon: { fontSize: 32, marginBottom: spacing.xs },
-  slideTitle: { fontSize: 15, fontWeight: "700", color: "#F9F6ED", marginBottom: 2, textAlign: "center" },
-  slideText: { fontSize: 13, lineHeight: 18, color: "rgba(249,246,237,0.55)", textAlign: "center" },
+  slide: { alignItems: "center", justifyContent: "center", paddingVertical: spacing.xs },
+  slideImage: {
+    width: 150,
+    height: 150,
+    borderRadius: 20,
+    borderWidth: 1,
+    borderColor: "#3A3A3C",
+  },
   dots: { flexDirection: "row", justifyContent: "center", gap: 6, marginTop: spacing.xs },
   dot: { width: 6, height: 6, borderRadius: 3, backgroundColor: "#3A3A3C" },
   dotActive: { backgroundColor: "#D9A441", width: 16 },
