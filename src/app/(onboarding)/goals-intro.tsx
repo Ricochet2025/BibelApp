@@ -7,10 +7,11 @@ export default function GoalsIntroScreen() {
 
   return (
     <SectionIntro
-      eyebrow="TEIL 3 VON 3"
       title="Jetzt personalisieren wir deine Erfahrung"
-      subtitle="Erzähl uns, was du dir von der App wünschst."
       onContinue={() => router.push("/(onboarding)/goals")}
+      backgroundImage={require("../../../assets/onboarding/faith-shepherd.webp")}
+      backgroundImageAspectRatio={2534 / 887}
+      backgroundImageFocalY={0.28}
     />
   );
 }

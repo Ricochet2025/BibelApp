@@ -42,3 +42,43 @@ export const interestOptions = [
   "Trauer & Trost",
   "Zweifel & Fragen",
 ];
+
+export const wordFamiliarityOptions = [
+  "Sehr vertraut",
+  "Einigermaßen vertraut",
+  "Gar nicht vertraut",
+];
+
+export const contentTypeOptions = [
+  "Gebete",
+  "Bibelverse",
+  "Affirmationen",
+  "Zitate",
+];
+
+export const habitHelperOptions = [
+  "Regelmäßige Erinnerungen",
+  "Meinen Fortschritt verfolgen",
+  "Aktives Lernen mit Quizzes",
+  "Personalisierte Gebete",
+  "Ein Home-/Sperrbildschirm-Widget",
+  "Ich weiß es noch nicht",
+];
+
+export const strugglingWithOptions = [
+  "Sinn & Orientierung",
+  "Stress & Erschöpfung",
+  "Einsamkeit & Liebeskummer",
+  "Finanzen & Versorgung",
+  "Angst & Sorgen",
+  "Sucht & Versuchung",
+];
+
+export const gratefulForOptions = [
+  "Freunde & Familie",
+  "Glaube",
+  "Arbeit",
+  "Gesundheit",
+  "Gemeinde",
+  "Sonstiges",
+];

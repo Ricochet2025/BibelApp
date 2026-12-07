@@ -14,6 +14,7 @@
         "NSLocalNetworkUsageDescription": "Die Bibel-App verbindet sich für Bibelchat, Profilabgleich und Feedback mit dem Bibelserver auf deinem Mac im selben WLAN.",
         "NSMicrophoneUsageDescription": "Das Mikrofon hört dir im Sprachchat zu.",
         "NSSpeechRecognitionUsageDescription": "Dein iPhone wandelt deine gesprochenen Nachrichten auf dem Gerät in Text um.",
+        "ITSAppUsesNonExemptEncryption": false,
         "UIStatusBarHidden": true
       },
       "buildNumber": "16"
@@ -34,10 +35,22 @@
       "@react-native-community/datetimepicker",
       "expo-router",
       "expo-sharing",
-      "./plugins/with-daily-verse-widget"
+      "./plugins/with-daily-verse-widget",
+      "expo-notifications"
     ],
     "experiments": {
       "typedRoutes": true
-    }
+    },
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "8c875e1d-b816-4ad5-8e7b-5d2d7e94453e"
+      }
+    },
+    "owner": "philippbro"
   }
 }

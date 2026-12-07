@@ -1,9 +1,9 @@
 import React from "react";
 import { View, Text, StyleSheet, Pressable } from "react-native";
 import { useRouter } from "expo-router";
-import OnboardingScaffold from "../../components/onboarding/OnboardingScaffold";
-import { useOnboarding } from "../../context/OnboardingContext";
-import { createThemedStyles, spacing } from "../../theme";
+import OnboardingScaffold from "../components/onboarding/OnboardingScaffold";
+import { useOnboarding } from "../context/OnboardingContext";
+import { createThemedStyles, spacing } from "../theme";
 
 // Platzhalter-Icon-Stile – echte App-Icon-Assets kommen später vom Design.
 const iconOptions = [
@@ -27,7 +27,7 @@ export default function IconPickerScreen() {
       step={13}
       totalSteps={15}
       primaryLabel="Weiter"
-      onPrimaryPress={() => router.push("/(onboarding)/lockscreen-intro")}
+      onPrimaryPress={() => router.push("/(onboarding)/routine-streak")}
     >
       <View style={styles.grid}>
         {iconOptions.map((option) => {

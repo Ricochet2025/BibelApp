@@ -1,0 +1,46 @@
+CLASSIC THEME — APPILLUSTRATIONEN
+Projekt Bibel · Version 2.0.0 · 29.11.2026
+
+VERBINDLICHE GESTALTUNG
+Die Bilder enthalten ausschließlich die Illustration. Kein Bibelvers, kein Zitat, keine Bibelstelle, keine Überschrift und keine sonstige Schrift wird in die Bilddatei eingebrannt. Auch ein Buch im Motiv erhält keine lesbaren oder nachgeahmten Schriftzeichen. Den eigentlichen Text und seine Formatierung steuert später die App.
+
+Die Illustration füllt das gesamte Bild bis zu allen Rändern. Die frühere cremefarbene Zitatfläche entfällt. Der Hintergrund ist eine durchgehende gemalte Szene, keine Posterkarte und keine vorgezeichnete Bedienoberfläche.
+
+STIL
+Feine Aquarellillustration mit dezenten Gouacheakzenten, warmer Papierkörnung, lasierenden Farbschichten und sorgfältigen Details. Naturfarben: Salbei- und Olivgrün, Graublau, Goldocker, Creme, Terrakotta und Apricot. Sanftes Licht und eine ruhige, zuversichtliche Stimmung. Mediterrane Landschaften, Olivenbäume, Wege, Naturmaterialien und würdevolle Figuren verbinden die Serie. Blaue Dämmerung mit warmem Licht, etwa beim Buchmotiv, bleibt eine passende Variante.
+
+MOBILES FORMAT
+Bevorzugtes Quellformat: Hochformat 1:2.
+Die tatsächlichen Pixelmaße jeder Ausgabe werden im zentralen Bildkatalog gemessen und eingetragen. Größenangaben aus einem Generierungsprompt sind Zielvorgaben, keine Messwerte. Insbesondere wurde der erste Bearbeitungsprompt mit 9:16 formuliert; das ausgelieferte erste Appbild hat tatsächlich 887 × 1774 Pixel, also 1:2. Dieses vertikale Format ist die Grundlage der neuen Serie.
+
+Die App passt den Bildausschnitt an das jeweilige Display an. Ein pro Bild hinterlegter Fokuspunkt hilft, wichtige Motive bei einem Beschnitt zu erhalten. Eine abweichende Displayhöhe darf nicht durch Verzerren des Bildes ausgeglichen werden.
+
+KOMPOSITION UND OVERLAY
+Gesichter, Hände, Blüten und andere wichtige Details möglichst im zentralen Bildbereich halten. Das untere Viertel bleibt eine natürliche Fortsetzung des Motivs und darf ruhiger ausfallen. Dort wird keine leere Texttafel vorbereitet. Die App entscheidet später über Textposition, Schrift, Zeilenumbrüche und gegebenenfalls einen eigenen Verlauf für die Lesbarkeit. Die Hinweise im Katalog sind redaktionelle Empfehlungen und noch keine auf allen Geräten getesteten Layoutgarantien.
+
+REFERENZ
+bilder/img_000001_v002.png
+
+Dieses textfreie Hirtenbild definiert Stil und mobiles Format der neuen Serie. Für neue Motive möglichst dieses Referenzbild zusammen mit Classic_Masterprompt.txt verwenden. Bei einer Überarbeitung zusätzlich das bisherige Motiv beilegen und dessen Inhalt erhalten.
+
+ABLAGE
+Der zentrale Katalog steht unter Bibel/bildkatalog.json. Er enthält feste Bild-IDs, aktuelle Dateien, Theme, zugeordnete Textstellen, getrennte Overlaytexte und die Provenienz.
+Aktuelle PNGs: Themes/Classic/bilder/
+Vollständige tatsächlich verwendete Prompts: Themes/Classic/prompts/
+Historische Poster mit Schrift: Themes/Classic/Archiv/Poster_v1/
+Die Ablageregeln stehen in Bibel/Bildablage.txt.
+
+Ein eigener Ordner je Bild ist nicht vorgesehen. Eine neue Revision behält ihre Bild-ID und bekommt einen neuen Dateinamen, z. B. img_000001_v003.png. Eine eigenständige Motivvariante erhält eine neue Bild-ID. Der Katalog zeigt auf die aktuelle, geprüfte Fassung.
+
+QUALITÄTSPRÜFUNG
+Für jede neue Ausgabe: keine Schrift oder Ziffern; vollflächige gemalte Szene; passende Hochformatausrichtung; lesbare Motivsilhouette; plausible Anatomie; Stilnähe; wichtige Details oberhalb der möglichen Overlayzone. Die tatsächlichen Bildmaße prüfen und die Textstellenzuordnung gesondert kontrollieren.
+
+ÜBERGANG VON VERSION 1
+Version 1 war eine Posterserie mit eingebranntem Text. Diese fünf Bilder, ihre Originalprompts und ihre damaligen Stilvorgaben bleiben gemeinsam archiviert. Sie sind keine aktiven Appbilder. Die bisherigen Wünsche nach Serifenschrift und zentriertem Verssatz sind aus dem Bild-Theme entfernt; Schriftgestaltung ist Aufgabe der App.
+
+WEITERE THEMES
+Weitere Themes erhalten eine eigene Kennung, einen eigenen Theme-Ordner, Stilvorgaben und ein Referenzbild. Der zentrale Bildkatalog bleibt gemeinsam. Textstellen und Übersetzungstexte können über Themes hinweg wiederverwendet werden.
+
+REPRODUZIERBARKEIT
+Die vollständigen tatsächlich verwendeten Prompts und Eingabebilder sind nachvollziehbar. Eine spätere Generierung kann im Detail abweichen. Eine exakte Modellversion oder ein Seed wurde vom Generierungswerkzeug nicht ausgewiesen und wird nicht ergänzt.
+

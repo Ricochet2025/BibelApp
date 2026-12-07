@@ -1,0 +1,18 @@
+Use case: precise-object-edit / layout adaptation.
+INPUT IMAGE 1: the original illustrated poster is the edit target; preserve its subject, symbolism, scene and painterly quality.
+INPUT IMAGE 2: the new text-free shepherd illustration is ONLY a reference for the Classic Theme watercolor style, full-bleed layout and tall mobile aspect ratio. Do not import its shepherd, sheep or subject into the target scene.
+Produce ONE text-free, full-bleed mobile-app illustration in portrait 1:2 aspect ratio, matching the proportions of image 2.
+
+CRITICAL EDITS:
+Remove ALL letters, words, verse text, Bible references, numbers and typographic elements from image 1. Eliminate the cream caption panel completely. Expand and recompose the painted scene naturally to fill the entire tall canvas, including the lower area that previously held the quotation. No blank paper band, no border, no frame, no mockup, no title, no watermark, no logo, no interface elements.
+
+STYLE TO PRESERVE:
+The refined watercolor with subtle opaque gouache accents, warm ivory cotton-paper grain within the painted surface, translucent pigment washes, softly detailed forms, sage and olive greens, muted blue-grey distance, golden ochre sunlight, cream and delicate terracotta. A calm, contemplative, reassuring mood, painterly rather than photographic. No 3D, no cartoon, no heavy outlines.
+
+MOBILE COMPOSITION:
+Keep the significant subject and its critical details in the central 75% of image width and above the lowest 25% of the canvas. Continue real painted scenery into the bottom quarter, but simplify texture and contrast there so the APP can later add its own text. DO NOT draw any text area, overlay, UI gradient or empty space reserved for lettering. The whole image remains a continuous illustration from edge to edge.
+
+TARGET SCENE:
+Preserve the humble traveler in a cream linen robe and earth-colored mantle, with a simple wooden walking staff and shoulder bag, calmly continuing uphill on a stony Mediterranean path in warm strengthening sunlight. Keep his identity, natural anatomy, purposeful posture, olive trees and distant blue hills from image 1. The scene conveys endurance, not a triumphant summit.
+Place the whole traveler mainly between the upper quarter and 70% of the tall canvas; keep his face, hands and walking action clear. Let the curving path continue into the lower foreground toward the viewer. The lowest quarter should be softly painted path surface and a few grasses, without bold high-contrast stones or important feet at the edge. Maintain natural perspective and the reference watercolor richness.
+Final image contains no text anywhere.

@@ -1,15 +1,39 @@
+import React, { useState } from "react";
 import { useRouter } from "expo-router";
-import { ClassicStep } from "../../components/onboarding/ClassicStep";
-import { TraditionChoices } from "../../components/onboarding/ProfileFields";
+import OnboardingScaffold from "../../components/onboarding/OnboardingScaffold";
+import SelectableOption from "../../components/onboarding/SelectableOption";
 import { useOnboarding } from "../../context/OnboardingContext";
-import { profileQuestions } from "../../data/profileOptions";
+import { denominationOptions } from "../../data/onboardingOptions";
 
 export default function DenominationScreen() {
   const router = useRouter();
-  const { data, updateChoices } = useOnboarding();
-  const next = () => router.push("/(onboarding)/calendar");
-  return <ClassicStep step={4} title={profileQuestions.traditions} detail="Die Angabe ist freiwillig. Du kannst mehrere Traditionen wählen."
-    onNext={next} onSkip={() => { updateChoices({ traditions: [], traditionsSyncEnabled: false }); next(); }}>
-    <TraditionChoices values={data.traditions} onChange={(traditions) => updateChoices({ traditions })} />
-  </ClassicStep>;
+  const { data, setDenomination } = useOnboarding();
+  const [selected, setSelected] = useState(data.denomination);
+
+  return (
+    <OnboardingScaffold
+      title="Welcher Konfession fühlst du dich zugehörig?"
+      step={4}
+      totalSteps={13}
+      primaryLabel="Weiter"
+      primaryDisabled={!selected}
+      onPrimaryPress={() => {
+        setDenomination(selected);
+        router.push("/(onboarding)/translation");
+      }}
+      onSkip={() => {
+        setDenomination("Lieber nicht sagen");
+        router.push("/(onboarding)/translation");
+      }}
+    >
+      {denominationOptions.map((option) => (
+        <SelectableOption
+          key={option}
+          label={option}
+          selected={selected === option}
+          onPress={() => setSelected(option)}
+        />
+      ))}
+    </OnboardingScaffold>
+  );
 }

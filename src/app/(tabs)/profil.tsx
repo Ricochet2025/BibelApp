@@ -5,7 +5,7 @@ import { fieldLabels, type Field } from "../../components/ProfileEditor";
 import { appearanceOptions } from "../../components/AppearanceChoices";
 import { calendarOptions, defaultCalendar } from "../../data/calendarOptions";
 import { goalOptions, scriptureBooks, scriptureGroups, sizeOptions, traditionOptions, type ProfileOption } from "../../data/profileOptions";
-import { retryProfileSync, useProfile, useProfileSyncStatus } from "../../lib/storage";
+import { resetOnboardingProfile, retryProfileSync, useProfile, useProfileSyncStatus } from "../../lib/storage";
 import { classicTheme, createThemedStyles, spacing } from "../../theme";
 
 function describe(values: string[], options: ProfileOption[]) {
@@ -43,6 +43,9 @@ export default function ProfileScreen() {
       {status === "error" && <Row label="Abgleich erneut versuchen" open={() => { void retryProfileSync(); }} />}
       <Text style={styles.subheading}>Feedback</Text>
       <Row label="Feedback senden" summary="Verbesserung vorschlagen, Buch wünschen oder Fehler melden" open={() => router.push("/feedback")} />
+      <Text style={styles.subheading}>Entwicklung</Text>
+      <Row label="Onboarding erneut ansehen" summary="Setzt dein Profil zurück und startet das Onboarding neu"
+        open={() => { void resetOnboardingProfile().then(() => router.replace("/(onboarding)/welcome")); }} />
     </ScrollView>
   </SafeAreaView>;
 }

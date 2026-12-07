@@ -1,15 +1,32 @@
+import React from "react";
 import { useRouter } from "expo-router";
-import { ClassicStep } from "../../components/onboarding/ClassicStep";
-import { ScriptureChoices } from "../../components/onboarding/ProfileFields";
+import OnboardingScaffold from "../../components/onboarding/OnboardingScaffold";
+import SelectableOption from "../../components/onboarding/SelectableOption";
 import { useOnboarding } from "../../context/OnboardingContext";
-import { profileQuestions } from "../../data/profileOptions";
+import { interestOptions } from "../../data/onboardingOptions";
 
 export default function InterestsScreen() {
   const router = useRouter();
-  const { data, updateChoices } = useOnboarding();
-  const next = () => router.push("/(onboarding)/appearance");
-  return <ClassicStep step={6} title={profileQuestions.scriptures} detail="Wähle ganze Sammlungen oder einzelne Bücher."
-    onNext={next} onSkip={() => { updateChoices({ scriptureInterests: [] }); next(); }}>
-    <ScriptureChoices values={data.scriptureInterests} onChange={(scriptureInterests) => updateChoices({ scriptureInterests })} />
-  </ClassicStep>;
+  const { data, toggleInterest } = useOnboarding();
+
+  return (
+    <OnboardingScaffold
+      title="Welche Themen interessieren dich?"
+      subtitle="Optional – hilft uns, passende Verse & Lektionen vorzuschlagen."
+      step={9}
+      totalSteps={13}
+      primaryLabel="Weiter"
+      onPrimaryPress={() => router.push("/(onboarding)/struggling-with")}
+      onSkip={() => router.push("/(onboarding)/struggling-with")}
+    >
+      {interestOptions.map((option) => (
+        <SelectableOption
+          key={option}
+          label={option}
+          selected={data.interests.includes(option)}
+          onPress={() => toggleInterest(option)}
+        />
+      ))}
+    </OnboardingScaffold>
+  );
 }

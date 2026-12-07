@@ -1,23 +1,43 @@
-import { Text } from "react-native";
-import { ClassicStep, useFinishOnboarding } from "../../components/onboarding/ClassicStep";
-import { SourceChoices, SyncChoice, TraditionSyncChoice } from "../../components/onboarding/ProfileFields";
+import React, { useState } from "react";
+import { useRouter } from "expo-router";
+import OnboardingScaffold from "../../components/onboarding/OnboardingScaffold";
+import SelectableOption from "../../components/onboarding/SelectableOption";
 import { useOnboarding } from "../../context/OnboardingContext";
-import { profileQuestions } from "../../data/profileOptions";
-import { spacing, useColors } from "../../theme";
+
+const sources = [
+  "Instagram",
+  "TikTok",
+  "Freund:innen / Familie",
+  "App Store",
+  "Gemeinde / Kirche",
+  "Sonstiges",
+];
 
 export default function SourceScreen() {
-  const colors = useColors();
-  const { data, setSource, updateChoices } = useOnboarding();
-  const { finish, saving, error } = useFinishOnboarding();
-  return <ClassicStep step={8} title={profileQuestions.source} nextLabel="Weiter"
-    onNext={finish} busy={saving} error={error}>
-    <SourceChoices value={data.source} onChange={setSource} />
-    <Text accessibilityRole="header" style={{ fontSize: 19, fontWeight: "600", color: colors.text,
-      marginTop: spacing.lg, marginBottom: spacing.sm }}>Profil synchronisieren</Text>
-    <SyncChoice value={data.profileSyncEnabled} onChange={(enabled) => updateChoices({
-      profileSyncEnabled: enabled, traditionsSyncEnabled: enabled && data.traditionsSyncEnabled,
-    })} />
-    {data.profileSyncEnabled && <TraditionSyncChoice value={data.traditionsSyncEnabled}
-      onChange={(traditionsSyncEnabled) => updateChoices({ traditionsSyncEnabled })} />}
-  </ClassicStep>;
+  const router = useRouter();
+  const { data, setSource } = useOnboarding();
+  const [selected, setSelected] = useState(data.source);
+
+  return (
+    <OnboardingScaffold
+      title="Wie bist du auf uns aufmerksam geworden?"
+      step={3}
+      totalSteps={13}
+      primaryLabel="Weiter"
+      primaryDisabled={!selected}
+      onPrimaryPress={() => {
+        setSource(selected);
+        router.push("/(onboarding)/verse-1");
+      }}
+    >
+      {sources.map((source) => (
+        <SelectableOption
+          key={source}
+          label={source}
+          selected={selected === source}
+          onPress={() => setSelected(source)}
+        />
+      ))}
+    </OnboardingScaffold>
+  );
 }

@@ -1,0 +1,24 @@
+# .easignore ersetzt .gitignore komplett für den EAS-Upload, daher müssen die
+# generierten/lokalen Ordner aus .gitignore hier noch einmal aufgeführt werden.
+node_modules
+ios
+android
+.expo
+dist
+web-build
+
+# EAS baut einen flachen Git-Clone und packt dessen .git-Ordner mit in den
+# Upload-Tarball. Der enthält weiterhin alle historisch committeten
+# Großdateien (z.B. die Themes-Rohbilder) als Git-Objekte, selbst wenn diese
+# oben aus dem Arbeitsverzeichnis ausgeschlossen werden. ".git" hier zu
+# listen lässt EAS den kompletten .git-Ordner des Clones löschen (der
+# eigentliche Projekt-.git-Ordner bleibt unberührt).
+.git
+
+# Design-Rohmaterial, das die App zur Laufzeit nicht braucht (nur Referenz/Archiv).
+Themes/Classic/motive/originale
+Themes/Classic/motive/archiv
+Themes/Classic/Archiv
+App-Ansichten
+Sources
+content

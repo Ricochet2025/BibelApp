@@ -1,15 +1,33 @@
+import React from "react";
 import { useRouter } from "expo-router";
-import { ClassicStep } from "../../components/onboarding/ClassicStep";
-import { GoalChoices } from "../../components/onboarding/ProfileFields";
+import OnboardingScaffold from "../../components/onboarding/OnboardingScaffold";
+import SelectableOption from "../../components/onboarding/SelectableOption";
 import { useOnboarding } from "../../context/OnboardingContext";
-import { profileQuestions } from "../../data/profileOptions";
+import { goalOptions } from "../../data/onboardingOptions";
 
 export default function GoalsScreen() {
   const router = useRouter();
-  const { data, updateChoices } = useOnboarding();
-  const next = () => router.push("/(onboarding)/denomination");
-  return <ClassicStep step={3} title={profileQuestions.goals} detail="Du kannst mehrere Antworten wählen."
-    onNext={next} onSkip={() => { updateChoices({ goals: [] }); next(); }}>
-    <GoalChoices values={data.goals} onChange={(goals) => updateChoices({ goals })} />
-  </ClassicStep>;
+  const { data, toggleGoal } = useOnboarding();
+
+  return (
+    <OnboardingScaffold
+      title="Warum möchtest du die App nutzen?"
+      subtitle="Mehrfachauswahl möglich."
+      step={8}
+      totalSteps={13}
+      primaryLabel="Weiter"
+      primaryDisabled={data.goals.length === 0}
+      onPrimaryPress={() => router.push("/(onboarding)/interests")}
+      onSkip={() => router.push("/(onboarding)/interests")}
+    >
+      {goalOptions.map((option) => (
+        <SelectableOption
+          key={option}
+          label={option}
+          selected={data.goals.includes(option)}
+          onPress={() => toggleGoal(option)}
+        />
+      ))}
+    </OnboardingScaffold>
+  );
 }

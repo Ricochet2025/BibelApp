@@ -5,11 +5,14 @@ import type { AppearancePreference } from "../theme";
 export type OnboardingProfile = {
   chatConsent: boolean; chatPerspectives: string[];
   name: string; source: string; religiousDataConsent: boolean; denomination: string;
-  translation: string; faithStage: string; goals: string[]; interests: string[];
+  translation: string; wordFamiliarity: string; faithStage: string;
+  contentTypes: string[]; goals: string[]; interests: string[];
+  strugglingWith: string[]; gratefulFor: string[]; streakDays: string[]; habitHelper: string[];
   theme: string; iconStyle: string; textSize: "small" | "medium" | "large";
   appearance: AppearancePreference;
   calendar: CalendarPreference;
-  notificationCount: number; notificationTimes: string[]; completedAt: string;
+  notificationCount: number; completedAt: string;
+  notificationStartTime: string; notificationEndTime: string; notificationPermissionGranted: boolean;
   traditions: string[]; scriptureInterests: string[]; profileSyncEnabled: boolean; traditionsSyncEnabled: boolean;
 };
 
@@ -44,10 +47,17 @@ export function normalizeProfile(raw: Partial<OnboardingProfile>): OnboardingPro
     chatConsent: raw.chatConsent === true,
     chatPerspectives: raw.chatConsent === true ? strings(raw.chatPerspectives).filter((t) => traditions.has(t)) : [],
     denomination, religiousDataConsent, faithStage: religiousDataConsent && typeof raw.faithStage === "string" ? raw.faithStage : "",
+    wordFamiliarity: typeof raw.wordFamiliarity === "string" ? raw.wordFamiliarity : "",
+    contentTypes: strings(raw.contentTypes),
     goals: [...new Set(strings(raw.goals).map((g) => Object.prototype.hasOwnProperty.call(legacyGoals, g) ? legacyGoals[g] : g))],
-    interests: strings(raw.interests), theme: "classic", translation: "luther1912", iconStyle: raw.iconStyle ?? "klassisch",
+    interests: strings(raw.interests), theme: raw.theme ?? "classic", translation: raw.translation ?? "luther1912", iconStyle: raw.iconStyle ?? "klassisch",
+    strugglingWith: strings(raw.strugglingWith), gratefulFor: strings(raw.gratefulFor),
+    streakDays: strings(raw.streakDays), habitHelper: strings(raw.habitHelper),
     notificationCount: Number.isInteger(raw.notificationCount) ? raw.notificationCount! : 0,
-    notificationTimes: strings(raw.notificationTimes), completedAt: raw.completedAt ?? new Date().toISOString(),
+    notificationStartTime: typeof raw.notificationStartTime === "string" ? raw.notificationStartTime : "09:00",
+    notificationEndTime: typeof raw.notificationEndTime === "string" ? raw.notificationEndTime : "22:00",
+    notificationPermissionGranted: raw.notificationPermissionGranted === true,
+    completedAt: raw.completedAt ?? new Date().toISOString(),
     calendar: normalizeCalendar(raw.calendar),
     appearance: raw.appearance === "light" || raw.appearance === "dark" ? raw.appearance : "system",
     textSize: raw.textSize === "large" || raw.textSize === "small" ? raw.textSize : "medium",

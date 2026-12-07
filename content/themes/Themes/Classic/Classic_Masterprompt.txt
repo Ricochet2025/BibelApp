@@ -1,0 +1,40 @@
+CLASSIC THEME — MASTERPROMPT FÜR TEXTFREIE APPBILDER
+Version 2.0.0 · Projekt Bibel
+
+ANWENDUNG
+1. Das Bild bilder/img_000001_v002.png als Stilreferenz beilegen.
+2. {{MOTIVBESCHREIBUNG}} durch eine konkrete Szene ersetzen, die zur gewünschten Textstelle passt.
+3. {{KOMPOSITIONSHINWEISE}} passend zum Hauptmotiv ausfüllen.
+4. Den fertigen Prompt und die verwendete Referenz zusammen mit der neuen Bildrevision speichern.
+5. Bibelstelle, Übersetzung und Wortlaut ausschließlich im Bildkatalog erfassen. Sie werden NICHT als Text in das Bild gesetzt.
+
+BEGIN PROMPT
+
+Use case: illustration-story.
+Create one finished full-bleed, TEXT-FREE watercolor illustration for a Bible mobile app. Portrait 1:2 aspect ratio. One continuous painted scene filling the whole canvas edge to edge.
+
+REFERENCE IMAGE ROLE:
+The supplied Classic Theme image is a reference for the watercolor technique, paper texture, palette, calm atmosphere and tall portrait proportions. Preserve this visual language while changing the scene to the new subject below. Do not copy the reference's shepherd or sheep unless the new subject requires them.
+
+STYLE:
+Refined hand-painted watercolor with subtle opaque gouache accents, warm ivory cotton-paper grain within the painted surface, translucent pigment, soft organic washes and carefully drawn focal details. Restrained natural colors: sage and olive green, muted blue-grey, golden ochre, cream and delicate terracotta. Gentle warm light and atmospheric depth; blue dusk may be used when meaningful for the subject. Quiet, poetic, reassuring, dignified. No photorealism, 3D, cartoon styling or heavy outlines.
+
+SCENE:
+{{MOTIVBESCHREIBUNG}}
+
+COMPOSITION:
+{{KOMPOSITIONSHINWEISE}}
+Keep important faces, hands and symbols inside the central portion of the frame, mostly above the bottom quarter. Let painted scenery continue naturally through the lower foreground, with gently reduced detail and contrast where possible. The app may later add its own text, but do not paint a text panel, gradient UI, blank band, frame or empty paper area.
+
+STRICT TEXT POLICY:
+The image contains NO words, NO letters, NO numbers, NO Bible quotations, NO verse references, NO titles, NO logos, NO watermark and NO imitation script. Any book pages or surfaces remain free of readable or pseudo-writing. The app renders all text separately.
+
+Output only the finished, opaque, full-bleed portrait illustration. No mockup, no collage.
+
+END PROMPT
+
+NACH DER GENERIERUNG
+Tatsächliche Pixelmaße und Seitenverhältnis messen; nicht aus dem Prompt übernehmen.
+Bild auf Schriftfreiheit, Motivqualität und Stiltreue prüfen.
+Im Katalog die Bild-ID, Theme-ID, Textstellenzuordnung, Dateipfade, Revision und einen geeigneten Fokuspunkt erfassen.
+
