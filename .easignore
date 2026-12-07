@@ -1,8 +1,8 @@
 # .easignore ersetzt .gitignore komplett für den EAS-Upload, daher müssen die
 # generierten/lokalen Ordner aus .gitignore hier noch einmal aufgeführt werden.
 node_modules
-ios
-android
+/ios
+/android
 .expo
 dist
 web-build
