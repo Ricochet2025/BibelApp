@@ -2,10 +2,12 @@ import React, { useState } from "react";
 import { TextInput, StyleSheet } from "react-native";
 import { useRouter } from "expo-router";
 import OnboardingScaffold from "../../components/onboarding/OnboardingScaffold";
-import { colors, spacing } from "../../theme";
+import { createThemedStyles, spacing, useColors } from "../../theme";
 import { useOnboarding } from "../../context/OnboardingContext";
 
 export default function NameScreen() {
+  const styles = useStyles();
+  const colors = useColors();
   const router = useRouter();
   const { data, setName } = useOnboarding();
   const [value, setValue] = useState(data.name);
@@ -35,7 +37,7 @@ export default function NameScreen() {
   );
 }
 
-const styles = StyleSheet.create({
+const useStyles = createThemedStyles((colors) => StyleSheet.create({
   input: {
     borderWidth: 1,
     borderColor: colors.border,
@@ -46,4 +48,4 @@ const styles = StyleSheet.create({
     color: colors.text,
     backgroundColor: colors.surface,
   },
-});
+}));

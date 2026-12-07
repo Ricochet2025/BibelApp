@@ -3,12 +3,13 @@ import { View, Text, StyleSheet, Pressable, Animated, Platform } from "react-nat
 import { SafeAreaView } from "react-native-safe-area-context";
 import { useRouter } from "expo-router";
 import { LinearGradient } from "expo-linear-gradient";
-import { colors, spacing } from "../../theme";
+import { createThemedStyles, spacing } from "../../theme";
 
 const DAYS = ["M", "D", "M", "D", "F", "S", "S"];
 
 // Platzhalter-Widget-Inhalte – echte Home-Screen-Widgets kommen später als eigenes Feature.
-const WIDGETS = [
+function getWidgets(styles: ReturnType<typeof useStyles>) {
+  return [
   {
     key: "streak",
     render: () => (
@@ -61,9 +62,12 @@ const WIDGETS = [
       </View>
     ),
   },
-];
+  ];
+}
 
 export default function HomeWidgetsIntroScreen() {
+  const styles = useStyles();
+  const WIDGETS = getWidgets(styles);
   const router = useRouter();
   const [index, setIndex] = useState(0);
   const [opacity] = useState(() => new Animated.Value(1));
@@ -156,7 +160,7 @@ export default function HomeWidgetsIntroScreen() {
   );
 }
 
-const styles = StyleSheet.create({
+const useStyles = createThemedStyles((colors) => StyleSheet.create({
   container: { flex: 1, backgroundColor: colors.background, paddingHorizontal: spacing.lg, paddingBottom: spacing.md },
   header: { height: 28, justifyContent: "center" },
   backButton: { width: 28, height: 28, justifyContent: "center" },
@@ -285,4 +289,4 @@ const styles = StyleSheet.create({
     alignItems: "center",
   },
   buttonText: { color: "#fff", fontSize: 16, fontWeight: "700" },
-});
+}));
