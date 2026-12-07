@@ -23,9 +23,11 @@ App-Ansichten
 content
 
 # Sources/ enthält auch Rohmaterial (XML, epub, Markdown), aber
-# Charakterbibliothek/Referenzportraets wird per require() im Bundle gebraucht
-# (src/data/figurePortraitFiles.ts) und darf hier nicht ausgeschlossen werden.
+# Charakterbibliothek/Referenzportraets und /Szenenbilder werden per
+# require() im Bundle gebraucht (src/data/figurePortraitFiles.ts) und
+# dürfen hier nicht ausgeschlossen werden.
 Sources/*
 !Sources/Charakterbibliothek
 Sources/Charakterbibliothek/*
 !Sources/Charakterbibliothek/Referenzportraets
+!Sources/Charakterbibliothek/Szenenbilder
