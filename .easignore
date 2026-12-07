@@ -20,5 +20,12 @@ Themes/Classic/motive/originale
 Themes/Classic/motive/archiv
 Themes/Classic/Archiv
 App-Ansichten
-Sources
 content
+
+# Sources/ enthält auch Rohmaterial (XML, epub, Markdown), aber
+# Charakterbibliothek/Referenzportraets wird per require() im Bundle gebraucht
+# (src/data/figurePortraitFiles.ts) und darf hier nicht ausgeschlossen werden.
+Sources/*
+!Sources/Charakterbibliothek
+Sources/Charakterbibliothek/*
+!Sources/Charakterbibliothek/Referenzportraets
