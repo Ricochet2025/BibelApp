@@ -12,6 +12,8 @@
       "bundleIdentifier": "com.philippbro.Bibel-App",
       "infoPlist": {
         "NSLocalNetworkUsageDescription": "Die Bibel-App verbindet sich für Bibelchat, Profilabgleich und Feedback mit dem Bibelserver auf deinem Mac im selben WLAN.",
+        "NSPhotoLibraryUsageDescription": "Die Bibel-App benötigt Zugriff auf deine Fotos, damit du Bilder teilen und speichern kannst.",
+        "NSPhotoLibraryAddUsageDescription": "Die Bibel-App speichert Bilder in deiner Fotobibliothek, wenn du sie sicherst.",
         "NSMicrophoneUsageDescription": "Das Mikrofon hört dir im Sprachchat zu.",
         "NSSpeechRecognitionUsageDescription": "Dein iPhone wandelt deine gesprochenen Nachrichten auf dem Gerät in Text um.",
         "ITSAppUsesNonExemptEncryption": false,
