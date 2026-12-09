@@ -63,7 +63,7 @@ export default function NotificationSetupScreen() {
       setNotificationPermissionGranted(false);
     } finally {
       setRequesting(false);
-      router.push("/(onboarding)/paywall-intro");
+      router.push("/(onboarding)/bible-chat-demo");
     }
   }
 
