@@ -1,8 +1,15 @@
 import React from "react";
 import { View, Text, StyleSheet, Pressable, ScrollView } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
-import { useRouter } from "expo-router";
-import { createThemedStyles, spacing } from "../../theme";
+import { useRouter, useCanGoBack } from "expo-router";
+import {
+  createThemedStyles,
+  spacing,
+  onboardingAccent,
+  onboardingAccentText,
+  onboardingBackground,
+  onboardingBorder,
+} from "../../theme";
 
 type Props = {
   title: string;
@@ -33,6 +40,7 @@ export default function OnboardingScaffold({
 }: Props) {
   const styles = useStyles();
   const router = useRouter();
+  const canGoBack = useCanGoBack();
 
   const body = (
     <>
@@ -45,7 +53,7 @@ export default function OnboardingScaffold({
   return (
     <SafeAreaView style={styles.container}>
       <View style={styles.header}>
-        {router.canGoBack() ? (
+        {canGoBack ? (
           <Pressable onPress={() => router.back()} hitSlop={12} style={styles.backButton}>
             <Text style={styles.backIcon}>‹</Text>
           </Pressable>
@@ -82,7 +90,7 @@ export default function OnboardingScaffold({
 }
 
 const useStyles = createThemedStyles(colors => StyleSheet.create({
-  container: { flex: 1, backgroundColor: colors.background },
+  container: { flex: 1, backgroundColor: onboardingBackground },
   header: {
     flexDirection: "row",
     alignItems: "center",
@@ -96,12 +104,12 @@ const useStyles = createThemedStyles(colors => StyleSheet.create({
     flex: 1,
     height: 4,
     borderRadius: 2,
-    backgroundColor: colors.border,
+    backgroundColor: onboardingBorder,
     overflow: "hidden",
   },
   progressFill: {
     height: "100%",
-    backgroundColor: colors.primary,
+    backgroundColor: onboardingAccent,
     borderRadius: 2,
   },
   scroll: { flexGrow: 1, padding: spacing.lg, paddingTop: spacing.lg },
@@ -115,13 +123,13 @@ const useStyles = createThemedStyles(colors => StyleSheet.create({
   content: { marginTop: spacing.sm },
   footer: { padding: spacing.lg },
   button: {
-    backgroundColor: colors.primary,
+    backgroundColor: onboardingAccent,
     borderRadius: 14,
     paddingVertical: spacing.md,
     alignItems: "center",
   },
   buttonDisabled: { opacity: 0.4 },
-  buttonText: { color: colors.light, fontSize: 16, fontWeight: "600" },
+  buttonText: { color: onboardingAccentText, fontSize: 16, fontWeight: "600" },
   skipButton: { marginTop: spacing.sm, alignItems: "center" },
   skipText: { color: colors.textMuted, fontSize: 14 },
 }));

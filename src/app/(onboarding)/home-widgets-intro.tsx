@@ -1,9 +1,9 @@
 import React, { useEffect, useState } from "react";
 import { View, Text, StyleSheet, Pressable, Animated, Platform } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
-import { useRouter } from "expo-router";
+import { useRouter, useCanGoBack } from "expo-router";
 import { LinearGradient } from "expo-linear-gradient";
-import { createThemedStyles, spacing } from "../../theme";
+import { createThemedStyles, spacing, onboardingAccent, onboardingBackground } from "../../theme";
 
 const DAYS = ["M", "D", "M", "D", "F", "S", "S"];
 
@@ -69,6 +69,7 @@ export default function HomeWidgetsIntroScreen() {
   const styles = useStyles();
   const WIDGETS = getWidgets(styles);
   const router = useRouter();
+  const canGoBack = useCanGoBack();
   const [index, setIndex] = useState(0);
   const [opacity] = useState(() => new Animated.Value(1));
 
@@ -93,7 +94,7 @@ export default function HomeWidgetsIntroScreen() {
   return (
     <SafeAreaView style={styles.container}>
       <View style={styles.header}>
-        {router.canGoBack() ? (
+        {canGoBack ? (
           <Pressable onPress={() => router.back()} hitSlop={12} style={styles.backButton}>
             <Text style={styles.backIcon}>‹</Text>
           </Pressable>
@@ -161,7 +162,7 @@ export default function HomeWidgetsIntroScreen() {
 }
 
 const useStyles = createThemedStyles((colors) => StyleSheet.create({
-  container: { flex: 1, backgroundColor: colors.background, paddingHorizontal: spacing.lg, paddingBottom: spacing.md },
+  container: { flex: 1, backgroundColor: onboardingBackground, paddingHorizontal: spacing.lg, paddingBottom: spacing.md },
   header: { height: 28, justifyContent: "center" },
   backButton: { width: 28, height: 28, justifyContent: "center" },
   backIcon: { fontSize: 26, color: colors.text, fontWeight: "600" },
@@ -283,10 +284,10 @@ const useStyles = createThemedStyles((colors) => StyleSheet.create({
     marginBottom: 10,
   },
   button: {
-    backgroundColor: colors.primary,
+    backgroundColor: onboardingAccent,
     borderRadius: 16,
     paddingVertical: spacing.md,
     alignItems: "center",
   },
-  buttonText: { color: "#fff", fontSize: 16, fontWeight: "700" },
+  buttonText: { color: "#241C0C", fontSize: 16, fontWeight: "700" },
 }));

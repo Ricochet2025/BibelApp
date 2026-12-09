@@ -44,7 +44,16 @@ export default function WelcomeScreen() {
 
 const styles = StyleSheet.create({
   background: { flex: 1, overflow: "hidden" },
-  image: { position: "absolute", top: 0, left: 0, right: 0, bottom: 0, width: "100%", height: "100%" },
+  image: {
+    position: "absolute",
+    top: 0,
+    left: 0,
+    right: 0,
+    bottom: 0,
+    width: "100%",
+    height: "100%",
+    transform: [{ scale: 1.18 }],
+  },
   container: {
     flex: 1,
     justifyContent: "space-between",

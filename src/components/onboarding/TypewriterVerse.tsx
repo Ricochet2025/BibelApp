@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from "react";
 import { View, Text, StyleSheet, Pressable, Animated, Platform } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
+import * as Haptics from "expo-haptics";
 import { spacing } from "../../theme";
 
 type Props = {
@@ -26,7 +27,13 @@ export default function TypewriterVerse({ verse, reference, onContinue }: Props)
       }).start();
       return;
     }
-    const timeout = setTimeout(() => setShownChars((c) => c + 1), TYPE_SPEED_MS);
+    const timeout = setTimeout(() => {
+      const nextChar = verse[shownChars];
+      if (nextChar && nextChar !== " ") {
+        Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Soft);
+      }
+      setShownChars((c) => c + 1);
+    }, TYPE_SPEED_MS);
     return () => clearTimeout(timeout);
   }, [shownChars, verse, footerOpacity]);
 

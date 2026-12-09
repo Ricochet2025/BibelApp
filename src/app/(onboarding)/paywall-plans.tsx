@@ -2,9 +2,12 @@ import React, { useEffect, useRef, useState } from "react";
 import { View, Text, StyleSheet, Pressable, Platform, ScrollView, Image, LayoutChangeEvent } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import { useRouter } from "expo-router";
-import { spacing } from "../../theme";
+import { spacing, onboardingAccent, onboardingAccentText } from "../../theme";
 import { useOnboarding } from "../../context/OnboardingContext";
 import { saveOnboardingProfile } from "../../lib/storage";
+
+const accent = onboardingAccent;
+const accentText = onboardingAccentText;
 
 const bullets = [
   "Unbegrenzter KI-Chat zu allen Fragen zur Bibel",
@@ -13,10 +16,13 @@ const bullets = [
 ];
 
 const features = [
-  { key: "bible-study", image: require("../../../assets/onboarding/feature-bible-study.webp") },
-  { key: "ai-chat", image: require("../../../assets/onboarding/feature-ai-chat.webp") },
   { key: "daily-verses", image: require("../../../assets/onboarding/feature-daily-verses.webp") },
+  { key: "bible-study", image: require("../../../assets/onboarding/feature-bible-study.webp") },
+  { key: "companion", image: require("../../../assets/onboarding/feature-companion.webp") },
+  { key: "journal", image: require("../../../assets/onboarding/feature-journal.webp") },
 ];
+
+const SLIDE_MARGIN = spacing.lg;
 
 type PlanId = "monthly" | "yearly";
 
@@ -29,6 +35,8 @@ export default function PaywallPlansScreen() {
   const [slide, setSlide] = useState(0);
   const [sliderWidth, setSliderWidth] = useState(0);
   const scrollRef = useRef<React.ComponentRef<typeof ScrollView>>(null);
+  const boxWidth = sliderWidth ? sliderWidth - SLIDE_MARGIN * 2 : 0;
+  const boxHeight = boxWidth ? boxWidth * 0.78 * 1.2 : 276;
 
   function onSliderLayout(event: LayoutChangeEvent) {
     setSliderWidth(event.nativeEvent.layout.width);
@@ -75,7 +83,7 @@ export default function PaywallPlansScreen() {
   }
 
   return (
-    <SafeAreaView style={styles.container} edges={["top", "left", "right"]}>
+    <SafeAreaView style={styles.container}>
       <View style={styles.body}>
         <Text style={styles.title}>Hol das Beste{"\n"}aus der Bibel-App heraus</Text>
         <View style={styles.bullets}>
@@ -121,11 +129,15 @@ export default function PaywallPlansScreen() {
           onMomentumScrollEnd={(e) =>
             sliderWidth && setSlide(Math.round(e.nativeEvent.contentOffset.x / sliderWidth))
           }
-          style={styles.slider}
+          style={[styles.slider, { height: boxHeight }]}
         >
           {features.map((feature) => (
             <View key={feature.key} style={[styles.slide, { width: sliderWidth || undefined }]}>
-              <Image source={feature.image} style={styles.slideImage} resizeMode="cover" />
+              <Image
+                source={feature.image}
+                style={[styles.slideImage, { width: boxHeight, height: boxHeight }]}
+                resizeMode="contain"
+              />
             </View>
           ))}
         </ScrollView>
@@ -156,7 +168,7 @@ const styles = StyleSheet.create({
   },
   bullets: { marginBottom: spacing.md, gap: 6 },
   bulletRow: { flexDirection: "row", alignItems: "flex-start", gap: spacing.sm },
-  bulletCheck: { color: "#D9A441", fontWeight: "700", fontSize: 14, marginTop: 2 },
+  bulletCheck: { color: accent, fontWeight: "700", fontSize: 14, marginTop: 2 },
   bulletText: { flex: 1, color: "rgba(249,246,237,0.6)", fontSize: 14, lineHeight: 19 },
   plans: { gap: spacing.sm, marginBottom: spacing.md },
   plan: {
@@ -166,40 +178,41 @@ const styles = StyleSheet.create({
     padding: spacing.md,
     backgroundColor: "#242226",
   },
-  planSelected: { borderColor: "#D9A441", backgroundColor: "rgba(217,164,65,0.12)" },
+  planSelected: { borderColor: accent, backgroundColor: "rgba(217,164,65,0.12)" },
   planBadge: {
     position: "absolute",
     top: -11,
     left: spacing.md,
-    backgroundColor: "#D9A441",
+    backgroundColor: accent,
     borderRadius: 10,
     paddingHorizontal: spacing.sm,
     paddingVertical: 3,
   },
-  planBadgeText: { color: "#241C0C", fontSize: 11, fontWeight: "700" },
+  planBadgeText: { color: accentText, fontSize: 11, fontWeight: "700" },
   planRow: { flexDirection: "row", justifyContent: "space-between", alignItems: "center" },
   planLabel: { fontSize: 16, fontWeight: "700", color: "#F9F6ED" },
-  planPrice: { fontSize: 16, fontWeight: "700", color: "#D9A441" },
+  planPrice: { fontSize: 16, fontWeight: "700", color: accent },
   planSub: { fontSize: 13, color: "rgba(249,246,237,0.55)", marginTop: 2 },
-  slider: { flex: 1, marginTop: spacing.xs },
-  slide: { height: "100%", alignItems: "center", justifyContent: "center" },
-  slideImage: {
-    width: "100%",
+  slider: { marginTop: spacing.lg, flexGrow: 0 },
+  slide: {
     height: "100%",
-    borderRadius: 24,
-    borderWidth: 1,
-    borderColor: "#3A3A3C",
+    alignItems: "center",
+    justifyContent: "center",
+    paddingHorizontal: SLIDE_MARGIN,
   },
-  dots: { flexDirection: "row", justifyContent: "center", gap: 6, marginTop: spacing.sm },
+  slideImage: {
+    borderRadius: 24,
+  },
+  dots: { flexDirection: "row", justifyContent: "center", gap: 6, marginTop: spacing.md, marginBottom: spacing.lg },
   dot: { width: 6, height: 6, borderRadius: 3, backgroundColor: "#3A3A3C" },
-  dotActive: { backgroundColor: "#D9A441", width: 16 },
+  dotActive: { backgroundColor: accent, width: 16 },
   button: {
-    backgroundColor: "#D9A441",
+    backgroundColor: accent,
     borderRadius: 16,
     paddingVertical: spacing.md,
     alignItems: "center",
     marginHorizontal: spacing.lg,
-    marginBottom: spacing.md,
+    marginBottom: spacing.lg,
   },
-  buttonText: { color: "#241C0C", fontSize: 16, fontWeight: "700" },
+  buttonText: { color: accentText, fontSize: 16, fontWeight: "700" },
 });

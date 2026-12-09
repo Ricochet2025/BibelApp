@@ -10,7 +10,7 @@ import {
   type LayoutChangeEvent,
 } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
-import { useRouter } from "expo-router";
+import { useRouter, useCanGoBack } from "expo-router";
 import { LinearGradient } from "expo-linear-gradient";
 import SkyBackground from "./SkyBackground";
 import { spacing } from "../../theme";
@@ -28,6 +28,12 @@ type Props = {
   backgroundImageAspectRatio?: number;
   // 0 = show the top of the image, 1 = show the bottom, 0.5 = centered (default).
   backgroundImageFocalY?: number;
+  // Extra zoom on top of the cover crop (1 = no extra zoom).
+  backgroundImageZoom?: number;
+  // Flex ratio of empty space above the text vs. below it (before the button).
+  // Higher topSpacerFlex pushes the text block further down the screen.
+  topSpacerFlex?: number;
+  bottomSpacerFlex?: number;
 };
 
 // Full-bleed "section divider" screen between groups of onboarding questions.
@@ -42,8 +48,12 @@ export default function SectionIntro({
   backgroundImage,
   backgroundImageAspectRatio,
   backgroundImageFocalY = 0.5,
+  backgroundImageZoom = 1,
+  topSpacerFlex = 3,
+  bottomSpacerFlex = 1,
 }: Props) {
   const router = useRouter();
+  const canGoBack = useCanGoBack();
   const [frame, setFrame] = useState({ width: 0, height: 0 });
 
   function onFrameLayout(event: LayoutChangeEvent) {
@@ -54,20 +64,25 @@ export default function SectionIntro({
   let imageStyle: { position: "absolute"; left: number; width: number; height: number; top: number } | null =
     null;
   if (backgroundImageAspectRatio && frame.width && frame.height) {
-    const scaledHeight = frame.width * backgroundImageAspectRatio;
-    const excess = Math.max(0, scaledHeight - frame.height);
+    // True "cover": pick whichever dimension (width- or height-driven) fully
+    // fills the frame, then apply the extra zoom on top of that.
+    const coverWidth =
+      Math.max(frame.width, frame.height / backgroundImageAspectRatio) * backgroundImageZoom;
+    const coverHeight = coverWidth * backgroundImageAspectRatio;
+    const excessX = coverWidth - frame.width;
+    const excessY = coverHeight - frame.height;
     imageStyle = {
       position: "absolute",
-      left: 0,
-      width: frame.width,
-      height: scaledHeight,
-      top: -excess * backgroundImageFocalY,
+      left: -excessX / 2,
+      width: coverWidth,
+      height: coverHeight,
+      top: -excessY * backgroundImageFocalY,
     };
   }
 
   const backButton = (
     <View style={styles.header}>
-      {router.canGoBack() ? (
+      {canGoBack ? (
         <Pressable onPress={() => router.back()} hitSlop={12} style={styles.backButton}>
           <Text style={styles.backIcon}>‹</Text>
         </Pressable>
@@ -92,7 +107,7 @@ export default function SectionIntro({
         />
         <SafeAreaView style={styles.container}>
           {backButton}
-          <View style={styles.imageSpacer} />
+          <View style={[styles.imageSpacer, { flex: topSpacerFlex }]} />
           <View style={styles.bottomContent}>
             {eyebrow ? <Text style={styles.eyebrow}>{eyebrow}</Text> : null}
             {title ? (
@@ -101,7 +116,7 @@ export default function SectionIntro({
             {subtitle ? <Text style={styles.subtitle}>{subtitle}</Text> : null}
             {hint ? <Text style={styles.hint}>{hint}</Text> : null}
           </View>
-          <View style={styles.belowContentSpacer} />
+          <View style={[styles.belowContentSpacer, { flex: bottomSpacerFlex }]} />
           <Pressable style={styles.button} onPress={onContinue}>
             <Text style={styles.buttonText}>{buttonLabel}</Text>
           </Pressable>

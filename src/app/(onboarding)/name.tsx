@@ -2,7 +2,7 @@ import React, { useState } from "react";
 import { TextInput, StyleSheet } from "react-native";
 import { useRouter } from "expo-router";
 import OnboardingScaffold from "../../components/onboarding/OnboardingScaffold";
-import { createThemedStyles, spacing, useColors } from "../../theme";
+import { createThemedStyles, spacing, useColors, onboardingSurface, onboardingBorder } from "../../theme";
 import { useOnboarding } from "../../context/OnboardingContext";
 
 export default function NameScreen() {
@@ -40,12 +40,12 @@ export default function NameScreen() {
 const useStyles = createThemedStyles((colors) => StyleSheet.create({
   input: {
     borderWidth: 1,
-    borderColor: colors.border,
+    borderColor: onboardingBorder,
     borderRadius: 12,
     paddingHorizontal: spacing.md,
     paddingVertical: spacing.sm + 4,
     fontSize: 16,
     color: colors.text,
-    backgroundColor: colors.surface,
+    backgroundColor: onboardingSurface,
   },
 }));

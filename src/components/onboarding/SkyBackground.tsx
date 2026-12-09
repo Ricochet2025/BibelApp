@@ -1,6 +1,6 @@
 import React from "react";
 import { View, StyleSheet } from "react-native";
-import { useClassicScheme, useColors } from "../../theme";
+import { useClassicScheme, useColors, onboardingBackground } from "../../theme";
 
 type Props = {
   children: React.ReactNode;
@@ -36,7 +36,7 @@ export default function SkyBackground({
 }: Props) {
   const dark = useClassicScheme() === "dark";
   const colors = useColors();
-  const bands = bandColors(dark ? colors.background : topColor, dark ? colors.sage : bottomColor, BAND_COUNT);
+  const bands = bandColors(dark ? onboardingBackground : topColor, dark ? colors.sage : bottomColor, BAND_COUNT);
 
   return (
     <View style={styles.wrapper}>

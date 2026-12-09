@@ -1,6 +1,13 @@
 import React from "react";
 import { Pressable, Text, StyleSheet } from "react-native";
-import { createThemedStyles, spacing } from "../../theme";
+import {
+  createThemedStyles,
+  spacing,
+  onboardingAccent,
+  onboardingAccentText,
+  onboardingSurface,
+  onboardingBorder,
+} from "../../theme";
 
 type Props = {
   label: string;
@@ -26,19 +33,19 @@ export default function SelectableOption({ label, description, selected, onPress
 const useStyles = createThemedStyles(colors => StyleSheet.create({
   option: {
     borderWidth: 1,
-    borderColor: colors.border,
+    borderColor: onboardingBorder,
     borderRadius: 12,
     paddingVertical: spacing.sm + 4,
     paddingHorizontal: spacing.md,
     marginBottom: spacing.sm,
-    backgroundColor: colors.surface,
+    backgroundColor: onboardingSurface,
   },
   optionSelected: {
-    borderColor: colors.primary,
-    backgroundColor: colors.primary,
+    borderColor: onboardingAccent,
+    backgroundColor: onboardingAccent,
   },
   label: { fontSize: 15, color: colors.text, fontWeight: "500" },
-  labelSelected: { color: colors.light, fontWeight: "600" },
+  labelSelected: { color: onboardingAccentText, fontWeight: "600" },
   description: { fontSize: 13, color: colors.textMuted, marginTop: 2 },
-  descriptionSelected: { color: colors.light },
+  descriptionSelected: { color: onboardingAccentText },
 }));

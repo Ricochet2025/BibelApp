@@ -2,7 +2,10 @@ import React, { useState } from "react";
 import { View, Text, StyleSheet, Pressable, Switch } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import { useRouter } from "expo-router";
-import { spacing } from "../../theme";
+import { spacing, onboardingAccent, onboardingAccentText } from "../../theme";
+
+const accent = onboardingAccent;
+const accentText = onboardingAccentText;
 
 const MONTHS = [
   "Jan.", "Feb.", "März", "Apr.", "Mai", "Juni",
@@ -69,7 +72,9 @@ export default function PaywallReminderScreen() {
                     item.active && styles.timelineIconBadgeActive,
                   ]}
                 >
-                  <Text style={styles.timelineIcon}>{item.icon}</Text>
+                  <Text style={[styles.timelineIcon, item.active && styles.timelineIconActive]}>
+                    {item.icon}
+                  </Text>
                 </View>
                 {index < timeline.length - 1 ? <View style={styles.timelineLine} /> : null}
               </View>
@@ -90,13 +95,20 @@ export default function PaywallReminderScreen() {
           <Switch
             value={reminderEnabled}
             onValueChange={setReminderEnabled}
-            trackColor={{ false: "#3A3A3C", true: "#D9A441" }}
+            trackColor={{ false: "#3A3A3C", true: accent }}
             thumbColor="#F9F6ED"
           />
         </View>
+        <View style={styles.cancelCard}>
+          <Text style={styles.cancelTitle}>Wie kannst du kündigen?</Text>
+          <Text style={styles.cancelText}>
+            Geh in dein Profil, dann Einstellungen, tippe auf Abo verwalten und wähle dort Kündigen.
+          </Text>
+        </View>
         <Pressable style={styles.button} onPress={() => router.push("/(onboarding)/paywall-plans")}>
-          <Text style={styles.buttonText}>Weiter</Text>
+          <Text style={styles.buttonText}>Für 0 € ausprobieren</Text>
         </Pressable>
+        <Text style={styles.footerHint}>Weitere Details auf der nächsten Seite</Text>
       </View>
     </SafeAreaView>
   );
@@ -104,7 +116,7 @@ export default function PaywallReminderScreen() {
 
 const styles = StyleSheet.create({
   container: { flex: 1, backgroundColor: "#19181B", justifyContent: "space-between" },
-  content: { flex: 1, paddingHorizontal: spacing.lg, paddingTop: spacing.xl, justifyContent: "center" },
+  content: { flex: 1, paddingHorizontal: spacing.lg, paddingTop: spacing.lg },
   title: {
     fontSize: 26,
     lineHeight: 33,
@@ -132,9 +144,10 @@ const styles = StyleSheet.create({
     justifyContent: "center",
   },
   timelineIconBadgeDone: { borderColor: "#5A5A5E" },
-  timelineIconBadgeActive: { backgroundColor: "#D9A441", borderColor: "#D9A441" },
-  timelineIcon: { fontSize: 15 },
-  timelineLine: { width: 2, flex: 1, minHeight: 28, backgroundColor: "#D9A441", marginVertical: 2 },
+  timelineIconBadgeActive: { backgroundColor: accent, borderColor: accent },
+  timelineIcon: { fontSize: 15, color: "#F9F6ED" },
+  timelineIconActive: { color: accentText },
+  timelineLine: { width: 2, flex: 1, minHeight: 28, backgroundColor: accent, marginVertical: 2 },
   timelineTextCol: { flex: 1, paddingLeft: spacing.md, paddingBottom: spacing.lg },
   timelineLabel: { fontSize: 17, fontWeight: "700", color: "#F9F6ED", marginBottom: 2 },
   timelineLabelDone: { color: "rgba(249,246,237,0.5)", textDecorationLine: "line-through" },
@@ -151,11 +164,26 @@ const styles = StyleSheet.create({
     marginBottom: spacing.md,
   },
   reminderLabel: { fontSize: 15, color: "#F9F6ED", flex: 1, paddingRight: spacing.sm },
+  cancelCard: {
+    backgroundColor: "#242226",
+    borderRadius: 18,
+    paddingVertical: spacing.sm + 4,
+    paddingHorizontal: spacing.md,
+    marginBottom: spacing.md,
+  },
+  cancelTitle: { fontSize: 15, fontWeight: "700", color: "#F9F6ED", marginBottom: 4 },
+  cancelText: { fontSize: 13, lineHeight: 18, color: "rgba(249,246,237,0.6)" },
+  footerHint: {
+    fontSize: 12,
+    color: "rgba(249,246,237,0.45)",
+    textAlign: "center",
+    marginTop: spacing.sm,
+  },
   button: {
-    backgroundColor: "#D9A441",
+    backgroundColor: accent,
     borderRadius: 16,
     paddingVertical: spacing.md,
     alignItems: "center",
   },
-  buttonText: { color: "#241C0C", fontSize: 16, fontWeight: "700" },
+  buttonText: { color: accentText, fontSize: 16, fontWeight: "700" },
 });

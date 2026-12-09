@@ -2,7 +2,10 @@ import React from "react";
 import { View, Text, StyleSheet, Pressable, Platform } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import { useRouter } from "expo-router";
-import { spacing } from "../../theme";
+import { spacing, onboardingAccent, onboardingAccentText } from "../../theme";
+
+const accent = onboardingAccent;
+const accentText = onboardingAccentText;
 
 export default function PaywallIntroScreen() {
   const router = useRouter();
@@ -10,7 +13,7 @@ export default function PaywallIntroScreen() {
   return (
     <SafeAreaView style={styles.container}>
       <View style={styles.content}>
-        <Text style={styles.title}>Nutze die Bibel-App{"\n"}komplett kostenlos</Text>
+        <Text style={styles.title}>Wir möchten, dass du die Bibel-App kostenlos nutzen kannst</Text>
         <Text style={styles.subtitle}>
           Wir glauben, dass jeder Zugang zu Gottes Wort haben sollte – probiere alle
           Funktionen in Ruhe aus.
@@ -29,21 +32,21 @@ export default function PaywallIntroScreen() {
 
 const styles = StyleSheet.create({
   container: { flex: 1, backgroundColor: "#19181B", padding: spacing.lg, justifyContent: "space-between" },
-  content: { flex: 1, justifyContent: "center", alignItems: "center" },
+  content: { flex: 1, justifyContent: "flex-start", paddingTop: spacing.lg },
   title: {
-    fontSize: 30,
-    lineHeight: 38,
+    fontSize: 23,
+    lineHeight: 29,
     fontWeight: "700",
     color: "#F9F6ED",
-    textAlign: "center",
+    textAlign: "left",
     fontFamily: Platform.select({ ios: "Georgia", android: "serif", default: "serif" }),
-    marginBottom: spacing.md,
+    marginBottom: spacing.sm,
   },
   subtitle: {
-    fontSize: 16,
-    lineHeight: 23,
+    fontSize: 15,
+    lineHeight: 21,
     color: "rgba(249,246,237,0.6)",
-    textAlign: "center",
+    textAlign: "left",
     marginBottom: spacing.xl,
   },
   badge: {
@@ -56,14 +59,15 @@ const styles = StyleSheet.create({
     borderColor: "#3A3A3C",
     paddingVertical: spacing.lg,
     paddingHorizontal: spacing.xl,
+    alignSelf: "center",
   },
   badgeIcon: { fontSize: 36 },
-  badgeText: { fontSize: 18, fontWeight: "700", color: "#D9A441", lineHeight: 24 },
+  badgeText: { fontSize: 18, fontWeight: "700", color: accent, lineHeight: 24 },
   button: {
-    backgroundColor: "#D9A441",
+    backgroundColor: accent,
     borderRadius: 16,
     paddingVertical: spacing.md,
     alignItems: "center",
   },
-  buttonText: { color: "#241C0C", fontSize: 16, fontWeight: "700" },
+  buttonText: { color: accentText, fontSize: 16, fontWeight: "700" },
 });

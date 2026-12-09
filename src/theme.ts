@@ -79,6 +79,17 @@ export const classicTheme = {
   textSizes: { small: 17, medium: 20, large: 25 },
 } as const;
 
+// Dedicated accent for the onboarding flow (questions + paywall), independent of
+// the app-wide light/dark palette so it stays orange/brown regardless of scheme.
+export const onboardingAccent = "#D9A441";
+export const onboardingAccentText = "#241C0C";
+// Warm near-black background for the onboarding flow, matching the verse/paywall
+// screens — the app-wide dark palette's green-tinted background (#151C18) is a
+// holdover from its green accent and clashes now that onboarding uses orange/brown.
+export const onboardingBackground = "#171009";
+export const onboardingSurface = "#241B13";
+export const onboardingBorder = "#82735F";
+
 export type ReadingSize = keyof typeof classicTheme.textSizes;
 
 export function readingFontSize(size?: ReadingSize | null) {

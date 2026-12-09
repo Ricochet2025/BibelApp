@@ -4,7 +4,15 @@ import { useRouter } from "expo-router";
 import DateTimePicker from "@react-native-community/datetimepicker";
 import * as Notifications from "expo-notifications";
 import OnboardingScaffold from "../../components/onboarding/OnboardingScaffold";
-import { createThemedStyles, spacing, useClassicScheme } from "../../theme";
+import {
+  createThemedStyles,
+  spacing,
+  useClassicScheme,
+  onboardingAccent,
+  onboardingBackground,
+  onboardingSurface,
+  onboardingBorder,
+} from "../../theme";
 import { useOnboarding } from "../../context/OnboardingContext";
 
 const MAX_NOTIFICATIONS = 15;
@@ -130,12 +138,12 @@ const useStyles = createThemedStyles(colors => StyleSheet.create({
     justifyContent: "space-between",
     alignItems: "center",
     borderWidth: 1,
-    borderColor: colors.border,
+    borderColor: onboardingBorder,
     borderRadius: 12,
     paddingVertical: spacing.sm + 4,
     paddingHorizontal: spacing.md,
     marginBottom: spacing.md,
-    backgroundColor: colors.surface,
+    backgroundColor: onboardingSurface,
   },
   counterCaption: { fontSize: 15, color: colors.text },
   counterControls: { flexDirection: "row", alignItems: "center" },
@@ -143,26 +151,26 @@ const useStyles = createThemedStyles(colors => StyleSheet.create({
     width: 32,
     height: 32,
     borderRadius: 16,
-    backgroundColor: colors.background,
+    backgroundColor: onboardingBackground,
     borderWidth: 1,
-    borderColor: colors.border,
+    borderColor: onboardingBorder,
     alignItems: "center",
     justifyContent: "center",
   },
-  counterButtonText: { fontSize: 18, color: colors.primary, fontWeight: "700" },
+  counterButtonText: { fontSize: 18, color: onboardingAccent, fontWeight: "700" },
   counterValue: { fontSize: 17, fontWeight: "700", color: colors.text, marginHorizontal: spacing.md },
   timeRow: {
     flexDirection: "row",
     justifyContent: "space-between",
     alignItems: "center",
     borderWidth: 1,
-    borderColor: colors.border,
+    borderColor: onboardingBorder,
     borderRadius: 12,
     paddingVertical: spacing.sm + 4,
     paddingHorizontal: spacing.md,
     marginBottom: spacing.sm,
-    backgroundColor: colors.surface,
+    backgroundColor: onboardingSurface,
   },
   timeLabel: { fontSize: 15, color: colors.text },
-  timeValue: { fontSize: 15, fontWeight: "600", color: colors.primary },
+  timeValue: { fontSize: 15, fontWeight: "600", color: onboardingAccent },
 }));
