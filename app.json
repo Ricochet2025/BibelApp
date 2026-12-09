@@ -38,7 +38,8 @@
       "expo-router",
       "expo-sharing",
       "./plugins/with-daily-verse-widget",
-      "expo-notifications"
+      "expo-notifications",
+      "expo-status-bar"
     ],
     "experiments": {
       "typedRoutes": true
