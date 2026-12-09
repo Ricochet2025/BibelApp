@@ -3,6 +3,7 @@ import { View, Text, StyleSheet, Pressable, Platform, ScrollView, Image, LayoutC
 import { SafeAreaView } from "react-native-safe-area-context";
 import { useRouter } from "expo-router";
 import { spacing, onboardingAccent, onboardingAccentText } from "../../theme";
+import Purchases from "react-native-purchases";
 import { useOnboarding } from "../../context/OnboardingContext";
 import { saveOnboardingProfile } from "../../lib/storage";
 import { findPackage, useCurrentOffering } from "../../lib/purchases";
@@ -49,6 +50,7 @@ export default function PaywallPlansScreen() {
     ? formatWeekly(yearlyPackage.product.price, yearlyPackage.product.currencyCode)
     : "0,57 €";
   const [plan, setPlan] = useState<PlanId>("yearly");
+  const [purchasing, setPurchasing] = useState(false);
   const [slide, setSlide] = useState(0);
   const [sliderWidth, setSliderWidth] = useState(0);
   const scrollRef = useRef<React.ComponentRef<typeof ScrollView>>(null);
@@ -72,6 +74,19 @@ export default function PaywallPlansScreen() {
   }, [sliderWidth]);
 
   async function finish() {
+    const selectedPackage = plan === "yearly" ? yearlyPackage : monthlyPackage;
+    if (selectedPackage) {
+      setPurchasing(true);
+      try {
+        await Purchases.purchasePackage(selectedPackage);
+      } catch (error) {
+        setPurchasing(false);
+        if ((error as { userCancelled?: boolean }).userCancelled) return;
+        return;
+      }
+      setPurchasing(false);
+    }
+
     await saveOnboardingProfile({
       name: data.name,
       source: data.source,
@@ -165,8 +180,8 @@ export default function PaywallPlansScreen() {
         </View>
       </View>
 
-      <Pressable style={styles.button} onPress={finish}>
-        <Text style={styles.buttonText}>3 Tage kostenlos testen</Text>
+      <Pressable style={[styles.button, purchasing && styles.buttonDisabled]} onPress={finish} disabled={purchasing}>
+        <Text style={styles.buttonText}>{purchasing ? "Einen Moment…" : "3 Tage kostenlos testen"}</Text>
       </Pressable>
     </SafeAreaView>
   );
@@ -231,5 +246,6 @@ const styles = StyleSheet.create({
     marginHorizontal: spacing.lg,
     marginBottom: spacing.lg,
   },
+  buttonDisabled: { opacity: 0.6 },
   buttonText: { color: accentText, fontSize: 16, fontWeight: "700" },
 });
