@@ -6,7 +6,10 @@ import { GestureHandlerRootView } from "react-native-gesture-handler";
 import { LibraryProvider } from "../context/LibraryContext";
 import { useWidgetCalendar } from "../lib/dailyVerseWidget";
 import { useProfile } from "../lib/profile";
+import { configurePurchases } from "../lib/purchases";
 import { AppearancePreviewContext, ClassicSchemeContext, classicPalettes, type AppearancePreference } from "../theme";
+
+configurePurchases();
 
 export default function RootLayout() {
   const profile = useProfile();

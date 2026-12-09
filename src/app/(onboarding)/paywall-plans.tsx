@@ -5,6 +5,7 @@ import { useRouter } from "expo-router";
 import { spacing, onboardingAccent, onboardingAccentText } from "../../theme";
 import { useOnboarding } from "../../context/OnboardingContext";
 import { saveOnboardingProfile } from "../../lib/storage";
+import { findPackage, useCurrentOffering } from "../../lib/purchases";
 
 const accent = onboardingAccent;
 const accentText = onboardingAccentText;
@@ -28,9 +29,25 @@ type PlanId = "monthly" | "yearly";
 
 const SLIDE_INTERVAL_MS = 4000;
 
+function formatWeekly(price: number, currencyCode: string): string {
+  try {
+    return new Intl.NumberFormat("de-DE", { style: "currency", currency: currencyCode }).format(price / 52);
+  } catch {
+    return `${(price / 52).toFixed(2)} ${currencyCode}`;
+  }
+}
+
 export default function PaywallPlansScreen() {
   const router = useRouter();
   const { data } = useOnboarding();
+  const { offering } = useCurrentOffering();
+  const monthlyPackage = findPackage(offering, "$rc_monthly");
+  const yearlyPackage = findPackage(offering, "$rc_annual");
+  const monthlyPrice = monthlyPackage?.product.priceString ?? "2,99 €";
+  const yearlyPrice = yearlyPackage?.product.priceString ?? "29,99 €";
+  const yearlyWeekly = yearlyPackage
+    ? formatWeekly(yearlyPackage.product.price, yearlyPackage.product.currencyCode)
+    : "0,57 €";
   const [plan, setPlan] = useState<PlanId>("yearly");
   const [slide, setSlide] = useState(0);
   const [sliderWidth, setSliderWidth] = useState(0);
@@ -102,7 +119,7 @@ export default function PaywallPlansScreen() {
           >
             <View style={styles.planRow}>
               <Text style={styles.planLabel}>Monatlich</Text>
-              <Text style={styles.planPrice}>2,99 € / Monat</Text>
+              <Text style={styles.planPrice}>{monthlyPrice} / Monat</Text>
             </View>
             <Text style={styles.planSub}>3 Tage kostenlos testen, danach monatlich kündbar</Text>
           </Pressable>
@@ -113,9 +130,9 @@ export default function PaywallPlansScreen() {
             <View style={styles.planBadge}><Text style={styles.planBadgeText}>Am beliebtesten</Text></View>
             <View style={styles.planRow}>
               <Text style={styles.planLabel}>Jährlich</Text>
-              <Text style={styles.planPrice}>0,57 € / Woche</Text>
+              <Text style={styles.planPrice}>{yearlyWeekly} / Woche</Text>
             </View>
-            <Text style={styles.planSub}>entspricht 29,99 € im Jahr</Text>
+            <Text style={styles.planSub}>entspricht {yearlyPrice} im Jahr</Text>
           </Pressable>
         </View>
 
