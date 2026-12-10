@@ -32,7 +32,7 @@ class ProfileFields(BaseModel):
     calendar: Literal["western", "orthodox", "none"] = "western"
     textSize: Literal["small", "medium", "large"] = "medium"
     theme: Literal["classic"] = "classic"
-    translation: Literal["luther1912"] = "luther1912"
+    translation: Literal["luther1912", "menge", "elberfelder1905", "schlachter1951", "vulgata", "septuaginta"] = "luther1912"
     traditionsSyncEnabled: StrictBool = False
     traditions: list[Tradition] = Field(default_factory=list, max_length=8)
 

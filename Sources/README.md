@@ -1,12 +1,14 @@
 # Quellen der Bibel-App
 
-Die Offline-Bibliothek enthält vier lesbare Ausgaben. Das Verzeichnis führt für jedes Buch Sprache, Ausgabe und die tatsächlich vorhandenen Leseabschnitte auf. [Bücherverzeichnis und deutsche Textlücken](Buecherverzeichnis.md)
+Die Offline-Bibliothek enthält sechs lesbare Ausgaben. Das Verzeichnis führt für jedes Buch Sprache, Ausgabe und die tatsächlich vorhandenen Leseabschnitte auf. [Bücherverzeichnis und deutsche Textlücken](Buecherverzeichnis.md)
 
 Die Charakterbibliothek erschließt die Figuren der vier Ausgaben. Jede Figur hat ein Dossier mit eigener Kennung. Über diese Kennung führen Namenslinks vom Bibeltext zur Person. Für die Bildredaktion stehen bei den Lebensphasen auch das vorgeschlagene Aussehen, das Auftreten und die Begründung. [Alle Dossiers öffnen](Charakterbibliothek/Charakterbibliothek.html) · [Bebilderte Porträtseiten](Charakterbibliothek/Portraetseiten/index.html) · [Arbeitsweise und Quellen](Charakterbibliothek/README.md)
 
 Zur theologischen Auslegung gibt es zehn frei lizenzierte Fachpublikationen mit genauen Fundstellen. Die Sammlung erschließt unter anderem jüdische Lesarten der Genesis, den Streit über die Geisttaufe und die Auslegung der Eucharistie in verschiedenen Kirchen. [Interne Originale, Nutzungsrechte und Konzept für den Bibelchat](Theologische-Auslegung/README.md)
 
 Zu „Buch auf einen Blick“ sind sämtliche Zusammenfassungen mit den zugehörigen Textstellen dokumentiert. Die Tageslesung auf dem iPhone-Sperrbildschirm folgt dem im Profil gewählten Kalender. [Buchüberblicke](Buchueberblicke.md) · [Vers des Tages auf dem Sperrbildschirm](Sperrbildschirm-Widget.md)
+
+Die sechs Übersetzungswünsche aus Philipps Onboarding sind nach Revision und digitalen Nutzungsrechten aufgeschlüsselt. Die historischen Ausgaben Elberfelder 1905 und Schlachter 1951 sind im Offline-Leser, in der Textsuche und in der Ausgabenauswahl verfügbar. [Rechte, Volltexte und offene Aufgaben](Ausgaben-Vorbereitung/README.md)
 
 ## Vorhandene Texte
 

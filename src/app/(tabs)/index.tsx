@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type ComponentRef } from "react";
-import { useFocusEffect, useRouter } from "expo-router";
+import { addEntry } from "../../lib/journal";
+import { router, useFocusEffect, useRouter } from "expo-router";
 import { Alert, AppState, PanResponder, Platform, Pressable, StyleSheet, Text, View, useWindowDimensions } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { TodayArtwork } from "../../components/TodayArtwork";
@@ -86,7 +87,7 @@ export default function TodayScreen() {
   return <ReadingFeed key={[day, session.visit, profile?.calendar, plan.reading.id, interests.join("/")].join("|")}
     entries={entries} occasion={plan.occasion} size={readingFontSize(profile?.textSize)} focus={focusedReading}
     reveal={reveal} tabHeight={tabHeight} openSource={openSource} onOpenFigure={() => { returningFromSource.current = true; }}
-    openBooks={() => { returningFromSource.current = true; router.push("/bibliothek"); }} />;
+    openBooks={() => { returningFromSource.current = true; router.push({pathname:"/bibliothek",params:{edition:"luther"}}); }} />;
 }
 
 type ReadingProps = {
@@ -143,6 +144,12 @@ function TodayPassage({ reading, starts, size, canGoBack, focus, tabHeight, occa
   const ready = fit.start === start && fit.end > start;
   const moreText = ready && fit.end < text.length;
   const backAvailable = canGoBack || starts.length > 1;
+  useFocusEffect(useCallback(()=>{
+    if(!reading || !ready)return;
+    const timer=setTimeout(()=>{if(AppState.currentState!=="background")void addEntry("reading","today/"+reading.id,
+      citation+" · Lutherbibel 1912").catch(()=>undefined)},2500);
+    return ()=>clearTimeout(timer);
+  },[reading,ready,citation]));
   const favorite = ref && isFavorite(ref);
   const bookmarked = ref && isBookmarked(ref);
   const saveError = () => Alert.alert("Speichern fehlgeschlagen", "Bitte versuche es erneut.");
@@ -202,6 +209,8 @@ function TodayPassage({ reading, starts, size, canGoBack, focus, tabHeight, occa
       <View pointerEvents={capturing ? "none" : "box-none"} style={[styles.actions, capturing && styles.invisible]}>
         {!focus && <Pressable testID="today-share" accessibilityRole="button" accessibilityLabel="Vers als Bild teilen" disabled={!ready || !imageLoaded}
           style={styles.iconButton} onPress={share}><ClassicIcon name="share" color={colors.imageText} size={21} /></Pressable>}
+        {!focus && <Pressable accessibilityRole="link" style={{minHeight:44,justifyContent:"center",paddingHorizontal:6}} onPress={()=>router.push({pathname:"/mein-weg",params:{bereich:"devotion"}})}>
+          <Text style={{color:colors.imageText,fontWeight:"600"}}>Andacht</Text></Pressable>}
         <View pointerEvents="none" style={styles.spacer} />
         {!focus && ref && <>
           <Pressable testID="today-favorite" accessibilityRole="button"

@@ -6,7 +6,7 @@ import { useOnboarding } from "../../context/OnboardingContext";
 import { saveOnboardingProfile } from "../../lib/storage";
 import { classicTheme, createThemedStyles, spacing } from "../../theme";
 
-const steps = [1, 2, 3, 4, 5, 6, 7, 8];
+const steps = [1, 2, 3, 4, 5, 6, 7, 8, 9];
 
 export function useFinishOnboarding() {
   const router = useRouter();
@@ -23,7 +23,7 @@ export function useFinishOnboarding() {
         source: data.source,
         religiousDataConsent: false,
         denomination: "",
-        translation: "luther1912",
+        translation: data.translation,
         faithStage: "",
         goals: data.goals,
         calendar: data.calendar,

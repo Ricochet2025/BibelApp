@@ -92,6 +92,32 @@ class ChatContract(unittest.TestCase):
         self.assertEqual(self.outgoing[0]["input"], reply.json()["answer"])
         self.assertEqual(self.outgoing[0]["voice"], "onyx")
 
+    def test_selected_edition_reaches_model_and_controls_witness_in_text_and_voice(self):
+        for edition, wording, spoken in [
+            ("elberfelder1905", "Jehova ist mein Hirte", False),
+            ("schlachter1951", "Der HERR ist mein Hirte", True),
+        ]:
+            reply = self.post(edition=edition, speak=spoken)
+            self.assertEqual(reply.status_code, 200, reply.text)
+            citation, = reply.json()["citations"]
+            self.assertEqual((citation["edition"], citation["section"]), (edition, 22))
+            self.assertIn(wording, citation["text"])
+            model_call = self.outgoing[-2 if spoken else -1]
+            context = json.loads(model_call["input"])
+            self.assertEqual(context["translation"], citation["translation"])
+            self.assertEqual(context["witnesses"][0]["text"], citation["text"])
+        self.assertEqual(self.post(edition="Schlachter 2000").status_code, 422)
+
+    def test_other_reader_editions_and_absent_verses(self):
+        for edition, fragment in [("menge", "Im Anfang"), ("vulgata", "In principio"), ("septuaginta", "ἀρχῇ")]:
+            witness, = find_witnesses("1. Mose 1,1", edition=edition)
+            self.assertEqual(witness.edition, edition)
+            self.assertIn(fragment, witness.text)
+        self.assertEqual(find_witnesses("Matthäus 21,44", edition="schlachter1951"), [])
+        self.assertEqual(find_witnesses("Johannes 3,16", edition="septuaginta"), [])
+        self.assertTrue(find_witnesses("Hirte", edition="elberfelder1905"))
+        self.assertEqual(find_witnesses("Wer ist gemeint?", "Psalm 23,1", edition="schlachter1951")[0].edition, "schlachter1951")
+
     def test_exact_citation_and_provider_contract(self):
         reply = self.post(history=[{"role": "user", "text": "Was ist ein Psalm?"}])
         self.assertEqual(reply.status_code, 200, reply.text)
@@ -298,7 +324,14 @@ class ChatContract(unittest.TestCase):
 
     def test_validation_of_unverified_evidence(self):
         self.generated["witness_numbers"] = [999]
-        self.assertEqual(self.post().status_code, 502)
+        reply = self.post(edition="schlachter1951", speak=True)
+        self.assertEqual(reply.status_code, 200)
+        safe = reply.json()
+        self.assertEqual(safe["citations"], [])
+        self.assertEqual(safe["commentarySources"], [])
+        self.assertNotEqual(safe["answer"], self.generated["answer"])
+        self.assertEqual(self.outgoing[-1]["input"], safe["answer"])
+        self.assertEqual(safe["audio"], "AAE=")
         self.generated["kind"] = "off_topic"
         reply = self.post(question="Wie wird das Wetter?").json()
         self.assertEqual(reply["citations"], [])

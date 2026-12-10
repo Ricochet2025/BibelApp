@@ -2,7 +2,7 @@ import { Redirect, Stack, useSegments } from "expo-router";
 import { OnboardingProvider } from "../../context/OnboardingContext";
 import { useColors } from "../../theme";
 
-const activeSteps = new Set(["welcome", "name", "goals", "denomination", "calendar", "interests", "appearance", "source"]);
+const activeSteps = new Set(["welcome", "name", "goals", "denomination", "calendar", "interests", "translation", "appearance", "source"]);
 
 export default function OnboardingLayout() {
   const colors = useColors();

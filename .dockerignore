@@ -20,3 +20,7 @@ Sources/Theologische-Auslegung/**
 !Sources/Charakterbibliothek/
 Sources/Charakterbibliothek/**
 !Sources/Charakterbibliothek/Personengleichsetzungen.json
+
+!src/data/editionCatalog.json
+!src/data/editions/
+!src/data/editions/*.json

@@ -23,7 +23,7 @@ EXTRA = {"tob": "Tobit", "jdt": "Judit", "wis": "Weisheit", "sir": "Jesus Sirach
 def write(name, value):
     (OUT / (name + ".json")).write_text(json.dumps(value, ensure_ascii=False, separators=(",", ":"))+"\n")
 
-def usfx(path):
+def usfx(path, empty_refs=()):
     texts, books = {}, []
     for element in ET.parse(path).findall("book"):
         raw = element.attrib["id"]
@@ -38,8 +38,9 @@ def usfx(path):
                     parts.append([label, "\n\n".join(lines)])
                 label, lines = "Kapitel " + child.attrib["id"], []
             elif child.tag == "v":
-                assert label and (child.tail or "").strip(), (code, child.attrib)
-                lines.append(child.attrib["id"] + "  " + child.tail.strip())
+                wording = (child.tail or "").strip()
+                assert label and (wording or (raw, label, child.attrib["id"]) in empty_refs), (code, child.attrib)
+                lines.append(child.attrib["id"] + "  " + (wording or "[Kein Verswortlaut in dieser Ausgabe.]"))
                 verses += 1
             elif child.tag == "d" and label and (child.text or "").strip():
                 lines.append(child.text.strip())
@@ -94,6 +95,35 @@ def menge(source):
             texts[code] = [reading_text(body) for _, body in parts]
     return texts, books
 
+def identical_verse_mentions(edition, texts):
+    # Reuse a reviewed figure span only when both the reference and the complete verse match.
+    luther = json.loads((ROOT / "src/data/luther1912.json").read_text())
+    spans = json.loads((ROOT / "src/data/figureMentions/luther.json").read_text())
+    output = {}
+    for book, chapters in texts.items():
+        for index, chapter in enumerate(chapters):
+            entries = []
+            offset = 0
+            for line in chapter.split("\n\n"):
+                label, wording = line.split("  ", 1)
+                number = int(label)
+                original = luther[book][index] if index < len(luther[book]) else []
+                if number <= len(original) and wording == original[number-1]:
+                    start = offset + len(label) + 2
+                    entries.extend([start+a, start+b, pid] for a,b,pid in spans.get(f"{book}.{index+1}.{number}", []))
+                offset += len(line.encode("utf-16-le")) // 2 + 2
+            if entries:
+                output[f"{book}.{index}"] = entries
+    (ROOT / "src/data/figureMentions" / (edition + ".json")).write_text(json.dumps(output,separators=(",",":"))+"\n")
+
+def german_editions(metadata):
+    for edition, directory in [("elberfelder1905", "Elberfelder-1905"), ("schlachter1951", "Schlachter-1951")]:
+        path = ROOT / "Sources/Ausgaben-Vorbereitung" / directory / (directory + ".xml")
+        gaps = {("MAT", "Kapitel 21", "44")} if edition == "schlachter1951" else set()
+        texts, metadata[edition] = usfx(path, gaps)
+        write(edition, texts)
+        identical_verse_mentions(edition, texts)
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("menge_checkout", type=Path)
@@ -106,6 +136,7 @@ def main():
         write(key,texts)
     texts, metadata["menge"] = menge(args.menge_checkout)
     write("menge",texts)
+    german_editions(metadata)
     write("index",metadata)
     for edition, books in metadata.items():
         print(edition, len(books), "Bücher")

@@ -3,6 +3,7 @@ import { StatusBar } from "expo-status-bar";
 import { useLayoutEffect, useMemo, useState } from "react";
 import { Appearance, LogBox, Platform, useColorScheme } from "react-native";
 import { LibraryProvider } from "../context/LibraryContext";
+import { useReminderLinks } from "../lib/reminders";
 import { useWidgetCalendar } from "../lib/dailyVerseWidget";
 import { useProfile } from "../lib/profile";
 import { AppearancePreviewContext, ClassicSchemeContext, classicPalettes, type AppearancePreference } from "../theme";
@@ -13,6 +14,7 @@ LogBox.ignoreAllLogs(true);
 export default function RootLayout() {
   const profile = useProfile();
   useWidgetCalendar(profile?.calendar);
+  useReminderLinks();
   const saved = profile?.appearance ?? "system";
   const [preview, setPreview] = useState<AppearancePreference>();
   const choice = preview ?? saved;

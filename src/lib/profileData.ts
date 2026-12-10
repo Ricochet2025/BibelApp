@@ -1,3 +1,4 @@
+import { isEdition } from "../data/editionNames";
 import { normalizeCalendar, type CalendarPreference } from "../data/calendarOptions";
 import { goalOptions, scriptureBooks, scriptureGroups, traditionOptions } from "../data/profileOptions";
 import type { AppearancePreference } from "../theme";
@@ -45,7 +46,7 @@ export function normalizeProfile(raw: Partial<OnboardingProfile>): OnboardingPro
     chatPerspectives: raw.chatConsent === true ? strings(raw.chatPerspectives).filter((t) => traditions.has(t)) : [],
     denomination, religiousDataConsent, faithStage: religiousDataConsent && typeof raw.faithStage === "string" ? raw.faithStage : "",
     goals: [...new Set(strings(raw.goals).map((g) => Object.prototype.hasOwnProperty.call(legacyGoals, g) ? legacyGoals[g] : g))],
-    interests: strings(raw.interests), theme: "classic", translation: "luther1912", iconStyle: raw.iconStyle ?? "klassisch",
+    interests: strings(raw.interests), theme: "classic", translation: isEdition(raw.translation) && raw.translation !== "luther" ? raw.translation : "luther1912", iconStyle: raw.iconStyle ?? "klassisch",
     notificationCount: Number.isInteger(raw.notificationCount) ? raw.notificationCount! : 0,
     notificationTimes: strings(raw.notificationTimes), completedAt: raw.completedAt ?? new Date().toISOString(),
     calendar: normalizeCalendar(raw.calendar),

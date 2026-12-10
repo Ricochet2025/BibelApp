@@ -1,0 +1,26 @@
+{
+  "luther": {
+    "title": "Lutherbibel 1912",
+    "language": "Deutsch"
+  },
+  "menge": {
+    "title": "Menge-Bibel",
+    "language": "Deutsch"
+  },
+  "elberfelder1905": {
+    "title": "Elberfelder 1905 (unrevidiert)",
+    "language": "Deutsch"
+  },
+  "schlachter1951": {
+    "title": "Schlachter 1951",
+    "language": "Deutsch"
+  },
+  "vulgata": {
+    "title": "Vulgata Clementina",
+    "language": "Latein"
+  },
+  "septuaginta": {
+    "title": "Septuaginta · Brenton",
+    "language": "Altgriechisch"
+  }
+}

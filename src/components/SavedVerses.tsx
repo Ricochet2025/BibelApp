@@ -25,6 +25,9 @@ export function SavedVerses({ kind: initialKind }: { kind: Kind }) {
   const favorite = kind === "favorites";
   return <SafeAreaView edges={["top", "left", "right"]} style={styles.page}>
     <Text accessibilityRole="header" style={styles.heading}>Sammlung</Text>
+    <Pressable accessibilityRole="link" onPress={()=>router.push("/mein-weg")} style={[styles.item,{marginHorizontal:16}]}>
+      <Text style={styles.message}>Mein Weg ›</Text><Text style={styles.body}>Journal, Abzeichen und Lernen</Text>
+    </Pressable>
     <View style={styles.switcher} accessibilityRole="tablist">
       {sections.map((section) => <Pressable key={section.value} accessibilityRole="tab"
         accessibilityLabel={section.label} aria-selected={kind === section.value}

@@ -22,13 +22,14 @@ from .commentary import STUDIES, SourceCredit, select_studies, study_query, topi
 from .glossary import match_terms, model_glossary
 from .people import match_people, model_people, person_witnesses
 from .profiles import PERSPECTIVES, Tradition, initialize as initialize_profiles, profile_routes
-from .scripture import BOOKS, REFERENCE, Citation, find_witnesses, folded
+from .editions import BOOK_NAMES, TITLES, Edition
+from .scripture import chat_reference, Citation, find_witnesses, folded
 
 HERE = Path(__file__).resolve().parent
 RULES = (HERE / "AGENTS.md").read_text(encoding="utf-8")
 TIMEOUT = 30
 MAX_BODY = 48 * 1024
-NO_EVIDENCE = "In den gefundenen Stellen der Lutherbibel 1912 fehlt ein sicherer Beleg. Magst du die Frage genauer stellen?"
+NO_EVIDENCE = "In den gefundenen Stellen deiner Bibelausgabe fehlt ein sicherer Beleg. Magst du die Frage genauer stellen?"
 OFF_TOPIC = "Hier kannst du Fragen zur Bibel stellen oder nach einem biblischen Impuls für deinen Alltag suchen."
 
 
@@ -42,6 +43,7 @@ class ChatQuestion(BaseModel):
     model_config = ConfigDict(extra="forbid")
     question: Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=1200)]
     consent: StrictBool = False
+    edition: Edition = "luther"
     speak: StrictBool = False
     includeCommentary: StrictBool = False
     history: list[Turn] = Field(default_factory=list, max_length=6)
@@ -61,7 +63,7 @@ VOICE_DIRECTION = {
 class ModelAnswer(BaseModel):
     kind: Literal["answer", "conversation", "no_evidence", "off_topic"]
     answer: str
-    witness_numbers: list[int]
+    witness_numbers: list[int] = Field(description="Für answer ein bis drei Werte aus witnesses[].number im aktuellen Kontext. Für alle anderen Arten eine leere Liste.")
     commentary_ids: list[str]
     tone: Tone
 
@@ -108,9 +110,11 @@ def verified_answer(reply, witnesses, studies):
         if not answer or len(answer) > 1600 or numbers or reply.commentary_ids:
             raise HTTPException(502, "Die Gesprächsantwort war unvollständig.")
         return ChatAnswer(answer=answer, tone=reply.tone)
-    if (not answer or len(answer) > 1600 or not 1 <= len(numbers) <= 3
-            or any(i < 1 or i > len(witnesses) for i in numbers)):
-        raise HTTPException(502, "Die Antwort enthält keine bestätigte Fundstelle.")
+    if not answer or len(answer) > 1600:
+        raise HTTPException(502, "Die Antwort war unvollständig.")
+    if not 1 <= len(numbers) <= 3 or any(i < 1 or i > len(witnesses) for i in numbers):
+        # Never pass an unsupported interpretation to the reader or the speech endpoint.
+        return ChatAnswer(answer="Für diese Auslegung habe ich keinen sicheren Beleg. Welchen Vers oder Gedanken möchtest du genauer anschauen?")
     offered = {study.credit.id: study.credit for study in studies}
     ids = list(dict.fromkeys(reply.commentary_ids))
     if any(source_id not in offered for source_id in ids):
@@ -122,15 +126,15 @@ def verified_answer(reply, witnesses, studies):
 async def ask_model(client, model, body, witnesses, studies, terms, people):
     numbered = [{
         "number": index,
-        "reference": f"{BOOKS[w.bookId][0]} {w.chapter},{w.verse}",
+        "reference": f"{BOOK_NAMES[w.bookId]} {w.chapter},{w.verse}",
         "text": w.text,
     } for index, w in enumerate(witnesses, 1)]
     context = {
         "question": body.question, "history": [turn.model_dump() for turn in body.history],
-        "translation": "Lutherbibel 1912", "witnesses": numbered,
+        "translation": TITLES[body.edition]["title"], "witnesses": numbered,
     }
     if terms:
-        context["glossary"] = model_glossary(terms, witnesses)
+        context["glossary"] = model_glossary(terms, witnesses if body.edition == "luther" else [])
     if people:
         context["people"] = model_people(people)
     if studies:
@@ -197,7 +201,7 @@ def create_app(budget=None, client_factory=None):
     app = FastAPI(title="Bibel-App", lifespan=lifespan)
     app.include_router(profile_routes(budget))
     app.add_middleware(LimitBody)
-    origins = ["http://localhost:8081", "http://127.0.0.1:8081"]
+    origins = [f"http://{host}:{port}" for host in ("localhost", "127.0.0.1") for port in (8081, 8094)]
     if extra_origin := os.getenv("BIBLE_WEB_ORIGIN"):
         origins.append(extra_origin.rstrip("/"))
     app.add_middleware(CORSMiddleware, allow_origins=origins, allow_methods=["GET", "POST", "PATCH", "DELETE"],
@@ -236,8 +240,8 @@ def create_app(budget=None, client_factory=None):
             topic_refs = topic_references(query) if body.includeCommentary else ()
             glossary_refs = [ref for term in terms for ref in term["belege"]]
             witnesses = await run_in_threadpool(find_witnesses, query, previous if query != previous else "",
-                                                topic_refs=[*topic_refs, *glossary_refs, *person_witnesses(people)])
-            missing_reference = not witnesses and REFERENCE.search(folded(body.question)) is not None
+                                                topic_refs=[*topic_refs, *glossary_refs, *person_witnesses(people)], edition=body.edition)
+            missing_reference = not witnesses and chat_reference(body.edition).search(folded(body.question)) is not None
             if not missing_reference and not await run_in_threadpool(budget.reserve):
                 raise HTTPException(429, "Die Begleitung ist gerade nicht verfügbar. Versuche es später erneut.")
         except (sqlite3.Error, psycopg.Error):
@@ -245,7 +249,7 @@ def create_app(budget=None, client_factory=None):
         if missing_reference:
             reply = ChatAnswer(answer=NO_EVIDENCE)
         else:
-            studies = select_studies(query, witnesses, topic_refs, body.perspectives, body.question) if body.includeCommentary else []
+            studies = select_studies(query, witnesses if body.edition == "luther" else [], topic_refs, body.perspectives, body.question) if body.includeCommentary else []
             reply = await ask_model(request.app.state.client, request.app.state.model, body, witnesses, studies, terms, people)
         if body.speak:
             try:
@@ -267,6 +271,8 @@ def create_app(budget=None, client_factory=None):
     @app.middleware("http")
     async def no_store(request, call_next):
         response = await call_next(request)
+        if request.url.path == "/chat" and response.status_code >= 400:
+            logging.getLogger(__name__).warning("Chat-Anfrage fehlgeschlagen (HTTP %d)", response.status_code)
         response.headers["Cache-Control"] = "no-store"
         return response
 

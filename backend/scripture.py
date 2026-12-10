@@ -1,4 +1,4 @@
-"""Find locally verified witnesses in the read-only Luther 1912 edition."""
+"""Find locally verified witnesses in the selected offline Bible edition."""
 
 import json
 import re
@@ -6,7 +6,7 @@ import sqlite3
 import unicodedata
 from contextlib import closing
 from pathlib import Path
-from typing import Literal
+from .editions import BOOK_NAMES, TITLES, Edition, edition_database
 
 from pydantic import BaseModel
 
@@ -54,15 +54,30 @@ for book_id, (name, aliases) in BOOKS.items():
         ALIASES[re.sub(r"[.\s]", "", folded(alias))] = book_id.upper()
 
 
+ALL_ALIASES = dict(ALIASES)
+for code, name in BOOK_NAMES.items():
+    for alias in (code, name):
+        ALL_ALIASES.setdefault(re.sub(r"[.\s]", "", folded(alias)), code.upper())
+
+
 def ref_pattern(key):
     # Numbered books support both '1Kor' and '1. Korinther'.
     return re.sub(r"^([1-5])", r"\1\\.?\\s*", re.escape(key))
 
 
-REFERENCE = re.compile(
-    r"(?<!\w)(" + "|".join(ref_pattern(k) for k in sorted(ALIASES, key=len, reverse=True))
-    + r")\.?\s*(\d{1,3})(?:\s*[:,]\s*(\d{1,3})(?:\s*[-–—]\s*(\d{1,3}))?)?(?!\d)"
-)
+def reference_pattern(aliases):
+    return re.compile(
+        r"(?<!\w)(" + "|".join(ref_pattern(k) for k in sorted(aliases, key=len, reverse=True))
+        + r")\.?\s*(\d{1,3})(?:\s*[:,]\s*(\d{1,3})(?:\s*[-–—]\s*(\d{1,3}))?)?(?!\d)"
+    )
+
+
+REFERENCE = reference_pattern(ALIASES)
+ALL_REFERENCES = reference_pattern(ALL_ALIASES)
+
+
+def chat_reference(edition):
+    return REFERENCE if edition == "luther" else ALL_REFERENCES
 
 
 class Citation(BaseModel):
@@ -70,35 +85,41 @@ class Citation(BaseModel):
     chapter: int
     verse: int
     text: str
-    translation: Literal["Lutherbibel 1912"] = "Lutherbibel 1912"
+    translation: str = "Lutherbibel 1912"
+    edition: Edition = "luther"
+    section: int | None = None
 
 
-def find_witnesses(question, previous_question="", limit=10, *, topic_refs=()):
-    with closing(sqlite3.connect(f"{SCRIPTURE.as_uri()}?mode=ro&immutable=1", uri=True)) as db:
-        return find_in(db, question, previous_question, limit, topic_refs)
+def find_witnesses(question, previous_question="", limit=10, *, topic_refs=(), edition="luther"):
+    path = SCRIPTURE if edition == "luther" else edition_database(edition)
+    with closing(sqlite3.connect(f"{path.as_uri()}?mode=ro&immutable=1", uri=True)) as db:
+        return find_in(db, question, previous_question, limit, topic_refs, edition)
 
 
-def find_in(db, question, previous_question, limit, topic_refs=()):
+def find_in(db, question, previous_question, limit, topic_refs=(), edition="luther"):
     rows = {}
     explicit = False
 
-    def add(ref, text):
-        if ref != EDITORIAL_HOLD and ref not in rows:
-            rows[ref] = Citation(bookId=ref[0].lower(), chapter=ref[1], verse=ref[2], text=text)
+    section_col = "NULL" if edition == "luther" else "v.section"
+
+    def add(ref, text, section):
+        if (edition != "luther" or ref != EDITORIAL_HOLD) and ref not in rows:
+            rows[ref] = Citation(bookId=ref[0].lower(), chapter=ref[1], verse=ref[2], text=text,
+                                 edition=edition, section=section, translation=TITLES[edition]["title"])
 
     def chapter_rows(book, chapter, verse=None, end=None):
-        sql = "SELECT book_code, chapter, verse, text FROM verses WHERE book_code=? AND chapter=?"
+        sql = f"SELECT book_code, chapter, verse, text, {section_col} FROM verses v WHERE book_code=? AND chapter=?"
         selection = [book, chapter]
         if verse is not None:
             sql += " AND verse BETWEEN ? AND ?"
             selection.extend((verse, end if end is not None else verse))
-        for code, c, v, text in db.execute(sql + " ORDER BY verse LIMIT ?", (*selection, limit)):
-            add((code, c, v), text)
+        for code, c, v, text, section in db.execute(sql + " ORDER BY verse LIMIT ?", (*selection, limit)):
+            add((code, c, v), text, section)
 
     question_folded = folded(question)
-    for book, chapter, verse, end in REFERENCE.findall(question_folded):
+    for book, chapter, verse, end in chat_reference(edition).findall(question_folded):
         explicit = True
-        code = ALIASES[re.sub(r"[.\s]", "", book)]
+        code = ALL_ALIASES[re.sub(r"[.\s]", "", book)]
         chapter_rows(code, int(chapter), int(verse) if verse else None, int(end) if end else None)
 
     if explicit:
@@ -112,28 +133,28 @@ def find_in(db, question, previous_question, limit, topic_refs=()):
     for term, refs in THEMES.items():
         if term in question_folded:
             references.extend(refs)
-    for ref in references:
+    for ref in references if edition == "luther" else ():
         code, loc = ref.split()
         c, v = map(int, loc.split(":"))
         chapter_rows(code, c, v)
 
     words = words_for(question)
     if not words and previous_question:
-        return find_in(db, previous_question, "", limit)
+        return find_in(db, previous_question, "", limit, edition=edition)
     if previous_question:
         # A follow-up such as "Was heißt das praktisch?" can contain full-text
         # matches unrelated to the passage that started the conversation.
-        for witness in find_in(db, previous_question, "", 3):
-            add((witness.bookId.upper(), witness.chapter, witness.verse), witness.text)
+        for witness in find_in(db, previous_question, "", 3, edition=edition):
+            add((witness.bookId.upper(), witness.chapter, witness.verse), witness.text, witness.section)
     if words:
         # FTS receives only tokenized letters, never free-form MATCH syntax.
         query = " OR ".join('"' + word + '"*' for word in words)
-        ranked = db.execute("""
-            SELECT v.book_code, v.chapter, v.verse, v.text FROM verses_fts f
+        ranked = db.execute(f"""
+            SELECT v.book_code, v.chapter, v.verse, v.text, {section_col} FROM verses_fts f
             JOIN verses v ON v.id=f.rowid WHERE verses_fts MATCH ?
             ORDER BY bm25(verses_fts), v.id LIMIT ?
         """, (query, limit + 1))
-        for code, c, v, text in ranked:
-            add((code, c, v), text)
+        for code, c, v, text, section in ranked:
+            add((code, c, v), text, section)
 
     return list(rows.values())[:limit]

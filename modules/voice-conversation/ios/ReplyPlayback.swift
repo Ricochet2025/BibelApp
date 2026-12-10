@@ -13,7 +13,7 @@ final class ReplyPlayback: NSObject, AVAudioPlayerDelegate, AVSpeechSynthesizerD
              finished: @escaping (Bool) -> Void) throws {
     stop()
     let session = AVAudioSession.sharedInstance()
-    if session.category == .playAndRecord { try session.setActive(false) }
+    if session.category == .record || session.category == .playAndRecord { try session.setActive(false) }
     try session.setCategory(.playback, mode: .spokenAudio)
     try session.setActive(true)
     completion = finished

@@ -1,3 +1,4 @@
+import { editionIds, editions, preferredEdition } from "../../data/editionNames";
 import { useMemo, useState } from "react";
 import { FlatList, Modal, Pressable, StyleSheet, Text, TextInput, View } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
@@ -18,6 +19,11 @@ function toggle(values: string[], id: string) {
 function MultiChoices({ options, values, onChange }: MultiProps & { options: ProfileOption[] }) {
   return options.map(({ value, label }) => <Choice key={value} label={label} multiple
     selected={values.includes(value)} onPress={() => onChange(toggle(values, value))} />);
+}
+
+export function EditionChoices({value, onChange}: SingleProps<string>) {
+  return editionIds.map(id => <Choice key={id} label={editions[id].title} detail={editions[id].language}
+    selected={preferredEdition(value) === id} onPress={() => onChange(id)} />);
 }
 
 export function GoalChoices(props: MultiProps) {

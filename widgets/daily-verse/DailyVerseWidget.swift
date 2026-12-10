@@ -6,6 +6,7 @@ import WidgetKit
 private struct Reading {
   let reference: String
   let text: String
+  let image: String?
   let url: URL
 }
 
@@ -40,7 +41,7 @@ private struct DailyPlan {
           let link = record["url"] as? String, let url = URL(string: link) else {
       return Entry(date: date, reading: nil)
     }
-    return Entry(date: date, reading: Reading(reference: reference, text: text, url: url))
+    return Entry(date: date, reading: Reading(reference: reference, text: text, image: record["image"] as? String, url: url))
   }
 }
 
@@ -67,28 +68,59 @@ private struct VerseView: View {
 
   @ViewBuilder var body: some View {
     if #available(iOS 17.0, *) {
-      content.containerBackground(for: .widget) { Color.clear }
+      content.containerBackground(for: .widget) { Color(uiColor: .systemBackground) }
     } else {
       content
     }
   }
 
-  private var content: some View {
-    VStack(alignment: .leading, spacing: 1) {
+  @Environment(\.widgetFamily) private var family
+
+  @ViewBuilder private func artwork(_ reading: Reading, size: CGFloat) -> some View {
+    if let name = reading.image,
+       let bundle = Bundle.main.url(forResource: "VerseArt", withExtension: "bundle"),
+       let image = UIImage(contentsOfFile: bundle.appendingPathComponent(name).path) {
+      Image(uiImage: image).resizable().scaledToFill()
+        .frame(width: size, height: size).clipped()
+        .clipShape(RoundedRectangle(cornerRadius: family == .accessoryRectangular ? 4 : 9))
+        .accessibilityHidden(true)
+    }
+  }
+
+  private func words(_ reading: Reading) -> some View {
+    VStack(alignment: .leading, spacing: 2) {
+      Text(verbatim: reading.reference).font(.caption.weight(.semibold)).lineLimit(1)
+      Text(verbatim: reading.text).font(.system(family == .systemMedium ? .body : .caption, design: .serif))
+        .lineLimit(family == .accessoryRectangular ? 2 : 4)
+    }.frame(maxWidth: .infinity, alignment: .leading)
+  }
+
+  @ViewBuilder private var content: some View {
+    Group {
       if let reading = entry.reading {
-        Text(verbatim: reading.reference)
-          .font(.caption.weight(.semibold))
-          .lineLimit(1)
-        Text(verbatim: reading.text)
-          .font(.system(.caption, design: .serif))
-          .lineLimit(2)
+        if family == .systemSmall {
+          VStack(alignment: .leading, spacing: 6) {
+            HStack(spacing: 7) {
+              artwork(reading, size: 48)
+              Text(verbatim: reading.reference)
+                .font(.caption.weight(.semibold))
+                .lineLimit(3)
+            }
+            Text(verbatim: reading.text)
+              .font(.system(.caption, design: .serif))
+              .lineLimit(4)
+          }
+          .frame(maxWidth: .infinity, alignment: .leading)
+        } else {
+          HStack(spacing: family == .accessoryRectangular ? 5 : 12) {
+            artwork(reading, size: family == .accessoryRectangular ? 38 : 92)
+            words(reading)
+          }
+        }
       } else {
         Text("Tageslesung öffnen")
       }
-    }
-    .frame(maxWidth: .infinity, alignment: .leading)
-    .widgetURL(entry.reading?.url)
-    .accessibilityElement(children: .combine)
+    }.widgetURL(entry.reading?.url).accessibilityElement(children: .combine)
   }
 }
 
@@ -100,6 +132,6 @@ struct DailyVerseWidget: Widget {
     }
     .configurationDisplayName("Vers des Tages")
     .description("Die heutige Lesung und ihre Bibelstelle.")
-    .supportedFamilies([.accessoryRectangular])
+    .supportedFamilies([.systemSmall, .systemMedium, .accessoryRectangular])
   }
 }

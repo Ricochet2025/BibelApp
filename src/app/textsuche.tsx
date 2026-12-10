@@ -1,7 +1,9 @@
 import { useDeferredValue, useMemo, useState } from "react";
 import { FlatList, Pressable, StyleSheet, Text, TextInput, View } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
-import { router } from "expo-router";
+import { searchSections } from "../lib/editionSearch";
+import { editions,preferredEdition,isEdition } from "../data/editionNames";
+import { router,useLocalSearchParams } from "expo-router";
 import { formatReference, searchBible } from "../data/bible";
 import { ScriptureNames } from "../components/ScriptureNames";
 import { verseMentions } from "../data/figureMentions";
@@ -13,16 +15,20 @@ export default function SearchScreen() {
   const colors = useColors();
   const scheme = useClassicScheme();
   const [query, setQuery] = useState("");
-  const fontSize = readingFontSize(useProfile()?.textSize);
+  const profile=useProfile();
+  const {edition:requested}=useLocalSearchParams<{edition?:string}>();
+  const edition=isEdition(requested)?requested:preferredEdition(profile?.translation);
+  const fontSize = readingFontSize(profile?.textSize);
   const term = useDeferredValue(query.trim());
-  const results = useMemo(() => searchBible(term), [term]);
+  const results = useMemo(() => edition==="luther"?searchBible(term):[], [term,edition]);
+  const sections=useMemo(()=>edition==="luther"?[]:searchSections(edition,term),[edition,term]);
 
   return (
     <SafeAreaView style={styles.container} edges={["top", "left", "right", "bottom"]}>
       <View style={styles.header}>
         <Pressable accessibilityRole="button" onPress={() => router.canGoBack() ? router.back() : router.replace("/(tabs)/search")}
           style={{ minHeight: 44, alignSelf: "flex-start", justifyContent: "center" }}><Text style={styles.resultRef}>‹ Zurück</Text></Pressable>
-        <Text accessibilityRole="header" style={styles.title}>Bibel durchsuchen</Text>
+        <Text accessibilityRole="header" style={styles.title}>Bibel durchsuchen</Text><Text style={styles.resultRef}>{editions[edition].title}</Text>
         <TextInput
           keyboardAppearance={scheme}
           style={styles.input}
@@ -37,7 +43,13 @@ export default function SearchScreen() {
           clearButtonMode="while-editing"
         />
       </View>
-      <FlatList
+      {edition!=="luther"?<FlatList data={sections} keyExtractor={(item,i)=>item.bookId+"/"+item.section+"/"+i}
+        keyboardShouldPersistTaps="handled" contentContainerStyle={styles.resultList}
+        ListHeaderComponent={<Text style={styles.hint}>{!term?"Suchwort oder Bibelstelle eingeben.":sections.length===300?"Erste 300 Treffer":sections.length+" Treffer"}</Text>}
+        renderItem={({item})=><Pressable accessibilityRole="link" style={styles.resultItem}
+          onPress={()=>router.push({pathname:"/ausgabe",params:{edition,book:item.bookId,section:item.section,offset:item.offset}})}>
+          <Text style={styles.resultRef}>{item.label}</Text><Text numberOfLines={4} style={styles.resultText}>{item.text}</Text></Pressable>}/>
+      :<FlatList
         key={term}
         data={results}
         keyExtractor={(item) => `${item.bookId}-${item.chapter}-${item.verse}`}
@@ -64,7 +76,7 @@ export default function SearchScreen() {
             </Text>
           </View>;
         }}
-      />
+      />}
     </SafeAreaView>
   );
 }

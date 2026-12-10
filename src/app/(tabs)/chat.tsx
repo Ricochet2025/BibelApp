@@ -1,3 +1,4 @@
+import { addEntry } from "../../lib/journal";
 import { apiUrl } from "../../lib/api";
 import { useProfile } from "../../lib/storage";
 import { voiceBridge, VoiceCross, toneColors, type Tone, type VoiceEvent } from "../../components/VoiceCross";
@@ -6,24 +7,19 @@ import { router, useFocusEffect } from "expo-router";
 import { useCallback, useEffect, useRef, useState, type ComponentRef } from "react";
 import { ActivityIndicator, AppState, KeyboardAvoidingView, Platform, Pressable, ScrollView, StyleSheet, Text, TextInput, View } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
-import { formatReference, getVerse } from "../../data/bible";
+import { editions, preferredEdition, type EditionId } from "../../data/editionNames";
+import { checkCitation, type ChatCitation } from "../../lib/chatCitation";
+import { EditionCredit } from "../../components/EditionCredit";
 import { classicTheme, createThemedStyles, readingFontSize, spacing, useColors, useClassicScheme } from "../../theme";
-import type { VerseRef } from "../../types/bible";
 
-type Turn = { role: "user" | "assistant"; text: string; recording?: string; citations?: VerseRef[] };
+type Turn = { role: "user" | "assistant"; text: string; recording?: string; citations?: ChatCitation[] };
 
-function checkedAnswer(value: unknown): Turn {
+function checkedAnswer(value: unknown, edition: EditionId): Turn {
   if (!value || typeof value !== "object" || !("answer" in value) || typeof value.answer !== "string"
     || !value.answer.trim() || !("citations" in value) || !Array.isArray(value.citations)) {
     throw new Error("Die Antwort war unvollständig.");
   }
-  const citations = value.citations.map((item) => {
-    if (!item || typeof item.bookId !== "string" || !Number.isInteger(item.chapter) || !Number.isInteger(item.verse)
-      || item.translation !== "Lutherbibel 1912" || getVerse(item)?.text !== item.text || typeof item.text !== "string") {
-      throw new Error("Die Fundstelle stimmt nicht mit der lokalen Ausgabe überein.");
-    }
-    return { bookId: item.bookId, chapter: item.chapter, verse: item.verse };
-  });
+  const citations = value.citations.map(item => checkCitation(item, edition));
   return { role: "assistant", text: value.answer, citations };
 }
 
@@ -38,6 +34,7 @@ function Chat() {
   const scheme = useClassicScheme();
   const profile = useProfile();
   const verseSize = readingFontSize(profile?.textSize);
+  const edition = preferredEdition(profile?.translation);
   const consent = profile?.chatConsent === true;
   const perspectives = profile?.chatPerspectives ?? [];
   const [voice, setVoice] = useState<"off" | "starting" | "listening" | "thinking" | "speaking" | "muted">("off");
@@ -89,7 +86,7 @@ function Chat() {
     try {
       const result = await fetch(url, {
         method: "POST", headers: { "Content-Type": "application/json" }, signal: controller.signal,
-        body: JSON.stringify({ question, consent: true, speak: spoken,
+        body: JSON.stringify({ question, consent: true, edition, speak: spoken,
           ...(perspectives.length ? { perspectiveConsent: true, perspectives } : {}),
           history: turns.slice(-6).map(({ role, text }) => ({ role, text: text.slice(0, 1600) })) }),
       });
@@ -99,13 +96,14 @@ function Chat() {
           : typeof value?.detail === "string" ? value.detail : "Die Nachricht konnte nicht gesendet werden.";
         throw new Error(message);
       }
-      const answer = checkedAnswer(value);
+      const answer = checkedAnswer(value, edition);
       if (request.current !== controller) return;
       if (spoken && typeof value.audio === "string" && value.audio) {
         try { answer.recording = await voiceBridge?.keepRecording(value.audio); }
         catch { /* The transcript remains available when a recording is unusable. */ }
         if (request.current !== controller) return;
       }
+      void addEntry("chat", String(Date.now()), "Bibelchat genutzt").catch(()=>undefined);
       setTurns((prior) => [...prior, { role: "user", text: question }, answer]); setDraft(""); setPartial("");
       if (spoken && engaged.current) {
         if (!answer.recording) throw new Error("Die KI-Stimme ist gerade nicht verfügbar. Du kannst die Antwort hier lesen.");
@@ -165,14 +163,17 @@ function Chat() {
           <Text style={styles.label}>{turn.role === "user" ? "Du" : "Bibelbegleitung · KI"}</Text>
           <Text selectable style={styles.body}>{turn.text}</Text>
           {turn.citations?.map((ref) => {
-            const openVerse = () => router.push({ pathname: "/reader", params: ref });
-            return <View key={formatReference(ref)} style={styles.citation}>
-              <Text accessibilityRole="link" onPress={openVerse} style={styles.link}>{formatReference(ref)} ›</Text>
+            const openVerse = () => ref.edition === "luther"
+              ? router.push({ pathname: "/reader", params: {bookId:ref.bookId,chapter:ref.chapter,verse:ref.verse} })
+              : router.push({ pathname: "/ausgabe", params: {edition:ref.edition,book:ref.bookId,section:ref.section,offset:ref.offset} });
+            return <View key={ref.edition + "/" + ref.label} style={styles.citation}>
+              <Text accessibilityRole="link" onPress={openVerse} style={styles.link}>{ref.label} · {editions[ref.edition].title} ›</Text>
               <Text onPress={openVerse} style={[styles.quote, { fontSize: verseSize, lineHeight: Math.round(verseSize * 1.5) }]}>
-                <PassageNames reference={ref} />
+                {ref.edition==="luther" ? <PassageNames reference={ref} /> : ref.text}
               </Text>
             </View>;
           })}
+          {!!turn.citations?.length && <EditionCredit edition={turn.citations[0].edition}/>}
           {voiceBridge && voice === "off" && turn.role === "assistant" && <Pressable accessibilityRole="button"
             accessibilityLabel={reading === turn ? "Vorlesen beenden" : turn.recording ? "KI-Antwort anhören" : "Mit iPhone-Stimme vorlesen"} style={styles.smallButton} onPress={() => void readAloud(turn)}>
             <Text style={styles.link}>{reading === turn ? "Vorlesen beenden" : turn.recording ? "Anhören" : "Mit iPhone-Stimme vorlesen"}</Text>
@@ -215,7 +216,7 @@ function Chat() {
 const useStyles = createThemedStyles((colors) => StyleSheet.create({
   voiceButton: { width: 46, height: 46, borderRadius: 23, backgroundColor: colors.primary, alignItems: "center", justifyContent: "center", flexDirection: "row", gap: 3 },
   voiceBar: { width: 3, borderRadius: 2, backgroundColor: colors.light },
-  voicePanel: { flex: 1, justifyContent: "center", alignItems: "center", paddingHorizontal: spacing.md, backgroundColor: colors.paper },
+  voicePanel: { flex: 1, justifyContent: "center", alignItems: "center", paddingHorizontal: spacing.md },
   page: { flex: 1, backgroundColor: colors.background },
   header: { flexDirection: "row", justifyContent: "space-between", alignItems: "center", paddingHorizontal: spacing.lg, paddingVertical: spacing.sm },
   heading: { color: colors.primary, fontFamily: classicTheme.serif, fontSize: 34 },

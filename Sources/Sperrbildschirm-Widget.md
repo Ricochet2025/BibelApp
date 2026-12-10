@@ -1,9 +1,11 @@
-# Vers des Tages auf dem iPhone-Sperrbildschirm
+# Vers des Tages auf dem iPhone
 
 1. Die Bibel-App nach der Installation einmal öffnen. Unter **Profil → Kalender für den Tagesvers** lässt sich der Leseplan wählen.
 2. Das iPhone entsperren und den Finger auf den Sperrbildschirm legen. **Anpassen** wählen und auf den **Sperrbildschirm** tippen.
 3. Das Widget-Feld **unter der Uhr** antippen. Unter **Bibel-App** (in der lokalen Testfassung **Bibel-App Test**) das rechteckige Widget **Vers des Tages** wählen. Es benötigt zwei nebeneinanderliegende kleine Widget-Plätze.
 4. Die Widget-Auswahl schließen und **Fertig** antippen.
+
+Für den Home-Bildschirm beim Bearbeiten des Home-Bildschirms in der Widget-Galerie „Vers des Tages“ suchen und die kleine oder mittlere Größe wählen. Das Aquarell trägt dasselbe Motiv wie die heutige Lesung und verwendet den redaktionellen Bildausschnitt. Im rechteckigen Sperrbildschirm-Widget erscheint das Motiv als Miniatur neben dem Text. Die Farbwirkung richtet sich nach der Darstellung von iOS.
 
 Das Widget zeigt die Fundstelle und die ersten sichtbaren Zeilen der Tageslesung aus der Lutherbibel 1912. Ein Tipp auf das Widget öffnet den ganzen Abschnitt im Leser. [Apple-Anleitung zu Widgets auf dem iPhone](https://support.apple.com/de-de/118610)
 

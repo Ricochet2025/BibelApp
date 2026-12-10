@@ -7,6 +7,8 @@ import { getBook, getVerse, formatReference } from "../data/bible";
 import { foldSearchText } from "../lib/catalogSearch";
 import { getReadingPosition, type ReadingPosition, useProfile } from "../lib/storage";
 import { classicTheme, createThemedStyles, spacing, useColors, useClassicScheme } from "../theme";
+import { preferredEdition } from "../data/editionNames";
+import { ChapterShelf } from "./ChapterShelf";
 import { BookOverview } from "./BookOverview";
 import { BookTileGrid, tileGutter } from "./BookTileGrid";
 
@@ -22,7 +24,7 @@ function sendWish(book: string) {
   router.push({ pathname: "/feedback", params: { category: "book", book, language: "Deutsch" } });
 }
 
-export function BookCatalog({ inTab = false, preferInterests = false }: { inTab?: boolean; preferInterests?: boolean }) {
+export function BookCatalog({ inTab = false, preferInterests = false, initialEdition }: { inTab?: boolean; preferInterests?: boolean; initialEdition?:EditionId }) {
   const styles = useStyles();
   const colors = useColors();
   const scheme = useClassicScheme();
@@ -32,7 +34,7 @@ export function BookCatalog({ inTab = false, preferInterests = false }: { inTab?
     getReadingPosition().then((position) => { if (current) setLastRead(position); }).catch(() => undefined);
     return () => { current = false; };
   }, []));
-  const [chosenEdition, setEdition] = useState<EditionId | null>(null);
+  const [chosenEdition, setEdition] = useState<EditionId | null>(initialEdition??null);
   const [editionMenu, setEditionMenu] = useState(false);
   const [query, setQuery] = useState("");
   const [selected, setSelected] = useState<CatalogBook | null>(null);
@@ -43,7 +45,7 @@ export function BookCatalog({ inTab = false, preferInterests = false }: { inTab?
   const additional = preferredBooks.filter((id) => !getBook(id));
   const suggested = additional.length && !additional.some((id) => editionBooks("menge").some((b) => b.id === id))
     ? "septuaginta" : "menge";
-  const edition = chosenEdition ?? (preferInterests || (inTab && additional.length > 0) ? suggested : "luther");
+  const edition = chosenEdition ?? (preferInterests ? suggested : preferredEdition(profile?.translation));
   const all = editionBooks(edition);
   const name = query.trim();
   const term = foldSearchText(name);
@@ -82,12 +84,12 @@ export function BookCatalog({ inTab = false, preferInterests = false }: { inTab?
       {!selected && <Link href="/figuren" asChild><Pressable accessibilityRole="link" style={styles.back}>
         <Text style={styles.buttonText}>Figuren</Text>
       </Pressable></Link>}
-      {inTab && !selected && <Pressable accessibilityRole="button" onPress={() => router.push("/textsuche")} style={styles.back}><Text style={styles.buttonText}>Textsuche</Text></Pressable>}
+      {inTab && !selected && <Pressable accessibilityRole="button" onPress={() => router.push({pathname:"/textsuche",params:{edition}})} style={styles.back}><Text style={styles.buttonText}>Textsuche</Text></Pressable>}
     </View>
     {selected && <ScrollView contentContainerStyle={styles.chapters}>
       <Text style={styles.subtitle}>{editions[edition].title} · {editions[edition].language}</Text>
       <BookOverview key={edition + ":" + selected.id} edition={edition} book={selected} />
-      <View style={styles.grid}>{selected.sections.map((s, index) => <Choice key={index} text={s} onPress={() => openSection(index)} />)}</View>
+      <ChapterShelf key={edition+selected.id} book={selected} edition={edition} open={openSection}/>
     </ScrollView>}
     <BookTileGrid key={wishes ? "wishes" : edition} testID="catalog-book-grid" edition={edition} books={wishes ? [] : matches}
       preferredBooks={preferredBooks} hidden={!!selected} onSelect={(book) => {

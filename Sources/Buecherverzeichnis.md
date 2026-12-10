@@ -1,15 +1,19 @@
 # Bücher und Schriften in der App
 
-Stand 1. Dezember 2026. Die Bibliothek enthält vier offline lesbare Ausgaben. Die Lutherbibel 1912 liefert darüber hinaus die durchsuchbaren Einzelverse und die geprüften Chatbelege. Der Bestand wurde mit den gebündelten Texten abgeglichen. [Buchnamen](../src/data/bookNames.json) · [Luthertexte](../src/data/luther1912.json) · [Ausgabenindex](../src/data/editions/index.json)
+Stand 7. Dezember 2026. Die Bibliothek enthält sechs offline lesbare Ausgaben. Die Lutherbibel 1912 liefert darüber hinaus die durchsuchbaren Einzelverse und die geprüften Chatbelege. Der Bestand wurde mit den gebündelten Texten abgeglichen. [Buchnamen](../src/data/bookNames.json) · [Luthertexte](../src/data/luther1912.json) · [Ausgabenindex](../src/data/editions/index.json)
 
 | Ausgabe | Sprache | Bucheinträge | Abschnitte mit Text |
 | --- | --- | ---: | ---: |
 | Lutherbibel 1912 | Deutsch | 66 | 1.189 |
+| Elberfelder 1905 (unrevidiert) | Deutsch | 66 | 1.189 |
+| Schlachter 1951 | Deutsch | 66 | 1.189 |
 | Menge-Bibel (historische Fassung) | Deutsch | 76 | 1.409 |
 | Vulgata Clementina | Latein | 73 | 1.334 |
 | Septuaginta nach Brenton | Altgriechisch | 52 | 1.103 |
 
 ## Verzeichnis
+
+Die beiden neuen deutschen Ausgaben teilen den 66-Bücher-Kanon und die Kapitelzahlen der Luther-Spalte. Unterschiede im Verswortlaut und in der Verszählung bleiben erhalten. [Digitaltexte und Lizenzen](Ausgaben-Vorbereitung/README.md)
 
 Jede Zahl gibt die Zahl der Leseabschnitte mit Text unter genau diesem Bucheintrag an. Ein Gedankenstrich bedeutet, dass es in dieser Ausgabe keinen eigenen Eintrag unter dieser Kennung gibt. In der Menge-Ausgabe können Überschriften, ein Vorspann oder mehrere Textteile mit derselben Kapitelnummer eigene Abschnitte bilden. Eingebettete Schriften sind unter der Tabelle aufgeschlüsselt.
 

@@ -4,6 +4,8 @@ const plist = require("@expo/plist").default;
 const { withEntitlementsPlist, withInfoPlist, withXcodeProject } = require("expo/config-plugins");
 const { makeWidgetCalendar } = require("../widgets/daily-verse/build-calendar.cjs");
 
+const { widgetArtwork } = require("../widgets/daily-verse/artwork.cjs");
+
 const targetName = "DailyVerseWidget";
 
 module.exports = function withDailyVerseWidget(config) {
@@ -37,7 +39,11 @@ module.exports = function withDailyVerseWidget(config) {
     copy("widgets/daily-verse/DailyVerseWidget.swift");
     copy("modules/daily-verse-widget/ios/WidgetCalendarPreference.swift");
     const scheme = Array.isArray(config.scheme) ? config.scheme[0] : config.scheme;
-    fs.writeFileSync(path.join(directory, "DailyReadings.js"), makeWidgetCalendar(root, scheme || bundleId));
+    const art = widgetArtwork(root);
+    const images = path.join(directory, "VerseArt.bundle");
+    fs.mkdirSync(images, { recursive: true });
+    for (const [name, source] of art.files) fs.copyFileSync(source, path.join(images, name));
+    fs.writeFileSync(path.join(directory, "DailyReadings.js"), makeWidgetCalendar(root, scheme || bundleId, art.ids));
     fs.writeFileSync(path.join(directory, targetName + ".entitlements"), plist.build({ "keychain-access-groups": [group] }));
     fs.writeFileSync(path.join(directory, targetName + "-Info.plist"), plist.build({
       CFBundleIdentifier: "$(PRODUCT_BUNDLE_IDENTIFIER)",
@@ -71,6 +77,12 @@ module.exports = function withDailyVerseWidget(config) {
       project.addResourceFile("DailyReadings.js", { target: target.uuid }, files.uuid);
     }
 
+    if (!project.hasFile("VerseArt.bundle")) {
+      const groupKey = project.findPBXGroupKey({ name: targetName });
+      const targetKey = Object.keys(project.pbxNativeTargetSection()).find(key => project.pbxNativeTargetSection()[key] === nativeTarget);
+      if (!targetKey || !groupKey) throw Error("Widget-Ziel oder Ressourcengruppe fehlt");
+      project.addResourceFile("VerseArt.bundle", { target: targetKey }, groupKey);
+    }
     const list = project.pbxXCConfigurationList()[nativeTarget.buildConfigurationList];
     for (const { value } of list.buildConfigurations) {
       const settings = project.pbxXCBuildConfigurationSection()[value].buildSettings;

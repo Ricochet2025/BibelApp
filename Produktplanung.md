@@ -108,7 +108,9 @@ Bei Widerruf des Profilabgleichs werden die Profilfelder auf dem Server gelösch
 
 ### Geplanter Ausbau des Einstiegs
 
-Die ursprüngliche Fünf-Bildschirm-Planung beschreibt die weiterführenden Produktentscheidungen für Alter, Widgets, Erinnerungen, Einladungen und den Wochenbeitrag.
+Für den nächsten Ausbau gilt Philipps vollständiges Onboarding vor der dreiteiligen Paywall. Die neue Planung beschreibt die einzeln überspringbaren Angaben, das Classic-Design, den interaktiven Chat mit Lichtpunktekauf im Profil sowie Journal, Tagespunkte und Lernangebote. [Aktueller Umsetzungsplan](Onboarding-und-Paywall-Abgleich.md)
+
+Die folgende Tabelle dokumentiert den früheren Fünf-Bildschirm-Entwurf als Referenz für einzelne Inhalte.
 
 | Bildschirm | Inhalt und Auswahl | Wirkung |
 | --- | --- | --- |

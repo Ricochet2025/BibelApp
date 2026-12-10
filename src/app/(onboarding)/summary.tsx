@@ -17,7 +17,7 @@ export default function SummaryScreen() {
       source: data.source,
       religiousDataConsent: data.religiousDataConsent,
       denomination: data.religiousDataConsent ? data.denomination : "",
-      translation: data.religiousDataConsent ? data.translation : "",
+      translation: data.translation,
       faithStage: data.religiousDataConsent ? data.faithStage : "",
       goals: data.religiousDataConsent ? data.goals : [],
       interests: data.religiousDataConsent ? data.interests : [],

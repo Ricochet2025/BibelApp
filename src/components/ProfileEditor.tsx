@@ -3,12 +3,12 @@ import { useState } from "react";
 import { Pressable, ScrollView, StyleSheet, Text, TextInput, View } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import { AppearanceChoices } from "./AppearanceChoices";
-import { CalendarChoices, GoalChoices, ScriptureChoices, SourceChoices, SyncChoice, TextSizeChoices, TraditionChoices, TraditionSyncChoice } from "./onboarding/ProfileFields";
+import { EditionChoices, CalendarChoices, GoalChoices, ScriptureChoices, SourceChoices, SyncChoice, TextSizeChoices, TraditionChoices, TraditionSyncChoice } from "./onboarding/ProfileFields";
 import { useProfile, updateOnboardingProfile, type OnboardingProfile } from "../lib/storage";
 import { classicTheme, createThemedStyles, spacing, useAppearancePreview, useClassicScheme, useColors } from "../theme";
 
 export const fieldLabels = {
-  appearance: "Erscheinungsbild",
+  translation: "Bibelausgabe", appearance: "Erscheinungsbild",
   textSize: "Schriftgröße", calendar: "Kalender für den Tagesvers", name: "Name", goals: "Was mich hierherführt", traditions: "Glaubenstraditionen",
   scriptureInterests: "Bücher und Schriften", source: "Wie ich die App gefunden habe", sync: "Datenschutz und Profilabgleich",
 };
@@ -53,6 +53,7 @@ function Form({ field, initial }: { field: Field; initial: OnboardingProfile }) 
       <Text accessibilityRole="header" style={formStyles.title}>{fieldLabels[field]}</Text>
       {field === "appearance" && <AppearanceChoices value={values.appearance} onChange={(v) => change("appearance", v)} />}
       {field === "textSize" && <TextSizeChoices value={values.textSize} onChange={(v) => change("textSize", v)} />}
+      {field === "translation" && <EditionChoices value={values.translation} onChange={(v) => change("translation", v)} />}
       {field === "calendar" && <CalendarChoices value={values.calendar} onChange={(v) => change("calendar", v)} />}
       {field === "name" && <><Text style={formStyles.description}>So können wir dich persönlich ansprechen.</Text>
         <TextInput autoCapitalize="words" textContentType="givenName" placeholder="Dein Name" accessibilityLabel="Dein Name" maxLength={120}

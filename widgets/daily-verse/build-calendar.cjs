@@ -4,7 +4,7 @@ const ts = require("typescript");
 
 // Bundle only the public text and coordinates of passages in the Today catalogue.
 // WidgetKit runs the very same local-date selector as the app using JavaScriptCore.
-function makeWidgetCalendar(root, scheme) {
+function makeWidgetCalendar(root, scheme, artwork = require("./artwork.cjs").widgetArtwork(root).ids) {
   const data = path.join(root, "src/data");
   const read = name => JSON.parse(fs.readFileSync(path.join(data, name), "utf8"));
   const names = read("bookNames.json");
@@ -22,7 +22,7 @@ function makeWidgetCalendar(root, scheme) {
     const ref = name + " " + chapter + "," + first + (last > first ? "–" + last : "");
     const url = scheme + ":///reader?bookId=" + book + "&chapter=" + chapter + "&verse=" + first
       + (last > first ? "&endVerse=" + last : "");
-    readings[id] = { ref, url, text: verses.join(" ") };
+    readings[id] = { ref, url, image: artwork[id], text: verses.join(" ") };
   }
 
   const rules = ts.transpileModule(fs.readFileSync(path.join(data, "todayCalendarRules.ts"), "utf8"), {

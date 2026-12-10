@@ -11,7 +11,7 @@ export default function AppearanceScreen() {
   const { data, setTextSize, updateChoices } = useOnboarding();
   const styles = useStyles();
   const next = () => router.push("/(onboarding)/source");
-  return <ClassicStep step={7} title="Erscheinungsbild" onNext={next} onSkip={() => {
+  return <ClassicStep step={8} title="Erscheinungsbild" onNext={next} onSkip={() => {
     updateChoices({ appearance: "system" }); setTextSize("medium"); next();
   }}>
     <Text accessibilityRole="header" style={styles.label}>Farbschema</Text>

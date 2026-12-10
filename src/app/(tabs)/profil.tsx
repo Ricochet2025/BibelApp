@@ -1,3 +1,4 @@
+import { editions, preferredEdition } from "../../data/editionNames";
 import { router } from "expo-router";
 import { Pressable, ScrollView, StyleSheet, Text, View } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
@@ -27,7 +28,7 @@ export default function ProfileScreen() {
     appearance: appearanceOptions.find((option) => option.value === (profile?.appearance ?? "system"))?.label,
     calendar: calendarOptions.find((entry) => entry.value === (profile?.calendar ?? defaultCalendar))?.label,
     textSize: sizeOptions.find((entry) => entry.value === profile?.textSize)?.label ?? "Mittel",
-    name: profile?.name, goals: describe(profile?.goals ?? [], goalOptions),
+    translation: editions[preferredEdition(profile?.translation)].title, name: profile?.name, goals: describe(profile?.goals ?? [], goalOptions),
     traditions: describe(profile?.traditions ?? [], traditionOptions),
     scriptureInterests: describe(profile?.scriptureInterests ?? [], [...scriptureGroups, ...scriptureBooks]),
     source: profile?.source, sync: statusText[status],
@@ -38,6 +39,8 @@ export default function ProfileScreen() {
       <Text style={styles.subheading}>Einstellungen</Text>
       {(Object.keys(fieldLabels) as Field[]).map((field) => <Row key={field} label={fieldLabels[field]} summary={summaries[field]}
         open={() => field === "textSize" ? router.push("/schriftgroesse") : router.push({ pathname: "/einstellung", params: { feld: field } })} />)}
+      <Row label="Journal und Chronik" summary="Einträge ansehen und Aufzeichnung anpassen" open={()=>router.push("/mein-weg")}/>
+      <Row label="Erinnerungen" summary="Tagesvers, Andacht und Lektion" open={()=>router.push({pathname:"/mein-weg",params:{bereich:"reminders"}})}/>
       <Row label="Chat & Sprache" summary={profile?.chatConsent ? "KI-Gespräche freigegeben" : "KI-Gespräche ausgeschaltet"}
         open={() => router.push("/chatfreigabe")} />
       {status === "error" && <Row label="Abgleich erneut versuchen" open={() => { void retryProfileSync(); }} />}

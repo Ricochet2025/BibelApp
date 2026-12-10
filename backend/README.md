@@ -1,6 +1,6 @@
 # Bibelchat auf dem Mac
 
-Die FastAPI sucht in der vollständigen lokalen Lutherbibel 1912. Sie schickt die aktuelle Frage, die mitgesendeten Sitzungsturns und bis zu zehn gefundene Belegstellen an die OpenAI Responses API. Das Modell liefert eine kurze Auslegung und die Nummern der verwendeten Stellen. Der Server setzt den Wortlaut, die Edition und die Verskoordinaten selbst aus dem lokalen Text ein. Psalm 119,105 bleibt bis zur Klärung der abweichenden Wortfassung für Zitate gesperrt.
+Text- und Sprachchat senden bei jeder Anfrage die im lokalen Profil bevorzugte Leserausgabe im Feld `edition`. Das funktioniert auch bei ausgeschaltetem Profilabgleich. Ohne Feld gilt für ältere Clients Luther 1912. Die FastAPI durchsucht die gewählte Ausgabe. Elberfelder 1905, Schlachter 1951, Menge, Vulgata und Septuaginta erhalten bei der ersten Verwendung je einen temporären SQLite-Suchindex aus den Offline-Texten des Lesers. Der Modellkontext enthält den Namen der Ausgabe auch bei Gesprächen ohne Zitat. Bei der mehrzeiligen Menge-Fassung können zitierte Zeilen Auszüge sein. Sie schickt die aktuelle Frage, die mitgesendeten Sitzungsturns und bis zu zehn gefundene Belegstellen an die OpenAI Responses API. Das Modell liefert eine kurze Auslegung und die Nummern der verwendeten Stellen. Der Server setzt den Wortlaut, die Edition und die Verskoordinaten selbst aus dem lokalen Text ein. Psalm 119,105 der Lutherbibel bleibt bis zur Klärung der abweichenden Wortfassung für Zitate gesperrt.
 
 ## Schnellstart auf dem eingerichteten Mac
 
@@ -33,7 +33,7 @@ PostgreSQL nimmt ausschließlich Verbindungen über den privaten Unix-Socket unt
 
 Für einen separaten Test ohne PostgreSQL kann die API mit ungesetzter `DATABASE_URL` laufen. Dann liegt der Zähler in `backend/.state/chat.sqlite`. Für den einmaligen Umstieg die SQLite-API zuerst beenden, PostgreSQL starten und vor dem API-Neustart `backend/.venv/bin/python -m backend.local_postgres import-sqlite-usage` ausführen. Ein bereits höherer PostgreSQL-Verbrauch bleibt erhalten.
 
-Für ein iPhone im eigenen WLAN beim Start die LAN-Adresse des Macs als `--host` angeben. Die Adresse der API für das Telefon lautet dann `http://<Mac-LAN-IP>:8000`. Wer den Dienst im WLAN erreichen kann, teilt das begrenzte Testguthaben. Die lokalen Web-Entwicklungsadressen auf Port 8081 sind für Browser freigegeben. Über `BIBLE_WEB_ORIGIN` lässt sich ein weiterer genauer Ursprung erlauben.
+Für ein iPhone im eigenen WLAN beim Start die LAN-Adresse des Macs als `--host` angeben. Die Adresse der API für das Telefon lautet dann `http://<Mac-LAN-IP>:8000`. Wer den Dienst im WLAN erreichen kann, teilt das begrenzte Testguthaben. Die lokalen Web-Entwicklungsadressen auf den Ports 8081 und 8094 sind für Browser freigegeben. Über `BIBLE_WEB_ORIGIN` lässt sich ein weiterer genauer Ursprung erlauben.
 
 ## Start mit PostgreSQL
 

@@ -7,16 +7,6 @@ export const denominationOptions = [
   "Lieber nicht sagen",
 ];
 
-export const translationOptions = [
-  { label: "Luther 2017", description: "Klassisch, weit verbreitet in evangelischen Gemeinden" },
-  { label: "Einheitsübersetzung", description: "Standard in katholischen Gemeinden, inkl. Deuterokanon" },
-  { label: "Elberfelder", description: "Sehr textnah, beliebt in Freikirchen" },
-  { label: "Schlachter 2000", description: "Wortgetreu, evangelikal geprägt" },
-  { label: "Hoffnung für alle", description: "Modern & leicht verständlich" },
-  { label: "Neues Leben", description: "Alltagssprache, gut für Einsteiger" },
-  { label: "Noch unentschlossen", description: "Zeig mir später verschiedene Optionen" },
-];
-
 export const faithStageOptions = [
   { label: "Ich bin neu im Glauben", description: "Ich fange gerade erst an" },
   { label: "Ich wachse im Glauben", description: "Ich lese regelmäßig und lerne dazu" },

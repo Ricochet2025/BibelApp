@@ -7,6 +7,8 @@ export type FigureMention = readonly [start: number, end: number, figureId: stri
 type MentionIndex = Readonly<Record<string, readonly FigureMention[]>>;
 const none: readonly FigureMention[] = [];
 const byEdition: Record<HistoricalEdition, () => MentionIndex> = {
+  elberfelder1905: () => require("./figureMentions/elberfelder1905.json"),
+  schlachter1951: () => require("./figureMentions/schlachter1951.json"),
   menge: () => require("./figureMentions/menge.json"),
   vulgata: () => require("./figureMentions/vulgata.json"),
   septuaginta: () => require("./figureMentions/septuaginta.json"),

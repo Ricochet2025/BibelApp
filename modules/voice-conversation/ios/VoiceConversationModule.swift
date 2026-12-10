@@ -1,5 +1,6 @@
 import ExpoModulesCore
 import AVFoundation
+import OSLog
 import Speech
 import UIKit
 
@@ -10,6 +11,7 @@ private func voiceError(_ message: String) -> NSError {
 // All state transitions run on the main queue. A generation prevents callbacks from
 // old recognizers and permission dialogs from reactivating a closed conversation.
 public final class VoiceConversationModule: Module {
+  private let logger = Logger(subsystem: "de.bibelapp.voice", category: "microphone")
   private var engine: AVAudioEngine?
   private var request: SFSpeechAudioBufferRecognitionRequest?
   private var recognition: SFSpeechRecognitionTask?
@@ -34,14 +36,8 @@ public final class VoiceConversationModule: Module {
             guard status == .authorized && allowed else {
               promise.reject("VOICE_PERMISSION", "Bitte erlaube Mikrofon und Spracherkennung in den iPhone-Einstellungen."); return
             }
-            do {
-              self.active = true
-              try self.listen()
-              promise.resolve(true)
-            } catch {
-              self.close()
-              promise.reject("VOICE_INPUT", error.localizedDescription)
-            }
+            self.active = true
+            self.startListening(promise: promise)
           }
         }
       }
@@ -60,6 +56,7 @@ public final class VoiceConversationModule: Module {
     }.runOnQueue(.main)
     AsyncFunction("listen") { self.resumeListening() }.runOnQueue(.main)
     AsyncFunction("pause") {
+      self.generation += 1
       self.stopInput()
       self.stopOutput()
     }.runOnQueue(.main)
@@ -100,11 +97,10 @@ public final class VoiceConversationModule: Module {
       throw voiceError("Die deutsche Spracherkennung auf diesem Gerät ist nicht verfügbar. Du kannst im Textchat weiterschreiben.")
     }
     let session = AVAudioSession.sharedInstance()
-    try session.setCategory(.playAndRecord, mode: .voiceChat, options: [.defaultToSpeaker, .allowBluetoothHFP])
+    // Replies use a separate playback session. Recognition only needs microphone input.
+    if session.category == .playback { try session.setActive(false) }
+    try session.setCategory(.record, mode: .default, options: [.allowBluetoothHFP])
     try session.setActive(true)
-    if session.currentRoute.outputs.contains(where: { $0.portType == .builtInReceiver }) {
-      try session.overrideOutputAudioPort(.speaker)
-    }
     let inputEngine = AVAudioEngine()
     let node = inputEngine.inputNode
     let format = node.outputFormat(forBus: 0)
@@ -168,11 +164,49 @@ public final class VoiceConversationModule: Module {
 
   private func resumeListening() {
     guard active else { return }
-    do { try listen() }
-    catch {
-      close()
-      sendEvent("voice", ["error": error.localizedDescription])
+    startListening()
+  }
+
+  private func startListening(promise: Promise? = nil) {
+    generation += 1
+    let token = generation
+    func attempt(_ remaining: Int) {
+      guard active, token == generation else { promise?.resolve(false); return }
+      var message = "Öffne die Bibel-App im Vordergrund und tippe erneut auf Sprachchat."
+      if UIApplication.shared.applicationState == .active {
+        do {
+          try listen()
+          promise?.resolve(true)
+          return
+        } catch {
+          let failure = error as NSError
+          logger.error("Mikrofonstart: \(failure.domain, privacy: .public) / \(failure.code)")
+          if failure.domain == "VoiceConversation" {
+            finish(failure.localizedDescription)
+            return
+          }
+          let busy = [AVAudioSession.ErrorCode.insufficientPriority, .cannotInterruptOthers, .siriIsRecording]
+          let occupied = busy.contains { $0.rawValue == failure.code }
+          message = occupied
+            ? "Das Mikrofon ist gerade belegt. Beende gegebenenfalls den Anruf oder die Spracheingabe und tippe erneut auf Sprachchat."
+            : "Das Mikrofon konnte nicht starten. Prüfe den Audioeingang deines iPhones und tippe erneut auf Sprachchat."
+          stopInput()
+          try? AVAudioSession.sharedInstance().setActive(false, options: .notifyOthersOnDeactivation)
+        }
+      }
+      // A permission sheet or a route change can briefly hold the audio session.
+      if remaining > 0 {
+        DispatchQueue.main.asyncAfter(deadline: .now() + 0.35) { attempt(remaining - 1) }
+      } else {
+        finish(message)
+      }
     }
+    func finish(_ message: String) {
+      close()
+      if let promise { promise.reject("VOICE_INPUT", message) }
+      else { sendEvent("voice", ["error": message]) }
+    }
+    attempt(4)
   }
 
   private func close() {

@@ -1,41 +1,14 @@
-import React, { useState } from "react";
-import { useRouter } from "expo-router";
-import OnboardingScaffold from "../../components/onboarding/OnboardingScaffold";
-import SelectableOption from "../../components/onboarding/SelectableOption";
+import { router } from "expo-router";
+import { ClassicStep } from "../../components/onboarding/ClassicStep";
+import { EditionChoices } from "../../components/onboarding/ProfileFields";
 import { useOnboarding } from "../../context/OnboardingContext";
-import { translationOptions } from "../../data/onboardingOptions";
 
 export default function TranslationScreen() {
-  const router = useRouter();
-  const { data, setTranslation } = useOnboarding();
-  const [selected, setSelected] = useState(data.translation);
-
-  return (
-    <OnboardingScaffold
-      title="Welche Bibelübersetzung bevorzugst du?"
-      subtitle="Du kannst das später jederzeit in den Einstellungen ändern."
-      step={7}
-      totalSteps={15}
-      primaryLabel="Weiter"
-      primaryDisabled={!selected}
-      onPrimaryPress={() => {
-        setTranslation(selected);
-        router.push("/(onboarding)/faith-stage");
-      }}
-      onSkip={() => {
-        setTranslation("Noch unentschlossen");
-        router.push("/(onboarding)/faith-stage");
-      }}
-    >
-      {translationOptions.map((option) => (
-        <SelectableOption
-          key={option.label}
-          label={option.label}
-          description={option.description}
-          selected={selected === option.label}
-          onPress={() => setSelected(option.label)}
-        />
-      ))}
-    </OnboardingScaffold>
-  );
+  const {data, setTranslation} = useOnboarding();
+  const next = () => router.push("/(onboarding)/appearance");
+  return <ClassicStep step={7} title="Welche Bibelausgabe möchtest du lesen?"
+    detail="Deine Bibliothek öffnet sich in dieser Ausgabe. Du kannst sie im Profil wechseln."
+    onNext={next} onSkip={next}>
+    <EditionChoices value={data.translation} onChange={setTranslation}/>
+  </ClassicStep>;
 }

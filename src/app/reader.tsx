@@ -1,17 +1,16 @@
 import { router, useLocalSearchParams } from "expo-router";
-import { useEffect, useLayoutEffect, useMemo, useRef, useState, type ComponentRef } from "react";
-import { Alert, Modal, Platform, Pressable, ScrollView, Share, StyleSheet, Text, View } from "react-native";
+import { useMemo, useState } from "react";
+import { Alert, Modal, Pressable, ScrollView, Share, StyleSheet, Text, View } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import { ClassicIcon } from "../components/ClassicIcon";
-import { ChapterIllustrations } from "../components/ChapterIllustrations";
+import { ChapterShelf, catalogBook } from "../components/ChapterShelf";
+import { ReadingStream } from "../components/ReadingStream";
 import { BookTileGrid } from "../components/BookTileGrid";
-import { ScriptureNames } from "../components/ScriptureNames";
-import { verseMentions } from "../data/figureMentions";
 import { useLibrary } from "../context/LibraryContext";
-import { books, formatReference, getBook, getChapter, passageText } from "../data/bible";
+import { formatReference, getBook, getChapter, passageText } from "../data/bible";
 import { editionBooks } from "../data/readingEditions";
-import { useProfile, saveReadingPosition } from "../lib/storage";
-import { classicTheme, createThemedStyles, readingFontSize, spacing, useColors } from "../theme";
+import { saveReadingPosition } from "../lib/storage";
+import { classicTheme, createThemedStyles, spacing, useColors } from "../theme";
 import type { PassageRef } from "../types/bible";
 
 function back() {
@@ -46,66 +45,17 @@ export default function Reader() {
 function ChapterReader({ location }: { location: PassageRef }) {
   const styles = useStyles();
   const colors = useColors();
-  const { bookId, chapter: number, verse: anchor } = location;
+  const { bookId, chapter: number } = location;
   const book = getBook(bookId)!;
-  const chapter = useMemo(() => getChapter(bookId, number)!, [bookId, number]);
-  const [selection, setSelection] = useState(location);
-  const textSize = readingFontSize(useProfile()?.textSize);
-  const [picker, setPicker] = useState<"books" | "chapters" | null>(null);
-  const [pickerBook, setPickerBook] = useState(book);
-  const list = useRef<ComponentRef<typeof ScrollView>>(null);
-  const offsets = useRef<number[]>([]);
-  const dragging = useRef(false);
-  const lastSaved = useRef(anchor);
-  const savedEnd = useRef(location.endVerse);
-  const layoutAnchor = useRef(anchor);
-  const library = useLibrary();
-  // A new font size changes every following verse's offset. Re-anchor the fresh
-  // layout to the last visible or explicitly selected verse.
-  useLayoutEffect(() => {
-    layoutAnchor.current = lastSaved.current;
-    dragging.current = false;
-    offsets.current = [];
-  }, [textSize]);
-  useEffect(() => {
-    void saveReadingPosition({ bookId, chapter: number, verse: anchor, endVerse: location.endVerse });
-  }, [bookId, number, anchor, location.endVerse]);
-  function remember(verse: number) {
-    if (lastSaved.current === verse && savedEnd.current === undefined) return;
-    lastSaved.current = verse;
-    savedEnd.current = undefined;
-    void saveReadingPosition({ bookId, chapter: number, verse });
-  }
-  function openChapter(id: string, value: number) {
+  const first=catalogBook("luther",bookId)!;
+  const [active,setActive]=useState({book:first,index:number-1});
+  const [selection,setSelection]=useState(location);
+  const [picker,setPicker]=useState<"books"|"chapters"|null>(null);
+  const [pickerBook,setPickerBook]=useState(book);
+  const library=useLibrary();
+  function openChapter(id:string,value:number){
     setPicker(null);
-    router.setParams({ bookId: id, chapter: String(value), verse: "1", endVerse: undefined });
-  }
-  const index = books.indexOf(book);
-  const prev = number > 1 ? [book.id, number - 1] as const
-    : index > 0 ? [books[index - 1].id, books[index - 1].chapterCount] as const : null;
-  const next = number < book.chapterCount ? [book.id, number + 1] as const
-    : index + 1 < books.length ? [books[index + 1].id, 1] as const : null;
-  function anchorScroll() {
-    const target = layoutAnchor.current;
-    const y = offsets.current[target];
-    if (!dragging.current && target > 1 && y !== undefined) list.current?.scrollTo({ y: Math.max(0, y - 10), animated: false });
-  }
-  function beginScroll() { dragging.current = true; }
-  // On the web, wheel, touch and keyboard scrolling may omit onScrollBeginDrag.
-  const webScroll = Platform.OS === "web" ? {
-    onWheel: beginScroll,
-    onKeyDown: (event: { nativeEvent: { key: string } }) => {
-      if (["ArrowUp", "ArrowDown", "PageUp", "PageDown", "Home", "End", " "].includes(event.nativeEvent.key)) beginScroll();
-    },
-  } : {};
-  function handleScroll(y: number) {
-    if (!dragging.current) return;
-    let visible = 1;
-    for (let i = 1; i < offsets.current.length; i++) {
-      if (offsets.current[i] === undefined || offsets.current[i] > y + 20) break;
-      visible = i;
-    }
-    remember(visible);
+    router.setParams({bookId:id,chapter:String(value),verse:"1",endVerse:undefined});
   }
   const ref = selection;
   const lastSelected = ref.endVerse ?? ref.verse;
@@ -116,33 +66,11 @@ function ChapterReader({ location }: { location: PassageRef }) {
     <View style={styles.bar}>
       <Button title="‹ Zurück" onPress={back} />
       <Button title="Aa" label="Schriftgröße ändern" onPress={() => router.push("/schriftgroesse")} />
-      <Button title={book.name + " " + number + " ▾"} onPress={() => { setPickerBook(book); setPicker("books"); }} />
+      <Button title={active.book.name + " " + (active.index+1) + " ▾"} onPress={() => { setPickerBook(getBook(active.book.id)!); setPicker("books"); }} />
     </View>
-    <ScrollView key={textSize} ref={list} contentContainerStyle={styles.content} onContentSizeChange={anchorScroll}
-      onTouchMove={beginScroll} onScrollBeginDrag={beginScroll} {...webScroll} scrollEventThrottle={96}
-      onScroll={(e) => handleScroll(e.nativeEvent.contentOffset.y)}>
-      <Text style={styles.edition}>Lutherbibel 1912</Text>
-      <Text accessibilityRole="header" style={styles.heading}>{book.id === "psa" ? "Psalm" : book.name} {number}</Text>
-      <ChapterIllustrations edition="luther" bookId={book.id} bookName={book.name} chapter={number} />
-      {chapter.verses.map((verse) => {
-        const selected = ref.verse <= verse.verse && verse.verse <= lastSelected;
-        const select = () => { setSelection({ bookId, chapter: number, verse: verse.verse }); remember(verse.verse); };
-        return <View key={verse.verse}
-          onLayout={({ nativeEvent }) => {
-            offsets.current[verse.verse] = nativeEvent.layout.y;
-            if (verse.verse === layoutAnchor.current) anchorScroll();
-          }}>
-          <Text onPress={select} accessibilityLabel={"Vers " + verse.verse + ". " + verse.text}
-            accessibilityRole="button" aria-pressed={selected} accessibilityState={{ selected }}
-            style={[styles.verse, styles.body, selected && styles.selected, { fontSize: textSize, lineHeight: Math.round(textSize * 1.55) }]}>
-            <Text style={styles.number}>{verse.verse}{'  '}</Text>
-            <ScriptureNames text={verse.text} mentions={verseMentions({ bookId, chapter: number, verse: verse.verse })} />
-          </Text>
-        </View>;
-      })}
-      <View style={styles.bar}>{prev && <Button title="‹ Voriges Kapitel" onPress={() => openChapter(prev[0], prev[1])} />}
-        {next && <Button title="Nächstes Kapitel ›" onPress={() => openChapter(next[0], next[1])} />}</View>
-    </ScrollView>
+    <ReadingStream edition="luther" book={first} index={number-1} location={selection}
+      onVisible={row=>setActive(prev=>prev.book===row.book&&prev.index===row.index?prev:{book:row.book,index:row.index})}
+      onSelect={ref=>{setSelection(ref);void saveReadingPosition(ref)}}/>
     <View style={styles.tools}>
       <Text style={styles.reference}>{formatReference(ref)}</Text>
       <View style={styles.actions}>
@@ -152,7 +80,7 @@ function ChapterReader({ location }: { location: PassageRef }) {
         <Pressable accessibilityRole="button" accessibilityLabel="Favorit" accessibilityState={{ selected: library.isFavorite(ref) }}
           style={[styles.action, library.isFavorite(ref) && styles.selected]} onPress={() => library.toggleFavorite(ref, selectedText).catch(reportFailure)}>
           <ClassicIcon name="heart" color={colors.primary} /></Pressable>
-        {!(bookId === "psa" && number === 119 && ref.verse <= 105 && lastSelected >= 105) &&
+        {!(ref.bookId === "psa" && ref.chapter === 119 && ref.verse <= 105 && lastSelected >= 105) &&
           <Pressable accessibilityRole="button" accessibilityLabel="Vers teilen" style={styles.action}
             onPress={() => Share.share({ message: selectedText + "\n" + formatReference(ref) + " · Lutherbibel 1912" }).catch(reportFailure)}>
             <ClassicIcon name="share" color={colors.primary} /></Pressable>}
@@ -165,8 +93,7 @@ function ChapterReader({ location }: { location: PassageRef }) {
         {picker === "books" && <BookTileGrid testID="reader-book-picker" edition="luther" books={editionBooks("luther")}
           onSelect={(entry) => { setPickerBook(getBook(entry.id)!); setPicker("chapters"); }} />}
         {picker === "chapters" && <ScrollView key={pickerBook.id} contentContainerStyle={styles.content}>
-          <View style={styles.grid}>{Array.from({ length: pickerBook.chapterCount }, (_, i) =>
-            <Button key={i} title={String(i + 1)} onPress={() => openChapter(pickerBook.id, i + 1)} />)}</View>
+          <ChapterShelf edition="luther" book={catalogBook("luther",pickerBook.id)!} open={i=>openChapter(pickerBook.id,i+1)}/>
         </ScrollView>}</SafeAreaView>
     </Modal>
   </SafeAreaView>;
