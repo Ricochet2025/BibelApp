@@ -3,14 +3,25 @@ import { useState } from "react";
 import { Pressable, ScrollView, StyleSheet, Text, TextInput, View } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import { AppearanceChoices } from "./AppearanceChoices";
-import { EditionChoices, CalendarChoices, GoalChoices, ScriptureChoices, SourceChoices, SyncChoice, TextSizeChoices, TraditionChoices, TraditionSyncChoice } from "./onboarding/ProfileFields";
+import { EditionChoices, CalendarChoices, FaithExperienceChoice, GoalChoices, MultiChoices, ScriptureChoices, SourceChoices, SyncChoice, TextSizeChoices, TraditionChoices, TraditionSyncChoice } from "./onboarding/ProfileFields";
+import { choiceOptions } from "../data/onboardingOptions";
 import { useProfile, updateOnboardingProfile, type OnboardingProfile } from "../lib/storage";
 import { classicTheme, createThemedStyles, spacing, useAppearancePreview, useClassicScheme, useColors } from "../theme";
+
+export const personalFieldLabels = {
+  faithExperience: "Mein Glaube", contentTypes: "Bevorzugte Inhalte", interests: "Meine Themen",
+  strugglingWith: "Was mich belastet", gratefulFor: "Wofür ich dankbar bin", habitHelper: "Was mir im Alltag hilft",
+};
+export type PersonalField = keyof typeof personalFieldLabels;
+
+export function isPersonalField(field: string): field is PersonalField {
+  return Object.prototype.hasOwnProperty.call(personalFieldLabels, field);
+}
 
 export const fieldLabels = {
   translation: "Bibelausgabe", appearance: "Erscheinungsbild",
   textSize: "Schriftgröße", calendar: "Kalender für den Tagesvers", name: "Name", goals: "Was mich hierherführt", traditions: "Glaubenstraditionen",
-  scriptureInterests: "Bücher und Schriften", source: "Wie ich die App gefunden habe", sync: "Datenschutz und Profilabgleich",
+  ...personalFieldLabels, scriptureInterests: "Bücher und Schriften", source: "Wie ich die App gefunden habe", sync: "Datenschutz und Profilabgleich",
 };
 export type Field = keyof typeof fieldLabels;
 
@@ -60,6 +71,12 @@ function Form({ field, initial }: { field: Field; initial: OnboardingProfile }) 
           keyboardAppearance={scheme} placeholderTextColor={colors.textMuted} style={formStyles.input}
           value={values.name} onChangeText={(v) => change("name", v)} /></>}
       {field === "goals" && <GoalChoices values={values.goals} onChange={(v) => change("goals", v)} />}
+      {isPersonalField(field) && <>
+        <Text style={formStyles.description}>Deine Antworten bleiben auf diesem Gerät. Tippe auf eine gewählte Antwort, um sie zu entfernen.</Text>
+        {field === "faithExperience"
+          ? <FaithExperienceChoice value={values.faithExperience} onChange={(v) => change("faithExperience", v)} />
+          : <MultiChoices options={choiceOptions[field]} values={values[field]} onChange={(v) => change(field, v)} />}
+      </>}
       {field === "traditions" && <TraditionChoices values={values.traditions} onChange={(v) => change("traditions", v)} />}
       {field === "scriptureInterests" && <ScriptureChoices values={values.scriptureInterests} onChange={(v) => change("scriptureInterests", v)} />}
       {field === "source" && <SourceChoices value={values.source} onChange={(v) => change("source", v)} />}

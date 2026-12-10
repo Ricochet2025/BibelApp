@@ -1,52 +1,16 @@
-import { useState, type ReactNode } from "react";
+import { type ReactNode } from "react";
 import { useRouter } from "expo-router";
 import { KeyboardAvoidingView, Platform, Pressable, ScrollView, StyleSheet, Text, View } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
-import { useOnboarding } from "../../context/OnboardingContext";
-import { saveOnboardingProfile } from "../../lib/storage";
+import { onboardingSteps } from "../../lib/onboardingDraft";
 import { classicTheme, createThemedStyles, spacing } from "../../theme";
 
-const steps = [1, 2, 3, 4, 5, 6, 7, 8, 9];
-
-export function useFinishOnboarding() {
+export function useOnboardingBack(step: number) {
   const router = useRouter();
-  const { data } = useOnboarding();
-  const [saving, setSaving] = useState(false);
-  const [error, setError] = useState("");
-  async function finish() {
-    if (saving) return;
-    setSaving(true);
-    setError("");
-    try {
-      await saveOnboardingProfile({
-        name: data.name.trim(),
-        source: data.source,
-        religiousDataConsent: false,
-        denomination: "",
-        translation: data.translation,
-        faithStage: "",
-        goals: data.goals,
-        calendar: data.calendar,
-        traditions: data.traditions,
-        scriptureInterests: data.scriptureInterests,
-        profileSyncEnabled: data.profileSyncEnabled,
-        traditionsSyncEnabled: data.profileSyncEnabled && data.traditionsSyncEnabled,
-        interests: [],
-        theme: classicTheme.id,
-        appearance: data.appearance,
-        iconStyle: "klassisch",
-        textSize: data.textSize,
-        notificationCount: 0,
-        notificationTimes: [],
-        completedAt: new Date().toISOString(),
-      });
-      router.replace({ pathname: "/chatfreigabe", params: { einstieg: "1" } });
-    } catch {
-      setError("Die Einstellungen konnten nicht gespeichert werden. Versuche es bitte erneut.");
-      setSaving(false);
-    }
-  }
-  return { finish, saving, error };
+  return () => {
+    const previous = onboardingSteps[step - 2];
+    if (previous) router.dismissTo(`/(onboarding)/${previous}`);
+  };
 }
 
 type StepProps = {
@@ -59,34 +23,35 @@ type StepProps = {
   onSkip?: () => void;
   skipLabel?: string;
   busy?: boolean;
+  nextDisabled?: boolean;
   error?: string;
 };
 
 export function ClassicStep({ step, title, detail, children, onNext, nextLabel = "Weiter", onSkip,
-  skipLabel = "Überspringen", busy, error }: StepProps) {
+  skipLabel = "Überspringen", busy, nextDisabled, error }: StepProps) {
   const styles = useStyles();
-  const router = useRouter();
+  const back = useOnboardingBack(step);
   return (
     <SafeAreaView style={styles.safe}>
       <KeyboardAvoidingView style={styles.safe} behavior={Platform.OS === "ios" ? "padding" : undefined}>
         <ScrollView keyboardShouldPersistTaps="handled" contentContainerStyle={styles.step}>
           <View style={styles.nav}>
-            {step > 1 && <Pressable onPress={() => router.back()} accessibilityRole="button"
+            {step > 1 && <Pressable onPress={back} accessibilityRole="button"
               accessibilityLabel="Vorheriger Schritt" style={styles.back}><Text style={styles.backText}>‹</Text></Pressable>}
-            <Text style={styles.meta}>Schritt {step} von {steps.length}</Text>
+            <Text style={styles.meta}>Schritt {step} von {onboardingSteps.length}</Text>
             {onSkip && <Pressable disabled={busy} onPress={onSkip} accessibilityRole="button" style={styles.skip}>
               <Text style={styles.skipText}>{skipLabel}</Text>
             </Pressable>}
           </View>
           <View style={styles.progress} accessibilityElementsHidden importantForAccessibility="no-hide-descendants">
-            {steps.map((n) => <View key={n} style={[styles.track, n <= step && styles.filled]} />)}
+            <View style={[styles.filled, { width: `${100 * step / onboardingSteps.length}%` }]} />
           </View>
           <Text accessibilityRole="header" style={styles.title}>{title}</Text>
           {detail && <Text style={styles.detail}>{detail}</Text>}
           {children}
           {!!error && <Text accessibilityRole="alert" style={styles.error}>{error}</Text>}
-          <Pressable accessibilityRole="button" disabled={busy} onPress={onNext}
-            style={({ pressed }) => [styles.primary, (pressed || busy) && { opacity: 0.8 }]}>
+          <Pressable accessibilityRole="button" disabled={busy || nextDisabled} onPress={onNext}
+            style={({ pressed }) => [styles.primary, (busy || nextDisabled) ? { opacity: 0.45 } : pressed && { opacity: 0.8 }]}>
             <Text style={styles.primaryText}>{busy ? "Wird gespeichert …" : nextLabel}</Text>
             <Text accessible={false} style={styles.primaryText}>→</Text>
           </Pressable>
@@ -121,9 +86,8 @@ const useStyles = createThemedStyles(colors => StyleSheet.create({
   meta: { color: colors.textMuted, fontSize: 13, fontWeight: "600", flex: 1 },
   skip: { minHeight: 44, justifyContent: "center" },
   skipText: { color: colors.primary, fontSize: 14, textDecorationLine: "underline" },
-  progress: { flexDirection: "row", gap: 5, marginBottom: spacing.xl },
-  track: { height: 3, borderRadius: 3, backgroundColor: colors.border, flex: 1 },
-  filled: { backgroundColor: colors.primary },
+  progress: { height: 3, borderRadius: 3, backgroundColor: colors.border, marginBottom: spacing.xl },
+  filled: { height: 3, borderRadius: 3, backgroundColor: colors.primary },
   title: { color: colors.primaryDark, fontSize: 39, fontFamily: classicTheme.serif, marginBottom: spacing.md },
   detail: { color: colors.textMuted, fontSize: 16, lineHeight: 24, marginBottom: spacing.lg },
   primary: { marginTop: spacing.lg, minHeight: 52, borderRadius: 12, paddingVertical: 14,

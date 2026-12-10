@@ -10,8 +10,8 @@ export default function NameScreen() {
   const scheme = useClassicScheme();
   const router = useRouter();
   const { data, setName } = useOnboarding();
-  const next = () => router.push("/(onboarding)/goals");
-  return <ClassicStep step={2} title={profileQuestions.name}
+  const next = () => router.push("/(onboarding)/summary");
+  return <ClassicStep step={3} title={profileQuestions.name}
     detail="So können wir dich persönlich ansprechen."
     onNext={next} onSkip={() => { setName(""); next(); }}>
     <TextInput value={data.name} onChangeText={setName} placeholder="Vorname oder Spitzname" accessibilityLabel="Vorname oder Spitzname"

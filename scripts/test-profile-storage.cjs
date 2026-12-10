@@ -8,7 +8,7 @@ const { randomUUID } = require("node:crypto");
 const ts = require("typescript");
 const root = path.resolve(__dirname, "..");
 
-function installation(disk, transport) {
+function installation(disk, transport, entry = "profile.ts") {
   const modules = new Map();
   class ApiError extends Error {
     constructor(status, version) { super(); this.status = status; this.version = version; }
@@ -19,6 +19,7 @@ function installation(disk, transport) {
     expo: { uuid: { v4: randomUUID } },
     "@react-native-async-storage/async-storage": {
       getItem: async (key) => disk.get(key) || null, setItem: async (key, value) => { disk.set(key, value); },
+      removeItem: async (key) => { disk.delete(key); },
     },
     "./api": { ApiError, newDeviceRequestId: randomUUID, apiRequest: (...args) => transport(...args, ApiError) },
   };
@@ -36,8 +37,66 @@ function installation(disk, transport) {
     modules.set(file, instance.exports);
     return instance.exports;
   }
-  return load(path.join(root, "src/lib/profile.ts"));
+  return load(path.join(root, "src/lib", entry));
 }
+
+test("Entwurf setzt Antworten und Navigation fort, der Abschluss vergibt keine Freigaben", async () => {
+  const disk = new Map(), offline = () => { throw Error("Unerwarteter Netzwerkzugriff"); };
+  const first = installation(disk, offline, "onboardingDraft.ts");
+  assert.equal((await first.getOnboardingDraft()).step, "welcome");
+  first.updateDraftData({ name: "Emma", translation: "schlachter1951", faithExperience: "curious",
+    strugglingWith: ["anxiety"], goals: ["study", "community"], planPreference: "monthly" });
+  first.setDraftStep("interests");
+  first.setDraftStep("goals");
+  await first.retryOnboardingDraft();
+  const next = installation(disk, offline, "onboardingDraft.ts");
+  const restored = await next.getOnboardingDraft();
+  assert.equal(restored.step, "goals");
+  assert.equal(restored.data.planPreference, "monthly");
+  assert.equal(restored.data.name, "Emma");
+  await assert.rejects(next.completeOnboardingDraft());
+  assert.equal(disk.has("onboarding_profile"), false);
+  next.updateDraftData({ demoListened: true });
+  next.setDraftStep("paywall-plans");
+  await Promise.all([next.completeOnboardingDraft(), next.completeOnboardingDraft()]);
+  assert.equal(disk.has("onboarding_draft_v1"), false);
+  const profile = await installation(disk, offline).getOnboardingProfile();
+  assert.equal(profile.translation, "schlachter1951");
+  assert.deepEqual(profile.strugglingWith, ["anxiety"]);
+  assert.equal(profile.faithExperience, "curious");
+  assert.deepEqual(profile.goals, ["study", "community"]);
+  assert.equal(profile.chatConsent || profile.profileSyncEnabled || profile.religiousDataConsent, false);
+  assert.equal(Object.hasOwn(profile, "demoListened"), false);
+  const saved = disk.get("onboarding_profile");
+  const stale = installation(disk, offline, "onboardingDraft.ts");
+  await stale.getOnboardingDraft();
+  stale.updateDraftData({ name: "Anderer Entwurf", demoListened: true });
+  await stale.completeOnboardingDraft();
+  assert.equal(disk.get("onboarding_profile"), saved);
+});
+
+test("Lese- und Schreibfehler am Entwurf lassen sich ohne Verlust der letzten Antwort wiederholen", async () => {
+  class UnavailableDisk extends Map {
+    get(key) { if (this.failing) throw Error("Speicherfehler"); return super.get(key); }
+    set(key, value) { if (this.failing) throw Error("Speicherfehler"); return super.set(key, value); }
+  }
+  const disk = new UnavailableDisk();
+  const draft = installation(disk, () => {}, "onboardingDraft.ts");
+  disk.failing = true;
+  await assert.rejects(draft.getOnboardingDraft());
+  assert.equal(draft.getDraftState().draft, null);
+  disk.failing = false;
+  await draft.retryOnboardingDraft();
+  disk.failing = true;
+  draft.updateDraftData({ name: "Lea" });
+  await assert.rejects(draft.retryOnboardingDraft());
+  assert.ok(draft.getDraftState().error);
+  disk.failing = false;
+  await draft.retryOnboardingDraft();
+  assert.equal(draft.getDraftState().error, "");
+  const restarted = installation(disk, () => {}, "onboardingDraft.ts");
+  assert.equal((await restarted.getOnboardingDraft()).data.name, "Lea");
+});
 
 test("Alte Profile, parallele lokale Änderungen und getrennte Freigaben", async () => {
   const disk = new Map([["onboarding_profile", JSON.stringify({ name: "Anna", textSize: "small",
@@ -69,13 +128,17 @@ test("Alte Profile, parallele lokale Änderungen und getrennte Freigaben", async
   await device.updateOnboardingProfile({ calendar: "none", appearance: "dark" });
   assert.equal((await installation(new Map(disk), () => {}).getOnboardingProfile()).appearance, "dark");
   assert.equal(sent.length, 0);
-  await device.updateOnboardingProfile({ profileSyncEnabled: true, scriptureInterests: ["group:torah"] });
+  await device.updateOnboardingProfile({ profileSyncEnabled: true, scriptureInterests: ["group:torah"],
+    faithExperience: "curious", strugglingWith: ["anxiety"], gratefulFor: ["family"] });
   await device.retryProfileSync();
   assert.equal(device.useProfileSyncStatus(), "synced");
   const { body, token } = sent[0];
   assert.match(token, /^[a-f0-9]{64}$/);
   assert.equal(body.changes.calendar, "none");
   assert.equal(Object.hasOwn(body.changes, "appearance"), false);
+  for (const localField of ["faithExperience", "contentTypes", "strugglingWith", "gratefulFor", "habitHelper", "interests"]) {
+    assert.equal(Object.hasOwn(body.changes, localField), false);
+  }
   assert.deepEqual(body.changes.traditions, []);
   assert.deepEqual(body.changes.goals, ["daily"]);
   assert.equal(body.changes.name, "Eva");

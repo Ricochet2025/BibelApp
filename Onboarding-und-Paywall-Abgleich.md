@@ -1,5 +1,20 @@
 # Philipps Onboarding und Paywall für die Classic-App
 
+## Integration vom 10. Dezember 2026
+
+Grundlage ist unser Classic-Branch. Philipps jüngster Stand liegt auf [integration/classic-plus-onboarding bei df52fcf](https://github.com/Ricochet2025/BibelApp/tree/df52fcfd7089353c24365755cd46fe07dc19bdbe). Der Einstieg umfasst 21 Ansichten bis einschließlich Chat-Demo und anschließend drei Paywall-Ansichten. Neue Nutzer sehen den bildfüllenden Einstieg, Aquarelle und Classic-Bedienelemente im gewählten Hell- oder Dunkelmodus. Persönliche Fragen können einzeln übersprungen werden. Die Ausgabenwahl verwendet die sechs lokal verfügbaren Editionen. Abgeschlossene Profile öffnen weiterhin die App.
+
+Die Chat-Demo spielt eine mitgelieferte Aufnahme zu Johannes 14,27 ab. Nach der ersten vollständigen Wiedergabe wird „Weiter“ aktiv. Echte Gespräche brauchen weiterhin eine gesonderte Freigabe. Die Paywall führt „Interaktiver Chat“ auf. Für die lokale Vorschau lässt sich der Einstieg auch ohne Abo abschließen. Welche Leistungen dauerhaft zum kostenlosen Zugang gehören, bleibt eine Tarifentscheidung.
+
+### Offene Aufgaben
+
+- [ ] Die etwa sechs Sekunden lange vorläufige Aufnahme durch die endgültig eingesprochene deutsche Antwort ersetzen. Text, Lautstärke und Wiedergabe auf dem iPhone gemeinsam abnehmen. [Audiodatei](assets/voice/onboarding-johannes-14-27.wav)
+- [ ] Monats- und Jahresprodukt, Berechtigung und tatsächliche Probeangebote im RevenueCat-Dashboard und in App Store Connect mit Sandbox-Konten abnehmen. Kaufabbruch, Wiederherstellung und Probezeit-Erinnerung auf einem Gerät prüfen.
+- [ ] Umfang des Gratiszugangs, enthaltenes Chat-Kontingent und Punkteverbrauch festlegen. Vor dem Verkauf den serverseitigen Verbrauch mit dem tatsächlichen Guthaben verbinden und die Zuordnung zum selben Kunden nach Neuinstallation oder Gerätewechsel prüfen.
+- [ ] Für separat kaufbare Lichtpunkte die Verbrauchsprodukte, Paketgrößen und Gutschriften im Store und in RevenueCat hinterlegen. Die Profilansicht liest Preise und Saldo vom Store bzw. von RevenueCat. Für den Build geben `EXPO_PUBLIC_REVENUECAT_LICHTPUNKTE_CURRENCY` und `EXPO_PUBLIC_REVENUECAT_LICHTPUNKTE_OFFERING` Währung und separates Angebot an. Dessen Metadata-Feld `lichtpunkte` ordnet Store-Produktkennungen ihren positiven ganzzahligen Paketgrößen zu. Diese Anzeige muss den hinterlegten Gutschriften entsprechen.
+
+## Früherer Abgleich vom 7. Dezember 2026
+
 **Produktentscheidung vom 7. Dezember 2026.** Für neue Nutzer übernehmen wir Philipps vollständige Abfolge vor der dreiteiligen Paywall. Jede persönliche Frage bleibt im Hauptweg und lässt sich einzeln überspringen. Ein übersprungener Schritt führt zum nächsten Bildschirm. Die Gestaltung folgt Classic mit Aquarellen. Auf der Paywall heißt die Leistung **„Interaktiver Chat“**. Lichtpunkte lassen sich im Profil kaufen. Die folgenden Funktionsentwürfe und Abnahmekriterien sind Planung für kommende Builds.
 
 Verglichen wurden die erreichbaren Expo-Routen in Philipps Integrationsbranch, sein Hauptbranch und unser Classic-Stand vor Build 17. Der Integrationsbranch enthält bereits beide Entwicklungslinien. Die Onboarding-Dateien unterscheiden sich gegenüber Philipps Hauptbranch vor allem durch Theme-Anpassungen. Dies ist eine Prüfung von Quellcode, Navigation und den tatsächlich eingebundenen Werbebildern. Ein Kauf oder Benachrichtigungstest war nicht Teil des Abgleichs. [Philipps Integration · 0d224eb](https://github.com/Ricochet2025/BibelApp/tree/0d224eb66600fa0adbab2ee42ef0fe1be68b4d7a) · [Philipps Hauptbranch · fd7be62](https://github.com/Ricochet2025/BibelApp/tree/fd7be622c72a084307da243952a24cb8badaea0a) · [Classic · a6fccf2](https://github.com/Ricochet2025/BibelApp/tree/a6fccf2229c06d898f72afd801ba24e2ad43539c)

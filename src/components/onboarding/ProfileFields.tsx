@@ -1,5 +1,6 @@
 import { editionIds, editions, preferredEdition } from "../../data/editionNames";
 import { useMemo, useState } from "react";
+import { choiceOptions } from "../../data/onboardingOptions";
 import { FlatList, Modal, Pressable, StyleSheet, Text, TextInput, View } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import { calendarOptions, type CalendarPreference } from "../../data/calendarOptions";
@@ -16,7 +17,7 @@ function toggle(values: string[], id: string) {
   return values.includes(id) ? values.filter((value) => value !== id) : [...values, id];
 }
 
-function MultiChoices({ options, values, onChange }: MultiProps & { options: ProfileOption[] }) {
+export function MultiChoices({ options, values, onChange }: MultiProps & { options: ProfileOption[] }) {
   return options.map(({ value, label }) => <Choice key={value} label={label} multiple
     selected={values.includes(value)} onPress={() => onChange(toggle(values, value))} />);
 }
@@ -26,8 +27,23 @@ export function EditionChoices({value, onChange}: SingleProps<string>) {
     selected={preferredEdition(value) === id} onPress={() => onChange(id)} />);
 }
 
+const personalGoals = choiceOptions.goals.filter((entry) => !goalOptions.some(({ value }) => value === entry.value));
+export const allGoalOptions = [...goalOptions, ...personalGoals];
+
 export function GoalChoices(props: MultiProps) {
-  return <MultiChoices {...props} options={goalOptions} />;
+  const styles = useStyles();
+  return <>
+    <MultiChoices {...props} options={goalOptions} />
+    <Text style={styles.groupTitle}>Weitere persönliche Ziele</Text>
+    <Text style={styles.note}>Diese Ziele werden auf diesem Gerät gespeichert.</Text>
+    <MultiChoices {...props} options={personalGoals} />
+  </>;
+}
+
+export function FaithExperienceChoice({ value, onChange }: SingleProps<string>) {
+  return choiceOptions.faithExperience.map((option) => <Choice key={option.value}
+    label={option.label} detail={option.description} selected={value === option.value}
+    onPress={() => onChange(value === option.value ? "" : option.value)} />);
 }
 
 export function TraditionChoices(props: MultiProps) {
@@ -118,6 +134,8 @@ export function ScriptureChoices({ values, onChange }: MultiProps) {
 }
 
 const useStyles = createThemedStyles(colors => StyleSheet.create({
+  groupTitle: { fontFamily: classicTheme.serif, color: colors.text, fontSize: 21, marginTop: spacing.md },
+  note: { color: colors.textMuted, fontSize: 14, lineHeight: 20, marginVertical: spacing.sm },
   sample: { padding: 18, backgroundColor: colors.sage, borderRadius: 12, marginBottom: 18 },
   sampleText: { color: colors.primaryDark, fontFamily: classicTheme.serif },
   citation: { color: colors.textMuted, marginTop: 10 },

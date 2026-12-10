@@ -1,4 +1,5 @@
 import { isEdition } from "../data/editionNames";
+import { choiceOptions } from "../data/onboardingOptions";
 import { normalizeCalendar, type CalendarPreference } from "../data/calendarOptions";
 import { goalOptions, scriptureBooks, scriptureGroups, traditionOptions } from "../data/profileOptions";
 import type { AppearancePreference } from "../theme";
@@ -7,6 +8,7 @@ export type OnboardingProfile = {
   chatConsent: boolean; chatPerspectives: string[];
   name: string; source: string; religiousDataConsent: boolean; denomination: string;
   translation: string; faithStage: string; goals: string[]; interests: string[];
+  faithExperience: string; contentTypes: string[]; strugglingWith: string[]; gratefulFor: string[]; habitHelper: string[];
   theme: string; iconStyle: string; textSize: "small" | "medium" | "large";
   appearance: AppearancePreference;
   calendar: CalendarPreference;
@@ -14,7 +16,8 @@ export type OnboardingProfile = {
   traditions: string[]; scriptureInterests: string[]; profileSyncEnabled: boolean; traditionsSyncEnabled: boolean;
 };
 
-type NewFields = "chatConsent" | "chatPerspectives" | "appearance" | "calendar" | "traditions" | "scriptureInterests" | "profileSyncEnabled" | "traditionsSyncEnabled";
+type NewFields = "chatConsent" | "chatPerspectives" | "appearance" | "calendar" | "traditions" | "scriptureInterests"
+  | "profileSyncEnabled" | "traditionsSyncEnabled" | "faithExperience" | "contentTypes" | "strugglingWith" | "gratefulFor" | "habitHelper";
 export type ProfileInput = Omit<OnboardingProfile, NewFields> & Partial<Pick<OnboardingProfile, NewFields>>;
 
 const legacyGoals: Record<string, string> = {
@@ -33,11 +36,17 @@ function strings(value: unknown): string[] {
   return Array.isArray(value) ? [...new Set(value.filter((v): v is string => typeof v === "string"))] : [];
 }
 
+function choices(value: unknown, options: { value: string; label: string }[]) {
+  // Earlier builds saved the displayed wording. Preserve any other legacy choices.
+  return [...new Set(strings(value).map((item) => options.find((option) => option.label === item)?.value ?? item))];
+}
+
 export function normalizeProfile(raw: Partial<OnboardingProfile>): OnboardingProfile {
   const religiousDataConsent = raw.religiousDataConsent === true;
   const denomination = religiousDataConsent && typeof raw.denomination === "string" ? raw.denomination : "";
   const legacyTradition = Object.prototype.hasOwnProperty.call(legacyDenominations, denomination)
     ? legacyDenominations[denomination] : undefined;
+  const experience = raw.faithExperience ?? (religiousDataConsent ? raw.faithStage : undefined);
   const profileSyncEnabled = raw.profileSyncEnabled === true;
   return {
     name: typeof raw.name === "string" ? raw.name.trim().slice(0, 120) : "",
@@ -45,8 +54,14 @@ export function normalizeProfile(raw: Partial<OnboardingProfile>): OnboardingPro
     chatConsent: raw.chatConsent === true,
     chatPerspectives: raw.chatConsent === true ? strings(raw.chatPerspectives).filter((t) => traditions.has(t)) : [],
     denomination, religiousDataConsent, faithStage: religiousDataConsent && typeof raw.faithStage === "string" ? raw.faithStage : "",
-    goals: [...new Set(strings(raw.goals).map((g) => Object.prototype.hasOwnProperty.call(legacyGoals, g) ? legacyGoals[g] : g))],
-    interests: strings(raw.interests), theme: "classic", translation: isEdition(raw.translation) && raw.translation !== "luther" ? raw.translation : "luther1912", iconStyle: raw.iconStyle ?? "klassisch",
+    faithExperience: choiceOptions.faithExperience.find((option) =>
+      option.value === experience || option.label === experience)?.value ?? "",
+    contentTypes: choices(raw.contentTypes, choiceOptions.contentTypes),
+    strugglingWith: choices(raw.strugglingWith, choiceOptions.strugglingWith),
+    gratefulFor: choices(raw.gratefulFor, choiceOptions.gratefulFor),
+    habitHelper: choices(raw.habitHelper, choiceOptions.habitHelper),
+    goals: [...new Set(choices(raw.goals, choiceOptions.goals).map((g) => Object.prototype.hasOwnProperty.call(legacyGoals, g) ? legacyGoals[g] : g))],
+    interests: choices(raw.interests, choiceOptions.interests), theme: "classic", translation: isEdition(raw.translation) && raw.translation !== "luther" ? raw.translation : "luther1912", iconStyle: raw.iconStyle ?? "klassisch",
     notificationCount: Number.isInteger(raw.notificationCount) ? raw.notificationCount! : 0,
     notificationTimes: strings(raw.notificationTimes), completedAt: raw.completedAt ?? new Date().toISOString(),
     calendar: normalizeCalendar(raw.calendar),

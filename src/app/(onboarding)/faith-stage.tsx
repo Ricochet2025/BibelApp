@@ -1,37 +1,14 @@
-import React, { useState } from "react";
 import { useRouter } from "expo-router";
-import OnboardingScaffold from "../../components/onboarding/OnboardingScaffold";
-import SelectableOption from "../../components/onboarding/SelectableOption";
+import { ClassicStep } from "../../components/onboarding/ClassicStep";
 import { useOnboarding } from "../../context/OnboardingContext";
-import { faithStageOptions } from "../../data/onboardingOptions";
+import { FaithExperienceChoice } from "../../components/onboarding/ProfileFields";
 
 export default function FaithStageScreen() {
   const router = useRouter();
-  const { data, setFaithStage } = useOnboarding();
-  const [selected, setSelected] = useState(data.faithStage);
-
-  return (
-    <OnboardingScaffold
-      title="Wo stehst du gerade in deinem Glauben?"
-      step={8}
-      totalSteps={15}
-      primaryLabel="Weiter"
-      primaryDisabled={!selected}
-      onPrimaryPress={() => {
-        setFaithStage(selected);
-        router.push("/(onboarding)/goals-intro");
-      }}
-      onSkip={() => router.push("/(onboarding)/goals-intro")}
-    >
-      {faithStageOptions.map((option) => (
-        <SelectableOption
-          key={option.label}
-          label={option.label}
-          description={option.description}
-          selected={selected === option.label}
-          onPress={() => setSelected(option.label)}
-        />
-      ))}
-    </OnboardingScaffold>
-  );
+  const { data, updateChoices } = useOnboarding();
+  const next = () => router.push("/(onboarding)/content-type");
+  return <ClassicStep step={9} title="Wo stehst du gerade in deinem Glauben?"
+    onNext={next} onSkip={() => { updateChoices({ faithExperience: "" }); next(); }}>
+    <FaithExperienceChoice value={data.faithExperience} onChange={(faithExperience) => updateChoices({ faithExperience })} />
+  </ClassicStep>;
 }

@@ -1,16 +1,8 @@
-import React from "react";
-import { useRouter } from "expo-router";
-import SectionIntro from "../../components/onboarding/SectionIntro";
+import { IllustratedStep } from "../../components/onboarding/IllustratedStep";
 
 export default function GoalsIntroScreen() {
-  const router = useRouter();
-
-  return (
-    <SectionIntro
-      eyebrow="TEIL 3 VON 3"
-      title="Jetzt personalisieren wir deine Erfahrung"
-      subtitle="Erzähl uns, was du dir von der App wünschst."
-      onContinue={() => router.push("/(onboarding)/goals")}
-    />
-  );
+  return <IllustratedStep step={11} source={require("../../../assets/onboarding/faith-shepherd.webp")}
+    title="Was wünschst du dir für deinen Weg?"
+    detail="In den nächsten Fragen geht es um deine Ziele und das, was dich gerade bewegt."
+    next="/(onboarding)/goals" />;
 }

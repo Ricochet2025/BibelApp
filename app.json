@@ -16,7 +16,7 @@
         "NSSpeechRecognitionUsageDescription": "Dein iPhone wandelt deine gesprochenen Nachrichten auf dem Gerät in Text um.",
         "UIStatusBarHidden": true
       },
-      "buildNumber": "19"
+      "buildNumber": "20"
     },
     "android": {
       "adaptiveIcon": {
@@ -35,7 +35,12 @@
       "expo-router",
       "expo-sharing",
       ["expo-notifications", { "enableRemoteNotifications": false }],
-      "./plugins/with-daily-verse-widget"
+      "./plugins/with-daily-verse-widget",
+      ["expo-audio", {
+        "microphonePermission": "Das Mikrofon hört dir im Sprachchat zu.",
+        "recordAudioAndroid": false,
+        "enableBackgroundPlayback": false
+      }]
     ],
     "experiments": {
       "typedRoutes": true

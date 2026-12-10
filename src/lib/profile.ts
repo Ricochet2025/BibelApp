@@ -65,10 +65,11 @@ export async function getOnboardingProfile(): Promise<OnboardingProfile | null> 
   await load(); await writing; return profile;
 }
 
-export function updateOnboardingProfile(fields: Partial<OnboardingProfile>): Promise<OnboardingProfile> {
+function writeOnboardingProfile(fields: Partial<OnboardingProfile>, onlyIfMissing: boolean): Promise<OnboardingProfile> {
   return exclusive(async () => {
     await load();
     const before = profile;
+    if (onlyIfMissing && before) return before;
     const next = normalizeProfile({ ...before, ...fields });
     let meta = sync;
     if (!next.profileSyncEnabled && meta.token) {
@@ -87,6 +88,14 @@ export function updateOnboardingProfile(fields: Partial<OnboardingProfile>): Pro
     if (meta.patch || meta.deletes.length) void retryProfileSync();
     return next;
   });
+}
+
+export function updateOnboardingProfile(fields: Partial<OnboardingProfile>): Promise<OnboardingProfile> {
+  return writeOnboardingProfile(fields, false);
+}
+
+export function createOnboardingProfile(value: ProfileInput): Promise<OnboardingProfile> {
+  return writeOnboardingProfile(value, true);
 }
 
 export async function saveOnboardingProfile(value: ProfileInput): Promise<void> {
