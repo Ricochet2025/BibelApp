@@ -70,7 +70,7 @@ export default function NotificationSetupScreen() {
   return (
     <OnboardingScaffold
       title="Lass Gott dich zur richtigen Zeit finden"
-      subtitle="Kurze Momente der Besinnung können viel für deinen Glauben bewirken."
+      subtitle="Kurze Momente der Besinnung können viel für deinen Glauben bewirken. Du kannst die Häufigkeit der Benachrichtigungen hinzufügen."
       step={13}
       totalSteps={13}
       primaryLabel={requesting ? "Einen Moment …" : "Erlauben & speichern"}
@@ -78,7 +78,7 @@ export default function NotificationSetupScreen() {
       onPrimaryPress={allowAndSave}
     >
       <View style={styles.counterRow}>
-        <Text style={styles.counterCaption}>Wie viele</Text>
+        <Text style={styles.counterCaption}>Benachrichtigungen</Text>
         <View style={styles.counterControls}>
           <Pressable style={styles.counterButton} onPress={() => changeCount(-1)}>
             <Text style={styles.counterButtonText}>−</Text>
