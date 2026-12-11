@@ -68,6 +68,7 @@ export default function ProfileScreen() {
       <Text style={styles.subheading}>Mitgliedschaft</Text>
       <SubscriptionSettings />
       <Row label="Lichtpunkte" summary="Guthaben und zusätzliche Pakete für den interaktiven Chat" open={() => router.push("/lichtpunkte")} />
+      <Row label="Kinderbilder" summary="Entwurfsgalerie und Stilvergleich" open={() => router.push("/bilderbuch")} />
       <Text style={styles.subheading}>Feedback</Text>
       <Row label="Feedback senden" summary="Verbesserung vorschlagen, Buch wünschen oder Fehler melden" open={() => router.push("/feedback")} />
     </ScrollView>
