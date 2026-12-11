@@ -1,0 +1,188 @@
+Bilderbuch · Fünf Figuren
+Bildquellen und Aufträge für die 15 Einzelillustrationen
+
+Entwurf vom 10. Dezember 2026. Bilderzeugung mit dem eingebauten ImageGen.
+Alle Pfade beziehen sich auf den Ordner dieser Datei. Die englischen Aufträge stehen im Originalwortlaut.
+Die biblischen Stellen sind die Grundlage der Szenen. Gesichtszüge, Farben und Kleidung folgen den Bildentwürfen der App.
+Für neue Porträts und Szenen gilt der Stilleitfaden im übergeordneten Ordner (../Stilleitfaden.md).
+
+Mose
+====
+Dossier tipnr-H4872
+Porträtseite  ../../../../Sources/Charakterbibliothek/Portraetseiten/tipnr-H4872.html
+Referenzporträt  ../../../../Sources/Charakterbibliothek/Referenzportraets/Mose.jpg
+Lebensphase der Porträtvorlage  Als Hirte am Dornbusch · 2. Mose 3,1–6
+
+Buchmotiv · 2. Mose 14,21–22
+Mose/01-Buch.png · 1254 × 1254 Pixel
+Eingabebilder in Reihenfolge
+1. ../../../../Sources/Charakterbibliothek/Referenzportraets/Mose.jpg
+2. ../01-Der-Hirte.png
+ImageGen-Auftrag
+Use case: illustration-story. Original SQUARE 1:1 book tile for Exodus: Moses opens the dry path across the sea. Input image 1 is the mandatory MOSES IDENTITY reference: translate this exact individual into actual cut-paper illustration shapes; preserve the recognizable mature-to-elderly Middle Eastern man's high exposed forehead with receding hairline, untidy short wavy brown-gray hair brushed back and curling around the ears, deep dark brown eyes under expressive heavy brows, prominent long strong angular nose, mid-length brown-gray close full beard lighter toward its gray chin, weathered warm medium brown face, long fingers and quietly attentive expression. Bare head and ears visible. For all three works use a plain warm sand-colored tunic and a muted dark petrol/teal shoulder mantle with a slender ochre trim, simple period garments. Input image 2 is the strict VISUAL STYLE reference only: a premium tactile handmade children's picture book for ages 6–10, entirely hand-cut and layered matte construction paper with gently deckled edges, clearly visible pulp, broad graphic color planes, tiny physical cast shadows, warm butter yellow, terracotta coral and rich petrol with pale sand counterforms, just a few small dark eye and crease shapes. It is the material reference ONLY; replace the original pictured shepherd entirely. Omit generic white flowing beard, long hair, headdress, halo, modern objects, lettering, numerals, ornaments, watermarks and borders; no text of any kind or simulated writing. The entire requested frame is one independent illustration to the edges. Create a bold, economical composition legible on a small square book tile. At dawn near the end of the night's east wind, Moses aged about eighty stands foreground on left, waist-up, head in clear three-quarter view; extends one open long-fingered hand out above the dry path. Two tall layered teal banks of water deliberately make one compelling symmetrical passage in the distance; the golden dry ground between them runs all the way to the horizon. Three tiny walking Israelite travelers with tied bundles are following this open route in the middle distance. No craft or fish, no fighting soldiers, no background architecture. Strong broad diagonals and flowing handmade silhouettes; Moses face distinctly visible. Keep his complete head and extended hand inside the central 85% of the square.
+
+Kapitelbild · 2. Mose 3,1–6
+Mose/02-Kapitel.png · 1024 × 1536 Pixel
+Eingabebilder in Reihenfolge
+1. ../../../../Sources/Charakterbibliothek/Referenzportraets/Mose.jpg
+2. ../01-Der-Hirte.png
+ImageGen-Auftrag
+Use case: illustration-story. New PORTRAIT 2:3 (width:height) chapter illustration for Exodus chapter 3, Moses at Horeb. Input image 1 is the mandatory MOSES IDENTITY reference: translate this exact individual into actual cut-paper illustration shapes; preserve the recognizable mature-to-elderly Middle Eastern man's high exposed forehead with receding hairline, untidy short wavy brown-gray hair brushed back and curling around the ears, deep dark brown eyes under expressive heavy brows, prominent long strong angular nose, mid-length brown-gray close full beard lighter toward its gray chin, weathered warm medium brown face, long fingers and quietly attentive expression. Bare head and ears visible. For all three works use a plain warm sand-colored tunic and a muted dark petrol/teal shoulder mantle with a slender ochre trim, simple period garments. Input image 2 is the strict VISUAL STYLE reference only: a premium tactile handmade children's picture book for ages 6–10, entirely hand-cut and layered matte construction paper with gently deckled edges, clearly visible pulp, broad graphic color planes, tiny physical cast shadows, warm butter yellow, terracotta coral and rich petrol with pale sand counterforms, just a few small dark eye and crease shapes. It is the material reference ONLY; replace the original pictured shepherd entirely. Omit generic white flowing beard, long hair, headdress, halo, modern objects, lettering, numerals, ornaments, watermarks and borders; no text of any kind or simulated writing. The entire requested frame is one independent illustration to the edges. A quiet low perspective from the stony ground. On the lower right, a recognizable thornbush, living unconsumed teal and olive twigs with small green leaves visible under intensely saffron and coral flame-shaped pieces of translucent-looking layered paper. They radiate warm reflected light. On the left at middle distance stands the older shepherd Moses in Midian from reference 1, completely barefoot, his two sandals set on the ground together; he has paused in wonder and raised a long-fingered hand partway before his brow, protecting his eyes without obscuring his distinctive three-quarter profile. Behind, a pair of small sheep grazes on the slope, period-appropriate bare rocky desert hills beneath pale butter sky, daytime, no extra characters. Distinct simple child-readable single moment, spacious and architectural silhouettes; full figure including the feet and the sandals clearly within frame.
+
+Figurenprofil · 2. Mose 3,1–6 · Als Hirte am Dornbusch
+Mose/03-Profil.png · 1254 × 1254 Pixel
+Eingabebilder in Reihenfolge
+1. ../../../../Sources/Charakterbibliothek/Referenzportraets/Mose.jpg
+2. ../01-Der-Hirte.png
+ImageGen-Auftrag
+Use case: illustration-story. New SQUARE 1:1 character avatar, head and shoulders only of Moses, shepherd in Midian at the time of the burning bush. Input image 1 is the mandatory MOSES IDENTITY reference: translate this exact individual into actual cut-paper illustration shapes; preserve the recognizable mature-to-elderly Middle Eastern man's high exposed forehead with receding hairline, untidy short wavy brown-gray hair brushed back and curling around the ears, deep dark brown eyes under expressive heavy brows, prominent long strong angular nose, mid-length brown-gray close full beard lighter toward its gray chin, weathered warm medium brown face, long fingers and quietly attentive expression. Bare head and ears visible. For all three works use a plain warm sand-colored tunic and a muted dark petrol/teal shoulder mantle with a slender ochre trim, simple period garments. Input image 2 is the strict VISUAL STYLE reference only: a premium tactile handmade children's picture book for ages 6–10, entirely hand-cut and layered matte construction paper with gently deckled edges, clearly visible pulp, broad graphic color planes, tiny physical cast shadows, warm butter yellow, terracotta coral and rich petrol with pale sand counterforms, just a few small dark eye and crease shapes. It is the material reference ONLY; replace the original pictured shepherd entirely. Omit generic white flowing beard, long hair, headdress, halo, modern objects, lettering, numerals, ornaments, watermarks and borders; no text of any kind or simulated writing. The entire requested frame is one independent illustration to the edges. ONE person. Center the complete hair and face and upper shoulders within the central 78% so a circular crop can sit around it. Portrait near-frontal in gentle three-quarter turn slightly toward the viewer's right, both eyes visible with faint smile lines; an attentive, thoughtful, approachable elder in believable proportions, exactly the facial identity in reference 1, no baby proportions. Use a simple solid pale butter-yellow background with aged paper grain. Make the face with a few flat warm-umber and ochre planes, strong distinct cut shapes for the separate brows, gray-brown temple curls and beard with the gray at the chin. Free the entire background from figures, landscape and props. Tight enough for a very small icon. Flat color yet tactility, like the supplied handmade paper artwork.
+
+Rut
+===
+Dossier tipnr-H7327
+Porträtseite  ../../../../Sources/Charakterbibliothek/Portraetseiten/tipnr-H7327.html
+Referenzporträt  ../../../../Sources/Charakterbibliothek/Referenzportraets/Rut.png
+Lebensphase der Porträtvorlage  Nach dem Tod ihres Mannes, beim Aufbruch mit Noomi · Rut 1,14–17
+
+Buchmotiv · Rut 2,2–3.17
+Rut/01-Buch.png · 1254 × 1254 Pixel
+Eingabebilder in Reihenfolge
+1. ../../../../Sources/Charakterbibliothek/Referenzportraets/Rut.jpg
+2. Rut/03-Profil.png
+3. ../01-Der-Hirte.png
+ImageGen-Auftrag
+Use case: illustration-story. A single finished, full-bleed children's Bible picture-book illustration for primary-school readers. All figures and setting made of large economical scissor-cut pieces of matte hand-gouached paper, visible tactile fibers, subtle lifted edge shadows, bold deliberate silhouettes, very simple ink details for eyes and mouth; crafted like images of the supplied children's series. Group surfaces into 4-5 main colors; deep petrol, muted coral, butter yellow, powder blue, ivory, warm brown skin tones. Respect biblical settings. No lettering, no typographic marks, no border, no UI, no photo or watercolor texture, modern accessories or caricature.
+New scene. Ref. 1 fixes the facial identity alone. Ref. 2 is the finished children's avatar of the same person: carefully match the exact simple shapes of face, features, hair, skin and clothing in this new pose. Ref. 3 is a material and color reference only; do not copy any content or its portrait aspect ratio. Ruth is the same young adult Moabite woman as image 1: a long clearly chiseled face, strong low dark eyebrows flowing into a long straight nose, defined angled jaw, brown almond eyes, wavy centrally parted dark brown hair gathered into a loose low braid with a wisp at one temple, warm medium olive-brown skin. A plain light linen tunic with an earth-red/coral traveling wrap over the shoulder, hair visible.
+SQUARE 1:1, an emblematic book-cover illustration for the Book of Ruth: Ruth stands at the end of the day's gleaning, seen from the waist up cradling a small armful of actual barley ears against her red wrap. The grain is the graphic hero: a few dramatically oversized butter-gold heads with long thin awns rise along the left edge, echoing the stalks in her arms. The sweeping field is made of a few rhythmic scissor-cut curves against a quiet deep petrol sky. Strong silhouette instantly readable as a small book thumbnail, head at upper right, face in three quarters and prominent. No harvesting tool or extra people.
+Only one image, edge to edge, absolutely no writing or margins.
+
+Kapitelbild · Rut 1,14–17
+Rut/02-Kapitel.png · 1024 × 1536 Pixel
+Eingabebilder in Reihenfolge
+1. ../../../../Sources/Charakterbibliothek/Referenzportraets/Rut.jpg
+2. Rut/03-Profil.png
+3. ../01-Der-Hirte.png
+4. ../../../../Sources/Charakterbibliothek/Referenzportraets/Noomi.jpg
+ImageGen-Auftrag
+Use case: illustration-story. A single finished, full-bleed children's Bible picture-book illustration for primary-school readers. All figures and setting made of large economical scissor-cut pieces of matte hand-gouached paper, visible tactile fibers, subtle lifted edge shadows, bold deliberate silhouettes, very simple ink details for eyes and mouth; crafted like images of the supplied children's series. Group surfaces into 4-5 main colors; deep petrol, muted coral, butter yellow, powder blue, ivory, warm brown skin tones. Respect biblical settings. No lettering, no typographic marks, no border, no UI, no photo or watercolor texture, modern accessories or caricature.
+New scene. Ref. 1 fixes the facial identity alone. Ref. 2 is the finished children's avatar of the same person: carefully match the exact simple shapes of face, features, hair, skin and clothing in this new pose. Ref. 3 is a material and color reference only; do not copy any content or its portrait aspect ratio. Ruth is the same young adult Moabite woman as image 1: a long clearly chiseled face, strong low dark eyebrows flowing into a long straight nose, defined angled jaw, brown almond eyes, wavy centrally parted dark brown hair gathered into a loose low braid with a wisp at one temple, warm medium olive-brown skin. A plain light linen tunic with an earth-red/coral traveling wrap over the shoulder, hair visible.
+Vertical 2:3 portrait story illustration. On the road from Moab, Ruth and her mother-in-law Naomi stop and clasp hands. Frame the women from waist up across a quiet diagonal path with soft dusty blue distant ridges and a coral strip of bare earth. No grain or field here. Two clearly distinct adult women meet at eye level. Ruth is the younger one on the left wearing her earth-red traveling cloak open around her dark braid. Naomi to the right, older with silver temples, slim face, a simple earth-brown cloth covering her hair, calm and moved. In the center the viewer can follow Ruth's arms to the hands she gently holds. A still moment of choosing to stay together. Bold uncluttered shapes. Reference image 4 is the facial identity for Naomi only.
+Only one image, edge to edge, absolutely no writing or margins.
+
+Figurenprofil · Rut 1,4
+Rut/03-Profil.png · 1254 × 1254 Pixel
+Eingabebilder in Reihenfolge
+1. ../../../../Sources/Charakterbibliothek/Referenzportraets/Rut.jpg
+2. ../01-Der-Hirte.png
+3. ../03-Der-See.png
+ImageGen-Auftrag
+Use case: illustration-story. A single finished, full-bleed children's Bible picture-book illustration for primary-school readers. All figures and setting made of large economical scissor-cut pieces of matte hand-gouached paper, visible tactile fibers, subtle lifted edge shadows, bold deliberate silhouettes, very simple ink details for eyes and mouth; crafted like images of the supplied children's series. Group surfaces into 4-5 main colors; deep petrol, muted coral, butter yellow, powder blue, ivory, warm brown skin tones. Respect biblical settings. No lettering, no typographic marks, no border, no UI, no photo or watercolor texture, modern accessories or caricature.
+Reference roles: 1 is facial identity only. 2 and 3 set ONLY paper technique, palette and simplicity. Do not copy their people or landscapes. Ruth is the same young adult Moabite woman as image 1: a long clearly chiseled face, strong low dark eyebrows flowing into a long straight nose, defined angled jaw, brown almond eyes, wavy centrally parted dark brown hair gathered into a loose low braid with a wisp at one temple, warm medium olive-brown skin. A plain light linen tunic with an earth-red/coral traveling wrap over the shoulder, hair visible.
+Draw a SQUARE 1:1 head-and-shoulders character portrait for an illustrated character library, face in slight three-quarter view, quiet interested eyes directed near the viewer, neutral relaxed mouth. Face optically centered, generously cropped at upper chest, head completely within image. Make the facial planes simply from a few cut shapes, one paper highlight against layered hair. Solid butter-yellow matte-paper background. No additional imagery.
+
+Jona
+====
+Dossier tipnr-H3124
+Porträtseite  ../../../../Sources/Charakterbibliothek/Portraetseiten/tipnr-H3124.html
+Referenzporträt  ../../../../Sources/Charakterbibliothek/Referenzportraets/Jona.jpg
+Lebensphase der Porträtvorlage  Unter der verdorrenden Staude bei Ninive · Jona 4,6–8
+
+Buchmotiv · Jona 1,17–2,1 (lokale Lutherbibel 1912)
+Jona/01-Buch.png · 1254 × 1254 Pixel
+Eingabebilder in Reihenfolge
+1. ../../../../Sources/Charakterbibliothek/Referenzportraets/Jona.jpg
+2. Jona/03-Profil.png
+3. ../02-Die-Taube.png
+ImageGen-Auftrag
+Use case: illustration-story. A single finished, full-bleed children's Bible picture-book illustration for primary-school readers. All figures and setting made of large economical scissor-cut pieces of matte hand-gouached paper, visible tactile fibers, subtle lifted edge shadows, bold deliberate silhouettes, very simple ink details for eyes and mouth; crafted like images of the supplied children's series. Group surfaces into 4-5 main colors; deep petrol, muted coral, butter yellow, powder blue, ivory, warm brown skin tones. Respect biblical settings. No lettering, no typographic marks, no border, no UI, no photo or watercolor texture, modern accessories or caricature.
+New scene. Ref. 1 fixes the facial identity alone. Ref. 2 is the finished children's avatar of the same person: carefully match the exact simple shapes of face, features, hair, skin and clothing in this new pose. Ref. 3 is a material and color reference only; do not copy any content or its portrait aspect ratio. Jonah is the same middle-aged adult Near Eastern man as image 1: small short lower jaw, subtly protruding lower lip beneath a fine moustache, short scruffy dark beard close to the jaw, short tousled dark-brown loose curls falling forward, slight dark under-eye shadow, thoughtful heavy lids. Warm tan skin, ivory linen tunic and tightly drawn sand-colored shoulder cloth with two faded coral stripes over his left shoulder. Keep his adult proportions and distinctive lips, no hood or long hair.
+SQUARE 1:1 book cover. Design a striking graphic cutaway of a single enormous deep petrol FISH, visible whole in side silhouette, its head facing right, regular fish tail and fins, one little round eye, simple spare scale cuts. Inside its center a large softly lit butter-yellow cut-paper chamber in which Jonah kneels and prays, head lifted slightly and hands held together, with his face and striped shoulder cloth crisply readable. The chamber is enclosed by the outline of the fish, clearly a poetic cutaway, not a rider on its back. One or two broad bands of powder-blue water fill the page. No mouthful of teeth, no bone anatomy, no splash, no boats or whales' blowhole. Quiet, wondrous, evocative book emblem, Jonah occupies about a third of the image height and is identifiable even as a thumbnail.
+Only one image, edge to edge, absolutely no writing or margins.
+
+Kapitelbild · Jona 4,5–6
+Jona/02-Kapitel.png · 1024 × 1536 Pixel
+Eingabebilder in Reihenfolge
+1. ../../../../Sources/Charakterbibliothek/Referenzportraets/Jona.jpg
+2. Jona/03-Profil.png
+3. ../01-Der-Hirte.png
+ImageGen-Auftrag
+Use case: illustration-story. A single finished, full-bleed children's Bible picture-book illustration for primary-school readers. All figures and setting made of large economical scissor-cut pieces of matte hand-gouached paper, visible tactile fibers, subtle lifted edge shadows, bold deliberate silhouettes, very simple ink details for eyes and mouth; crafted like images of the supplied children's series. Group surfaces into 4-5 main colors; deep petrol, muted coral, butter yellow, powder blue, ivory, warm brown skin tones. Respect biblical settings. No lettering, no typographic marks, no border, no UI, no photo or watercolor texture, modern accessories or caricature.
+New scene. Ref. 1 fixes the facial identity alone. Ref. 2 is the finished children's avatar of the same person: carefully match the exact simple shapes of face, features, hair, skin and clothing in this new pose. Ref. 3 is a material and color reference only; do not copy any content or its portrait aspect ratio. Jonah is the same middle-aged adult Near Eastern man as image 1: small short lower jaw, subtly protruding lower lip beneath a fine moustache, short scruffy dark beard close to the jaw, short tousled dark-brown loose curls falling forward, slight dark under-eye shadow, thoughtful heavy lids. Warm tan skin, ivory linen tunic and tightly drawn sand-colored shoulder cloth with two faded coral stripes over his left shoulder. Keep his adult proportions and distinctive lips, no hood or long hair.
+Vertical 2:3 portrait, fresh narrative book illustration. Land scene outside ancient Nineveh: Jonah sits low under a rough open-sided shelter, and a fresh castor-oil plant beside him unfolds its great hand-shaped seven-lobed leaves above his head. He looks up, pleased at the shade; a large leaf casts a crisp diagonal shadow across his shoulder. Make the broad cut-paper green leaves immediately recognizable and use the exact same main character. Clear upper canopy and lower relaxed pose, a distant tiny adobe city wall in side view, buttery sky, warm coral ground. The setting is dry land. Show the green, living plant, omit worm or wilt in this moment.
+Only one image, edge to edge, absolutely no writing or margins.
+
+Figurenprofil · Jona 1,1
+Jona/03-Profil.png · 1254 × 1254 Pixel
+Eingabebilder in Reihenfolge
+1. ../../../../Sources/Charakterbibliothek/Referenzportraets/Jona.jpg
+2. ../01-Der-Hirte.png
+3. ../03-Der-See.png
+ImageGen-Auftrag
+Use case: illustration-story. A single finished, full-bleed children's Bible picture-book illustration for primary-school readers. All figures and setting made of large economical scissor-cut pieces of matte hand-gouached paper, visible tactile fibers, subtle lifted edge shadows, bold deliberate silhouettes, very simple ink details for eyes and mouth; crafted like images of the supplied children's series. Group surfaces into 4-5 main colors; deep petrol, muted coral, butter yellow, powder blue, ivory, warm brown skin tones. Respect biblical settings. No lettering, no typographic marks, no border, no UI, no photo or watercolor texture, modern accessories or caricature.
+Reference roles: 1 is facial identity only. 2 and 3 set ONLY paper technique, palette and simplicity. Do not copy their people or landscapes. Jonah is the same middle-aged adult Near Eastern man as image 1: small short lower jaw, subtly protruding lower lip beneath a fine moustache, short scruffy dark beard close to the jaw, short tousled dark-brown loose curls falling forward, slight dark under-eye shadow, thoughtful heavy lids. Warm tan skin, ivory linen tunic and tightly drawn sand-colored shoulder cloth with two faded coral stripes over his left shoulder. Keep his adult proportions and distinctive lips, no hood or long hair.
+Draw a SQUARE 1:1 head-and-shoulders character portrait for an illustrated character library, face in slight three-quarter view, quiet interested eyes directed near the viewer, neutral relaxed mouth. Face optically centered, generously cropped at upper chest, head completely within image. Make the facial planes simply from a few cut shapes, one paper highlight against layered hair. Solid soft muted sky-blue matte-paper background. No additional imagery.
+
+Petrus
+======
+Dossier tipnr-G4074G
+Porträtseite  ../../../../Sources/Charakterbibliothek/Portraetseiten/tipnr-G4074G.html
+Referenzporträt  ../../../../Sources/Charakterbibliothek/Referenzportraets/Petrus.jpg
+Lebensphase der Porträtvorlage  Als Fischer am See · Matthäus 4,18–20
+
+Buchmotiv · Markus 1,16–18
+Petrus/01-Buch.png · 1254 × 1254 Pixel
+Eingabebilder in Reihenfolge
+1. ../01-Der-Hirte.png
+2. ../../../../Sources/Charakterbibliothek/Referenzportraets/Petrus.jpg
+3. ../../../../Sources/Charakterbibliothek/Referenzportraets/Jesus.jpg
+4. ../../../../Sources/Charakterbibliothek/Referenzportraets/Andreas.jpg
+ImageGen-Auftrag
+Use case: illustration-story. Create a single original, tactile full-bleed picture-book image for German primary-school children aged 6–10. Image 1 sets the precise material treatment: handmade paper collage from physically cut irregular matte painted papers, ragged fibrous cut edges, sparse gouache marks, shallow shadows between layers, bold simplified silhouettes, warmly expressive dot-and-curve features. Follow its palette of deep petrol, muted clear sky blue, coral, golden butter yellow, ochre, cream, and very dark umber hair. Every face must be hand cut, using the sitter's proportions rather than photographic skin. No halo, crosses, text, letters, labels, frame, watermark, UI or book mockup. Image 2 is the official identity portrait of Simon Peter, an adult Galilean fisherman. Specific broad expressive cheekbones, one slightly fuller cheek, short dark tousled curls that end at the ears, close-cropped dark beard and moustache, sunwarm olive skin, sturdy shoulders and alert open brown eyes. Retain the identity across this series using a plain warm sand-colored tunic under a deep petrol mantle, small coral cloth accent, bare head, no headwrap. Image 3 is the identity portrait of Jesus, his longer, center-parted hair in soft waves, more slender face and short beard, dressed in warm ivory. Image 4 shows Peter's brother Andrew, slightly younger, softer features and chestnut hair, ochre clothing. Create a SQUARE 1:1 full-bleed TILE for THE GOSPEL OF MARK seen through Simon Peter’s first encounter with Jesus, following Mark 1:16–18. At the shore of the lake, Peter has just LET GO of his modest woven net and turns his whole body to follow Jesus; Peter is large on left in near foreground, caught in a confident first step. Jesus already walks ahead on right, turning back, open hand inviting. Andrew is a smaller quiet figure, just rising at the shore behind Peter. Loose net lies on sand by water visible below, few simple ripples, ancient Galilean countryside, soft yellows. Kids can instantly read the invitation and decision as a single gesture even at thumbnail size. Faces and relationship in center area. Show 3 people total, no extra boats full of fish or miraculous catch, no staff, sheep, clerical symbols, sunrise icon. Scene is landscape art composed into a square.
+
+Kapitelbild · Markus 14,66–72, Bildmoment Vers 72
+Petrus/02-Kapitel.png · 1024 × 1536 Pixel
+Eingabebilder in Reihenfolge
+1. ../01-Der-Hirte.png
+2. ../../../../Sources/Charakterbibliothek/Referenzportraets/Petrus.jpg
+ImageGen-Auftrag
+Use case: illustration-story. Create a single original, tactile full-bleed picture-book image for German primary-school children aged 6–10. Image 1 sets the precise material treatment: handmade paper collage from physically cut irregular matte painted papers, ragged fibrous cut edges, sparse gouache marks, shallow shadows between layers, bold simplified silhouettes, warmly expressive dot-and-curve features. Follow its palette of deep petrol, muted clear sky blue, coral, golden butter yellow, ochre, cream, and very dark umber hair. Every face must be hand cut, using the sitter's proportions rather than photographic skin. No halo, crosses, text, letters, labels, frame, watermark, UI or book mockup. Image 2 is the official identity portrait of Simon Peter, an adult Galilean fisherman. Specific broad expressive cheekbones, one slightly fuller cheek, short dark tousled curls that end at the ears, close-cropped dark beard and moustache, sunwarm olive skin, sturdy shoulders and alert open brown eyes. Retain the identity across this series using a plain warm sand-colored tunic under a deep petrol mantle, small coral cloth accent, bare head, no headwrap. VERTICAL 2:3 portrait format. One quiet night scene read from top right diagonally toward lower left. In the Jerusalem courtyard near the gateway, one rooster with coral comb perched high on a stone sill, neck extended, beak open crowing in the dim first light. In foreground, same Simon Peter is seated on a low step beside the stone wall; he has just recognized that he has denied Jesus, remembers his words and weeps at the SECOND crow of the same rooster (Mark 14:72). Show his face in clearly recognizable tender three-quarter view with a single small tear, one hand quietly at his chest, bent grounded posture, not hysterical. No additional human characters; keep it private and dignified. Two separated dominant silhouettes, crouched human and single crowing rooster; child can identify both. Matte ink-petrol courtyard shadow, deep blue night opening at top, visible coral and butter-yellow detailing, unprinted paper grain. Minimal stone masonry, point of view at Peter’s seated height. Exactly one rooster. No fishing gear, no lake scene, no fire-ring centrepiece, no weapons, no visible Jesus or a face looking on. Beautiful readable full-bleed vertical page.
+
+Figurenprofil · Figurenprofil. Porträtvorlage „Als Fischer am See“, Matthäus 4,18–20.
+Petrus/03-Profil.png · 1254 × 1254 Pixel
+Eingabebilder in Reihenfolge
+1. ../01-Der-Hirte.png
+2. ../../../../Sources/Charakterbibliothek/Referenzportraets/Petrus.jpg
+ImageGen-Auftrag
+Use case: illustration-story. Create a single original, tactile full-bleed picture-book image for German primary-school children aged 6–10. Image 1 sets the precise material treatment: handmade paper collage from physically cut irregular matte painted papers, ragged fibrous cut edges, sparse gouache marks, shallow shadows between layers, bold simplified silhouettes, warmly expressive dot-and-curve features. Follow its palette of deep petrol, muted clear sky blue, coral, golden butter yellow, ochre, cream, and very dark umber hair. Every face must be hand cut, using the sitter's proportions rather than photographic skin. No halo, crosses, text, letters, labels, frame, watermark, UI or book mockup. Image 2 is the official identity portrait of Simon Peter, an adult Galilean fisherman. Specific broad expressive cheekbones, one slightly fuller cheek, short dark tousled curls that end at the ears, close-cropped dark beard and moustache, sunwarm olive skin, sturdy shoulders and alert open brown eyes. Retain the identity across this series using a plain warm sand-colored tunic under a deep petrol mantle, small coral cloth accent, bare head, no headwrap. SQUARE 1:1 standalone character avatar, head-and-shoulders of a single mature adult Simon Peter in a natural mostly frontal three-quarter glance, attentive and good-humoured without exaggerated smile. Both outer edges of hair fully inside frame, generous margin above crown, complete chin and top of both sturdy shoulders, readable in a round crop. Hairline and scalloped ear-length waves of reference 2 in a few broad hand-cut clusters, characteristic wide cheeks and subtly asymmetrical cheek silhouette, beautifully simple calm eyes, adult facial proportions and short matching beard. Place face large on a solid matte butter-yellow painted-paper field, petrol shawl, cream tunic with a small bit of coral visible at shoulder. No animals, fish, net, props, symbols or scenery. This is a crafted flat paper collage; handcrafted dimensionality at paper edges only. The full square remains painted edge-to-edge without medallion.
+
+Lydia
+=====
+Dossier tipnr-G3070
+Porträtseite  ../../../../Sources/Charakterbibliothek/Portraetseiten/tipnr-G3070.html
+Referenzporträt  ../../../../Sources/Charakterbibliothek/Referenzportraets/Lydia.jpg
+Lebensphase der Porträtvorlage  Beim Gebet am Fluss vor Philippi · Apostelgeschichte 16,13–15
+
+Buchmotiv · Apostelgeschichte 16,15.40
+Lydia/01-Buch.png · 1254 × 1254 Pixel
+Eingabebilder in Reihenfolge
+1. ../../../../Sources/Charakterbibliothek/Referenzportraets/Lydia.jpg
+2. ../01-Der-Hirte.png
+ImageGen-Auftrag
+Use case: illustration-story. A single finished handmade gouache-painted cut-paper collage, part of the German Bilderbuch children's Bible art set. Ref 1 is the mandatory Lydia character model for all images (an attentive adult merchant in first-century Philippi, warm olive-brown complexion, gently pointed chin, dark softly waved centre-parted hair in a low knot at the nape, unadorned light linen folds with a single narrow muted plum-purple woven selvedge). Preserve her identifiable face proportions, hair and age in the simplified drawn figure. Ref 2 is the medium and art direction only: handpainted, textured matte paper with scissored/torn edges, tiny practical contact shadows, simple individually shaped eyes/noses, limited warm ochre, butter yellow, sunfaded coral, petrol and blue, honest paper grain. Keep LYDIA'S design through wardrobe, season and viewpoint. One clear visual idea that reads very small. No text, lettering, UI, borders, halos, decorative labels. SQUARE 1:1 book tile for Acts of the Apostles. Hospitality and the path by which the new community spreads. One strong timeless silhouette: a wide welcoming doorway set in a warm coral plaster wall in first-century Philippi. Adult Lydia stands just inside the open teal wooden door in three-quarter view, visible low dark bun, gesturing in with a natural open palm. A winding strip of ochre footpath leads our eye from the bright foreground to her threshold. Just inside, two very small anonymous guests at a low table in petrol shadow suggest the community has gathered. Let the door and the path make a memorable graphic emblem of Acts narrated from her angle. Mediterranean afternoon light. Bold medium-long composition, not a headshot, both of Lydia's arms legible. Full bleed square.
+
+Kapitelbild · Apostelgeschichte 16,13–15
+Lydia/02-Kapitel.png · 1024 × 1536 Pixel
+Eingabebilder in Reihenfolge
+1. ../../../../Sources/Charakterbibliothek/Referenzportraets/Lydia.jpg
+2. ../01-Der-Hirte.png
+3. ../../../../Sources/Charakterbibliothek/Referenzportraets/Paulus.jpg
+ImageGen-Auftrag
+Use case: illustration-story. A single finished handmade gouache-painted cut-paper collage, part of the German Bilderbuch children's Bible art set. Ref 1 is the mandatory Lydia character model for all images (an attentive adult merchant in first-century Philippi, warm olive-brown complexion, gently pointed chin, dark softly waved centre-parted hair in a low knot at the nape, unadorned light linen folds with a single narrow muted plum-purple woven selvedge). Preserve her identifiable face proportions, hair and age in the simplified drawn figure. Ref 2 is the medium and art direction only: handpainted, textured matte paper with scissored/torn edges, tiny practical contact shadows, simple individually shaped eyes/noses, limited warm ochre, butter yellow, sunfaded coral, petrol and blue, honest paper grain. Keep LYDIA'S design through wardrobe, season and viewpoint. One clear visual idea that reads very small. No text, lettering, UI, borders, halos, decorative labels. VERTICAL portrait 2:3 chapter opener for Acts 16:13–15. Close down at riverbank level, lyrical horizontal river bands and reed leaves. Lydia, the main figure, is sitting in the near left/middle on a low river stone, turned slightly right in attentive listening, her low dark bun quite clear. Across a small gap on the opposite side sit Paul (use ref 3 just for his face: high receding hairline, short brown beard, slim face, undyed first-century linen and brown cloak) and one further adult listener. Paul speaks gently with a simple open hand. Their eye lines meet across the opening between them. A broad sinuous band of blue-green water leads across the lower foreground. Outdoor, intimate and airy contrasted with the ochre dry grass. Accurate natural anatomy, figures distinct, no door or house or baptising. Keep all main faces upper-middle. Full bleed 2:3.
+
+Figurenprofil · Apostelgeschichte 16,13–15
+Lydia/03-Profil.png · 1254 × 1254 Pixel
+Eingabebilder in Reihenfolge
+1. ../../../../Sources/Charakterbibliothek/Referenzportraets/Lydia.jpg
+2. ../01-Der-Hirte.png
+ImageGen-Auftrag
+Use case: illustration-story. A single finished handmade gouache-painted cut-paper collage, part of the German Bilderbuch children's Bible art set. Ref 1 is the mandatory Lydia character model for all images (an attentive adult merchant in first-century Philippi, warm olive-brown complexion, gently pointed chin, dark softly waved centre-parted hair in a low knot at the nape, unadorned light linen folds with a single narrow muted plum-purple woven selvedge). Preserve her identifiable face proportions, hair and age in the simplified drawn figure. Ref 2 is the medium and art direction only: handpainted, textured matte paper with scissored/torn edges, tiny practical contact shadows, simple individually shaped eyes/noses, limited warm ochre, butter yellow, sunfaded coral, petrol and blue, honest paper grain. Keep LYDIA'S design through wardrobe, season and viewpoint. One clear visual idea that reads very small. No text, lettering, UI, borders, halos, decorative labels. SQUARE 1:1 character dossier portrait, face and upper shoulders alone with room around her head. Adapt the precise three-quarter right-facing, attentive, quietly friendly reference portrait of Lydia into a beautiful children's paper-cut portrait: softly tapering chin, low dark wavy knot clearly silhouetted at the left of the neck, warm dark eyes with flat simple ink shapes, a light linen shawl with one slim muted-purple selvage. Adult face proportions. Solid bright warm butter-yellow paper with tactile fiber texture fills the entire background. Graphic, simplified scissor-cut hair locks, flat planes, handmade texture; avoid realistic rendering or photographic shading. No objects, words, frame or border. Readable at icon size. Full bleed square.
