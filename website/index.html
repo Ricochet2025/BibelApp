@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bibel-App — Näher bei Gottes Wort</title>
+<meta name="description" content="Die Bibel-App begleitet dich täglich durch die Bibel: Bibelchat, Erinnerungen und ein ruhiger, werbefreier Leseraum.">
+<link rel="icon" href="assets/icon.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-row">
+    <div class="brand"><img src="assets/icon.png" alt="Bibel-App Icon">Bibel-App</div>
+    <input type="checkbox" id="nav-toggle" class="nav-toggle">
+    <label for="nav-toggle" class="nav-burger" aria-label="Menü öffnen">
+      <span></span><span></span><span></span>
+    </label>
+    <nav class="nav-links">
+      <a href="#funktionen">Funktionen</a>
+      <a href="#design">Design</a>
+      <a href="impressum.html">Impressum</a>
+      <a href="mailto:info@uparo.app" class="cta">Kontakt</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <img class="icon" src="assets/icon.png" alt="Bibel-App Icon">
+    <h1>Näher bei Gottes Wort</h1>
+    <p class="sub">Deine persönliche Bibel-Begleitung — tägliche Impulse, ein Bibelchat für deine Fragen und kleine Erinnerungen, die dich im Alltag bei der Bibel halten.</p>
+    <div class="btn-row">
+      <a class="btn btn-primary" href="#funktionen">Funktionen entdecken</a>
+      <a class="btn btn-ghost" href="mailto:info@uparo.app">Kontakt aufnehmen</a>
+    </div>
+  </div>
+</section>
+
+<section id="funktionen">
+  <div class="wrap">
+    <div class="section-eyebrow">Funktionen</div>
+    <h2 class="section-title">Alles, um der Bibel näherzukommen</h2>
+    <div class="features">
+      <div class="feature-card">
+        <div class="emoji">📖</div>
+        <h3>Tägliches Lesen</h3>
+        <p>Ein ruhiger, werbefreier Leseraum mit anpassbarer Schriftgröße und hellem oder dunklem Modus.</p>
+      </div>
+      <div class="feature-card">
+        <div class="emoji">💬</div>
+        <h3>Bibelchat</h3>
+        <p>Stelle Fragen zu Bibelstellen und erhalte verständliche, einordnende Antworten — jederzeit.</p>
+      </div>
+      <div class="feature-card">
+        <div class="emoji">🔔</div>
+        <h3>Erinnerungen</h3>
+        <p>Kurze, frei einstellbare Erinnerungen, die dich sanft zurück zur Bibel bringen.</p>
+      </div>
+      <div class="feature-card">
+        <div class="emoji">🔖</div>
+        <h3>Verse sichern</h3>
+        <p>Lieblingsverse merken, wiederfinden und mit anderen teilen.</p>
+      </div>
+      <div class="feature-card">
+        <div class="emoji">🧭</div>
+        <h3>Themen &amp; Figuren</h3>
+        <p>Entdecke biblische Figuren und Themen abseits der klassischen Lesereihenfolge.</p>
+      </div>
+      <div class="feature-card">
+        <div class="emoji">🏠</div>
+        <h3>Home-Widgets</h3>
+        <p>Der Tagesvers direkt auf deinem Homescreen, ohne die App öffnen zu müssen.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="preview-section" id="design">
+  <div class="wrap">
+    <img src="assets/preview.jpg" alt="Vorschau der Bibel-App">
+    <div class="preview-copy">
+      <div class="section-eyebrow">Design</div>
+      <h2 class="section-title">Warm, ruhig, ablenkungsfrei</h2>
+      <p>Die Bibel-App setzt bewusst auf erdige Töne statt grelle Farben — damit die Bibel im Mittelpunkt steht und nicht die App selbst. Serifen-Überschriften für den Bezug zur Bibel, klare System-Schrift für die Bedienung.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>© <span id="year"></span> PB Solutions — Inh. Philipp Brockhausen</div>
+    <div class="legal-links">
+      <a href="impressum.html">Impressum</a>
+      <a href="datenschutz.html">Datenschutz</a>
+      <a href="agb.html">AGB</a>
+      <a href="mailto:info@uparo.app">info@uparo.app</a>
+    </div>
+  </div>
+</footer>
+
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
