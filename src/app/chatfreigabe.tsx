@@ -40,7 +40,7 @@ export default function ChatSettings() {
       {!!error && <Text accessibilityRole="alert" style={{ color: colors.danger }}>{error}</Text>}
       <Pressable disabled={busy} accessibilityRole="button" onPress={() => einstieg || !router.canGoBack() ? router.replace("/(tabs)") : router.back()}
         style={{ padding: spacing.md, borderRadius: 12, backgroundColor: colors.primary, alignItems: "center" }}>
-        <Text style={{ color: colors.light, fontWeight: "600" }}>{einstieg ? "Zur Bibel-App" : "Fertig"}</Text>
+        <Text style={{ color: colors.light, fontWeight: "600" }}>{einstieg ? "Zu Psalio" : "Fertig"}</Text>
       </Pressable>
     </ScrollView>
   </SafeAreaView>;

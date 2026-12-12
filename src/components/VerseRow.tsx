@@ -30,7 +30,7 @@ export default function VerseRow({
   const reference = book && { bookId: book.id, chapter, verse: verse.verse };
   function onShare() {
     Share.share({
-      message: `"${verse.text}"\n— ${bookName} ${chapter},${verse.verse}\n\nGeteilt aus der Bibel-App`,
+      message: `"${verse.text}"\n— ${bookName} ${chapter},${verse.verse}\n\nGeteilt aus der Psalio App`,
     });
   }
 

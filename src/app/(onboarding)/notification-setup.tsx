@@ -63,7 +63,7 @@ export default function NotificationSetupScreen() {
       setNotificationPermissionGranted(false);
     } finally {
       setRequesting(false);
-      router.push("/(onboarding)/bible-chat-demo");
+      router.push("/(onboarding)/paywall-intro");
     }
   }
 
@@ -71,8 +71,8 @@ export default function NotificationSetupScreen() {
     <OnboardingScaffold
       title="Lass Gott dich zur richtigen Zeit finden"
       subtitle="Kurze Momente der Besinnung können viel für deinen Glauben bewirken. Du kannst die Häufigkeit der Benachrichtigungen hinzufügen."
-      step={13}
-      totalSteps={13}
+      step={10}
+      totalSteps={10}
       primaryLabel={requesting ? "Einen Moment …" : "Erlauben & speichern"}
       primaryDisabled={requesting}
       onPrimaryPress={allowAndSave}

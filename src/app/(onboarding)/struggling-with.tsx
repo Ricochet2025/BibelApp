@@ -13,8 +13,8 @@ export default function StrugglingWithScreen() {
     <OnboardingScaffold
       title="Womit kämpfst du gerade?"
       subtitle="Mehrfachauswahl möglich."
-      step={10}
-      totalSteps={13}
+      step={7}
+      totalSteps={10}
       primaryLabel="Weiter"
       onPrimaryPress={() => router.push("/(onboarding)/grateful-for")}
       onSkip={() => router.push("/(onboarding)/grateful-for")}

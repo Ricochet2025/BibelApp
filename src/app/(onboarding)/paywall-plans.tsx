@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from "react";
-import { View, Text, StyleSheet, Pressable, Platform, ScrollView, Image, LayoutChangeEvent } from "react-native";
+import { View, Text, StyleSheet, Pressable, Platform, ScrollView, Image, LayoutChangeEvent, Modal, TextInput, Keyboard } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import { useRouter } from "expo-router";
 import { spacing, onboardingAccent, onboardingAccentText } from "../../theme";
@@ -38,6 +38,21 @@ function formatWeekly(price: number, currencyCode: string): string {
   }
 }
 
+function formatPrice(price: number, currencyCode: string): string {
+  try {
+    return new Intl.NumberFormat("de-DE", { style: "currency", currency: currencyCode }).format(price);
+  } catch {
+    return `${price.toFixed(2)} ${currencyCode}`;
+  }
+}
+
+// Platzhalter-Codes für den Rabattcode-Button. Die eigentliche Einlösung läuft
+// später über ein in App Store Connect angelegtes Offer-Code-Angebot (gleicher
+// Code-String); bis das steht, wirkt der Code nur auf die angezeigten Preise.
+const DISCOUNT_CODES: Record<string, { percent: number; plan: "yearly" }> = {
+  JESUS10: { percent: 10, plan: "yearly" },
+};
+
 export default function PaywallPlansScreen() {
   const router = useRouter();
   const { data } = useOnboarding();
@@ -52,6 +67,14 @@ export default function PaywallPlansScreen() {
   const [plan, setPlan] = useState<PlanId>("yearly");
   const [purchasing, setPurchasing] = useState(false);
   const [slide, setSlide] = useState(0);
+  const [codeModalVisible, setCodeModalVisible] = useState(false);
+  const [codeInput, setCodeInput] = useState("");
+  const [codeError, setCodeError] = useState<string | null>(null);
+  const [appliedCode, setAppliedCode] = useState<{ code: string; percent: number } | null>(null);
+  const discountedYearlyPrice =
+    appliedCode && yearlyPackage
+      ? formatPrice(yearlyPackage.product.price * (1 - appliedCode.percent / 100), yearlyPackage.product.currencyCode)
+      : null;
   const [sliderWidth, setSliderWidth] = useState(0);
   const scrollRef = useRef<React.ComponentRef<typeof ScrollView>>(null);
   const boxWidth = sliderWidth ? sliderWidth - SLIDE_MARGIN * 2 : 0;
@@ -78,6 +101,10 @@ export default function PaywallPlansScreen() {
     if (selectedPackage) {
       setPurchasing(true);
       try {
+        // TODO: sobald das Offer-Code-Angebot in App Store Connect steht, hier bei
+        // appliedCode den passenden StoreKit-Discount suchen und über
+        // Purchases.purchasePackage(selectedPackage, { discount }) einlösen, statt
+        // den Rabatt nur in der Preisanzeige zu zeigen.
         await Purchases.purchasePackage(selectedPackage);
       } catch (error) {
         setPurchasing(false);
@@ -114,10 +141,39 @@ export default function PaywallPlansScreen() {
     router.replace("/(tabs)");
   }
 
+  function openCodeModal() {
+    setCodeError(null);
+    setCodeInput(appliedCode?.code ?? "");
+    setCodeModalVisible(true);
+  }
+
+  function closeCodeModal() {
+    setCodeModalVisible(false);
+    Keyboard.dismiss();
+  }
+
+  function submitCode() {
+    const normalized = codeInput.trim().toUpperCase();
+    const match = DISCOUNT_CODES[normalized];
+    if (!match) {
+      setCodeError("Dieser Rabattcode ist ungültig.");
+      return;
+    }
+    setPlan(match.plan);
+    setAppliedCode({ code: normalized, percent: match.percent });
+    closeCodeModal();
+  }
+
+  function removeCode() {
+    setAppliedCode(null);
+    setCodeInput("");
+    setCodeError(null);
+  }
+
   return (
     <SafeAreaView style={styles.container}>
       <View style={styles.body}>
-        <Text style={styles.title}>Hol das Beste{"\n"}aus der Bibel-App heraus</Text>
+        <Text style={styles.title}>Hol das Beste{"\n"}aus Psalio heraus</Text>
         <View style={styles.bullets}>
           {bullets.map((bullet) => (
             <View key={bullet} style={styles.bulletRow}>
@@ -147,7 +203,14 @@ export default function PaywallPlansScreen() {
               <Text style={styles.planLabel}>Jährlich</Text>
               <Text style={styles.planPrice}>{yearlyWeekly} / Woche</Text>
             </View>
-            <Text style={styles.planSub}>entspricht {yearlyPrice} im Jahr</Text>
+            {discountedYearlyPrice ? (
+              <Text style={styles.planSub}>
+                statt <Text style={styles.planPriceStrike}>{yearlyPrice}</Text> jetzt {discountedYearlyPrice} im Jahr ·
+                Code {appliedCode?.code}
+              </Text>
+            ) : (
+              <Text style={styles.planSub}>entspricht {yearlyPrice} im Jahr</Text>
+            )}
           </Pressable>
         </View>
 
@@ -183,6 +246,49 @@ export default function PaywallPlansScreen() {
       <Pressable style={[styles.button, purchasing && styles.buttonDisabled]} onPress={finish} disabled={purchasing}>
         <Text style={styles.buttonText}>{purchasing ? "Einen Moment…" : "3 Tage kostenlos testen"}</Text>
       </Pressable>
+
+      <Pressable style={styles.codeLinkRow} onPress={openCodeModal} hitSlop={8}>
+        <Text style={styles.codeLink}>
+          {appliedCode ? `Rabattcode „${appliedCode.code}" aktiv` : "Rabattcode?"}
+        </Text>
+      </Pressable>
+
+      <Modal visible={codeModalVisible} transparent animationType="fade" onRequestClose={closeCodeModal}>
+        <Pressable style={styles.modalOverlay} onPress={closeCodeModal}>
+          <Pressable style={styles.modalCard} onPress={() => {}}>
+            <Text style={styles.modalTitle}>Rabattcode einlösen</Text>
+            <Text style={styles.modalSubtitle}>Gilt aktuell nur für das Jahresabo.</Text>
+            <TextInput
+              style={styles.modalInput}
+              value={codeInput}
+              onChangeText={(value) => {
+                setCodeInput(value);
+                setCodeError(null);
+              }}
+              placeholder="z. B. JESUS10"
+              placeholderTextColor="rgba(249,246,237,0.35)"
+              autoCapitalize="characters"
+              autoCorrect={false}
+              returnKeyType="done"
+              onSubmitEditing={submitCode}
+            />
+            {codeError ? <Text style={styles.modalError}>{codeError}</Text> : null}
+            <View style={styles.modalButtonRow}>
+              <Pressable style={styles.modalButtonGhost} onPress={closeCodeModal}>
+                <Text style={styles.modalButtonGhostText}>Abbrechen</Text>
+              </Pressable>
+              <Pressable style={styles.modalButtonPrimary} onPress={submitCode}>
+                <Text style={styles.modalButtonPrimaryText}>Einlösen</Text>
+              </Pressable>
+            </View>
+            {appliedCode ? (
+              <Pressable onPress={removeCode} hitSlop={8}>
+                <Text style={styles.modalRemove}>Code entfernen</Text>
+              </Pressable>
+            ) : null}
+          </Pressable>
+        </Pressable>
+      </Modal>
     </SafeAreaView>
   );
 }
@@ -248,4 +354,62 @@ const styles = StyleSheet.create({
   },
   buttonDisabled: { opacity: 0.6 },
   buttonText: { color: accentText, fontSize: 16, fontWeight: "700" },
+  planPriceStrike: { textDecorationLine: "line-through", color: "rgba(249,246,237,0.4)" },
+  codeLinkRow: { alignItems: "center", marginTop: -spacing.sm, marginBottom: spacing.md },
+  codeLink: {
+    color: "rgba(249,246,237,0.6)",
+    fontSize: 13,
+    fontWeight: "600",
+    textDecorationLine: "underline",
+  },
+  modalOverlay: {
+    flex: 1,
+    backgroundColor: "rgba(0,0,0,0.55)",
+    justifyContent: "center",
+    alignItems: "center",
+    paddingHorizontal: spacing.lg,
+  },
+  modalCard: {
+    width: "100%",
+    maxWidth: 360,
+    backgroundColor: "#242226",
+    borderRadius: 20,
+    borderWidth: 1,
+    borderColor: "#3A3A3C",
+    padding: spacing.lg,
+  },
+  modalTitle: { fontSize: 18, fontWeight: "700", color: "#F9F6ED", marginBottom: 4 },
+  modalSubtitle: { fontSize: 13, color: "rgba(249,246,237,0.55)", marginBottom: spacing.md },
+  modalInput: {
+    borderWidth: 2,
+    borderColor: "#3A3A3C",
+    borderRadius: 12,
+    paddingHorizontal: spacing.md,
+    paddingVertical: 12,
+    color: "#F9F6ED",
+    fontSize: 16,
+    fontWeight: "600",
+    letterSpacing: 1,
+    marginBottom: spacing.sm,
+  },
+  modalError: { color: "#E07A5F", fontSize: 13, marginBottom: spacing.sm },
+  modalButtonRow: { flexDirection: "row", gap: spacing.sm, marginTop: spacing.xs },
+  modalButtonGhost: {
+    flex: 1,
+    paddingVertical: 12,
+    borderRadius: 12,
+    alignItems: "center",
+    borderWidth: 1,
+    borderColor: "#3A3A3C",
+  },
+  modalButtonGhostText: { color: "rgba(249,246,237,0.7)", fontWeight: "600", fontSize: 14 },
+  modalButtonPrimary: { flex: 1, paddingVertical: 12, borderRadius: 12, alignItems: "center", backgroundColor: accent },
+  modalButtonPrimaryText: { color: accentText, fontWeight: "700", fontSize: 14 },
+  modalRemove: {
+    textAlign: "center",
+    color: "rgba(249,246,237,0.5)",
+    fontSize: 12,
+    marginTop: spacing.md,
+    textDecorationLine: "underline",
+  },
 });

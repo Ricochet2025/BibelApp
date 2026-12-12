@@ -14,7 +14,7 @@ export default function PaywallIntroScreen() {
   return (
     <SafeAreaView style={styles.container}>
       <View style={styles.content}>
-        <Text style={styles.title}>Wir möchten, dass du die Bibel-App kostenlos nutzen kannst</Text>
+        <Text style={styles.title}>Wir möchten, dass du die Psalio App kostenlos nutzen kannst</Text>
         <Text style={styles.subtitle}>
           Wir glauben, dass jeder Zugang zu Gottes Wort haben sollte – probiere alle
           Funktionen in Ruhe aus.

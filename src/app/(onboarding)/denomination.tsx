@@ -14,16 +14,16 @@ export default function DenominationScreen() {
     <OnboardingScaffold
       title="Welcher Konfession fühlst du dich zugehörig?"
       step={4}
-      totalSteps={13}
+      totalSteps={10}
       primaryLabel="Weiter"
       primaryDisabled={!selected}
       onPrimaryPress={() => {
         setDenomination(selected);
-        router.push("/(onboarding)/translation");
+        router.push("/(onboarding)/goals-intro");
       }}
       onSkip={() => {
         setDenomination("Lieber nicht sagen");
-        router.push("/(onboarding)/translation");
+        router.push("/(onboarding)/goals-intro");
       }}
     >
       {denominationOptions.map((option) => (

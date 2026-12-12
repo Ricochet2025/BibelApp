@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "Bibel-App",
+    "name": "Psalio",
     "slug": "Bibel-App",
     "version": "1.0.0",
     "scheme": "bibelapp",
@@ -11,9 +11,9 @@
       "supportsTablet": true,
       "bundleIdentifier": "com.philippbro.Bibel-App",
       "infoPlist": {
-        "NSLocalNetworkUsageDescription": "Die Bibel-App verbindet sich für Bibelchat, Profilabgleich und Feedback mit dem Bibelserver auf deinem Mac im selben WLAN.",
-        "NSPhotoLibraryUsageDescription": "Die Bibel-App benötigt Zugriff auf deine Fotos, damit du Bilder teilen und speichern kannst.",
-        "NSPhotoLibraryAddUsageDescription": "Die Bibel-App speichert Bilder in deiner Fotobibliothek, wenn du sie sicherst.",
+        "NSLocalNetworkUsageDescription": "Psalio verbindet sich für Bibelchat, Profilabgleich und Feedback mit dem Bibelserver auf deinem Mac im selben WLAN.",
+        "NSPhotoLibraryUsageDescription": "Psalio benötigt Zugriff auf deine Fotos, damit du Bilder teilen und speichern kannst.",
+        "NSPhotoLibraryAddUsageDescription": "Psalio speichert Bilder in deiner Fotobibliothek, wenn du sie sicherst.",
         "NSMicrophoneUsageDescription": "Das Mikrofon hört dir im Sprachchat zu.",
         "NSSpeechRecognitionUsageDescription": "Dein iPhone wandelt deine gesprochenen Nachrichten auf dem Gerät in Text um.",
         "ITSAppUsesNonExemptEncryption": false,
